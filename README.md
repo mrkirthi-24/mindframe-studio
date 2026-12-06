@@ -53,10 +53,13 @@ Preview and edit the animation live: `cd engine && npm run studio`. This opens `
 
 ## Render speed (GitHub's free runners, CPU only)
 
-| style | per frame, 1080×1920 | 60 s video | 4.5 min video |
-|---|---|---|---|
-| 2D / anime | ~0.25 s | ~8 min on 1 job | 4-5 jobs × ~15 min |
-| 3D (24 fps) | ~1-2 s | 3 jobs × ~15-25 min | 14 jobs × ~25 min |
+Measured on GitHub: a 52-second 3D test video at 1080×1920 and 24 fps took 3 parallel jobs. Each job needed about 95 seconds of render time (about 0.23 s per frame) plus about 70 seconds of setup. The whole run, from start to finished video, took about 7 minutes.
+
+| video | render jobs | wall time (approx.) |
+|---|---|---|
+| 60 s, any style | 1-2 | 6-8 min |
+| 4.5 min, 3D | 6 | ~12 min |
+| 4.5 min, 2D or anime | 3 | ~10 min |
 
 The render farm in `make-video.yml` splits each video into `render.chunk_seconds_*` pieces and renders them in parallel. Public repos have no minute limits.
 

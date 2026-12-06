@@ -38,7 +38,7 @@ SYN = {
 
 SKIN = ["#f6d5bd", "#f2c7a5", "#e0ac84", "#c68b62", "#a66e4a", "#7d4f33", "#5c3a24"]
 HAIR = ["#1f1a24", "#3b2a4a", "#5a3825", "#8a5a33", "#c48a4a", "#e8c37d", "#7a7a85", "#b0413e"]
-TOPS = ["#7aa6e0", "#f2a65a", "#8fc28a", "#e07a8f", "#9b8ce0", "#f2d16b", "#5fb3b3", "#e8846b", "#6f86d6"]
+TOPS = ["#7aa6e0", "#f2a65a", "#8fc28a", "#8e5bb5", "#9b8ce0", "#f2d16b", "#5fb3b3", "#2a9d8f", "#6f86d6"]
 BOTTOMS = ["#3d405b", "#4a4e69", "#2f3e46", "#5c4b51", "#344e41", "#4d5b8a"]
 ACCENTS = ["#6fa8dc", "#8bc34a", "#ff8fab", "#ffb347", "#b39ddb", "#4db6ac"]
 
