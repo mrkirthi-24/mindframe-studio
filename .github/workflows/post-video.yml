@@ -1,0 +1,57 @@
+name: Post video
+
+# Every 30 min: posts the due slot's video (config.yaml schedule.times) to YouTube, Instagram and Facebook.
+# Run it by hand with "now" ticked to post the oldest queued video immediately.
+on:
+  schedule:
+    - cron: "5,35 * * * *"
+  workflow_dispatch:
+    inputs:
+      now:
+        description: "Post the oldest queued video right now (ignore the schedule)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: post-video
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Is anything due? (idle runs stop here in seconds)
+        id: gate
+        run: |
+          pip install -q pyyaml
+          if [ "${{ inputs.now }}" = "true" ]; then echo "due=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          python -m studio.schedule due
+          # unfinished posts (a platform failed last time) also count
+          if python3 -c "import json,sys; sys.exit(0 if any(v.get('status')=='posting' for v in json.load(open('data/history.json'))['videos']) else 1)"; then echo "due=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Install
+        if: steps.gate.outputs.due == 'true'
+        run: pip install -q requests pyyaml google-api-python-client google-auth
+      - name: Post
+        if: steps.gate.outputs.due == 'true'
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python -m studio.publish ${{ inputs.now && '--now' || '' }}
+      - name: Save
+        if: always() && steps.gate.outputs.due == 'true'
+        run: bash tools/save_state.sh "bot: posted $(date -u +%F)"

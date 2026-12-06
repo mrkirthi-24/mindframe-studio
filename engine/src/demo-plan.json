@@ -1,0 +1,349 @@
+{
+ "id": "demo",
+ "style": "2d",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 16,
+ "title": "demo",
+ "palette": "default",
+ "cast": [
+  {
+   "id": "maya",
+   "name": "Maya",
+   "look": {
+    "skin": "#f2c7a5",
+    "hair": "#3b2a4a",
+    "hairStyle": "long",
+    "top": "#7aa6e0",
+    "bottom": "#3d405b",
+    "accent": "#6fa8dc",
+    "body": "average",
+    "height": 1.0
+   }
+  },
+  {
+   "id": "dev",
+   "name": "Dev",
+   "look": {
+    "skin": "#c68b62",
+    "hair": "#1f1a24",
+    "hairStyle": "short",
+    "top": "#f2a65a",
+    "bottom": "#4a4e69",
+    "accent": "#8bc34a",
+    "body": "average",
+    "height": 1.05,
+    "glasses": true
+   }
+  }
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 3,
+   "text": "Ever feel like your mind won't switch off at night?",
+   "place": "bedroom",
+   "time": "night",
+   "cast": [
+    {
+     "id": "maya",
+     "x": 0.5,
+     "pose": "lie",
+     "expression": "anxious",
+     "facing": "front",
+     "talking": false,
+     "speech": []
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "focus": "maya",
+   "overlay": {
+    "kind": "title",
+    "text": "Racing thoughts at 2 AM?"
+   },
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "tense",
+   "cut": "cut"
+  },
+  {
+   "start": 3,
+   "end": 6,
+   "text": "Maya felt it every single day.",
+   "place": "office",
+   "time": "day",
+   "cast": [
+    {
+     "id": "maya",
+     "x": 0.35,
+     "pose": "head_in_hands",
+     "expression": "sad",
+     "facing": "front",
+     "talking": false,
+     "speech": []
+    },
+    {
+     "id": "dev",
+     "x": 0.75,
+     "pose": "talk",
+     "expression": "neutral",
+     "facing": "left",
+     "talking": true,
+     "speech": [
+      [
+       3.2,
+       5.5
+      ]
+     ]
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "fx": [
+    "storm_cloud"
+   ],
+   "mood": "sad",
+   "cut": "fade"
+  },
+  {
+   "start": 6,
+   "end": 9.5,
+   "text": "Try this: breathe in for four, out for four.",
+   "place": "park",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "maya",
+     "x": 0.5,
+     "pose": "breathe",
+     "expression": "calm",
+     "facing": "front",
+     "talking": false,
+     "speech": []
+    }
+   ],
+   "shot": "medium",
+   "move": "static",
+   "focus": "maya",
+   "overlay": {
+    "kind": "breath"
+   },
+   "fx": [
+    "petals",
+    "light_rays"
+   ],
+   "mood": "calm",
+   "cut": "wipe"
+  },
+  {
+   "start": 9.5,
+   "end": 13,
+   "text": "Small steps add up.",
+   "place": "cafe",
+   "time": "day",
+   "cast": [
+    {
+     "id": "maya",
+     "x": 0.35,
+     "pose": "sit",
+     "expression": "happy",
+     "facing": "right",
+     "talking": true,
+     "speech": [
+      [
+       9.6,
+       11.5
+      ]
+     ]
+    },
+    {
+     "id": "dev",
+     "x": 0.7,
+     "pose": "wave",
+     "expression": "hopeful",
+     "facing": "front",
+     "talking": false,
+     "speech": []
+    }
+   ],
+   "shot": "close",
+   "move": "pull_out",
+   "focus": "maya",
+   "overlay": {
+    "kind": "list",
+    "items": [
+     "Name the feeling",
+     "Breathe slowly",
+     "Talk to someone"
+    ]
+   },
+   "fx": [
+    "heart_glow",
+    "sparkles"
+   ],
+   "mood": "hopeful",
+   "cut": "cut"
+  }
+ ],
+ "words": [
+  {
+   "w": "Ever",
+   "s": 0.1,
+   "e": 0.31
+  },
+  {
+   "w": "feel",
+   "s": 0.36,
+   "e": 0.57
+  },
+  {
+   "w": "like",
+   "s": 0.62,
+   "e": 0.83
+  },
+  {
+   "w": "your",
+   "s": 0.88,
+   "e": 1.09
+  },
+  {
+   "w": "mind",
+   "s": 1.14,
+   "e": 1.35
+  },
+  {
+   "w": "won't",
+   "s": 1.4,
+   "e": 1.61
+  },
+  {
+   "w": "switch",
+   "s": 1.66,
+   "e": 1.87
+  },
+  {
+   "w": "off",
+   "s": 1.92,
+   "e": 2.13
+  },
+  {
+   "w": "at",
+   "s": 2.18,
+   "e": 2.39
+  },
+  {
+   "w": "night?",
+   "s": 2.44,
+   "e": 2.65
+  },
+  {
+   "w": "Maya",
+   "s": 3.1,
+   "e": 3.483
+  },
+  {
+   "w": "felt",
+   "s": 3.533,
+   "e": 3.917
+  },
+  {
+   "w": "it",
+   "s": 3.967,
+   "e": 4.35
+  },
+  {
+   "w": "every",
+   "s": 4.4,
+   "e": 4.783
+  },
+  {
+   "w": "single",
+   "s": 4.833,
+   "e": 5.217
+  },
+  {
+   "w": "day.",
+   "s": 5.267,
+   "e": 5.65
+  },
+  {
+   "w": "Try",
+   "s": 6.1,
+   "e": 6.394
+  },
+  {
+   "w": "this:",
+   "s": 6.444,
+   "e": 6.739
+  },
+  {
+   "w": "breathe",
+   "s": 6.789,
+   "e": 7.083
+  },
+  {
+   "w": "in",
+   "s": 7.133,
+   "e": 7.428
+  },
+  {
+   "w": "for",
+   "s": 7.478,
+   "e": 7.772
+  },
+  {
+   "w": "four,",
+   "s": 7.822,
+   "e": 8.117
+  },
+  {
+   "w": "out",
+   "s": 8.167,
+   "e": 8.461
+  },
+  {
+   "w": "for",
+   "s": 8.511,
+   "e": 8.806
+  },
+  {
+   "w": "four.",
+   "s": 8.856,
+   "e": 9.15
+  },
+  {
+   "w": "Small",
+   "s": 9.6,
+   "e": 10.325
+  },
+  {
+   "w": "steps",
+   "s": 10.375,
+   "e": 11.1
+  },
+  {
+   "w": "add",
+   "s": 11.15,
+   "e": 11.875
+  },
+  {
+   "w": "up.",
+   "s": 11.925,
+   "e": 12.65
+  }
+ ],
+ "captions": true,
+ "brand": "@mindframe",
+ "endcard": {
+  "seconds": 3,
+  "question": "What helps you calm down?",
+  "follow": "Follow for daily calm",
+  "help": "Not medical advice. In crisis? Call 988 (US) or Tele-MANAS 14416 (India)."
+ }
+}

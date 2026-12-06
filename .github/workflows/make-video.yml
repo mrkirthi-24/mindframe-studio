@@ -1,0 +1,231 @@
+name: Make video
+
+# Hourly: the gate checks whether the queue needs a video (config.yaml schedule.make_ahead). If yes:
+#   prepare  (1 job)   idea -> script -> voice -> shot plan -> judge -> sound      (~5-15 min)
+#   render   (N jobs)  the render farm: each job renders one frame range in parallel
+#   assemble (1 job)   join + QC -> GitHub Release (= the posting queue) -> starts the next Make if still short
+# Run it by hand: Actions > Make video > Run workflow. "test" (default ON) makes a sample with no keys, queues nothing,
+# and attaches the video to the run so you can watch it.
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Test mode: offline sample script, nothing queued, video attached to the run"
+        type: boolean
+        default: true
+      style:
+        description: "Style (auto = rotation in config.yaml)"
+        type: choice
+        default: auto
+        options: [auto, 2d, anime, 3d]
+      length:
+        description: "Length band (auto = random by weight)"
+        type: choice
+        default: auto
+        options: [auto, short, medium, long]
+      chain:
+        description: "Internal: set by a finished Make while the queue is still short"
+        type: boolean
+        default: false
+
+concurrency:
+  group: make-video
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.test && !inputs.chain }}
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      make: ${{ steps.gate.outputs.make }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - id: gate
+        run: |
+          pip install -q pyyaml
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.chain }}" != "true" ]; then
+            echo "make=true" >> "$GITHUB_OUTPUT"
+          else
+            python -m studio.schedule make
+          fi
+
+  prepare:
+    needs: gate
+    if: needs.gate.outputs.make == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    outputs:
+      vid: ${{ steps.prep.outputs.vid }}
+      ranges: ${{ steps.prep.outputs.ranges }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: engine/package-lock.json
+      - name: System packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 libgl1 libnss3 libgbm1 >/dev/null
+      - name: Cache the Kokoro voice
+        uses: actions/cache@v6
+        with:
+          path: models
+          key: kokoro-v1.0-int8
+      - name: Install
+        run: |
+          pip install -q -r requirements.txt
+          python -m studio.fetch_models
+          cd engine && npm ci --no-audit --no-fund && npx remotion browser ensure
+      - name: Start free models (FreeLLMAPI)
+        if: env.TEST != 'true'
+        continue-on-error: true
+        env:
+          FREELLMAPI_KEYS: ${{ secrets.FREELLMAPI_KEYS }}
+        run: bash tools/start_freellmapi.sh
+      - name: Prepare (script, voice, plan, judge, sound)
+        id: prep
+        run: |
+          ARGS=""
+          [ "$TEST" = "true" ] && ARGS="$ARGS --test"
+          [ "${{ inputs.style }}" != "" ] && [ "${{ inputs.style }}" != "auto" ] && ARGS="$ARGS --style ${{ inputs.style }}"
+          [ "${{ inputs.length }}" != "" ] && [ "${{ inputs.length }}" != "auto" ] && ARGS="$ARGS --length ${{ inputs.length }}"
+          python -m studio.produce prepare $ARGS
+      - name: Hand the work folder to the render farm
+        uses: actions/upload-artifact@v7
+        with:
+          name: work
+          path: |
+            out/${{ steps.prep.outputs.vid }}/plan.json
+            out/${{ steps.prep.outputs.vid }}/master.wav
+            out/${{ steps.prep.outputs.vid }}/meta.json
+            out/${{ steps.prep.outputs.vid }}/script.json
+            out/${{ steps.prep.outputs.vid }}/words.json
+          retention-days: 3
+      - name: Contact sheet + script (look at these)
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: preview
+          path: |
+            out/*/sheet_*.jpg
+            out/*/script.json
+            out/*/meta.json
+          if-no-files-found: ignore
+          retention-days: 14
+      - name: Save model usage
+        if: always() && env.TEST != 'true'
+        run: bash tools/save_state.sh "bot: model usage $(date -u +%F)"
+
+  render:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: true
+      max-parallel: 20
+      matrix:
+        range: ${{ fromJSON(needs.prepare.outputs.ranges) }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: engine/package-lock.json
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgl1 libnss3 libgbm1 >/dev/null
+          pip install -q pyyaml
+          cd engine && npm ci --no-audit --no-fund && npx remotion browser ensure
+      - uses: actions/download-artifact@v8
+        with:
+          name: work
+          path: out/${{ needs.prepare.outputs.vid }}
+      - name: Render frames ${{ matrix.range }}
+        id: idx
+        env:
+          VID: ${{ needs.prepare.outputs.vid }}
+          RANGE: ${{ matrix.range }}
+        run: |
+          first=$(printf '%06d' "${RANGE%%-*}")
+          echo "first=$first" >> "$GITHUB_OUTPUT"
+          conc=$(python3 -c "import yaml; print(yaml.safe_load(open('config.yaml'))['render'].get('concurrency', 2))")
+          mkdir -p "out/$VID/chunks"
+          node engine/scripts/render.mjs --plan "out/$VID/plan.json" --video "out/$VID/chunks/$first.mp4" --range "$RANGE" --concurrency "$conc"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: chunk-${{ steps.idx.outputs.first }}
+          path: out/${{ needs.prepare.outputs.vid }}/chunks/*.mp4
+          retention-days: 2
+
+  assemble:
+    needs: [prepare, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q pyyaml numpy soundfile pillow requests
+      - uses: actions/download-artifact@v8
+        with:
+          name: work
+          path: out/${{ needs.prepare.outputs.vid }}
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: chunk-*
+          merge-multiple: true
+          path: out/${{ needs.prepare.outputs.vid }}/chunks
+      - name: Join, QC, queue
+        run: |
+          if [ "$TEST" = "true" ]; then
+            python -m studio.produce assemble --vid "${{ needs.prepare.outputs.vid }}" --test
+          else
+            python -m studio.produce assemble --vid "${{ needs.prepare.outputs.vid }}" --release
+          fi
+      - name: The video (test mode)
+        if: env.TEST == 'true'
+        uses: actions/upload-artifact@v7
+        with:
+          name: test-video
+          path: out/${{ needs.prepare.outputs.vid }}/final.mp4
+          retention-days: 7
+      - name: Save the queue
+        if: env.TEST != 'true'
+        run: bash tools/save_state.sh "bot: queued ${{ needs.prepare.outputs.vid }}"
+      - name: Next Make while the queue is short, and let Post check for a due slot
+        if: env.TEST != 'true'
+        run: |
+          if python -m studio.schedule make | grep -q '^make=true'; then
+            gh workflow run make-video.yml --ref "$GITHUB_REF_NAME" -f chain=true -f test=false || true
+          fi
+          gh workflow run post-video.yml --ref "$GITHUB_REF_NAME" || true

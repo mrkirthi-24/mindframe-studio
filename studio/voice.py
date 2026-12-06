@@ -1,0 +1,202 @@
+"""VOICE: edge-tts (Microsoft read-aloud voices, free, real per-word timestamps) for every line, one voice per speaker.
+If edge fails on ANY line the WHOLE video switches to Kokoro (offline, Apache-2.0) so voices never change mid-video;
+Kokoro gives no timestamps, so word times are estimated from word length.
+
+edge-tts uses Microsoft's public service without an official licence: it can rate-limit or stop at any time, which is
+why Kokoro stays wired in (python -m studio.fetch_models downloads it; GitHub Actions caches it).
+
+Output: voice.wav (24 kHz mono) + words.json {duration, lines:[{i, speaker, text, start, end, words:[{w,s,e}]}], words:[...]}
+"""
+
+import asyncio
+import difflib
+import re
+import subprocess
+
+import numpy as np
+import soundfile as sf
+
+from .common import MODELS, log, write_json
+
+SR = 24000
+
+
+class VoiceError(RuntimeError):
+    pass
+
+
+def voices_for(cfg, script):
+    v = cfg["voice"]
+    out = {"narrator": v["narrator"]}
+    n = {"female": 0, "male": 0}
+    for c in script["cast"]:
+        pool = v["male"] if c["gender"] == "male" else v["female"]
+        out[c["id"]] = pool[n[c["gender"]] % len(pool)]
+        n[c["gender"]] += 1
+    return out
+
+
+def tokens(text):
+    return [w for w in re.split(r"\s+", text.strip()) if w]
+
+
+def _norm(w):
+    return re.sub(r"[^a-z0-9']", "", w.lower())
+
+
+def align(words, marks, offset, dur):
+    """script words + spoken marks [(word, s, e)] -> [{w, s, e}] in absolute seconds; unmatched words share gaps"""
+    a = [_norm(w) for w in words]
+    b = [_norm(m[0]) for m in marks]
+    times = [None] * len(words)
+    for blk in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
+        for k in range(blk.size):
+            times[blk.a + k] = (marks[blk.b + k][1], marks[blk.b + k][2])
+    # fill gaps by length between known neighbours
+    i = 0
+    while i < len(words):
+        if times[i] is not None:
+            i += 1
+            continue
+        j = i
+        while j < len(words) and times[j] is None:
+            j += 1
+        s0 = times[i - 1][1] if i > 0 else 0.0
+        e0 = times[j][0] if j < len(words) else dur
+        span = max(0.05, e0 - s0)
+        lens = [max(1, len(words[k])) for k in range(i, j)]
+        acc = s0
+        for k, ln in zip(range(i, j), lens):
+            d = span * ln / sum(lens)
+            times[k] = (acc, acc + d)
+            acc += d
+        i = j
+    return [{"w": w, "s": round(offset + s, 3), "e": round(offset + e, 3)} for w, (s, e) in zip(words, times)]
+
+
+async def _edge_line(text, voice, rate):
+    import edge_tts
+
+    c = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
+    audio = bytearray()
+    marks = []
+    async for ch in c.stream():
+        if ch["type"] == "audio":
+            audio.extend(ch["data"])
+        elif ch["type"] == "WordBoundary":
+            s = ch["offset"] / 1e7
+            marks.append((ch["text"], s, s + ch["duration"] / 1e7))
+    if not audio:
+        raise VoiceError("edge-tts returned no audio")
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-f", "s16le", "-ac", "1", "-ar", str(SR), "pipe:1"], input=bytes(audio), capture_output=True, check=True).stdout
+    return np.frombuffer(pcm, dtype="<i2").astype(np.float32) / 32768.0, marks
+
+
+def _edge_all(lines, voices, rate):
+    async def go():
+        sem = asyncio.Semaphore(4)
+
+        async def one(ln):
+            async with sem:
+                for attempt in range(3):
+                    try:
+                        return await _edge_line(ln["text"], voices[ln["speaker"]]["edge"], rate)
+                    except Exception as e:  # network hiccup: retry, then give up on edge for the whole video
+                        if attempt == 2:
+                            raise VoiceError(f"edge-tts failed: {e!r}") from None
+                        await asyncio.sleep(2 * (attempt + 1))
+
+        return await asyncio.gather(*(one(ln) for ln in lines))
+
+    return asyncio.run(go())
+
+
+_kokoro = None
+
+
+def _kokoro_line(text, voice):
+    global _kokoro
+    if _kokoro is None:
+        from kokoro_onnx import Kokoro
+
+        m, v = MODELS / "kokoro.onnx", MODELS / "voices.bin"
+        if not (m.exists() and v.exists()):
+            raise VoiceError("Kokoro model missing: run python -m studio.fetch_models")
+        _kokoro = Kokoro(str(m), str(v))
+    samples, sr = _kokoro.create(text, voice=voice, speed=1.0, lang="en-us")
+    x = np.asarray(samples, dtype=np.float32)
+    if sr != SR:
+        x = np.interp(np.linspace(0, len(x), int(len(x) * SR / sr), endpoint=False), np.arange(len(x)), x).astype(np.float32)
+    # trim silence, estimate word times from length
+    idx = np.where(np.abs(x) > 0.01)[0]
+    if len(idx):
+        x = x[max(0, idx[0] - 600) : idx[-1] + 1200]
+    words = tokens(text)
+    dur = len(x) / SR
+    lens = [len(w) + 2 for w in words]
+    t, marks = 0.05, []
+    for w, ln in zip(words, lens):
+        d = (dur - 0.1) * ln / sum(lens)
+        marks.append((w, t, t + d * 0.92))
+        t += d
+    return x, marks
+
+
+def fake_line(text, wps=2.6):
+    """test helper: a soft tone the length of the line (no network, no model)"""
+    words = tokens(text)
+    dur = max(0.8, len(words) / wps)
+    n = int(dur * SR)
+    tt = np.arange(n) / SR
+    x = (0.08 * np.sin(2 * np.pi * 180 * tt) * (0.6 + 0.4 * np.sin(2 * np.pi * 3.5 * tt))).astype(np.float32)
+    marks, t = [], 0.0
+    for w in words:
+        d = dur / len(words)
+        marks.append((w, t, t + d * 0.9))
+        t += d
+    return x, marks
+
+
+def synth(cfg, script, out_dir, engine="auto"):
+    """-> words dict; writes out_dir/voice.wav + words.json. engine: auto | edge | kokoro | fake"""
+    lines = script["lines"]
+    voices = voices_for(cfg, script)
+    rate = cfg["voice"].get("rate", "+0%")
+    results, used = None, engine
+    if engine in ("auto", "edge"):
+        try:
+            results = _edge_all(lines, voices, rate)
+            used = "edge"
+        except Exception as e:
+            if engine == "edge":
+                raise
+            log(f"voice: {e} -> Kokoro for the whole video", "WARN")
+    if results is None and engine in ("auto", "kokoro"):
+        results = [_kokoro_line(ln["text"], voices[ln["speaker"]]["kokoro"]) for ln in lines]
+        used = "kokoro"
+    if results is None:
+        results = [fake_line(ln["text"]) for ln in lines]
+        used = "fake"
+    gap = float(cfg["voice"].get("gap_seconds", 0.18))
+    lead = 0.35
+    chunks = [np.zeros(int(lead * SR), np.float32)]
+    t = lead
+    out_lines, all_words = [], []
+    for i, (ln, (audio, marks)) in enumerate(zip(lines, results)):
+        dur = len(audio) / SR
+        ws = align(tokens(ln["text"]), marks, t, dur)
+        out_lines.append({"i": i, "speaker": ln["speaker"], "text": ln["text"], "start": round(t, 3), "end": round(t + dur, 3), "words": ws})
+        all_words += ws
+        chunks.append(audio)
+        # a longer pause after a question or a section end
+        pause = gap + (0.25 if ln["text"].rstrip().endswith(("?", "...")) else 0) + (0.15 if ln["speaker"] != (lines[i + 1]["speaker"] if i + 1 < len(lines) else "") else 0)
+        chunks.append(np.zeros(int(pause * SR), np.float32))
+        t += dur + pause
+    wav = np.concatenate(chunks)
+    peak = float(np.max(np.abs(wav))) or 1.0
+    wav = wav / peak * 0.89
+    sf.write(out_dir / "voice.wav", wav, SR, subtype="PCM_16")
+    data = {"engine": used, "duration": round(len(wav) / SR, 3), "lines": out_lines, "words": all_words, "voices": voices}
+    write_json(out_dir / "words.json", data)
+    log(f"voice: {used}, {len(lines)} lines, {data['duration']:.1f} s")
+    return data

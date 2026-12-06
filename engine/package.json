@@ -1,0 +1,32 @@
+{
+  "name": "mindframe-engine",
+  "version": "1.0.0",
+  "description": "Code-animated video engine: flat 2D, anime-style and toon 3D from one shot plan (Remotion + SVG + three.js)",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/kalam": "5.3.1",
+    "@fontsource/nunito": "5.3.1",
+    "@react-three/fiber": "9.8.2",
+    "@remotion/bundler": "4.0.548",
+    "@remotion/cli": "4.0.548",
+    "@remotion/renderer": "4.0.548",
+    "@remotion/three": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/three": "0.187.0",
+    "typescript": "5.9.3"
+  }
+}

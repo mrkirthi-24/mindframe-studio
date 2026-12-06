@@ -1,0 +1,204 @@
+{
+ "scripts": [
+  {
+   "title": "Why your brain won't switch off at 2 AM",
+   "format": "story",
+   "topic": "Overthinking at night",
+   "cast": [
+    {
+     "id": "maya",
+     "name": "Maya",
+     "gender": "female",
+     "role": "student"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "It's 2 AM, and your brain decides it's time to replay everything."
+    },
+    {
+     "speaker": "narrator",
+     "text": "Meet Maya. Her body is tired, but her mind is running a marathon."
+    },
+    {
+     "speaker": "maya",
+     "text": "Did I sound weird in class today? Why did I say that?"
+    },
+    {
+     "speaker": "narrator",
+     "text": "Here's what's happening. When the day goes quiet, your brain finally has space to sort unfinished worries."
+    },
+    {
+     "speaker": "narrator",
+     "text": "It thinks it's helping. It's trying to solve problems, but at night it only finds more of them."
+    },
+    {
+     "speaker": "narrator",
+     "text": "So Maya tries something simple. She keeps a notebook next to her bed."
+    },
+    {
+     "speaker": "maya",
+     "text": "Okay brain. I'm writing it down. We'll deal with it tomorrow."
+    },
+    {
+     "speaker": "narrator",
+     "text": "Writing a worry down tells your brain it's been saved somewhere safe. It can let go."
+    },
+    {
+     "speaker": "narrator",
+     "text": "Then she breathes slowly. In for four. Out for six."
+    },
+    {
+     "speaker": "narrator",
+     "text": "A longer breath out tells your body it's safe to rest."
+    },
+    {
+     "speaker": "maya",
+     "text": "Huh. That's actually a little quieter."
+    },
+    {
+     "speaker": "narrator",
+     "text": "It won't fix everything tonight. But it's a start, and starts matter."
+    }
+   ],
+   "question": "What keeps your mind awake at night?",
+   "caption": "Your brain isn't broken, it's just trying to help at the wrong time. Try the notebook + long exhale trick tonight.",
+   "hashtags": [
+    "#overthinking",
+    "#sleep",
+    "#anxiety"
+   ]
+  },
+  {
+   "title": "Box breathing: a 1-minute reset",
+   "format": "guided",
+   "topic": "Box breathing",
+   "cast": [
+    {
+     "id": "arjun",
+     "name": "Arjun",
+     "gender": "male",
+     "role": "office worker"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Feeling wound up right now? Let's reset in one minute."
+    },
+    {
+     "speaker": "narrator",
+     "text": "This is Arjun. Three deadlines, one coffee, zero calm."
+    },
+    {
+     "speaker": "arjun",
+     "text": "I can't think. Everything feels urgent."
+    },
+    {
+     "speaker": "narrator",
+     "text": "When stress spikes, your breathing gets fast and shallow, and your body thinks there's danger."
+    },
+    {
+     "speaker": "narrator",
+     "text": "Box breathing slows it down. Four steps, four counts each."
+    },
+    {
+     "speaker": "narrator",
+     "text": "Breathe in for four. Hold for four. Breathe out for four. Hold for four."
+    },
+    {
+     "speaker": "narrator",
+     "text": "Let's do it together. In, two, three, four. Hold, two, three, four."
+    },
+    {
+     "speaker": "narrator",
+     "text": "Out, two, three, four. Hold, two, three, four."
+    },
+    {
+     "speaker": "arjun",
+     "text": "Okay. My shoulders just dropped about an inch."
+    },
+    {
+     "speaker": "narrator",
+     "text": "Repeat it four times whenever the day gets loud. Your calm is always one breath away."
+    }
+   ],
+   "question": "Where do you feel stress first in your body?",
+   "caption": "Box breathing: in 4, hold 4, out 4, hold 4. Save this for your next stressful moment.",
+   "hashtags": [
+    "#breathwork",
+    "#stressrelief",
+    "#calm"
+   ]
+  },
+  {
+   "title": "Why you feel behind everyone else",
+   "format": "explainer",
+   "topic": "Comparison on social media",
+   "cast": [
+    {
+     "id": "zoe",
+     "name": "Zoe",
+     "gender": "female",
+     "role": "designer"
+    },
+    {
+     "id": "sam",
+     "name": "Sam",
+     "gender": "male",
+     "role": "friend"
+    }
+   ],
+   "lines": [
+    {
+     "speaker": "narrator",
+     "text": "Ever scroll for five minutes and suddenly feel like you're failing at life?"
+    },
+    {
+     "speaker": "zoe",
+     "text": "Everyone is travelling, getting promoted, getting engaged. And I'm eating cereal for dinner."
+    },
+    {
+     "speaker": "narrator",
+     "text": "Here's the trick your brain plays. You compare your behind-the-scenes with everyone else's highlight reel."
+    },
+    {
+     "speaker": "narrator",
+     "text": "Nobody posts the boring Tuesdays, the rejections, or the nights they cried."
+    },
+    {
+     "speaker": "sam",
+     "text": "You know that beach photo I posted? I was stressed the whole trip."
+    },
+    {
+     "speaker": "zoe",
+     "text": "Wait, really? You looked so happy."
+    },
+    {
+     "speaker": "narrator",
+     "text": "So try this. When you notice the comparison feeling, pause and name it. This is a highlight reel."
+    },
+    {
+     "speaker": "narrator",
+     "text": "Then compare yourself to who you were last year, not to strangers on a screen."
+    },
+    {
+     "speaker": "zoe",
+     "text": "Last year I couldn't even cook cereal. Growth."
+    },
+    {
+     "speaker": "narrator",
+     "text": "You're not behind. You're on your own timeline."
+    }
+   ],
+   "question": "What's one thing you're proud of from this year?",
+   "caption": "Your behind-the-scenes vs their highlight reel. Compare yourself to last year's you instead.",
+   "hashtags": [
+    "#comparison",
+    "#socialmedia",
+    "#selfworth"
+   ]
+  }
+ ]
+}

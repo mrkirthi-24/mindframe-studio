@@ -1,0 +1,71 @@
+# Setup: going from test videos to automatic posting
+
+Every secret goes in GitHub → your repo → **Settings → Secrets and variables → Actions → New repository secret**.
+A platform whose secrets are missing is skipped. Nothing breaks.
+
+## 0. Repo settings (once)
+
+- **Settings → Actions → General → Workflow permissions → Read and write.** The bot commits `data/` and creates Releases.
+- Keep the repo **public**. Actions minutes are then free and unlimited, and the render farm needs them. Your secrets stay hidden either way.
+
+## 1. Free models: `FREELLMAPI_KEYS`
+
+This is one line of JSON listing your free provider keys. Add as many as you have. The bot fails over between them.
+
+```json
+[{"platform":"google","key":"AIza..."},{"platform":"groq","key":"gsk_..."},{"platform":"openrouter","key":"sk-or-v1-..."},{"platform":"nvidia","key":"nvapi-..."}]
+```
+
+- **Google AI Studio**: aistudio.google.com → Get API key. Use a project **without billing**, so it stays free. Gemini is also the vision judge.
+- **Groq**: console.groq.com → API keys.
+- **OpenRouter**: openrouter.ai → Keys. Only `:free` models are used.
+- **NVIDIA**: build.nvidia.com → Get API key.
+
+Without this secret, videos still get made, but they use the offline script bank and the automatic director. To check your keys, open Actions → Make video with "test" unticked and read the "Start free models" step.
+
+## 2. YouTube: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`
+
+Follow the steps at the top of [tools/youtube_auth.py](tools/youtube_auth.py). In short:
+
+1. Create a Google Cloud project.
+2. Enable YouTube Data API v3.
+3. Set up the OAuth consent screen and set it to **In production**.
+4. Create a Desktop OAuth client.
+5. Run `python tools/youtube_auth.py <id> <secret>`.
+
+The free API quota allows about 6 uploads a day. `platforms.youtube.max_uploads_per_day` keeps the bot under it.
+
+## 3. Instagram + Facebook: `META_PAGE_TOKEN`, `IG_USER_ID`, `FB_PAGE_ID`
+
+You need:
+- a Facebook **Page**
+- an Instagram **Professional** account (Creator or Business) linked to that Page
+- a Meta developer app
+
+Then follow [tools/meta_tokens.py](tools/meta_tokens.py). It turns a short-lived Graph Explorer token into a Page token that doesn't expire, and prints all three values.
+
+- Instagram Reels must be 180 s or shorter. Longer videos skip Instagram (`platforms.instagram.max_seconds`).
+- Facebook gets a Reel for videos of 90 s or less, and a normal Page video for longer ones.
+- Your app needs `instagram_content_publish` and `pages_manage_posts`. While the app is in Development mode, it can only post to accounts with a role on the app (yours). That's enough for your own channel.
+
+## 4. Schedule and look (`config.yaml`)
+
+- `schedule.times` and `schedule.timezone`: when posts go out. Keep at least 3 hours between slots, because long 3D videos take a while to render.
+- `styles.rotate`: the order of styles, for example `["2d", "anime", "3d"]` or just `["anime"]`.
+- `lengths`: length bands and how often each is used. Videos up to 180 s are vertical 9:16 (Shorts and Reels). Longer ones are horizontal 16:9 (normal YouTube videos), unless you set `frame: vertical`.
+- `channel.*`: name, brand tag, follow line and **help_line**. The help line shows on every end card, so put your audience's crisis lines there.
+- `voice.*`: edge-tts voice names (`edge-tts --list-voices`) and Kokoro fallback voices.
+
+## 5. First live run
+
+1. Actions → **Make video** → untick "test" → Run. About 20-60 minutes later, a Release named `video-…` appears. That is the queue.
+2. Actions → **Post video** → tick "now" → Run. The run log prints each platform's link.
+3. After that, the hourly Make and the 30-minute Post handle everything.
+
+## Troubleshooting
+
+- Every WARN and ERROR shows as an annotation on the run page.
+- The `preview` artifact of each Make run has the judge's contact sheet and the script.
+- `data/history.json` shows each video's status, slot and per-platform result or error.
+- If Instagram or Facebook says the token expired, run `tools/meta_tokens.py` again and update `META_PAGE_TOKEN`.
+- If YouTube says `invalid_grant`, run `tools/youtube_auth.py` again. The consent screen must be "In production".

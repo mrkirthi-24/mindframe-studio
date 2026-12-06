@@ -1,0 +1,4 @@
+# FreeLLMAPI container image (github.com/tashfeenahmed/freellmapi) used by tools/start_freellmapi.sh: first non-comment line.
+# Pinned by digest (tag v0.16.46) so an upstream change can never silently alter a run.
+# To update: docker pull ghcr.io/tashfeenahmed/freellmapi:<tag>, then put its repo digest here.
+ghcr.io/tashfeenahmed/freellmapi@sha256:6a575cb6dd22b5d99c487db327dbf764725107f5e925317f64d83e8221bc77eb
