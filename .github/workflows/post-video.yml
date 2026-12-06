@@ -26,16 +26,18 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
           cache: pip
       - name: Is anything due? (idle runs stop here in seconds)
         id: gate
+        env:
+          NOW: ${{ inputs.now }}
         run: |
           pip install -q pyyaml
-          if [ "${{ inputs.now }}" = "true" ]; then echo "due=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "$NOW" = "true" ]; then echo "due=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           python -m studio.schedule due
           # unfinished posts (a platform failed last time) also count
           if python3 -c "import json,sys; sys.exit(0 if any(v.get('status')=='posting' for v in json.load(open('data/history.json'))['videos']) else 1)"; then echo "due=true" >> "$GITHUB_OUTPUT"; fi
@@ -54,4 +56,5 @@ jobs:
         run: python -m studio.publish ${{ inputs.now && '--now' || '' }}
       - name: Save
         if: always() && steps.gate.outputs.due == 'true'
-        run: bash tools/save_state.sh "bot: posted $(date -u +%F)"
+        run: |
+          bash tools/save_state.sh "bot: posted $(date -u +%F)"

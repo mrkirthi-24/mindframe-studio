@@ -23,9 +23,9 @@ const CamRig: React.FC<{plan: Plan; beat: Beat; t: number}> = ({plan, beat, t}) 
   let dist = vertical ? 7.2 : 6.2;
   if (beat.shot !== 'wide' && focus) {
     tx = focus.pose === 'lie' ? placeX(PLACES[beat.place].items.find((i) => i.thing === 'bed')?.x ?? 0.5) - 0.5 : actorX(focus.x, vertical);
-    const headY = focus.pose === 'lie' ? 0.9 : focus.pose === 'sit' ? 1.25 : 1.5;
-    ty = beat.shot === 'close' ? headY : headY - 0.35;
-    dist = beat.shot === 'close' ? 2.3 : 3.8;
+    const headY = focus.pose === 'lie' ? 0.9 : focus.pose === 'sit' ? 1.3 : 1.62;
+    ty = beat.shot === 'close' ? headY - 0.12 : headY - 0.45;
+    dist = (beat.shot === 'close' ? 3.1 : 4.6) * (vertical ? 1 : 0.85);
   } else if (beat.cast.length) {
     const xs = beat.cast.map((a) => actorX(a.x, vertical));
     tx = ((Math.min(...xs) + Math.max(...xs)) / 2) * 0.5;

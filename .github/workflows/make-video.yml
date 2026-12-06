@@ -48,8 +48,8 @@ jobs:
     outputs:
       make: ${{ steps.gate.outputs.make }}
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
       - id: gate
@@ -70,12 +70,12 @@ jobs:
       vid: ${{ steps.prep.outputs.vid }}
       ranges: ${{ steps.prep.outputs.ranges }}
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
           cache: pip
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
           cache: npm
@@ -83,7 +83,7 @@ jobs:
       - name: System packages
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 libgl1 libnss3 libgbm1 >/dev/null
       - name: Cache the Kokoro voice
-        uses: actions/cache@v6
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: models
           key: kokoro-v1.0-int8
@@ -100,14 +100,17 @@ jobs:
         run: bash tools/start_freellmapi.sh
       - name: Prepare (script, voice, plan, judge, sound)
         id: prep
+        env:
+          STYLE: ${{ inputs.style }}
+          LENGTH: ${{ inputs.length }}
         run: |
-          ARGS=""
-          [ "$TEST" = "true" ] && ARGS="$ARGS --test"
-          [ "${{ inputs.style }}" != "" ] && [ "${{ inputs.style }}" != "auto" ] && ARGS="$ARGS --style ${{ inputs.style }}"
-          [ "${{ inputs.length }}" != "" ] && [ "${{ inputs.length }}" != "auto" ] && ARGS="$ARGS --length ${{ inputs.length }}"
-          python -m studio.produce prepare $ARGS
+          ARGS=()
+          if [ "$TEST" = "true" ]; then ARGS+=(--test); fi
+          case "$STYLE" in 2d|anime|3d) ARGS+=(--style "$STYLE") ;; esac
+          case "$LENGTH" in short|medium|long) ARGS+=(--length "$LENGTH") ;; esac
+          python -m studio.produce prepare "${ARGS[@]}"
       - name: Hand the work folder to the render farm
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: work
           path: |
@@ -119,7 +122,7 @@ jobs:
           retention-days: 3
       - name: Contact sheet + script (look at these)
         if: always()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: preview
           path: |
@@ -130,7 +133,8 @@ jobs:
           retention-days: 14
       - name: Save model usage
         if: always() && env.TEST != 'true'
-        run: bash tools/save_state.sh "bot: model usage $(date -u +%F)"
+        run: |
+          bash tools/save_state.sh "bot: model usage $(date -u +%F)"
 
   render:
     needs: prepare
@@ -142,11 +146,11 @@ jobs:
       matrix:
         range: ${{ fromJSON(needs.prepare.outputs.ranges) }}
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
           cache: npm
@@ -156,7 +160,7 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq libegl1 libgl1 libnss3 libgbm1 >/dev/null
           pip install -q pyyaml
           cd engine && npm ci --no-audit --no-fund && npx remotion browser ensure
-      - uses: actions/download-artifact@v8
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: work
           path: out/${{ needs.prepare.outputs.vid }}
@@ -171,7 +175,7 @@ jobs:
           conc=$(python3 -c "import yaml; print(yaml.safe_load(open('config.yaml'))['render'].get('concurrency', 2))")
           mkdir -p "out/$VID/chunks"
           node engine/scripts/render.mjs --plan "out/$VID/plan.json" --video "out/$VID/chunks/$first.mp4" --range "$RANGE" --concurrency "$conc"
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: chunk-${{ steps.idx.outputs.first }}
           path: out/${{ needs.prepare.outputs.vid }}/chunks/*.mp4
@@ -187,8 +191,8 @@ jobs:
       contents: write
       actions: write
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
           cache: pip
@@ -196,32 +200,37 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
           pip install -q pyyaml numpy soundfile pillow requests
-      - uses: actions/download-artifact@v8
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: work
           path: out/${{ needs.prepare.outputs.vid }}
-      - uses: actions/download-artifact@v8
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           pattern: chunk-*
           merge-multiple: true
           path: out/${{ needs.prepare.outputs.vid }}/chunks
       - name: Join, QC, queue
+        env:
+          VID: ${{ needs.prepare.outputs.vid }}
         run: |
           if [ "$TEST" = "true" ]; then
-            python -m studio.produce assemble --vid "${{ needs.prepare.outputs.vid }}" --test
+            python -m studio.produce assemble --vid "$VID" --test
           else
-            python -m studio.produce assemble --vid "${{ needs.prepare.outputs.vid }}" --release
+            python -m studio.produce assemble --vid "$VID" --release
           fi
       - name: The video (test mode)
         if: env.TEST == 'true'
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: test-video
           path: out/${{ needs.prepare.outputs.vid }}/final.mp4
           retention-days: 7
       - name: Save the queue
         if: env.TEST != 'true'
-        run: bash tools/save_state.sh "bot: queued ${{ needs.prepare.outputs.vid }}"
+        env:
+          VID: ${{ needs.prepare.outputs.vid }}
+        run: |
+          bash tools/save_state.sh "bot: queued $VID"
       - name: Next Make while the queue is short, and let Post check for a due slot
         if: env.TEST != 'true'
         run: |

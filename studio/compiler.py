@@ -51,10 +51,12 @@ def pick(v, allowed, default):
 
 def looks(script, seed):
     """deterministic look per character (same id = same look in every video)"""
-    cast = []
+    cast, used_tops = [], set()
     for k, c in enumerate(script["cast"]):
         r = random.Random(stable_seed(c["id"], c["name"]))
         male = c["gender"] == "male"
+        top = next(t for t in [TOPS[(r.randrange(len(TOPS)) + j) % len(TOPS)] for j in range(len(TOPS))] if t not in used_tops)  # nobody dresses alike
+        used_tops.add(top)
         cast.append(
             {
                 "id": c["id"],
@@ -63,7 +65,7 @@ def looks(script, seed):
                     "skin": r.choice(SKIN),
                     "hair": r.choice(HAIR),
                     "hairStyle": r.choice(["short", "short", "spiky", "curly", "bald"] if male else ["long", "bob", "bun", "curly", "long"]),
-                    "top": TOPS[(r.randrange(len(TOPS)) + k * 3) % len(TOPS)],
+                    "top": top,
                     "bottom": r.choice(BOTTOMS),
                     "accent": r.choice(ACCENTS),
                     "body": r.choice(["slim", "average", "average", "round"]),

@@ -85,7 +85,7 @@ def auto_shot(i, line, script, prev, rng, home=("living_room", "day"), inner=0):
     elif pose == "breathe":
         overlay = {"kind": "breath"}
     elif re.search(r"\btry this\b|\bhere'?s (what|how)\b|\bstep\b|\bfirst,|\bthen\b|\bwrit(e|ing)\b|\bname it\b", text):
-        k = _keypoint(line["text"])
+        k = _keypoint(line["text"]) if line["speaker"] == "narrator" else None
         if k:
             overlay = {"kind": "keypoint", "text": k}
     if place == "mind_space":
@@ -94,11 +94,17 @@ def auto_shot(i, line, script, prev, rng, home=("living_room", "day"), inner=0):
     return {"line": i, "place": place, "time": time, "cast": actors, "shot": shot, "move": move, "focus": lead, "fx": fx[:2], "overlay": overlay, "mood": _mood(expr), "cut": cut, "speaker": speaker}
 
 
+CUE = r"\b(tr(y|ies)|writ\w*|breath\w*|nam(e|ing)\w*|notic\w*|step\w*|keep\w*|put\w*|ask\w*|tell\w*|plan\w*|paus\w*|compar\w*|repeat\w*|count\w*)\b"
+
+
 def _keypoint(text):
-    """the shortest whole sentence of the line (<= 9 words), else nothing: a card never shows half a thought"""
-    sents = [s.strip() for s in re.split(r"(?<=[.!?])\s+", text) if s.strip()]
-    sents = [s for s in sents if 2 <= len(s.split()) <= 9 and not re.match(r"(?i)(so|then|here'?s|try this)\b[^ ]*$", s)]
-    return min(sents, key=len).rstrip(".") if sents else None
+    """the sentence that holds the tool (4-9 words), else nothing: a card never shows half a thought or filler"""
+    sents = [re.sub(r"^(so|then|and|okay|now),?\s+", "", s.strip(), flags=re.I) for s in re.split(r"(?<=[.!?])\s+", text) if s.strip()]
+    good = [s for s in sents if 4 <= len(s.split()) <= 9 and re.search(CUE, s.lower()) and not re.match(r"(?i)here'?s\b", s)]
+    if not good:
+        return None
+    k = max(good, key=len).rstrip(".")  # the fuller sentence carries the tool
+    return k[0].upper() + k[1:]
 
 
 def _mood(expr):

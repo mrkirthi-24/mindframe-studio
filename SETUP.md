@@ -5,7 +5,7 @@ A platform whose secrets are missing is skipped. Nothing breaks.
 
 ## 0. Repo settings (once)
 
-- **Settings → Actions → General → Workflow permissions → Read and write.** The bot commits `data/` and creates Releases.
+- The workflows ask GitHub for the permissions they need (commit `data/`, create Releases), so the default "Workflow permissions" setting is fine. If your account or org forbids write tokens, set **Settings → Actions → General → Workflow permissions → Read and write**.
 - Keep the repo **public**. Actions minutes are then free and unlimited, and the render farm needs them. Your secrets stay hidden either way.
 
 ## 1. Free models: `FREELLMAPI_KEYS`
