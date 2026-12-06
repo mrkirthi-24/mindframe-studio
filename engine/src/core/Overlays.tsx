@@ -160,18 +160,29 @@ export const OverlayCard: React.FC<{plan: Plan; beat: Beat; t: number}> = ({plan
   );
 };
 
+/** where the brand tag sits, and the screen box it covers (width estimated from the text), so effects can keep off it */
+export function brandSpot(plan: Plan) {
+  const vertical = plan.height > plan.width;
+  const top = plan.height * (vertical ? 0.1 : 0.06);
+  const size = vertical ? 34 : 28;
+  const right = plan.width * 0.1;
+  const w = (plan.brand?.length ?? 0) * size * 0.62 + 12;
+  const box = {x0: plan.width - right - w, y0: top - 6, x1: plan.width - right + 6, y1: top + size * 1.4};
+  return {top, right, size, box};
+}
+
 export const Brand: React.FC<{plan: Plan}> = ({plan}) => {
   if (!plan.brand) return null;
-  const vertical = plan.height > plan.width;
+  const spot = brandSpot(plan);
   return (
     <div
       style={{
         position: 'absolute',
-        right: plan.width * 0.1,
-        top: plan.height * (vertical ? 0.1 : 0.06),
+        right: spot.right,
+        top: spot.top,
         fontFamily: FONT,
         fontWeight: 800,
-        fontSize: vertical ? 34 : 28,
+        fontSize: spot.size,
         color: 'rgba(255,255,255,0.92)',
         WebkitTextStroke: '6px rgba(20,16,40,0.55)',
         paintOrder: 'stroke fill',
