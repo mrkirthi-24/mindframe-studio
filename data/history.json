@@ -13,6 +13,20 @@
       "judge_score": null,
       "writer": "offline",
       "director": "auto"
+    },
+    {
+      "id": "20261207-0200-anime",
+      "tag": "video-20261207-0200-anime",
+      "status": "queued",
+      "created": "2026-12-07T02:04:39+00:00",
+      "title": "Why your brain won't switch off at 2 AM",
+      "topic": "Overthinking at night",
+      "style": "anime",
+      "seconds": 62.4,
+      "voice": "edge",
+      "judge_score": null,
+      "writer": "offline",
+      "director": "auto"
     }
   ]
 }
