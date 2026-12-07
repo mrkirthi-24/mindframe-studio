@@ -131,4 +131,5 @@ export type Plan = {
     help: string;
   };
   audio?: string; // optional: file in public/ for Studio preview (final renders are muted, audio muxed later)
+  labels?: {breathIn: string; breathOut: string}; // on-screen words in the video's language (English when absent)
 };

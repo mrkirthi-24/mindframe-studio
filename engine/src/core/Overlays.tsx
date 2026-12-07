@@ -103,7 +103,7 @@ export const OverlayCard: React.FC<{plan: Plan; beat: Beat; t: number}> = ({plan
           <circle cx={W / 2} cy={plan.width * (vertical ? 0.2 : 0.11)} r={R} fill={th.hi} opacity={0.55} stroke="#fff" strokeWidth={8} />
         </svg>
         <div style={{fontSize: vertical ? 58 : 44, fontWeight: 900, color: '#fff', WebkitTextStroke: `10px ${th.ink}`, paintOrder: 'stroke fill'}}>
-          {cyc < 0.5 ? 'Breathe in…' : 'Breathe out…'}
+          {cyc < 0.5 ? (plan.labels?.breathIn ?? 'Breathe in…') : (plan.labels?.breathOut ?? 'Breathe out…')}
         </div>
       </div>
     );

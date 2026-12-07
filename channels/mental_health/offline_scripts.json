@@ -747,27 +747,29 @@
      "line": 5
     },
     {
-     "place": "city_street",
+     "place": "mind_space",
      "time": "night",
      "cast": [
       {
        "id": "aarav",
-       "x": 0.28,
-       "pose": "phone",
-       "expression": "sad",
-       "facing": "right"
-      },
-      {
-       "id": "kabir",
-       "x": 0.74,
+       "x": 0.2,
        "pose": "phone",
        "expression": "sad",
        "facing": "left"
+      },
+      {
+       "id": "kabir",
+       "x": 0.8,
+       "pose": "phone",
+       "expression": "sad",
+       "facing": "right"
       }
      ],
      "shot": "wide",
-     "move": "drift",
-     "fx": [],
+     "move": "pull_out",
+     "fx": [
+      "sparkles"
+     ],
      "overlay": {
       "kind": "none"
      },
@@ -1808,7 +1810,7 @@
        "id": "aarav",
        "x": 0.3,
        "pose": "talk",
-       "expression": "calm",
+       "expression": "neutral",
        "facing": "right"
       },
       {

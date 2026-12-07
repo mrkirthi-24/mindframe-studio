@@ -3,14 +3,14 @@ Every id is checked against the engine's vocabulary and every rule below is enfo
 answered, the render cannot break and the picture follows the channel rules:
   - beats tile the whole voice track; a line longer than 8 s is split into two beats (fresh shot) so nothing sits still
   - the speaker of a line is on screen with "talking" true; only speakers' mouths move, timed to their own words
-  - at most 3 actors, at least 0.25 apart; impossible poses are replaced (lie needs a bed/ground, hug needs 2 people)
+  - at most 3 actors, at least 0.25 apart (a hugging pair stands closer); impossible poses are replaced (lie needs a bed/ground, hug needs 2 people)
   - an info card forces a wide shot (cards never cover a face); a breathing guide needs >= 4 s
   - never the same shot+move three beats in a row; fades/wipes only when the place changes
 """
 
 import random
 
-from .common import channel_cast, log, stable_seed
+from .common import channel_cast, language, log, stable_seed
 
 PLACES = ["bedroom", "living_room", "kitchen", "office", "classroom", "cafe", "therapy_room", "park", "city_street", "rooftop", "beach", "forest", "bus_stop", "mind_space"]
 TIMES = ["day", "evening", "night", "dawn"]
@@ -38,7 +38,10 @@ SYN = {
 
 SKIN = ["#f6d5bd", "#f2c7a5", "#e0ac84", "#c68b62", "#a66e4a", "#7d4f33", "#5c3a24"]
 HAIR = ["#1f1a24", "#3b2a4a", "#5a3825", "#8a5a33", "#c48a4a", "#e8c37d", "#7a7a85", "#b0413e"]
-TOPS = ["#7aa6e0", "#f2a65a", "#8fc28a", "#8e5bb5", "#9b8ce0", "#f2d16b", "#5fb3b3", "#2a9d8f", "#6f86d6"]
+TOPS = ["#7aa6e0", "#d1495b", "#8fc28a", "#8e5bb5", "#9b8ce0", "#f2d16b", "#5fb3b3", "#2a9d8f", "#6f86d6"]
+HUG_GAP = 0.16  # distance between two people hugging (normal spacing is >= 0.25)
+# words the engine draws itself, per channel.language
+LABELS = {"en": {"breathIn": "Breathe in…", "breathOut": "Breathe out…"}, "hi": {"breathIn": "साँस अंदर…", "breathOut": "साँस बाहर…"}}
 BOTTOMS = ["#3d405b", "#4a4e69", "#2f3e46", "#5c4b51", "#344e41", "#4d5b8a"]
 ACCENTS = ["#6fa8dc", "#8bc34a", "#ff8fab", "#ffb347", "#b39ddb", "#4db6ac"]
 
@@ -139,6 +142,12 @@ def _actors(raw, cast_ids, speaker, place, rng):
         slots = {1: [0.5], 2: [0.3, 0.72], 3: [0.18, 0.5, 0.82]}[len(actors)]
         for a, x in zip(sorted(actors, key=lambda a: a["x"]), slots):
             a["x"] = x
+    # two people hugging stand inside each other's reach, facing in (spread apart, it reads as two self-hugs)
+    huggers = sorted((a for a in actors if a["pose"] == "hug"), key=lambda a: a["x"])
+    if len(huggers) == 2:
+        mid = 0.5 if len(actors) == 2 else min(0.62, max(0.38, (huggers[0]["x"] + huggers[1]["x"]) / 2))
+        huggers[0].update(x=round(mid - HUG_GAP / 2, 3), facing="right")
+        huggers[1].update(x=round(mid + HUG_GAP / 2, 3), facing="left")
     for a in actors:
         a["talking"] = a["id"] == speaker
         if a["pose"] == "hug" and len(actors) < 2:
@@ -245,6 +254,7 @@ def compile_plan(cfg, script, words, shots, style, vid):
         "captions": True,
         "brand": ch.get("brand", ""),
         "endcard": {"seconds": endcard_s, "question": script.get("question") or "How are you feeling today?", "follow": ch.get("follow_line", "Follow for more"), "help": ch["help_line"]},
+        "labels": LABELS.get(language(cfg), LABELS["en"]),
     }
     log(f"plan: {style} {w}x{h}@{fps}, {duration:.1f} s, {len(beats)} beats, places {sorted({b['place'] for b in beats})}")
     return plan

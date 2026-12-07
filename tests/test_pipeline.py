@@ -202,3 +202,13 @@ def test_config_language_is_checked(cfg):
     bad["channel"]["language"] = "fr"
     with pytest.raises(config_check.ConfigError):
         config_check.validate(bad)
+
+
+def test_hug_pair_stands_close_and_labels_follow_language(cfg, scripts):
+    s = dict(scripts[0], cast=[{"id": "a", "name": "A", "gender": "female"}, {"id": "b", "name": "B", "gender": "female"}])
+    s["lines"] = [{"speaker": "narrator", "text": "one two three four five six"}]
+    shots = [{"line": 0, "place": "park", "cast": [{"id": "a", "x": 0.2, "pose": "hug"}, {"id": "b", "x": 0.9, "pose": "hug"}]}]
+    plan = compiler.compile_plan(cfg, s, fake_words(s), shots, "2d", "h")
+    a, b = sorted(plan["beats"][0]["cast"], key=lambda x: x["x"])
+    assert b["x"] - a["x"] < 0.25 and (a["facing"], b["facing"]) == ("right", "left")
+    assert plan["labels"] == compiler.LABELS[common.language(cfg)]
