@@ -49,8 +49,12 @@ export function hairShape(style: string, h: P, r: number, back: boolean): string
 export function mouthPath(ex: Expression, x: number, y: number, w: number, open: number): {d: string; fill: boolean} {
   if (open > 0.05) {
     const h = 1 + open * 4.2;
-    const lift = ex === 'sad' || ex === 'anxious' ? -0.6 : 0.6;
-    return {d: `M${x - w},${y} Q${x},${y - lift} ${x + w},${y} Q${x},${y + h * 2} ${x - w},${y} Z`, fill: true};
+    if (ex === 'sad' || ex === 'anxious' || ex === 'tired') {
+      // talking while upset: narrow mouth, corners low, top lip arched, so it never reads as a grin
+      const n = w * 0.72;
+      return {d: `M${x - n},${y + 1.1} Q${x},${y - 1.6} ${x + n},${y + 1.1} Q${x},${y + 1.1 + h * 1.25} ${x - n},${y + 1.1} Z`, fill: true};
+    }
+    return {d: `M${x - w},${y} Q${x},${y - 0.6} ${x + w},${y} Q${x},${y + h * 2} ${x - w},${y} Z`, fill: true};
   }
   switch (ex) {
     case 'happy':
