@@ -4,11 +4,35 @@ import React from 'react';
 import * as THREE from 'three';
 import type {Actor, CastMember} from '../../core/types';
 import {skeleton, scaleFor, type P} from '../../core/rig';
-import {blink, mouthOpen, shade} from '../../core/util';
+import {blink, lerp, mouthOpen, shade} from '../../core/util';
 import {browAngles} from '../flat2d/Character2D';
 import {Ball, Bone, INK3, Toon} from './parts';
 
 export const S3 = 0.0175; // world units per rig unit (figure ~1.75 tall)
+const HEAD_R = 14.5; // head radius in rig units
+
+const yawOf = (a: Actor) => (a.facing === 'left' ? -0.45 : a.facing === 'right' ? 0.45 : 0);
+const bodyWidth = (look: CastMember['look']) => (look.body === 'slim' ? 0.85 : look.body === 'round' ? 1.25 : 1);
+
+/** world points of an actor's head centre (+ its radius) and chest front, placed exactly as Character3D draws them
+ * inside a group at z = gz. Used to put effects on people. */
+export function bodyPoints3d(actor: Actor, who: CastMember, x: number, t: number, tBeat: number, seed: number, lieY: number | undefined, gz: number) {
+  const look = who.look;
+  const sk = skeleton(look, actor.pose, tBeat, t, seed, HEAD_R);
+  const k = S3 * scaleFor(look);
+  const head = new THREE.Vector3(sk.head.x * k, -sk.head.y * k, 0);
+  const chest = new THREE.Vector3(lerp(sk.neck.x, sk.hip.x, 0.35) * k, -lerp(sk.neck.y, sk.hip.y, 0.35) * k, 0.16 * bodyWidth(look) + 0.06);
+  const r = HEAD_R * k;
+  if (sk.rot !== 0) {
+    // lying: the body sits 0.85 down inside a group at (x, lieY) turned a quarter turn about z
+    const turn = (q: THREE.Vector3) => new THREE.Vector3(x - (q.y - 0.85), (lieY ?? 0.15) + q.x, gz + q.z);
+    return {head: turn(head), chest: turn(chest), r};
+  }
+  const up = new THREE.Vector3(0, 1, 0);
+  const base = new THREE.Vector3(x, -sk.lift * k, gz);
+  const place = (q: THREE.Vector3) => q.applyAxisAngle(up, yawOf(actor) * 0.5).add(base);
+  return {head: place(head), chest: place(chest), r};
+}
 
 export const Character3D: React.FC<{
   actor: Actor;
@@ -20,7 +44,7 @@ export const Character3D: React.FC<{
   lieY?: number;
 }> = ({actor, who, x, t, tBeat, seed, lieY}) => {
   const look = who.look;
-  const R = 14.5;
+  const R = HEAD_R;
   const sk = skeleton(look, actor.pose, tBeat, t, seed, R);
   const k = S3 * scaleFor(look);
   const sit = sk.seat;
@@ -29,7 +53,7 @@ export const Character3D: React.FC<{
   const open = actor.talking ? mouthOpen(t, actor.speech) : 0;
   const shut = blink(t, seed) === 1 || (ex === 'calm' && actor.pose === 'breathe');
   const happy = ex === 'happy' || ex === 'hopeful';
-  const yaw = actor.facing === 'left' ? -0.45 : actor.facing === 'right' ? 0.45 : 0;
+  const yaw = yawOf(actor);
   const lie = sk.rot !== 0;
   const head = v(sk.head);
   const hr = R * k;
@@ -69,7 +93,7 @@ export const Character3D: React.FC<{
       })}
     </>
   );
-  const bw = look.body === 'slim' ? 0.85 : look.body === 'round' ? 1.25 : 1;
+  const bw = bodyWidth(look);
   const torsoTop = v(sk.neck);
   const torsoBot = v(sk.hip);
   const face = (

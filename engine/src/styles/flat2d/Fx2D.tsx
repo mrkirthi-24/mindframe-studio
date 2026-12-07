@@ -2,7 +2,8 @@
 import React from 'react';
 import type {Fx} from '../../core/types';
 import type {Cam} from '../../core/camera2d';
-import {clamp, hash} from '../../core/util';
+import {hash} from '../../core/util';
+import {faceBox, headFxSpots, type Box} from '../../core/headfx';
 
 export const ScreenFx: React.FC<{fx: Fx[]; W: number; H: number; t: number; anime: boolean}> = ({fx, W, H, t, anime}) => {
   const out: React.ReactNode[] = [];
@@ -84,15 +85,9 @@ export const ScreenFx: React.FC<{fx: Fx[]; W: number; H: number; t: number; anim
   return <>{out}</>;
 };
 
-export type Box = {x0: number; y0: number; x1: number; y1: number};
-const overlap = (a: Box, b: Box) =>
-  Math.max(0, Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0)) * Math.max(0, Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0));
-
 /** above-the-head effects, drawn in SCREEN space: (hx, hy) is the head in set space and `cam` maps it onto the frame.
- * Clouds grow with zoom only up to 1.6x. Each cloud tries a few spots (above the head first, then beside it) and takes
- * the first that, kept inside the frame, covers neither the face nor the brand tag; if none is clear, the one that
- * covers least. So a close-up can't push a cloud off the top, over the brand, or onto a face. `others` = the other
- * actors' heads (set space), so a cloud moved aside doesn't land on someone else. */
+ * Clouds grow with zoom only up to 1.6x; core/headfx picks their spots (in frame, off faces and the brand tag).
+ * `others` = the other actors' heads (set space), so a cloud moved aside doesn't land on someone else. */
 export const ActorFx: React.FC<{fx: Fx[]; hx: number; hy: number; u: number; t: number; anime: boolean; cam: Cam; W: number; H: number; brand: Box; others: {x: number; y: number}[]}> = ({fx, hx, hy, u, t, anime, cam, W, H, brand, others}) => {
   const out: React.ReactNode[] = [];
   const ink = anime ? 'rgba(40,30,70,0.6)' : '#2b2350';
@@ -100,38 +95,11 @@ export const ActorFx: React.FC<{fx: Fx[]; hx: number; hy: number; u: number; t: 
   const toScreen = (x: number, y: number) => [W / 2 + z * (x - cam.cx), H / 2 + z * (y - cam.cy)];
   const [sx, sy] = toScreen(hx, hy);
   const s = u * Math.min(z, 1.6);
-  const hw = 17 * u * z; // head + hair half width
-  const ht = 20 * u * z; // head + hair height above the head centre
-  const faceAt = (x: number, y: number): Box => ({x0: x - hw, y0: y - ht, x1: x + hw, y1: y + 15 * u * z});
-  const avoid = [faceAt(sx, sy), brand, ...others.map((o) => faceAt(...(toScreen(o.x, o.y) as [number, number])))];
-  const m = Math.min(W, H) * 0.03;
-  // half = half width, up/down = extent above/below the centre, all in s units; flip = mirror (tail points left)
-  const pick = (cands: {x: number; y: number; flip: boolean}[], half: number, up: number, down: number) => {
-    let best = {x: sx, y: sy, flip: false, cost: Infinity};
-    for (const c of cands) {
-      const x = clamp(c.x, m + half * s, W - m - half * s);
-      const y = clamp(c.y, m + up * s, H - m - down * s);
-      const box = {x0: x - half * s, y0: y - up * s, x1: x + half * s, y1: y + down * s};
-      const cost = avoid.reduce((sum, b) => sum + overlap(box, b), 0);
-      if (cost < best.cost) best = {x, y, flip: c.flip, cost};
-      if (cost === 0) break;
-    }
-    return best;
-  };
+  // head + hair: 17 units half width, 20 above the head centre, 15 below
+  const faceAt = (x: number, y: number) => faceBox(x, y, 17 * u * z, 20 * u * z, 15 * u * z);
+  const spots = headFxSpots({sx, sy, s, face: faceAt(sx, sy), avoid: [brand, ...others.map((o) => faceAt(...(toScreen(o.x, o.y) as [number, number])))], W, H});
   if (fx.includes('thought_cloud')) {
-    const y = sy - ht - 18 * s;
-    const side = sy - ht * 0.6;
-    const c = pick(
-      [
-        {x: sx + 16 * s, y, flip: false},
-        {x: sx - 16 * s, y, flip: true},
-        {x: sx + hw + 27 * s, y: side, flip: false},
-        {x: sx - hw - 27 * s, y: side, flip: true},
-      ],
-      25,
-      23,
-      9,
-    );
+    const c = spots.thought;
     out.push(
       <g key="tc" transform={`translate(${c.x} ${c.y + Math.sin(t * 1.5) * s * 1.5}) scale(${c.flip ? -1 : 1} 1)`}>
         <circle cx={-s * 10} cy={s * 22} r={s * 2.2} fill="#fff" stroke={ink} strokeWidth={s * 0.8} />
@@ -143,17 +111,7 @@ export const ActorFx: React.FC<{fx: Fx[]; hx: number; hy: number; u: number; t: 
     );
   }
   if (fx.includes('storm_cloud')) {
-    const side = sy - ht * 0.6;
-    const c = pick(
-      [
-        {x: sx, y: sy - ht - 14 * s, flip: false},
-        {x: sx + hw + 26 * s, y: side, flip: false},
-        {x: sx - hw - 26 * s, y: side, flip: false},
-      ],
-      24,
-      21,
-      2,
-    );
+    const c = spots.storm;
     const flash = Math.sin(t * 9) > 0.93;
     out.push(
       <g key="sc" transform={`translate(${c.x} ${c.y})`}>
