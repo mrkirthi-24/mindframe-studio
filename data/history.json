@@ -1,1 +1,18 @@
-{"videos": []}
+{
+  "videos": [
+    {
+      "id": "20261207-0155-2d",
+      "tag": "video-20261207-0155-2d",
+      "status": "queued",
+      "created": "2026-12-07T01:58:36+00:00",
+      "title": "Box breathing: a 1-minute reset",
+      "topic": "Box breathing",
+      "style": "2d",
+      "seconds": 51.9,
+      "voice": "edge",
+      "judge_score": null,
+      "writer": "offline",
+      "director": "auto"
+    }
+  ]
+}
