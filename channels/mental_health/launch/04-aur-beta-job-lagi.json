@@ -1,0 +1,405 @@
+{
+ "slug": "04-aur-beta-job-lagi",
+ "style": "anime",
+ "language": "hi",
+ "title": "'और बेटा, job लगी?' वाली शादी",
+ "format": "story",
+ "topic": "Comparison and feeling behind; compare with your past self, not someone else's highlights",
+ "hook": "शादी में हर रिश्तेदार का एक ही सवाल: 'और बेटा, job लगी?'",
+ "turn": "Riya, the cousin everyone praises, admits she cries every Sunday and is just as lost.",
+ "callback": "Everyone has their own timeline; even the one who looks furthest ahead is stuck somewhere.",
+ "cast": [
+  {
+   "id": "meera",
+   "name": "Meera",
+   "gender": "female",
+   "role": "fresh graduate"
+  },
+  {
+   "id": "riya",
+   "name": "Riya",
+   "gender": "female",
+   "role": "cousin"
+  },
+  {
+   "id": "mummy",
+   "name": "Mummy",
+   "gender": "female",
+   "role": "mother"
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "शादी में हर रिश्तेदार का एक ही सवाल: 'और बेटा, job लगी?'"
+  },
+  {
+   "speaker": "mummy",
+   "text": "अभी ढूँढ रही है। वैसे Riya तो इतनी बड़ी company में है।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "Meera छत पर Riya की stories देखने लगी। Office, cafe, perfect life।"
+  },
+  {
+   "speaker": "meera",
+   "text": "सब settle हो गए। बस मैं पीछे रह गई।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "हम अपनी पूरी कहानी, किसी की best photo से मिलाते हैं।"
+  },
+  {
+   "speaker": "riya",
+   "text": "सच बताऊँ? मैं हर Sunday रोती हूँ।"
+  },
+  {
+   "speaker": "meera",
+   "text": "पर तुम्हारी stories तो..."
+  },
+  {
+   "speaker": "riya",
+   "text": "Stories में रोना थोड़ी डालते हैं, पगली।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "दूसरों से नहीं, दो साल पहले वाले खुद से मिलाओ। लिखो, अब क्या-क्या कर पाते हो।"
+  },
+  {
+   "speaker": "meera",
+   "text": "दो साल पहले interview से डरती थी। अब तीन दे चुकी हूँ।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "सबकी अपनी timeline है। जो सबसे आगे दिखता है, वो भी कहीं अटका है।"
+  }
+ ],
+ "shots": [
+  {
+   "place": "park",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "meera",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "anxious",
+     "facing": "right"
+    },
+    {
+     "id": "mummy",
+     "x": 0.72,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "fx": [
+    "sparkles"
+   ],
+   "overlay": {
+    "kind": "title",
+    "text": "'और बेटा, job लगी?'"
+   },
+   "mood": "tense",
+   "cut": "cut",
+   "line": 0
+  },
+  {
+   "place": "park",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "mummy",
+     "x": 0.72,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "left"
+    },
+    {
+     "id": "meera",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "sad",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "fx": [
+    "sparkles"
+   ],
+   "overlay": {
+    "kind": "none"
+   },
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "mummy",
+   "line": 1
+  },
+  {
+   "place": "rooftop",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "meera",
+     "x": 0.5,
+     "pose": "phone",
+     "expression": "sad",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "fx": [],
+   "overlay": {
+    "kind": "none"
+   },
+   "mood": "sad",
+   "cut": "fade",
+   "line": 2
+  },
+  {
+   "place": "rooftop",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "meera",
+     "x": 0.5,
+     "pose": "head_in_hands",
+     "expression": "sad",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "fx": [
+    "storm_cloud"
+   ],
+   "overlay": {
+    "kind": "none"
+   },
+   "mood": "sad",
+   "cut": "cut",
+   "line": 3
+  },
+  {
+   "place": "mind_space",
+   "time": "night",
+   "cast": [
+    {
+     "id": "meera",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "sad",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "fx": [
+    "sparkles"
+   ],
+   "overlay": {
+    "kind": "keypoint",
+    "text": "अपनी पूरी कहानी vs उनकी best photo"
+   },
+   "mood": "mystery",
+   "cut": "fade",
+   "line": 4
+  },
+  {
+   "place": "rooftop",
+   "time": "night",
+   "cast": [
+    {
+     "id": "meera",
+     "x": 0.3,
+     "pose": "sit",
+     "expression": "surprised",
+     "facing": "right"
+    },
+    {
+     "id": "riya",
+     "x": 0.72,
+     "pose": "talk",
+     "expression": "sad",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "fx": [],
+   "overlay": {
+    "kind": "none"
+   },
+   "mood": "sad",
+   "cut": "fade",
+   "focus": "riya",
+   "line": 5
+  },
+  {
+   "place": "rooftop",
+   "time": "night",
+   "cast": [
+    {
+     "id": "meera",
+     "x": 0.3,
+     "pose": "talk",
+     "expression": "surprised",
+     "facing": "right"
+    },
+    {
+     "id": "riya",
+     "x": 0.72,
+     "pose": "sit",
+     "expression": "sad",
+     "facing": "left"
+    }
+   ],
+   "shot": "close",
+   "move": "drift",
+   "fx": [],
+   "overlay": {
+    "kind": "none"
+   },
+   "mood": "sad",
+   "cut": "cut",
+   "focus": "meera",
+   "line": 6
+  },
+  {
+   "place": "rooftop",
+   "time": "night",
+   "cast": [
+    {
+     "id": "riya",
+     "x": 0.72,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "left"
+    },
+    {
+     "id": "meera",
+     "x": 0.3,
+     "pose": "sit",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "fx": [
+    "sparkles"
+   ],
+   "overlay": {
+    "kind": "none"
+   },
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "riya",
+   "line": 7
+  },
+  {
+   "place": "rooftop",
+   "time": "night",
+   "cast": [
+    {
+     "id": "meera",
+     "x": 0.3,
+     "pose": "sit",
+     "expression": "calm",
+     "facing": "right"
+    },
+    {
+     "id": "riya",
+     "x": 0.72,
+     "pose": "sit",
+     "expression": "calm",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "fx": [],
+   "overlay": {
+    "kind": "list",
+    "items": [
+     "पिछले खुद से मिलाओ",
+     "लिखो: अब क्या-क्या कर पाते हो",
+     "उनकी timeline, तुम्हारी timeline"
+    ]
+   },
+   "mood": "hopeful",
+   "cut": "cut",
+   "line": 8
+  },
+  {
+   "place": "rooftop",
+   "time": "night",
+   "cast": [
+    {
+     "id": "meera",
+     "x": 0.5,
+     "pose": "talk",
+     "expression": "hopeful",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "fx": [
+    "heart_glow"
+   ],
+   "overlay": {
+    "kind": "none"
+   },
+   "mood": "hopeful",
+   "cut": "cut",
+   "line": 9
+  },
+  {
+   "place": "rooftop",
+   "time": "night",
+   "cast": [
+    {
+     "id": "meera",
+     "x": 0.3,
+     "pose": "hug",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "riya",
+     "x": 0.72,
+     "pose": "hug",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "fx": [
+    "sparkles",
+    "petals"
+   ],
+   "overlay": {
+    "kind": "none"
+   },
+   "mood": "hopeful",
+   "cut": "cut",
+   "line": 10
+  }
+ ],
+ "question": "तुम्हें सबसे ज़्यादा किससे compare किया गया?",
+ "caption": "जो सबसे आगे दिखता है, वो भी कहीं अटका है। ये उस cousin को भेजो जिससे तुम्हें हमेशा compare किया गया।",
+ "hashtags": [
+  "#comparison",
+  "#indianfamily",
+  "#mentalhealthindia",
+  "#hindi",
+  "#quarterlifecrisis"
+ ]
+}

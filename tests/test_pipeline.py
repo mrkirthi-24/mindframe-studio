@@ -129,3 +129,76 @@ def test_metadata_and_writer_shape(cfg, scripts):
     assert m["short"] and "#shorts" in m["youtube"]["title"] and cfg["channel"]["help_line"] in m["instagram"]["caption"]
     assert writer.shape_problems(s, 50, 80) == [] or all("words" in p for p in writer.shape_problems(s, 50, 80))
     assert random.Random(1).random() == random.Random(1).random()
+
+
+# ---------------------------------------------------------------- Hindi, recurring cast, hand-directed shots
+
+
+def test_hindi_words_keep_vowel_signs():
+    from studio import voice
+
+    # Devanagari vowel signs are not \w: a \w-based split would cut "हूँ" into pieces
+    assert common.words_of("मैं अभी भी काफ़ी नहीं हूँ।") == ["मैं", "अभी", "भी", "काफ़ी", "नहीं", "हूँ"]
+    assert voice._norm("हूँ।") == voice._norm("हूँ") != ""
+    words = ["बानवे", "नंबर।", "और", "घर"]
+    marks = [("बानवे", 0.1, 0.5), ("नंबर", 0.55, 0.9), ("और", 1.2, 1.4), ("घर", 1.45, 1.7)]
+    got = voice.align(words, marks, 2.0, 2.0)
+    assert [round(w["s"], 2) for w in got] == [2.1, 2.55, 3.2, 3.45]
+
+
+def test_trim_silence_moves_word_marks():
+    import numpy as np
+
+    from studio import voice
+
+    sr = voice.SR
+    x = np.zeros(int(3.0 * sr), np.float32)
+    x[int(0.5 * sr) : int(1.5 * sr)] = 0.3  # speech 0.5-1.5 s, then 1.5 s of dead air
+    y, marks = voice.trim_silence(x, [("a", 0.5, 1.0), ("b", 1.0, 1.5)])
+    assert abs(len(y) / sr - (1.0 + 0.08 + 0.25)) < 0.01
+    assert abs(marks[0][1] - 0.08) < 0.01 and abs(marks[1][2] - 1.08) < 0.01
+
+
+def test_hindi_safety_patterns():
+    for bad in ["आज रात मैं नस काट लूँगा", "उसने ज़हर खा लिया", "दवा बंद कर दो, सब ठीक हो जाएगा", "तुम्हें depression है", "बस positive सोचो"]:
+        assert safety.check_script({"title": "x", "lines": [{"speaker": "narrator", "text": bad}]}), bad
+    for ok in ["रात को हर problem बड़ी दिखती है।", "चार second साँस अंदर, छह second बाहर।", "Papa ने वो डर से कहा था।"]:
+        assert not safety.check_script({"title": "x", "lines": [{"speaker": "narrator", "text": ok}]}), ok
+
+
+def test_recurring_cast_keeps_look_and_voice(cfg):
+    from studio import voice
+
+    fixed = common.channel_cast(cfg)
+    assert fixed, "channels/<niche>/cast.json should define the recurring cast"
+    cid, c = next(iter(fixed.items()))
+    script = writer.fix_cast(cfg, {"title": "t", "cast": [{"id": cid, "name": "Wrong", "gender": "x"}], "lines": [{"speaker": cid, "text": "हाँ"}]})
+    assert script["cast"][0]["name"] == c["name"] and script["cast"][0]["gender"] == c["gender"]
+    look = compiler.looks(script, 1, fixed)[0]["look"]
+    assert all(look[k] == v for k, v in c["look"].items() if k in compiler.LOOK_KEYS)
+    v = voice.voices_for(cfg, script)[cid]
+    assert v["edge"] == c["voice"]["edge"] and v.get("pitch") == c["voice"].get("pitch")
+
+
+def test_script_shots_pass_through_and_compile(cfg):
+    launch = sorted((common.niche_dir(cfg) / "launch").glob("*.json"))
+    assert launch
+    for f in launch:
+        s = writer.fix_cast(cfg, writer.normalize(json.loads(f.read_text(encoding="utf-8"))))
+        assert safety.check_script(s) == [], f.name
+        shots, info = director.plan(cfg, None, s, "2d", 1)
+        assert info["director"] == "script" and len(shots) == len(s["lines"])
+        assert shots[0]["place"] == s["shots"][0]["place"]
+        plan = compiler.compile_plan(cfg, s, fake_words(s), shots, "2d", "l")
+        assert compiler.check(plan) == [], f.name
+
+
+def test_config_language_is_checked(cfg):
+    import copy
+
+    from studio import config_check
+
+    bad = copy.deepcopy(cfg)
+    bad["channel"]["language"] = "fr"
+    with pytest.raises(config_check.ConfigError):
+        config_check.validate(bad)

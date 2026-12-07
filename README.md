@@ -19,7 +19,8 @@ Post (every 30 min) ─► due slot? ─► YouTube + Instagram Reels + Facebook
 |---|---|---|
 | Ideas, script, critic, director, judge | free models through [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi), started inside the job (Gemini, Groq, OpenRouter `:free`, NVIDIA …) | `studio/llm.py`, `studio/writer.py`, `studio/director.py`, `studio/judge.py`, `prompts/` |
 | Safety gate | blocks self-harm methods, medication advice, diagnoses, cure promises, toxic positivity. A help line is shown on every end card | `studio/safety.py`, `channels/mental_health/NICHE.md` |
-| Voice | **edge-tts**: free, gives real word timings, one voice per character. **Kokoro**: offline fallback | `studio/voice.py` |
+| Voice | **edge-tts**: free, gives real word timings, one voice per character. **Kokoro**: offline fallback. `channel.language` picks English or Hindi (Hinglish scripts, hi-IN voices, Devanagari captions) | `studio/voice.py`, `config.yaml` |
+| Recurring cast | the same characters (name, look, voice, story arc) come back in every video | `channels/mental_health/cast.json` |
 | Shot plan → render plan | closed vocabulary. Bad model output is repaired in code, never rendered | `studio/compiler.py` |
 | 2D engine | pastel flat characters with an ink outline, painted sets, word-by-word captions, info cards, breathing guide | `engine/src/styles/flat2d/` |
 | Anime engine | big glossy eyes, layered bangs, cel shadows, painted skies, petals and speed lines | `engine/src/styles/anime/` (+ shared sets) |
@@ -35,7 +36,7 @@ All three styles read **one shot-plan format** (`engine/src/core/types.ts`): 14 
 - **Go live.** Add the secrets from [SETUP.md](SETUP.md). The hourly Make keeps `schedule.make_ahead` videos queued, and Post publishes them at `schedule.times`.
 - **Post now.** Go to Actions → **Post video** → tick "now".
 - **Stop everything.** Set `paused: true` in `config.yaml`.
-- **Use your own script.** Run `python -m studio.produce all --script my.json --style anime`. The JSON uses the same shape as `channels/mental_health/offline_scripts.json`.
+- **Use your own script.** Run `python -m studio.produce all --script my.json --style anime`. The JSON uses the same shape as `channels/mental_health/offline_scripts.json`. A script may bring its own `shots` (one per line, see `channels/mental_health/launch/`); the compiler still checks them.
 
 ## Run locally (Mac or Linux)
 
@@ -67,7 +68,8 @@ The render farm in `make-video.yml` splits each video into `render.chunk_seconds
 
 ```
 config.yaml                 everything you normally change (schedule, styles, lengths, platforms, voices)
-channels/mental_health/     NICHE.md (rules every AI follows), topics.json (fallback ideas), offline_scripts.json
+channels/mental_health/     NICHE.md (rules + story craft every AI follows), cast.json (recurring characters), topics.json (fallback ideas),
+                            offline_scripts.json, launch/ (hand-directed launch scripts)
 prompts/                    ideas, script, critic, director, judge prompts
 studio/                     the Python pipeline (produce.py = entry point)
 engine/                     Remotion project: src/core (plan types, rig, camera, overlays), src/styles/{flat2d,anime,toon3d}

@@ -6,13 +6,14 @@
 paused: false                 # emergency stop: true = nothing is made or posted
 
 channel:
-  niche: mental_health        # channels/<niche>/ holds NICHE.md (rules for every AI), topics.json, offline_scripts.json
+  niche: mental_health        # channels/<niche>/ holds NICHE.md (rules for every AI), topics.json, offline_scripts.json, cast.json
+  language: hi                # hi = Hindi/Hinglish scripts, Hindi voices + captions | en = English
   name: "MindFrame"
   brand: "@mindframe"         # tag top-right inside the safe zone ("" = none)
-  follow_line: "Follow for a calmer mind"
+  follow_line: "ऐसी और कहानियों के लिए follow करो"
   # Shown on the end card of EVERY video (mental-health rule). Put the helplines of your audience here.
-  help_line: "Not medical advice. Struggling? You're not alone — call 988 (US), Tele-MANAS 14416 (India) or visit findahelpline.com"
-  hashtags: ["#mentalhealth", "#anxiety", "#selfcare", "#mindfulness", "#animation"]
+  help_line: "यह medical सलाह नहीं है। मुश्किल लग रहा है? आप अकेले नहीं हैं: Tele-MANAS 14416 (24x7, free) या findahelpline.com"
+  hashtags: ["#mentalhealth", "#mentalhealthindia", "#overthinking", "#hindi", "#animation"]
 
 # ------------------------------------------------------------
 #  STYLES — every video picks one. rotate = slot by slot in this order; the Make button can force one.
@@ -25,8 +26,8 @@ styles:
 #  frame: auto = vertical 9:16 up to 180 s (Shorts / Reels), horizontal 16:9 above; or force "vertical" / "horizontal".
 # ------------------------------------------------------------
 lengths:
-  - {name: short, seconds: [45, 75], weight: 3}
-  - {name: medium, seconds: [110, 170], weight: 2}
+  - {name: short, seconds: [45, 65], weight: 6}     # ~1 min reels are the main format
+  - {name: medium, seconds: [110, 170], weight: 1}
   - {name: long, seconds: [200, 285], weight: 1}
 frame: auto
 fps: 30
@@ -81,10 +82,14 @@ freellm:
 #  VOICE — edge-tts (free, real word timings) first, Kokoro (offline) if edge fails. One engine per video.
 # ------------------------------------------------------------
 voice:
-  narrator: {edge: "en-US-AndrewMultilingualNeural", kokoro: "am_michael"}
-  # characters get a voice by gender, in order (first female character = first female voice ...)
-  female: [{edge: "en-US-AvaMultilingualNeural", kokoro: "af_heart"}, {edge: "en-US-EmmaMultilingualNeural", kokoro: "af_bella"}, {edge: "en-GB-SoniaNeural", kokoro: "bf_emma"}]
-  male: [{edge: "en-US-BrianMultilingualNeural", kokoro: "am_adam"}, {edge: "en-GB-RyanNeural", kokoro: "bm_george"}, {edge: "en-US-ChristopherNeural", kokoro: "am_eric"}]
+  # Hindi: edge has two Hindi voices (Swara, Madhur); pitch + rate make each character sound like a different person.
+  # Rates sit 8-10% above default: Hindi at default speed ran ~1.7 words/s, too slow for a ~1 min reel.
+  # Recurring characters bring their own voice in channels/<niche>/cast.json; these pools are for anyone else.
+  narrator: {edge: "hi-IN-SwaraNeural", rate: "+10%", pitch: "-2Hz", kokoro: "hf_alpha"}
+  female: [{edge: "hi-IN-SwaraNeural", rate: "+14%", pitch: "+14Hz", kokoro: "hf_beta"}, {edge: "hi-IN-SwaraNeural", rate: "+6%", pitch: "-12Hz", kokoro: "hf_alpha"}]
+  male: [{edge: "hi-IN-MadhurNeural", rate: "+12%", pitch: "+3Hz", kokoro: "hm_omega"}, {edge: "hi-IN-MadhurNeural", rate: "+2%", pitch: "-12Hz", kokoro: "hm_psi"}, {edge: "hi-IN-MadhurNeural", rate: "+16%", pitch: "+12Hz", kokoro: "hm_omega"}]
+  kokoro_lang: "hi"           # offline fallback language (en-us for English)
+  # English instead: narrator {edge: en-US-AndrewMultilingualNeural, kokoro: am_michael}, kokoro_lang "en-us"
   rate: "+0%"
   gap_seconds: 0.18           # pause between lines
 

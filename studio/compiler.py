@@ -10,7 +10,7 @@ answered, the render cannot break and the picture follows the channel rules:
 
 import random
 
-from .common import log, stable_seed
+from .common import channel_cast, log, stable_seed
 
 PLACES = ["bedroom", "living_room", "kitchen", "office", "classroom", "cafe", "therapy_room", "park", "city_street", "rooftop", "beach", "forest", "bus_stop", "mind_space"]
 TIMES = ["day", "evening", "night", "dawn"]
@@ -49,13 +49,19 @@ def pick(v, allowed, default):
     return v if v in allowed else default
 
 
-def looks(script, seed):
-    """deterministic look per character (same id = same look in every video)"""
-    cast, used_tops = [], set()
+LOOK_KEYS = {"skin", "hair", "hairStyle", "top", "bottom", "accent", "body", "height", "glasses", "beard"}
+
+
+def looks(script, seed, fixed=None):
+    """deterministic look per character (same id = same look in every video). A recurring character from cast.json
+    (fixed) or a script that gives a "look" keeps those exact values; anything it leaves out is generated as usual."""
+    fixed = fixed or {}
+    cast, used_tops = [], {(fixed.get(c["id"]) or c).get("look", {}).get("top") for c in script["cast"]} - {None}
     for k, c in enumerate(script["cast"]):
         r = random.Random(stable_seed(c["id"], c["name"]))
         male = c["gender"] == "male"
-        top = next(t for t in [TOPS[(r.randrange(len(TOPS)) + j) % len(TOPS)] for j in range(len(TOPS))] if t not in used_tops)  # nobody dresses alike
+        own = {k2: v for k2, v in ((fixed.get(c["id"]) or c).get("look") or {}).items() if k2 in LOOK_KEYS}
+        top = own.get("top") or next((t for t in [TOPS[(r.randrange(len(TOPS)) + j) % len(TOPS)] for j in range(len(TOPS))] if t not in used_tops), TOPS[0])  # nobody dresses alike
         used_tops.add(top)
         cast.append(
             {
@@ -72,7 +78,8 @@ def looks(script, seed):
                     "height": round((1.04 if male else 0.98) + r.uniform(-0.05, 0.05), 3),
                     "glasses": r.random() < 0.25,
                     "beard": male and r.random() < 0.25,
-                },
+                }
+                | own,
             }
         )
     return cast
@@ -157,7 +164,7 @@ def frame_for(cfg, seconds):
 def compile_plan(cfg, script, words, shots, style, vid):
     rng = random.Random(stable_seed(vid, "compile"))
     lines = words["lines"]
-    cast = looks(script, vid)
+    cast = looks(script, vid, channel_cast(cfg))
     cast_ids = [c["id"] for c in cast]
     endcard_s = 4.0
     voice_end = words["duration"]

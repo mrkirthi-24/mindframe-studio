@@ -21,6 +21,7 @@ def validate(cfg):
     ch = cfg.get("channel") or {}
     _need(ch.get("niche"), "channel.niche is missing (folder name under channels/)")
     _need(isinstance(ch.get("help_line", ""), str) and ch.get("help_line"), "channel.help_line must be set (every video shows it)")
+    _need(str(ch.get("language", "en")).lower() in ("en", "hi"), f"channel.language must be en or hi, got {ch.get('language')!r}")
     rot = (cfg.get("styles") or {}).get("rotate") or []
     _need(rot and all(s in STYLES for s in rot), f"styles.rotate must list only {STYLES}, got {rot}")
     lens = cfg.get("lengths") or []

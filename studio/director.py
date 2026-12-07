@@ -124,8 +124,15 @@ def auto_plan(script, seed):
 
 
 def plan(cfg, sess, script, style, seed, notes=None):
-    """-> list of shots, one per line (model where possible, automatic elsewhere) + info"""
+    """-> list of shots, one per line (model where possible, automatic elsewhere) + info.
+    A script that brings its own "shots" (hand-directed, e.g. the launch videos) is used as it is; the compiler still
+    checks every id and rule."""
     auto = auto_plan(script, seed)
+    own = {s["line"]: s for s in script.get("shots") or [] if isinstance(s, dict) and isinstance(s.get("line"), int)}
+    if own:
+        lines = script["lines"]
+        log(f"director: script brings {len(own)}/{len(lines)} shots")
+        return [dict(own[i], speaker=lines[i]["speaker"]) if i in own else auto[i] for i in range(len(lines))], {"director": "script", "model_shots": 0}
     if sess is None:
         return auto, {"director": "auto"}
     niche = (common.niche_dir(cfg) / "NICHE.md").read_text(encoding="utf-8")

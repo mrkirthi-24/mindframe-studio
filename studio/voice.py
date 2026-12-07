@@ -26,13 +26,25 @@ class VoiceError(RuntimeError):
 
 
 def voices_for(cfg, script):
+    """speaker -> voice entry {edge, kokoro, rate?, pitch?, lang?}. A recurring character (cast.json) always keeps its own
+    voice; anyone else gets the next voice of their gender from config.yaml, skipping voices already used in this video."""
+    from .common import channel_cast
+
     v = cfg["voice"]
+    fixed = channel_cast(cfg)
     out = {"narrator": v["narrator"]}
-    n = {"female": 0, "male": 0}
+    taken = [v["narrator"]]
     for c in script["cast"]:
+        own = (fixed.get(c["id"]) or {}).get("voice") or c.get("voice")
+        if isinstance(own, dict) and own.get("edge"):
+            out[c["id"]] = own
+            taken.append(own)
+    for c in script["cast"]:
+        if c["id"] in out:
+            continue
         pool = v["male"] if c["gender"] == "male" else v["female"]
-        out[c["id"]] = pool[n[c["gender"]] % len(pool)]
-        n[c["gender"]] += 1
+        out[c["id"]] = next((p for p in pool if p not in taken), pool[len(taken) % len(pool)])
+        taken.append(out[c["id"]])
     return out
 
 
@@ -41,7 +53,8 @@ def tokens(text):
 
 
 def _norm(w):
-    return re.sub(r"[^a-z0-9']", "", w.lower())
+    """compare words without punctuation; keeps every letter and vowel sign, so Hindi words still match"""
+    return re.sub(r"[\s.,!?;:\"“”‘’()\-—…\u0964\u0965]", "", w.lower())
 
 
 def align(words, marks, offset, dur):
@@ -74,10 +87,10 @@ def align(words, marks, offset, dur):
     return [{"w": w, "s": round(offset + s, 3), "e": round(offset + e, 3)} for w, (s, e) in zip(words, times)]
 
 
-async def _edge_line(text, voice, rate):
+async def _edge_line(text, voice, rate, pitch="+0Hz"):
     import edge_tts
 
-    c = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
+    c = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, boundary="WordBoundary")
     audio = bytearray()
     marks = []
     async for ch in c.stream():
@@ -89,7 +102,23 @@ async def _edge_line(text, voice, rate):
     if not audio:
         raise VoiceError("edge-tts returned no audio")
     pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-f", "s16le", "-ac", "1", "-ar", str(SR), "pipe:1"], input=bytes(audio), capture_output=True, check=True).stdout
-    return np.frombuffer(pcm, dtype="<i2").astype(np.float32) / 32768.0, marks
+    return trim_silence(np.frombuffer(pcm, dtype="<i2").astype(np.float32) / 32768.0, marks)
+
+
+def trim_silence(x, marks, head=0.08, tail=0.25, floor=0.01):
+    """edge clips carry ~0.2 s of silence before and ~0.9 s after the speech; between lines that
+    reads as dead air, so cut it to a short margin and move the word marks with the cut"""
+    loud = np.where(np.abs(x) > floor)[0]
+    if not len(loud):
+        return x, marks
+    a = max(0, int(loud[0] - head * SR))
+    b = min(len(x), int(loud[-1] + tail * SR))
+    if marks:  # never cut into a word the service timed
+        a = min(a, int(min(s for _, s, _ in marks) * SR))
+        b = max(b, int(max(e for _, _, e in marks) * SR))
+    a, b = max(0, a), min(len(x), b)
+    off = a / SR
+    return x[a:b], [(w, max(0.0, s - off), max(0.0, e - off)) for w, s, e in marks]
 
 
 def _edge_all(lines, voices, rate):
@@ -100,7 +129,8 @@ def _edge_all(lines, voices, rate):
             async with sem:
                 for attempt in range(3):
                     try:
-                        return await _edge_line(ln["text"], voices[ln["speaker"]]["edge"], rate)
+                        v = voices[ln["speaker"]]
+                        return await _edge_line(ln["text"], v["edge"], v.get("rate", rate), v.get("pitch", "+0Hz"))
                     except Exception as e:  # network hiccup: retry, then give up on edge for the whole video
                         if attempt == 2:
                             raise VoiceError(f"edge-tts failed: {e!r}") from None
@@ -114,7 +144,7 @@ def _edge_all(lines, voices, rate):
 _kokoro = None
 
 
-def _kokoro_line(text, voice):
+def _kokoro_line(text, voice, lang="en-us"):
     global _kokoro
     if _kokoro is None:
         from kokoro_onnx import Kokoro
@@ -123,7 +153,7 @@ def _kokoro_line(text, voice):
         if not (m.exists() and v.exists()):
             raise VoiceError("Kokoro model missing: run python -m studio.fetch_models")
         _kokoro = Kokoro(str(m), str(v))
-    samples, sr = _kokoro.create(text, voice=voice, speed=1.0, lang="en-us")
+    samples, sr = _kokoro.create(text, voice=voice, speed=1.0, lang=lang)
     x = np.asarray(samples, dtype=np.float32)
     if sr != SR:
         x = np.interp(np.linspace(0, len(x), int(len(x) * SR / sr), endpoint=False), np.arange(len(x)), x).astype(np.float32)
@@ -172,7 +202,8 @@ def synth(cfg, script, out_dir, engine="auto"):
                 raise
             log(f"voice: {e} -> Kokoro for the whole video", "WARN")
     if results is None and engine in ("auto", "kokoro"):
-        results = [_kokoro_line(ln["text"], voices[ln["speaker"]]["kokoro"]) for ln in lines]
+        lang = cfg["voice"].get("kokoro_lang", "en-us")
+        results = [_kokoro_line(ln["text"], voices[ln["speaker"]]["kokoro"], voices[ln["speaker"]].get("lang", lang)) for ln in lines]
         used = "kokoro"
     if results is None:
         results = [fake_line(ln["text"]) for ln in lines]
@@ -189,7 +220,7 @@ def synth(cfg, script, out_dir, engine="auto"):
         all_words += ws
         chunks.append(audio)
         # a longer pause after a question or a section end
-        pause = gap + (0.25 if ln["text"].rstrip().endswith(("?", "...")) else 0) + (0.15 if ln["speaker"] != (lines[i + 1]["speaker"] if i + 1 < len(lines) else "") else 0)
+        pause = gap + (0.25 if ln["text"].rstrip().endswith(("?", "...", "…")) else 0) + (0.15 if ln["speaker"] != (lines[i + 1]["speaker"] if i + 1 < len(lines) else "") else 0)
         chunks.append(np.zeros(int(pause * SR), np.float32))
         t += dur + pause
     wav = np.concatenate(chunks)

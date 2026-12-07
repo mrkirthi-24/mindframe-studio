@@ -53,7 +53,7 @@ def prepare(cfg, args):
     log(f"=== {vid}: style {style}, length band {band} (~{seconds:.0f} s){' TEST' if args.test else ''}")
     sess = None if args.test else llm.session_or_none(cfg, seed)
     if args.script:
-        script, info = writer.normalize(json.loads(open(args.script).read())), {"source": "file"}
+        script, info = writer.fix_cast(cfg, writer.normalize(json.loads(open(args.script).read()))), {"source": "file"}
     else:
         script, info = writer.write(cfg, sess, seconds, seed)
     from .safety import check_script
@@ -88,6 +88,9 @@ def prepare(cfg, args):
         "seconds": plan["duration"],
         "title": script.get("title"),
         "topic": script.get("topic") or script.get("title"),
+        "hook": script["lines"][0]["text"] if script.get("lines") else "",
+        "cast": [c["id"] for c in script.get("cast", [])],
+        "language": common.language(cfg),
         "voice": words["engine"],
         "writer": info,
         "director": dinfo,
@@ -143,6 +146,8 @@ def assemble(cfg, args):
         "created": dt.datetime.now(dt.UTC).isoformat(timespec="seconds"),
         "title": meta["title"],
         "topic": meta["topic"],
+        "hook": meta.get("hook", ""),
+        "cast": meta.get("cast", []),
         "style": meta["style"],
         "seconds": round(meta["seconds"], 1),
         "voice": meta["voice"],

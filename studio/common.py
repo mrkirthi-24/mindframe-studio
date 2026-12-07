@@ -137,6 +137,17 @@ def niche_dir(cfg):
     return CHANNELS / cfg["channel"]["niche"]
 
 
+def language(cfg):
+    """the language every video is written and voiced in: en | hi"""
+    return str(cfg["channel"].get("language", "en")).lower()
+
+
+def channel_cast(cfg):
+    """recurring characters (channels/<niche>/cast.json): id -> entry with a fixed look and voice"""
+    data = read_json(niche_dir(cfg) / "cast.json", {"cast": []})
+    return {c["id"]: c for c in data.get("cast", []) if isinstance(c, dict) and c.get("id")}
+
+
 def prompt(name):
     return (PROMPTS / name).read_text(encoding="utf-8")
 
@@ -151,8 +162,12 @@ def fill(template, **values):
     return template
 
 
+# splits on spaces and punctuation only, so Hindi (Devanagari vowel signs are not \w) keeps whole words
+_SPLIT = re.compile(r"[\s.,!?;:\"“”‘’()\[\]{}<>/\\|*_~`@#$%^&+=…—–\-\u0964\u0965]+")
+
+
 def words_of(text):
-    return re.findall(r"[A-Za-z0-9']+", str(text).lower())
+    return [w.strip("'") for w in _SPLIT.split(str(text).lower()) if w.strip("'")]
 
 
 def similarity(a, b):
@@ -163,4 +178,6 @@ def similarity(a, b):
     return len(sa & sb) / len(sa | sb)
 
 
-STOP = set("a an the and or but of to in on for with is are was were be your you i my me it this that how why what when do does can".split())
+STOP = set("a an the and or but of to in on for with is are was were be your you i my me it this that how why what when do does can".split()) | set(
+    "के का की में है हैं और को से पर भी तो यह ये वो वह ना नहीं एक हो था थी थे क्या क्यों कैसे तुम तुम्हें मैं मुझे हम".split()
+)

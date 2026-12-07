@@ -4,8 +4,9 @@ import {AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig} from
 import type {Beat, Plan, Style, Word} from './types';
 import {clamp, smooth} from './util';
 
-export const FONT = "'Nunito', 'Helvetica Neue', Arial, sans-serif";
-export const HAND = "'Kalam', 'Nunito', cursive";
+// Latin glyphs come from Nunito/Kalam; Devanagari (Hindi) glyphs fall through to Baloo 2 / Kalam's Devanagari set
+export const FONT = "'Nunito', 'Baloo 2', 'Helvetica Neue', Arial, sans-serif";
+export const HAND = "'Kalam', 'Nunito', 'Baloo 2', cursive";
 
 const THEME: Record<Style, {ink: string; card: string; hi: string; text: string; capBg: string}> = {
   '2d': {ink: '#2b2350', card: '#fffaf2', hi: '#ff8a65', text: '#2b2350', capBg: 'rgba(255,250,242,0.0)'},
@@ -25,7 +26,7 @@ export const Captions: React.FC<{plan: Plan; t: number}> = ({plan, t}) => {
   const groups: Array<[number, number]> = [];
   let s = 0;
   for (let k = 0; k < words.length; k++) {
-    const end = /[.!?,;:]$/.test(words[k].w) || k - s >= 5 || (words[k + 1] && words[k + 1].s - words[k].e > 0.45);
+    const end = /[.!?,;:\u0964\u0965]$/.test(words[k].w) || k - s >= 5 || (words[k + 1] && words[k + 1].s - words[k].e > 0.45);
     if (end || k === words.length - 1) {
       groups.push([s, k]);
       s = k + 1;

@@ -1,0 +1,191 @@
+{
+  "note": "Recurring characters. Same id = same look and same voice in every video, so viewers recognise them. Rename or redesign a character here and every future video follows. Every AI writer reads the bios and arcs, so keep them true to what has already happened on the page.",
+  "world": "The Sharma family from Indore. Aarav (26) moved to Bengaluru for a software job; his sister Meera (23) just finished college in Indore and is looking for her first job. Papa and Mummy still live in Indore. Kabir is Aarav's college best friend, now in Pune.",
+  "cast": [
+    {
+      "id": "aarav",
+      "name": "Aarav",
+      "gender": "male",
+      "age": 26,
+      "role": "software engineer in Bengaluru, eldest child",
+      "bio": "Quiet, kind, says yes to everyone, replays conversations at night. Funny only with people he trusts. Calls home every Sunday and always says 'main theek hoon'.",
+      "arc": "Learning that being enough is not the same as being perfect.",
+      "look": {
+        "skin": "#c68b62",
+        "hair": "#1f1a24",
+        "hairStyle": "short",
+        "top": "#2a9d8f",
+        "bottom": "#3d405b",
+        "accent": "#ffb347",
+        "body": "average",
+        "height": 1.05,
+        "glasses": false,
+        "beard": false
+      },
+      "voice": {
+        "edge": "hi-IN-MadhurNeural",
+        "rate": "+12%",
+        "pitch": "+3Hz",
+        "kokoro": "hm_omega"
+      }
+    },
+    {
+      "id": "meera",
+      "name": "Meera",
+      "gender": "female",
+      "age": 23,
+      "role": "Aarav's younger sister, fresh graduate in Indore, job hunting",
+      "bio": "Sharp, funny, says out loud what everyone is thinking, protective of her brother. Hides her own worry behind jokes and overthinks at 2 AM.",
+      "arc": "Learning that her life has its own timeline.",
+      "look": {
+        "skin": "#c68b62",
+        "hair": "#1f1a24",
+        "hairStyle": "long",
+        "top": "#f2a65a",
+        "bottom": "#4d5b8a",
+        "accent": "#ff8fab",
+        "body": "slim",
+        "height": 0.97,
+        "glasses": false
+      },
+      "voice": {
+        "edge": "hi-IN-SwaraNeural",
+        "rate": "+14%",
+        "pitch": "+14Hz",
+        "kokoro": "hf_beta"
+      }
+    },
+    {
+      "id": "papa",
+      "name": "Papa",
+      "gender": "male",
+      "age": 56,
+      "role": "father, bank officer in Indore",
+      "bio": "Strict on the outside, scared for his children's future on the inside. Shows love by asking 'khana khaya?' instead of saying it.",
+      "arc": "Slowly learning to say 'I'm proud of you' out loud.",
+      "look": {
+        "skin": "#a66e4a",
+        "hair": "#7a7a85",
+        "hairStyle": "short",
+        "top": "#6f86d6",
+        "bottom": "#2f3e46",
+        "accent": "#b39ddb",
+        "body": "round",
+        "height": 1.02,
+        "glasses": true,
+        "beard": false
+      },
+      "voice": {
+        "edge": "hi-IN-MadhurNeural",
+        "rate": "+2%",
+        "pitch": "-12Hz",
+        "kokoro": "hm_psi"
+      }
+    },
+    {
+      "id": "mummy",
+      "name": "Mummy",
+      "gender": "female",
+      "age": 51,
+      "role": "mother, school teacher in Indore",
+      "bio": "Warm, notices everything from one 'hello' on the phone, compares her kids with relatives' kids without meaning to hurt.",
+      "arc": "Admitting she is sometimes not okay either.",
+      "look": {
+        "skin": "#a66e4a",
+        "hair": "#1f1a24",
+        "hairStyle": "bun",
+        "top": "#8e5bb5",
+        "bottom": "#5c4b51",
+        "accent": "#ffb347",
+        "body": "average",
+        "height": 0.95,
+        "glasses": false
+      },
+      "voice": {
+        "edge": "hi-IN-SwaraNeural",
+        "rate": "+6%",
+        "pitch": "-12Hz",
+        "kokoro": "hf_alpha"
+      }
+    },
+    {
+      "id": "kabir",
+      "name": "Kabir",
+      "gender": "male",
+      "age": 26,
+      "role": "Aarav's college best friend, works in Pune",
+      "bio": "Loud, warm, the one who used to plan every trip. Moved cities too and is lonelier than he lets anyone see.",
+      "arc": "Reconnecting with Aarav.",
+      "look": {
+        "skin": "#e0ac84",
+        "hair": "#3b2a4a",
+        "hairStyle": "curly",
+        "top": "#f2d16b",
+        "bottom": "#344e41",
+        "accent": "#6fa8dc",
+        "body": "average",
+        "height": 1.03,
+        "glasses": true,
+        "beard": true
+      },
+      "voice": {
+        "edge": "hi-IN-MadhurNeural",
+        "rate": "+16%",
+        "pitch": "+12Hz",
+        "kokoro": "hm_omega"
+      }
+    },
+    {
+      "id": "riya",
+      "name": "Riya",
+      "gender": "female",
+      "age": 25,
+      "role": "Aarav and Meera's cousin, the one every relative praises",
+      "bio": "Big-company job, perfect photos, the 'dekho Riya ko' example at every family function. Privately just as lost.",
+      "arc": "Being honest that her life is not her Instagram.",
+      "look": {
+        "skin": "#e0ac84",
+        "hair": "#5a3825",
+        "hairStyle": "bob",
+        "top": "#5fb3b3",
+        "bottom": "#4a4e69",
+        "accent": "#ff8fab",
+        "body": "slim",
+        "height": 0.98,
+        "glasses": true
+      },
+      "voice": {
+        "edge": "hi-IN-SwaraNeural",
+        "rate": "+11%",
+        "pitch": "+7Hz",
+        "kokoro": "hf_beta"
+      }
+    },
+    {
+      "id": "neha",
+      "name": "Neha",
+      "gender": "female",
+      "age": 28,
+      "role": "Aarav's teammate in Bengaluru",
+      "bio": "Friendly, busy, always racing a deadline; asks for favours without noticing how much they cost.",
+      "arc": "Becoming the colleague who also asks 'are you okay?'",
+      "look": {
+        "skin": "#a66e4a",
+        "hair": "#1f1a24",
+        "hairStyle": "bun",
+        "top": "#9b8ce0",
+        "bottom": "#2f3e46",
+        "accent": "#4db6ac",
+        "body": "average",
+        "height": 0.99,
+        "glasses": true
+      },
+      "voice": {
+        "edge": "hi-IN-SwaraNeural",
+        "rate": "+13%",
+        "pitch": "+9Hz",
+        "kokoro": "hf_beta"
+      }
+    }
+  ]
+}

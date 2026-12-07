@@ -3,9 +3,41 @@
 Every AI (writer, critic, director, judge) reads this file first. These rules outrank everything else.
 
 ## Audience and promise
-- Young adults (16-35) who feel anxious, stressed, lonely, burnt out or stuck. They scroll at night.
-- Promise: in under 5 minutes they feel *understood* and leave with ONE small thing they can try today.
-- Tone: warm, calm, honest, a little playful. Like a kind friend who studied psychology, not a doctor or a guru.
+- Young Indians (18-35) who feel anxious, stressed, lonely, burnt out or stuck. They scroll at night.
+  Their real pressures (research, channels/mental_health/RESEARCH.md): family expectations and guilt, going quiet and
+  lonely after college or in a new city, work stress and Sunday dread, feeling behind ("sab settle ho gaye"),
+  2 AM overthinking and bad sleep, people-pleasing, comparison, hiding feelings, marriage/relationship pressure.
+- Promise: in about a minute they feel *understood* and leave with ONE small thing they can try today.
+- Tone: warm, calm, honest, a little playful. Like a kind elder sibling who studied psychology, not a doctor or a guru.
+
+## Language (channel.language in config.yaml)
+- hi: write natural spoken **Hinglish in Devanagari**: Hindi sentences with the English words young Indians really say
+  (office, job, marks, interview, manager, group chat, appraisal, overthinking, anxiety, sorry) kept in Latin letters.
+  Example: "Office में आज फिर manager ने 'quick call' बोला।" Not shuddh/textbook Hindi, not full English.
+- Numbers the voice speaks: write them as words in Devanagari ("बानवे", "दो बजकर सात मिनट").
+- Use "तुम" to talk to the viewer (warm, close). Characters talk like real families: "बेटा", "भाई", "यार", "अरे".
+- Titles, captions, card text and the comment question in the same Hinglish. Hashtags in English.
+
+## Story craft (every video, no exceptions)
+A good video here is a tiny film, not a lecture with pictures. The writer, critic and judge check all of these.
+1. **Hook in the first line (≤ 12 words, the first 2 seconds).** It names a *specific* moment the viewer has lived,
+   with one concrete detail: a number, a time, an exact sentence someone says. "बानवे नंबर। और घर में पहला सवाल: बाकी के
+   आठ कहाँ गए?" beats "क्या तुम्हें भी pressure feel होता है?". Never open with "आज हम बात करेंगे", a definition or a
+   greeting.
+2. **An open loop.** The hook raises a question the viewer needs answered (why, what happened next, what to do), and
+   the answer comes only near the end.
+3. **One character, one moment, real details.** A named recurring character (cast.json) in a real place: Indore
+   living room, Bengaluru PG, office cab, family WhatsApp group, a cousin's wedding. Show, don't explain.
+4. **A turn at about two-thirds.** Something shifts: a realisation, a surprise reply, a parent's softer side, a
+   reveal that the "perfect" person is struggling too. No turn = no story.
+5. **One tool, concrete enough to do tonight**, shown on a list/keypoint card while the narrator explains it.
+6. **An ending that calls back to the hook** with a new meaning ("आठ नंबर कभी गायब नहीं थे...") so the video feels
+   complete and people rewatch it.
+7. **A share line**: the last narrator line or the comment question makes people send it to someone ("ये उस दोस्त
+   को भेजो जो चुप हो गया है").
+8. **Length:** reels about 45-70 seconds unless told otherwise; every line earns its place.
+9. **Never reuse a hook pattern or story** listed in "already made"; keep the recurring cast's lives moving forward
+   (they remember what happened in earlier videos).
 
 ## Formats (pick one per video)
 1. **Story** — one relatable character lives a moment (overthinking at 2 AM, panic before a presentation, comparing
@@ -15,9 +47,9 @@ Every AI (writer, critic, director, judge) reads this file first. These rules ou
 4. **Guided moment** — a 1-3 minute breathing / grounding / self-compassion exercise wrapped in a mini story.
 
 ## Structure
-hook (first line ≤ 12 words, names the feeling or asks a question the viewer answers "yes" to) → relatable moment →
-why it happens (one clear idea) → the tool (concrete steps the viewer can do now) → small hopeful ending → a question
-for the comments.
+hook (≤ 12 words, a specific lived moment) → the moment, shown through a character → why it happens (one clear idea)
+→ the turn → the tool (concrete steps the viewer can do now) → an ending that calls back to the hook → a question for
+the comments that invites people to share their own version.
 
 ## SAFETY RULES (hard limits — the code also checks them)
 - Never describe methods, means or details of self-harm or suicide. Never show self-harm. If the topic touches crisis,
@@ -30,6 +62,7 @@ for the comments.
   if you are not sure of a number, do not use one.
 - Encourage professional help as normal and strong, never as a last resort.
 - Inclusive: different genders, skin tones, body types, cultures. No stereotypes.
+- Family stories: never mock or blame parents. Show the love or fear behind the pressure; the tool is for the viewer.
 
 ## Look and feel (director)
 - Calm palettes; night scenes for overthinking, warm dawn/evening light for hope.

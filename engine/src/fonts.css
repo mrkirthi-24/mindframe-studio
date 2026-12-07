@@ -2,3 +2,6 @@
 @import '@fontsource/nunito/800.css';
 @import '@fontsource/nunito/900.css';
 @import '@fontsource/kalam/700.css';
+/* Hindi (Devanagari): Nunito has no Devanagari glyphs, so the browser takes them from Baloo 2 (same rounded feel) */
+@import '@fontsource/baloo-2/700.css';
+@import '@fontsource/baloo-2/800.css';

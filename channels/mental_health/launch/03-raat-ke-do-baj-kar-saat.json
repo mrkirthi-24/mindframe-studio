@@ -1,0 +1,287 @@
+{
+ "slug": "03-raat-ke-do-baj-kar-saat",
+ "style": "3d",
+ "language": "hi",
+ "title": "रात के 2:07 बजे दिमाग़ क्यों नहीं सोता?",
+ "format": "story",
+ "topic": "Night-time overthinking; a two-minute brain dump plus slow breathing",
+ "hook": "रात के दो बजकर सात मिनट। Body सो चुकी है, दिमाग़ नहीं।",
+ "turn": "In the morning the night's mountains are just three lines on a page.",
+ "callback": "At night every problem looks huge; it is not your fault, it is only the dark.",
+ "cast": [
+  {
+   "id": "meera",
+   "name": "Meera",
+   "gender": "female",
+   "role": "fresh graduate"
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "रात के दो बजकर सात मिनट। Body सो चुकी है, दिमाग़ नहीं।"
+  },
+  {
+   "speaker": "meera",
+   "text": "Interview में वो जवाब इतना बुरा क्यों दिया?"
+  },
+  {
+   "speaker": "meera",
+   "text": "अगर ये job भी नहीं मिली? सबकी लग गई, बस मेरी नहीं।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "रात को दिमाग़ problems solve करना चाहता है, पर कर कुछ नहीं सकता। बस घूमता रहता है।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "तो Meera ने दो minute में सब कागज़ पर लिख दिया। हर line के आगे: 'कल सुबह', या 'मेरे बस में नहीं'।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "फिर चार second साँस अंदर... छह second बाहर। तीन बार।"
+  },
+  {
+   "speaker": "meera",
+   "text": "ठीक है... ये सब कल सोचूँगी।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "सुबह वो कागज़ पढ़ा। रात वाले पहाड़, बस तीन lines थे।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "रात हर problem को बड़ा कर देती है। तुम्हारी गलती नहीं। ये उसे भेजो, जो अभी भी जाग रहा है।"
+  }
+ ],
+ "shots": [
+  {
+   "place": "bedroom",
+   "time": "night",
+   "cast": [
+    {
+     "id": "meera",
+     "x": 0.5,
+     "pose": "lie",
+     "expression": "anxious",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "fx": [],
+   "overlay": {
+    "kind": "title",
+    "text": "2:07 AM"
+   },
+   "mood": "tense",
+   "cut": "cut",
+   "line": 0
+  },
+  {
+   "place": "bedroom",
+   "time": "night",
+   "cast": [
+    {
+     "id": "meera",
+     "x": 0.5,
+     "pose": "lie",
+     "expression": "anxious",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "fx": [
+    "thought_cloud"
+   ],
+   "overlay": {
+    "kind": "none"
+   },
+   "mood": "tense",
+   "cut": "cut",
+   "line": 1
+  },
+  {
+   "place": "bedroom",
+   "time": "night",
+   "cast": [
+    {
+     "id": "meera",
+     "x": 0.5,
+     "pose": "head_in_hands",
+     "expression": "sad",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "fx": [
+    "storm_cloud"
+   ],
+   "overlay": {
+    "kind": "none"
+   },
+   "mood": "tense",
+   "cut": "cut",
+   "line": 2
+  },
+  {
+   "place": "mind_space",
+   "time": "night",
+   "cast": [
+    {
+     "id": "meera",
+     "x": 0.5,
+     "pose": "hug_self",
+     "expression": "anxious",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "fx": [
+    "thought_cloud"
+   ],
+   "overlay": {
+    "kind": "none"
+   },
+   "mood": "mystery",
+   "cut": "fade",
+   "line": 3
+  },
+  {
+   "place": "bedroom",
+   "time": "night",
+   "cast": [
+    {
+     "id": "meera",
+     "x": 0.5,
+     "pose": "sit",
+     "expression": "calm",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "fx": [],
+   "overlay": {
+    "kind": "list",
+    "items": [
+     "2 minute: सब कागज़ पर लिखो",
+     "हर बात: 'कल सुबह' या 'बस में नहीं'",
+     "कागज़ बंद, बत्ती बंद"
+    ]
+   },
+   "mood": "calm",
+   "cut": "fade",
+   "line": 4
+  },
+  {
+   "place": "bedroom",
+   "time": "night",
+   "cast": [
+    {
+     "id": "meera",
+     "x": 0.5,
+     "pose": "breathe",
+     "expression": "calm",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "static",
+   "fx": [
+    "sparkles"
+   ],
+   "overlay": {
+    "kind": "breath"
+   },
+   "mood": "calm",
+   "cut": "cut",
+   "line": 5
+  },
+  {
+   "place": "bedroom",
+   "time": "night",
+   "cast": [
+    {
+     "id": "meera",
+     "x": 0.5,
+     "pose": "lie",
+     "expression": "calm",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "drift",
+   "fx": [
+    "sparkles"
+   ],
+   "overlay": {
+    "kind": "none"
+   },
+   "mood": "calm",
+   "cut": "cut",
+   "line": 6
+  },
+  {
+   "place": "bedroom",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "meera",
+     "x": 0.5,
+     "pose": "sit",
+     "expression": "hopeful",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "fx": [
+    "light_rays"
+   ],
+   "overlay": {
+    "kind": "none"
+   },
+   "mood": "hopeful",
+   "cut": "fade",
+   "line": 7
+  },
+  {
+   "place": "bedroom",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "meera",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "fx": [
+    "light_rays",
+    "dust"
+   ],
+   "overlay": {
+    "kind": "none"
+   },
+   "mood": "hopeful",
+   "cut": "cut",
+   "line": 8
+  }
+ ],
+ "question": "तुम्हारी 2 AM वाली सबसे बड़ी सोच क्या है?",
+ "caption": "रात को हर problem पहाड़ लगती है। ये उसे भेजो जो अभी भी जाग रहा है।",
+ "hashtags": [
+  "#overthinking",
+  "#2amthoughts",
+  "#sleep",
+  "#hindi",
+  "#mentalhealthindia"
+ ]
+}
