@@ -19,7 +19,7 @@ channel:
 #  STYLES — every video picks one. rotate = slot by slot in this order; the Make button can force one.
 # ------------------------------------------------------------
 styles:
-  rotate: ["2d", "anime", "3d"]
+  rotate: ["3d"]              # 3D only (owner's choice, 2026-12-08); "2d" and "anime" still work with --style
 
 # ------------------------------------------------------------
 #  LENGTH — every video draws one band (weights = how often). Max 290 s (under 5 min).
