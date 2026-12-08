@@ -145,7 +145,12 @@ def _actors(raw, cast_ids, speaker, place, rng):
     # two people hugging stand inside each other's reach, facing in (spread apart, it reads as two self-hugs)
     huggers = sorted((a for a in actors if a["pose"] == "hug"), key=lambda a: a["x"])
     if len(huggers) == 2:
-        mid = 0.5 if len(actors) == 2 else min(0.62, max(0.38, (huggers[0]["x"] + huggers[1]["x"]) / 2))
+        others = [a for a in actors if all(a is not h for h in huggers)]
+        mid = 0.5
+        if others:  # a bystander keeps its side of the frame, the pair takes the other, >= 0.25 apart
+            right = others[0]["x"] >= 0.5
+            others[0]["x"] = 0.8 if right else 0.2
+            mid = 0.36 if right else 0.64
         huggers[0].update(x=round(mid - HUG_GAP / 2, 3), facing="right")
         huggers[1].update(x=round(mid + HUG_GAP / 2, 3), facing="left")
     for a in actors:

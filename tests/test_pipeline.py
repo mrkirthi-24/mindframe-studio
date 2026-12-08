@@ -212,3 +212,10 @@ def test_hug_pair_stands_close_and_labels_follow_language(cfg, scripts):
     a, b = sorted(plan["beats"][0]["cast"], key=lambda x: x["x"])
     assert b["x"] - a["x"] < 0.25 and (a["facing"], b["facing"]) == ("right", "left")
     assert plan["labels"] == compiler.LABELS[common.language(cfg)]
+    # with a bystander between them, the pair moves to one side and nobody overlaps
+    s3 = dict(s, cast=s["cast"] + [{"id": "c", "name": "C", "gender": "male"}])
+    for cx in (0.5, 0.45, 0.55):
+        shots = [{"line": 0, "place": "park", "cast": [{"id": "a", "x": 0.18, "pose": "hug"}, {"id": "c", "x": cx, "pose": "stand"}, {"id": "b", "x": 0.82, "pose": "hug"}]}]
+        cast = compiler.compile_plan(cfg, s3, fake_words(s3), shots, "2d", "h3")["beats"][0]["cast"]
+        pos = {x["id"]: x["x"] for x in cast}
+        assert min(abs(pos["c"] - pos["a"]), abs(pos["c"] - pos["b"])) >= 0.25, (cx, pos)
