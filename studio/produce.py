@@ -26,7 +26,7 @@ def choose(cfg, style=None, length=None, seed=0):
     hist = common.load_history()["videos"]
     rot = cfg["styles"]["rotate"]
     made = [v for v in hist if v.get("status") in ("queued", "published", "posting")]
-    style = style if style in ("2d", "anime", "3d") else rot[len(made) % len(rot)]
+    style = style if style in ("2d", "anime", "3d", "toon") else rot[len(made) % len(rot)]
     bands = cfg["lengths"]
     rng = random.Random(seed)
     band = next((b for b in bands if b["name"] == length), None) or rng.choices(bands, weights=[float(b.get("weight", 1)) for b in bands])[0]

@@ -1,5 +1,5 @@
 {
-  "note": "Recurring characters. Same id = same look and same voice in every video, so viewers recognise them. Rename or redesign a character here and every future video follows. Every AI writer reads the bios and arcs, so keep them true to what has already happened on the page.",
+  "note": "Recurring characters. Same id = same look and same voice in every video, so viewers recognise them. Rename or redesign a character here and every future video follows. Every AI writer reads the bios and arcs, so keep them true to what has already happened on the page. look.head/outfit/mustache/bindi/earrings shape the toon style; voice = one edge voice per character at its natural pitch (no pitch shifting: it made voices sound fake).",
   "world": "The Sharma family from Indore. Aarav (26) moved to Bengaluru for a software job; his sister Meera (23) just finished college in Indore and is looking for her first job. Papa and Mummy still live in Indore. Kabir is Aarav's college best friend, now in Pune.",
   "cast": [
     {
@@ -20,12 +20,13 @@
         "body": "average",
         "height": 1.05,
         "glasses": false,
-        "beard": false
+        "beard": false,
+        "head": "tall",
+        "outfit": "tee"
       },
       "voice": {
-        "edge": "hi-IN-MadhurNeural",
-        "rate": "+12%",
-        "pitch": "+3Hz",
+        "edge": "en-US-BrianMultilingualNeural",
+        "rate": "+0%",
         "kokoro": "hm_omega"
       }
     },
@@ -46,12 +47,14 @@
         "accent": "#ff8fab",
         "body": "slim",
         "height": 0.97,
-        "glasses": false
+        "glasses": false,
+        "head": "oval",
+        "outfit": "kurti",
+        "earrings": true
       },
       "voice": {
-        "edge": "hi-IN-SwaraNeural",
-        "rate": "+14%",
-        "pitch": "+14Hz",
+        "edge": "en-US-AvaMultilingualNeural",
+        "rate": "+0%",
         "kokoro": "hf_beta"
       }
     },
@@ -65,20 +68,22 @@
       "arc": "Slowly learning to say 'I'm proud of you' out loud.",
       "look": {
         "skin": "#a66e4a",
-        "hair": "#7a7a85",
-        "hairStyle": "short",
+        "hair": "#55505c",
+        "hairStyle": "receding",
         "top": "#6f86d6",
         "bottom": "#2f3e46",
         "accent": "#b39ddb",
         "body": "round",
         "height": 1.02,
         "glasses": true,
-        "beard": false
+        "beard": false,
+        "head": "wide",
+        "outfit": "shirt",
+        "mustache": true
       },
       "voice": {
-        "edge": "hi-IN-MadhurNeural",
-        "rate": "+2%",
-        "pitch": "-12Hz",
+        "edge": "en-AU-WilliamMultilingualNeural",
+        "rate": "-4%",
         "kokoro": "hm_psi"
       }
     },
@@ -99,12 +104,15 @@
         "accent": "#ffb347",
         "body": "average",
         "height": 0.95,
-        "glasses": false
+        "glasses": false,
+        "head": "round",
+        "outfit": "saree",
+        "bindi": true,
+        "earrings": true
       },
       "voice": {
-        "edge": "hi-IN-SwaraNeural",
-        "rate": "+6%",
-        "pitch": "-12Hz",
+        "edge": "pt-BR-ThalitaMultilingualNeural",
+        "rate": "-2%",
         "kokoro": "hf_alpha"
       }
     },
@@ -126,12 +134,13 @@
         "body": "average",
         "height": 1.03,
         "glasses": true,
-        "beard": true
+        "beard": true,
+        "head": "square",
+        "outfit": "hoodie"
       },
       "voice": {
-        "edge": "hi-IN-MadhurNeural",
-        "rate": "+16%",
-        "pitch": "+12Hz",
+        "edge": "it-IT-GiuseppeMultilingualNeural",
+        "rate": "+4%",
         "kokoro": "hm_omega"
       }
     },
@@ -152,12 +161,14 @@
         "accent": "#ff8fab",
         "body": "slim",
         "height": 0.98,
-        "glasses": true
+        "glasses": false,
+        "head": "oval",
+        "outfit": "tee",
+        "earrings": true
       },
       "voice": {
-        "edge": "hi-IN-SwaraNeural",
-        "rate": "+11%",
-        "pitch": "+7Hz",
+        "edge": "en-US-EmmaMultilingualNeural",
+        "rate": "+0%",
         "kokoro": "hf_beta"
       }
     },
@@ -178,12 +189,13 @@
         "accent": "#4db6ac",
         "body": "average",
         "height": 0.99,
-        "glasses": true
+        "glasses": true,
+        "head": "round",
+        "outfit": "kurti"
       },
       "voice": {
         "edge": "hi-IN-SwaraNeural",
-        "rate": "+13%",
-        "pitch": "+9Hz",
+        "rate": "+4%",
         "kokoro": "hf_beta"
       }
     }

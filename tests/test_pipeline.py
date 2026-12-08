@@ -44,7 +44,7 @@ def test_safety_blocks_methods_meds_and_diagnosis():
     assert not safety.check_script({"title": "Box breathing", "lines": [{"speaker": "narrator", "text": "Breathe in for four, hold for four."}]})
 
 
-@pytest.mark.parametrize("style", ["2d", "anime", "3d"])
+@pytest.mark.parametrize("style", ["toon", "2d", "anime", "3d"])
 def test_auto_plan_compiles_clean(cfg, scripts, style):
     for s in scripts:
         words = fake_words(s)
@@ -178,6 +178,46 @@ def test_recurring_cast_keeps_look_and_voice(cfg):
     assert all(look[k] == v for k, v in c["look"].items() if k in compiler.LOOK_KEYS)
     v = voice.voices_for(cfg, script)[cid]
     assert v["edge"] == c["voice"]["edge"] and v.get("pitch") == c["voice"].get("pitch")
+
+
+def test_voices_are_natural_and_distinct(cfg):
+    """no pitch tricks (they made every voice sound fake) and no two recurring characters share a voice"""
+    cast = common.channel_cast(cfg)
+    voices = [c["voice"]["edge"] for c in cast.values()]
+    assert len(set(voices)) == len(voices)
+    pools = [cfg["voice"]["narrator"], *cfg["voice"]["female"], *cfg["voice"]["male"], *(c["voice"] for c in cast.values())]
+    assert all(p.get("pitch", "+0Hz") in ("+0Hz", "0Hz") for p in pools)
+    assert cfg["voice"]["narrator"]["edge"] not in voices
+
+
+def test_guest_never_borrows_a_recurring_voice(cfg):
+    """a one-off character must not sound like a recurring one in the same video (cast voices carry extra keys like rate)"""
+    from studio import voice
+
+    script = {"cast": [{"id": "riya", "name": "Riya", "gender": "female"}, {"id": "mummy", "name": "Mummy", "gender": "female"},
+                       {"id": "kabir", "name": "Kabir", "gender": "male"},
+                       {"id": "g1", "name": "Guest", "gender": "female"}, {"id": "g2", "name": "Guest", "gender": "male"}]}
+    got = {k: v["edge"] for k, v in voice.voices_for(cfg, script).items()}
+    assert len(set(got.values())) == len(got), got
+
+
+def test_toon_looks_reach_the_plan(cfg):
+    fixed = common.channel_cast(cfg)
+    script = {"cast": [{"id": "papa", "name": "Papa", "gender": "male"}, {"id": "x1", "name": "Guest", "gender": "female"}], "lines": []}
+    papa, guest = compiler.looks(script, 1, fixed)
+    assert papa["look"]["head"] == fixed["papa"]["look"]["head"] and papa["look"].get("mustache") is True
+    assert guest["look"]["head"] in ("round", "square", "oval", "wide", "tall") and guest["look"]["outfit"]
+
+
+def test_voice_polish_keeps_length_and_timing():
+    import numpy as np
+    from studio import voice
+
+    x = np.zeros(voice.SR, np.float32)
+    x[voice.SR // 2 : voice.SR // 2 + 2400] = 0.5  # a click at 0.5 s
+    y = voice.polish(x)
+    assert len(y) == len(x)
+    assert abs(int(np.argmax(np.abs(y))) - voice.SR // 2) < voice.SR * 0.03
 
 
 def test_script_shots_pass_through_and_compile(cfg):

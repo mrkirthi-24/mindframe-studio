@@ -1,11 +1,12 @@
 // Painted sets for the 2D styles. art='flat' = pastel shapes with a dark ink outline (explainer look);
 // art='anime' = soft painted gradients, big clouds, glow, thin lines (anime background look).
+// art='toon' = 90s TV-cartoon backgrounds: flat colour bands, thick black lines, retro wall patterns.
 import React from 'react';
 import type {Place, TimeOfDay} from '../../core/types';
 import {PLACES, SKIES, type Item, type PlaceDef} from '../../core/world';
 import {hash, mix, shade} from '../../core/util';
 
-export type Art = 'flat' | 'anime';
+export type Art = 'flat' | 'anime' | 'toon';
 
 type Ctx = {
   W: number;
@@ -22,10 +23,28 @@ type Ctx = {
 };
 
 const INK = '#2b2350';
+const TOON_INK = '#141414';
 
 function SkyFill({c, top}: {c: Ctx; top: number}) {
   const sky = SKIES[c.time];
   const gid = `sky-${c.id}`;
+  if (c.art === 'toon') {
+    const n = 5;
+    return (
+      <>
+        {Array.from({length: n}).map((_, i) => (
+          <rect key={i} x={-0.4 * c.W} y={-c.H * 0.2 + ((top + c.H * 0.2) * i) / n} width={c.W * 1.8} height={(top + c.H * 0.2) / n + 1} fill={mix(sky.top, sky.bottom, i / (n - 1))} />
+        ))}
+        {!sky.sunUp &&
+          Array.from({length: 40}).map((_, i) => {
+            const x = -0.35 * c.W + hash(i) * 1.7 * c.W;
+            const y = hash(i + 99) * top * 0.8;
+            const r = c.u * (1.2 + hash(i + 7) * 1.6) * (0.7 + 0.3 * Math.abs(Math.sin(c.t * (0.5 + hash(i + 3)) + i)));
+            return <path key={i} d={`M${x},${y - r * 2} L${x + r * 0.5},${y - r * 0.5} L${x + r * 2},${y} L${x + r * 0.5},${y + r * 0.5} L${x},${y + r * 2} L${x - r * 0.5},${y + r * 0.5} L${x - r * 2},${y} L${x - r * 0.5},${y - r * 0.5} Z`} fill="#fff6c8" />;
+          })}
+      </>
+    );
+  }
   return (
     <>
       <defs>
@@ -131,7 +150,7 @@ function building(c: Ctx, x: number, s: number, i: number) {
   const rows = Math.floor(h / (u * 22));
   return (
     <g>
-      <rect x={x - w / 2} y={c.ground - h} width={w} height={h} fill={col} stroke={c.art === 'flat' ? c.ink : 'none'} strokeWidth={c.sw} />
+      <rect x={x - w / 2} y={c.ground - h} width={w} height={h} fill={col} stroke={c.art !== 'anime' ? c.ink : 'none'} strokeWidth={c.sw} />
       {Array.from({length: rows}).map((_, r) =>
         [0, 1, 2].map((k) => {
           const lit = night ? hash(i * 31 + r * 7 + k) > 0.45 : false;
@@ -393,7 +412,8 @@ function drawItem(c: Ctx, it: Item, i: number): React.ReactNode {
 
 export const Set2D: React.FC<{place: Place; time: TimeOfDay; W: number; H: number; ground: number; u: number; t: number; art: Art; id: string}> = (p) => {
   const def = PLACES[p.place] ?? PLACES.living_room;
-  const c: Ctx = {...p, def, ink: p.art === 'anime' ? 'rgba(40,30,70,0.55)' : INK, sw: p.art === 'anime' ? p.u * 0.5 : p.u * 1.1};
+  const toon = p.art === 'toon';
+  const c: Ctx = {...p, def, ink: p.art === 'anime' ? 'rgba(40,30,70,0.55)' : toon ? TOON_INK : INK, sw: p.art === 'anime' ? p.u * 0.5 : toon ? p.u * 1.45 : p.u * 1.1};
   const sky = SKIES[p.time];
   const L = -0.4 * p.W;
   const span = p.W * 1.8;
@@ -403,15 +423,43 @@ export const Set2D: React.FC<{place: Place; time: TimeOfDay; W: number; H: numbe
       {def.indoor ? (
         <>
           <rect x={L} y={-p.H * 0.2} width={span} height={p.ground + p.H * 0.2} fill={wallTint} />
-          {/* wallpaper stripes */}
-          {Array.from({length: 26}).map((_, i) => (
-            <rect key={i} x={L + i * span / 26} y={-p.H * 0.2} width={span / 52} height={p.ground + p.H * 0.2} fill={def.wall2} opacity={0.35} />
-          ))}
-          <rect x={L} y={p.ground - p.u * 6} width={span} height={p.u * 6} fill={shade(def.floor, 0.4)} />
-          <rect x={L} y={p.ground} width={span} height={p.H - p.ground + 10} fill={def.floor} />
-          {Array.from({length: 18}).map((_, i) => (
-            <line key={i} x1={L + i * span / 18} y1={p.ground} x2={L + i * span / 18 + (i - 9) * p.u * 6} y2={p.H} stroke={shade(def.floor, -0.12)} strokeWidth={p.u * 0.6} />
-          ))}
+          {toon ? (
+            <>
+              {/* retro wallpaper: rows of little diamonds and boomerang ticks, a dado rail, a dark skirting board */}
+              {Array.from({length: 14}).map((_, r) =>
+                Array.from({length: 22}).map((_, k) => {
+                  const x = L + (k + (r % 2) * 0.5) * (span / 22);
+                  const y = -p.H * 0.18 + r * p.u * 16;
+                  if (y > p.ground - p.u * 50) return null;
+                  const q = p.u * 2.2;
+                  return (r + k) % 3 ? (
+                    <path key={`${r}-${k}`} d={`M${x},${y - q} L${x + q},${y} L${x},${y + q} L${x - q},${y} Z`} fill={def.wall2} opacity={0.75} />
+                  ) : (
+                    <path key={`${r}-${k}`} d={`M${x - q * 1.4},${y + q * 0.6} Q${x},${y - q * 1.4} ${x + q * 1.4},${y + q * 0.6}`} stroke={shade(def.wall2, -0.12)} strokeWidth={p.u * 0.8} fill="none" opacity={0.6} />
+                  );
+                }),
+              )}
+              <rect x={L} y={p.ground - p.u * 46} width={span} height={p.u * 46} fill={shade(def.wall2, -0.04)} />
+              <line x1={L} y1={p.ground - p.u * 46} x2={L + span} y2={p.ground - p.u * 46} stroke={TOON_INK} strokeWidth={p.u * 1.2} />
+              <rect x={L} y={p.ground - p.u * 7} width={span} height={p.u * 7} fill={shade(def.floor, -0.35)} stroke={TOON_INK} strokeWidth={p.u * 1.2} />
+              <rect x={L} y={p.ground} width={span} height={p.H - p.ground + 10} fill={def.floor} />
+              {Array.from({length: 9}).map((_, i) => (
+                <line key={i} x1={L} y1={p.ground + p.u * (8 + i * i * 4)} x2={L + span} y2={p.ground + p.u * (8 + i * i * 4)} stroke={shade(def.floor, -0.14)} strokeWidth={p.u * 0.9} />
+              ))}
+            </>
+          ) : (
+            <>
+              {/* wallpaper stripes */}
+              {Array.from({length: 26}).map((_, i) => (
+                <rect key={i} x={L + i * span / 26} y={-p.H * 0.2} width={span / 52} height={p.ground + p.H * 0.2} fill={def.wall2} opacity={0.35} />
+              ))}
+              <rect x={L} y={p.ground - p.u * 6} width={span} height={p.u * 6} fill={shade(def.floor, 0.4)} />
+              <rect x={L} y={p.ground} width={span} height={p.H - p.ground + 10} fill={def.floor} />
+              {Array.from({length: 18}).map((_, i) => (
+                <line key={i} x1={L + i * span / 18} y1={p.ground} x2={L + i * span / 18 + (i - 9) * p.u * 6} y2={p.H} stroke={shade(def.floor, -0.12)} strokeWidth={p.u * 0.6} />
+              ))}
+            </>
+          )}
         </>
       ) : (
         <>
@@ -419,11 +467,12 @@ export const Set2D: React.FC<{place: Place; time: TimeOfDay; W: number; H: numbe
           {p.art === 'anime' && sky.sunUp && <Clouds c={c} y={p.ground * 0.25} n={6} />}
           {p.place !== 'mind_space' && (
             <>
-              <path d={`M${L},${p.ground - p.u * 40} Q${p.W * 0.2},${p.ground - p.u * 85} ${p.W * 0.55},${p.ground - p.u * 45} T${L + span},${p.ground - p.u * 50} V${p.ground} H${L} Z`} fill={mix(def.wall, sky.top, 0.35)} />
-              <path d={`M${L},${p.ground - p.u * 18} Q${p.W * 0.35},${p.ground - p.u * 50} ${p.W * 0.8},${p.ground - p.u * 22} T${L + span},${p.ground - p.u * 20} V${p.ground} H${L} Z`} fill={mix(def.wall2, sky.top, 0.15)} />
+              <path d={`M${L},${p.ground - p.u * 40} Q${p.W * 0.2},${p.ground - p.u * 85} ${p.W * 0.55},${p.ground - p.u * 45} T${L + span},${p.ground - p.u * 50} V${p.ground} H${L} Z`} fill={mix(def.wall, sky.top, 0.35)} stroke={toon ? TOON_INK : 'none'} strokeWidth={c.sw} />
+              <path d={`M${L},${p.ground - p.u * 18} Q${p.W * 0.35},${p.ground - p.u * 50} ${p.W * 0.8},${p.ground - p.u * 22} T${L + span},${p.ground - p.u * 20} V${p.ground} H${L} Z`} fill={mix(def.wall2, sky.top, 0.15)} stroke={toon ? TOON_INK : 'none'} strokeWidth={c.sw} />
             </>
           )}
           <rect x={L} y={p.ground} width={span} height={p.H - p.ground + 10} fill={def.floor} />
+          {toon && <line x1={L} y1={p.ground} x2={L + span} y2={p.ground} stroke={TOON_INK} strokeWidth={c.sw} />}
           {p.place === 'city_street' || p.place === 'bus_stop' ? (
             <>
               <rect x={L} y={p.ground} width={span} height={p.u * 10} fill="#b9bcc2" />
@@ -450,7 +499,7 @@ export const Set2D: React.FC<{place: Place; time: TimeOfDay; W: number; H: numbe
 
 /** a seat under a sitting actor when the set has none nearby */
 export const Seat: React.FC<{x: number; ground: number; u: number; color: string; art: Art}> = ({x, ground, u, color, art}) => (
-  <g stroke={art === 'anime' ? 'none' : INK} strokeWidth={u * 1.1}>
+  <g stroke={art === 'anime' ? 'none' : art === 'toon' ? TOON_INK : INK} strokeWidth={u * (art === 'toon' ? 1.45 : 1.1)}>
     <rect x={x - u * 20} y={ground - u * 32} width={u * 40} height={u * 10} fill={color} rx={u * 4} />
     <rect x={x - u * 16} y={ground - u * 22} width={u * 4} height={u * 22} fill="#5a4636" />
     <rect x={x + u * 12} y={ground - u * 22} width={u * 4} height={u * 22} fill="#5a4636" />

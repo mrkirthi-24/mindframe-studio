@@ -35,7 +35,7 @@ jobs:
         run: python -m pytest -q
       - name: Render one still per style
         run: |
-          for s in 2d anime 3d; do
+          for s in toon 2d anime 3d; do
             python3 -c "import json; p=json.load(open('engine/src/demo-plan.json')); p['style']='$s'; json.dump(p, open('/tmp/p_$s.json','w'))"
             node engine/scripts/render.mjs --plan /tmp/p_$s.json --stills out/ci/$s --frames 140 --scale 0.5
           done

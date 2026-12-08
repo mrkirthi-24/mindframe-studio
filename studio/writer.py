@@ -29,7 +29,7 @@ def recent_hooks(n=60):
 
 
 LANG_TEXT = {
-    "hi": "natural spoken Hinglish in Devanagari (see Language rules above); English words young Indians say stay in Latin letters",
+    "hi": "natural spoken Hindi the way young Indians talk, all in Devanagari, everyday English words spelled in Devanagari (ऑफ़िस, जॉब); flowing connected sentences like telling a friend a story, never choppy fragments (see Language rules above)",
     "en": "simple, warm spoken English",
 }
 

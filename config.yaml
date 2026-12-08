@@ -19,7 +19,7 @@ channel:
 #  STYLES — every video picks one. rotate = slot by slot in this order; the Make button can force one.
 # ------------------------------------------------------------
 styles:
-  rotate: ["3d"]              # 3D only (owner's choice, 2026-12-08); "2d" and "anime" still work with --style
+  rotate: ["toon"]            # toon = 90s TV-cartoon look (owner's choice, 2026-12-08); "2d", "anime", "3d" still work with --style
 
 # ------------------------------------------------------------
 #  LENGTH — every video draws one band (weights = how often). Max 290 s (under 5 min).
@@ -82,12 +82,12 @@ freellm:
 #  VOICE — edge-tts (free, real word timings) first, Kokoro (offline) if edge fails. One engine per video.
 # ------------------------------------------------------------
 voice:
-  # Hindi: edge has two Hindi voices (Swara, Madhur); pitch + rate make each character sound like a different person.
-  # Rates sit 8-10% above default: Hindi at default speed ran ~1.7 words/s, too slow for a ~1 min reel.
-  # Recurring characters bring their own voice in channels/<niche>/cast.json; these pools are for anyone else.
-  narrator: {edge: "hi-IN-SwaraNeural", rate: "+10%", pitch: "-2Hz", kokoro: "hf_alpha"}
-  female: [{edge: "hi-IN-SwaraNeural", rate: "+14%", pitch: "+14Hz", kokoro: "hf_beta"}, {edge: "hi-IN-SwaraNeural", rate: "+6%", pitch: "-12Hz", kokoro: "hf_alpha"}]
-  male: [{edge: "hi-IN-MadhurNeural", rate: "+12%", pitch: "+3Hz", kokoro: "hm_omega"}, {edge: "hi-IN-MadhurNeural", rate: "+2%", pitch: "-12Hz", kokoro: "hm_psi"}, {edge: "hi-IN-MadhurNeural", rate: "+16%", pitch: "+12Hz", kokoro: "hm_omega"}]
+  # Hindi: one natural voice per character, never pitch-shifted (pitch tricks made every voice sound fake).
+  # The *Multilingual* voices read Devanagari in a Hindi accent at a natural talking pace and sound less robotic than
+  # the two hi-IN voices, so they carry most roles. Recurring characters bring their own voice in cast.json.
+  narrator: {edge: "en-US-AndrewMultilingualNeural", rate: "+5%", kokoro: "hm_omega"}
+  female: [{edge: "en-US-EmmaMultilingualNeural", kokoro: "hf_beta"}, {edge: "pt-BR-ThalitaMultilingualNeural", kokoro: "hf_alpha"}, {edge: "hi-IN-SwaraNeural", kokoro: "hf_beta"}]
+  male: [{edge: "ko-KR-HyunsuMultilingualNeural", kokoro: "hm_omega"}, {edge: "it-IT-GiuseppeMultilingualNeural", kokoro: "hm_psi"}, {edge: "hi-IN-MadhurNeural", kokoro: "hm_omega"}]
   kokoro_lang: "hi"           # offline fallback language (en-us for English)
   # English instead: narrator {edge: en-US-AndrewMultilingualNeural, kokoro: am_michael}, kokoro_lang "en-us"
   rate: "+0%"
@@ -97,7 +97,7 @@ voice:
 #  RENDER — the final video is split into chunks rendered by parallel GitHub jobs (render farm in make-video.yml).
 # ------------------------------------------------------------
 render:
-  chunk_seconds_2d: 90        # one 2D/anime job renders this many seconds of video
+  chunk_seconds_2d: 90        # one 2D/anime/toon job renders this many seconds of video
   chunk_seconds_3d: 45        # measured on GitHub runners: 3D ~0.23 s/frame at 24 fps (2D faster)
   max_chunks: 16
   concurrency: 2              # Chrome tabs per job (GitHub runners have 4 CPUs)

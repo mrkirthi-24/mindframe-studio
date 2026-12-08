@@ -20,7 +20,7 @@ on:
         description: "Style (auto = rotation in config.yaml)"
         type: choice
         default: auto
-        options: [auto, 2d, anime, 3d]
+        options: [auto, toon, 2d, anime, 3d]
       length:
         description: "Length band (auto = random by weight)"
         type: choice
@@ -106,7 +106,7 @@ jobs:
         run: |
           ARGS=()
           if [ "$TEST" = "true" ]; then ARGS+=(--test); fi
-          case "$STYLE" in 2d|anime|3d) ARGS+=(--style "$STYLE") ;; esac
+          case "$STYLE" in toon|2d|anime|3d) ARGS+=(--style "$STYLE") ;; esac
           case "$LENGTH" in short|medium|long) ARGS+=(--length "$LENGTH") ;; esac
           python -m studio.produce prepare "${ARGS[@]}"
       - name: Hand the work folder to the render farm

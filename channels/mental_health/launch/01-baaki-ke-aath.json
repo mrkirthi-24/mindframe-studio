@@ -1,12 +1,11 @@
 {
  "slug": "01-baaki-ke-aath",
- "style": "3d",
+ "style": "toon",
  "language": "hi",
  "title": "बाकी के आठ नंबर कहाँ गए?",
  "format": "story",
  "topic": "Inner critic learned from childhood marks pressure; talk back to it like a friend would",
- "hook": "बानवे नंबर। और घर में पहला सवाल: बाकी के आठ कहाँ गए?",
- "turn": "The manager's 'great work' turns into the same childhood question in Aarav's head; then he sees Papa said it out of fear, not lack of love.",
+ "turn": "The night of the appraisal Papa admits he was proud of the 92 and only scared for him.",
  "callback": "The eight marks were never missing; we were only taught to count what was less.",
  "cast": [
   {
@@ -20,48 +19,67 @@
    "name": "Papa",
    "gender": "male",
    "role": "father"
+  },
+  {
+   "id": "manager",
+   "name": "Manager",
+   "gender": "male",
+   "role": "Aarav's manager"
   }
+ ],
+ "question": "तुम्हारे घर का 'बाकी के आठ' वाला सवाल क्या था?",
+ "caption": "हर उस इंसान के लिए जिसे बानवे पर भी आठ का हिसाब देना पड़ा। ये अपने भाई-बहन को भेजो, वो समझेंगे।",
+ "hashtags": [
+  "#indianparents",
+  "#innercritic",
+  "#mentalhealthindia",
+  "#hindi",
+  "#selfcompassion"
  ],
  "lines": [
   {
-   "speaker": "narrator",
-   "text": "बानवे नंबर। और घर में पहला सवाल: बाकी के आठ कहाँ गए?"
-  },
-  {
    "speaker": "papa",
-   "text": "बानवे ठीक है। पर अगली बार पूरे सौ, समझे?"
+   "text": "बानवे? अच्छा है... पर बाकी के आठ कहाँ गए?"
   },
   {
    "speaker": "narrator",
-   "text": "चौदह साल बाद, manager बोला: 'Great work। बस एक-दो चीज़ें improve करो।'"
+   "text": "आरव तब चौदह का था। उस दिन उसने सीखा, कि बानवे भी काफ़ी नहीं होते।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बारह साल बाद, आरव की अप्रेज़ल मीटिंग थी।"
+  },
+  {
+   "speaker": "manager",
+   "text": "ग्रेट वर्क आरव! बस दो-तीन चीज़ें सुधारनी हैं।"
   },
   {
    "speaker": "aarav",
-   "text": "मतलब... मैं अभी भी काफ़ी नहीं हूँ।"
+   "text": "मतलब फिर वही... मैं अभी भी काफ़ी नहीं हूँ।"
   },
   {
    "speaker": "narrator",
-   "text": "आवाज़ बदली, सवाल वही। बचपन की सुनी बात, बड़े होकर inner critic बन जाती है।"
+   "text": "आवाज़ मैनेजर की थी, पर सवाल वही बचपन वाला। जो बात बार-बार सुनते हैं, वही अंदर की आवाज़ बन जाती है।"
   },
   {
    "speaker": "narrator",
-   "text": "और Papa ने वो डर से कहा था, कम प्यार से नहीं।"
-  },
-  {
-   "speaker": "narrator",
-   "text": "जब वो आवाज़ आए, पूछो: क्या दोस्त से ऐसे बात करता? फिर खुद को वही जवाब दो।"
-  },
-  {
-   "speaker": "aarav",
-   "text": "बानवे भी मेहनत थी। ये appraisal भी।"
+   "text": "उसी रात आरव ने घर फ़ोन किया, और पापा ने वो कहा जो कभी नहीं कहा था।"
   },
   {
    "speaker": "papa",
-   "text": "शाबाश बेटा। अच्छा सुन... खाना खाया?"
+   "text": "तेरे बानवे पर मैं बहुत ख़ुश था बेटा। बस डरता था, तू पीछे न रह जाए।"
+  },
+  {
+   "speaker": "aarav",
+   "text": "पापा... ये बात आज बता रहे हो?"
   },
   {
    "speaker": "narrator",
-   "text": "आठ नंबर कभी गायब नहीं थे। बस हमें कमी गिनना सिखाया गया।"
+   "text": "तो जब वो आवाज़ आए, पूछो: क्या मैं दोस्त से ऐसे बात करता? फिर ख़ुद को वही जवाब दो।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बाकी के आठ कभी गायब थे ही नहीं। हमें बस कमी गिनना सिखाया गया था।"
   }
  ],
  "shots": [
@@ -71,16 +89,16 @@
    "cast": [
     {
      "id": "papa",
-     "x": 0.32,
+     "x": 0.25,
      "pose": "sit",
      "expression": "neutral",
      "facing": "right"
     },
     {
      "id": "aarav",
-     "x": 0.72,
+     "x": 0.75,
      "pose": "stand",
-     "expression": "sad",
+     "expression": "hopeful",
      "facing": "left"
     }
    ],
@@ -89,7 +107,7 @@
    "fx": [],
    "overlay": {
     "kind": "title",
-    "text": "बाकी के 8 नंबर कहाँ गए?"
+    "text": "बाकी के आठ नंबर कहाँ गए?"
    },
    "mood": "tense",
    "cut": "cut",
@@ -101,14 +119,14 @@
    "cast": [
     {
      "id": "papa",
-     "x": 0.32,
-     "pose": "talk",
+     "x": 0.25,
+     "pose": "sit",
      "expression": "neutral",
      "facing": "right"
     },
     {
      "id": "aarav",
-     "x": 0.72,
+     "x": 0.75,
      "pose": "stand",
      "expression": "sad",
      "facing": "left"
@@ -116,28 +134,37 @@
    ],
    "shot": "close",
    "move": "push_in",
-   "fx": [],
+   "fx": [
+    "storm_cloud"
+   ],
    "overlay": {
     "kind": "none"
    },
-   "mood": "tense",
+   "mood": "sad",
    "cut": "cut",
-   "focus": "papa",
+   "focus": "aarav",
    "line": 1
   },
   {
    "place": "office",
-   "time": "night",
+   "time": "day",
    "cast": [
     {
      "id": "aarav",
-     "x": 0.5,
+     "x": 0.25,
      "pose": "sit",
-     "expression": "tired",
-     "facing": "front"
+     "expression": "hopeful",
+     "facing": "right"
+    },
+    {
+     "id": "manager",
+     "x": 0.75,
+     "pose": "stand",
+     "expression": "neutral",
+     "facing": "left"
     }
    ],
-   "shot": "medium",
+   "shot": "wide",
    "move": "pan_right",
    "fx": [],
    "overlay": {
@@ -149,14 +176,51 @@
   },
   {
    "place": "office",
-   "time": "night",
+   "time": "day",
    "cast": [
     {
      "id": "aarav",
-     "x": 0.5,
-     "pose": "head_in_hands",
+     "x": 0.25,
+     "pose": "sit",
+     "expression": "neutral",
+     "facing": "right"
+    },
+    {
+     "id": "manager",
+     "x": 0.75,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "fx": [],
+   "overlay": {
+    "kind": "none"
+   },
+   "mood": "calm",
+   "cut": "cut",
+   "focus": "manager",
+   "line": 3
+  },
+  {
+   "place": "office",
+   "time": "day",
+   "cast": [
+    {
+     "id": "aarav",
+     "x": 0.25,
+     "pose": "sit",
      "expression": "anxious",
      "facing": "front"
+    },
+    {
+     "id": "manager",
+     "x": 0.75,
+     "pose": "stand",
+     "expression": "neutral",
+     "facing": "left"
     }
    ],
    "shot": "close",
@@ -169,7 +233,8 @@
    },
    "mood": "tense",
    "cut": "cut",
-   "line": 3
+   "focus": "aarav",
+   "line": 4
   },
   {
    "place": "mind_space",
@@ -190,25 +255,47 @@
    ],
    "overlay": {
     "kind": "keypoint",
-    "text": "Inner critic = पुरानी आवाज़, नया सच नहीं"
+    "text": "अंदर की आवाज़ = पुरानी आवाज़"
    },
    "mood": "mystery",
    "cut": "fade",
-   "line": 4
+   "line": 5
+  },
+  {
+   "place": "bedroom",
+   "time": "night",
+   "cast": [
+    {
+     "id": "aarav",
+     "x": 0.45,
+     "pose": "phone",
+     "expression": "tired",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "fx": [],
+   "overlay": {
+    "kind": "none"
+   },
+   "mood": "sad",
+   "cut": "fade",
+   "line": 6
   },
   {
    "place": "living_room",
-   "time": "evening",
+   "time": "night",
    "cast": [
     {
      "id": "papa",
      "x": 0.5,
-     "pose": "sit",
+     "pose": "phone",
      "expression": "sad",
-     "facing": "front"
+     "facing": "left"
     }
    ],
-   "shot": "medium",
+   "shot": "close",
    "move": "push_in",
    "fx": [
     "heart_glow"
@@ -219,7 +306,30 @@
    "mood": "sad",
    "cut": "fade",
    "focus": "papa",
-   "line": 5
+   "line": 7
+  },
+  {
+   "place": "bedroom",
+   "time": "night",
+   "cast": [
+    {
+     "id": "aarav",
+     "x": 0.45,
+     "pose": "phone",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "close",
+   "move": "static",
+   "fx": [],
+   "overlay": {
+    "kind": "none"
+   },
+   "mood": "hopeful",
+   "cut": "cut",
+   "focus": "aarav",
+   "line": 8
   },
   {
    "place": "rooftop",
@@ -239,29 +349,36 @@
    "overlay": {
     "kind": "list",
     "items": [
-     "आवाज़ को पहचानो",
+     "आवाज़ पहचानो",
      "पूछो: दोस्त से ऐसे बोलता?",
-     "खुद को दोस्त वाला जवाब दो"
+     "ख़ुद को दोस्त वाला जवाब दो"
     ]
    },
    "mood": "hopeful",
    "cut": "wipe",
-   "line": 6
+   "line": 9
   },
   {
-   "place": "rooftop",
-   "time": "evening",
+   "place": "living_room",
+   "time": "day",
    "cast": [
     {
+     "id": "papa",
+     "x": 0.42,
+     "pose": "hug",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
      "id": "aarav",
-     "x": 0.5,
-     "pose": "phone",
-     "expression": "hopeful",
-     "facing": "front"
+     "x": 0.58,
+     "pose": "hug",
+     "expression": "happy",
+     "facing": "left"
     }
    ],
-   "shot": "close",
-   "move": "push_in",
+   "shot": "medium",
+   "move": "pull_out",
    "fx": [
     "heart_glow"
    ],
@@ -269,67 +386,9 @@
     "kind": "none"
    },
    "mood": "hopeful",
-   "cut": "cut",
-   "line": 7
-  },
-  {
-   "place": "living_room",
-   "time": "evening",
-   "cast": [
-    {
-     "id": "papa",
-     "x": 0.5,
-     "pose": "phone",
-     "expression": "happy",
-     "facing": "front"
-    }
-   ],
-   "shot": "medium",
-   "move": "drift",
-   "fx": [
-    "sparkles"
-   ],
-   "overlay": {
-    "kind": "none"
-   },
-   "mood": "upbeat",
    "cut": "fade",
-   "focus": "papa",
-   "line": 8
-  },
-  {
-   "place": "rooftop",
-   "time": "dawn",
-   "cast": [
-    {
-     "id": "aarav",
-     "x": 0.5,
-     "pose": "phone",
-     "expression": "happy",
-     "facing": "front"
-    }
-   ],
-   "shot": "wide",
-   "move": "pull_out",
-   "fx": [
-    "light_rays",
-    "petals"
-   ],
-   "overlay": {
-    "kind": "none"
-   },
-   "mood": "hopeful",
-   "cut": "fade",
-   "line": 9
+   "line": 10
   }
  ],
- "question": "तुम्हारे घर का 'बाकी के आठ' वाला सवाल क्या था?",
- "caption": "हर उस इंसान के लिए जिसे बानवे पर भी आठ का हिसाब देना पड़ा। ये अपने भाई-बहन को भेजो, वो समझेंगे।",
- "hashtags": [
-  "#indianparents",
-  "#innercritic",
-  "#mentalhealthindia",
-  "#hindi",
-  "#selfcompassion"
- ]
+ "hook": "बानवे? अच्छा है... पर बाकी के आठ कहाँ गए?"
 }

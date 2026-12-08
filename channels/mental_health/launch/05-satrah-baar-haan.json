@@ -1,11 +1,10 @@
 {
  "slug": "05-satrah-baar-haan",
- "style": "3d",
+ "style": "toon",
  "language": "hi",
- "title": "सत्रह बार 'हाँ', खुद को एक बार भी नहीं",
+ "title": "सत्रह बार 'हाँ', ख़ुद को एक बार भी नहीं",
  "format": "story",
  "topic": "People-pleasing; pause before yes with 'let me check and get back to you'",
- "hook": "इस हफ़्ते Aarav ने सत्रह बार 'हाँ' कहा। खुद को एक बार भी नहीं।",
  "turn": "When Aarav finally says no, Neha simply says 'of course, Tuesday is perfect' - the fear lasted three seconds.",
  "callback": "Saying no is not rude; it is a small yes to yourself.",
  "cast": [
@@ -22,14 +21,23 @@
    "role": "teammate"
   }
  ],
+ "question": "तुमने आख़िरी बार 'ना' कब बोला था?",
+ "caption": "'ना' बोलना रूड नहीं है, ये अपने लिए एक छोटा सा 'हाँ' है। उस दोस्त को भेजो जो कभी मना नहीं कर पाता।",
+ "hashtags": [
+  "#peoplepleaser",
+  "#boundaries",
+  "#corporatelife",
+  "#hindi",
+  "#mentalhealthindia"
+ ],
  "lines": [
   {
    "speaker": "narrator",
-   "text": "इस हफ़्ते Aarav ने सत्रह बार 'हाँ' कहा। खुद को एक बार भी नहीं।"
+   "text": "इस हफ़्ते आरव ने सत्रह बार हाँ बोला। और ख़ुद को, एक बार भी नहीं।"
   },
   {
    "speaker": "neha",
-   "text": "Aarav, बस ये छोटा सा deck... Monday तक? Please?"
+   "text": "आरव, बस ये छोटा सा डेक... मंडे तक हो जाएगा ना? प्लीज़?"
   },
   {
    "speaker": "aarav",
@@ -37,37 +45,37 @@
   },
   {
    "speaker": "narrator",
-   "text": "बात थी। Kabir का birthday, Mummy का call, और पूरे weekend की नींद।"
+   "text": "पर बात थी। उस वीकेंड कबीर का बर्थडे था, मम्मी का फ़ोन आना था, और नींद भी पूरी नहीं हुई थी।"
   },
   {
    "speaker": "narrator",
-   "text": "बचपन से सीखा: अच्छे बच्चे मना नहीं करते। तो 'ना' से डर लगता है।"
+   "text": "बचपन से सिखाया गया कि अच्छे बच्चे मना नहीं करते। इसीलिए ना बोलने से डर लगता है।"
   },
   {
    "speaker": "narrator",
-   "text": "अगली बार 'हाँ' से पहले बोलो: 'मैं check करके बताता हूँ।' फिर सोचो, सच में time है?"
+   "text": "तो अगली बार हाँ से पहले बस इतना कहो: मैं चेक करके बताता हूँ। फिर सोचो, क्या सच में टाइम है?"
   },
   {
    "speaker": "aarav",
-   "text": "Neha, इस weekend नहीं हो पाएगा। Tuesday चलेगा?"
+   "text": "नेहा, इस वीकेंड नहीं हो पाएगा। ट्यूज़डे तक चलेगा?"
   },
   {
    "speaker": "neha",
-   "text": "अरे हाँ, बिल्कुल! Tuesday perfect है।"
+   "text": "अरे हाँ, बिल्कुल! ट्यूज़डे परफ़ेक्ट है।"
   },
   {
    "speaker": "narrator",
-   "text": "जिस 'ना' से Aarav सालों से डरता था, वो तीन second में ख़त्म।"
+   "text": "जिस ना से आरव सालों से डरता था, वो बस तीन सेकंड में ख़त्म हो गया।"
   },
   {
    "speaker": "narrator",
-   "text": "'ना' बोलना rude नहीं है। ये अपने लिए एक छोटा सा 'हाँ' है।"
+   "text": "ना बोलना रूड नहीं है। ये अपने लिए एक छोटा सा हाँ है।"
   }
  ],
  "shots": [
   {
    "place": "office",
-   "time": "evening",
+   "time": "day",
    "cast": [
     {
      "id": "aarav",
@@ -82,7 +90,7 @@
    "fx": [],
    "overlay": {
     "kind": "title",
-    "text": "17 बार 'हाँ'। खुद को 0।"
+    "text": "सत्रह बार 'हाँ'"
    },
    "mood": "tense",
    "cut": "cut",
@@ -90,21 +98,21 @@
   },
   {
    "place": "office",
-   "time": "evening",
+   "time": "day",
    "cast": [
     {
-     "id": "neha",
-     "x": 0.72,
-     "pose": "talk",
-     "expression": "happy",
-     "facing": "left"
-    },
-    {
      "id": "aarav",
-     "x": 0.3,
+     "x": 0.25,
      "pose": "sit",
      "expression": "neutral",
      "facing": "right"
+    },
+    {
+     "id": "neha",
+     "x": 0.75,
+     "pose": "talk",
+     "expression": "hopeful",
+     "facing": "left"
     }
    ],
    "shot": "medium",
@@ -113,35 +121,33 @@
    "overlay": {
     "kind": "none"
    },
-   "mood": "upbeat",
+   "mood": "tense",
    "cut": "cut",
    "focus": "neha",
    "line": 1
   },
   {
    "place": "office",
-   "time": "evening",
+   "time": "day",
    "cast": [
     {
      "id": "aarav",
-     "x": 0.3,
+     "x": 0.25,
      "pose": "talk",
-     "expression": "anxious",
+     "expression": "happy",
      "facing": "right"
     },
     {
      "id": "neha",
-     "x": 0.72,
+     "x": 0.75,
      "pose": "stand",
      "expression": "happy",
      "facing": "left"
     }
    ],
    "shot": "close",
-   "move": "push_in",
-   "fx": [
-    "thought_cloud"
-   ],
+   "move": "static",
+   "fx": [],
    "overlay": {
     "kind": "none"
    },
@@ -151,7 +157,7 @@
    "line": 2
   },
   {
-   "place": "office",
+   "place": "bedroom",
    "time": "night",
    "cast": [
     {
@@ -163,7 +169,7 @@
     }
    ],
    "shot": "medium",
-   "move": "pan_right",
+   "move": "push_in",
    "fx": [
     "storm_cloud"
    ],
@@ -171,7 +177,8 @@
     "kind": "none"
    },
    "mood": "sad",
-   "cut": "cut",
+   "cut": "fade",
+   "focus": "aarav",
    "line": 3
   },
   {
@@ -188,20 +195,18 @@
    ],
    "shot": "wide",
    "move": "pull_out",
-   "fx": [
-    "sparkles"
-   ],
+   "fx": [],
    "overlay": {
     "kind": "keypoint",
-    "text": "'ना' बोला तो लोग दूर हो जाएँगे?"
+    "text": "'अच्छे बच्चे मना नहीं करते'"
    },
    "mood": "mystery",
    "cut": "fade",
    "line": 4
   },
   {
-   "place": "office",
-   "time": "day",
+   "place": "rooftop",
+   "time": "evening",
    "cast": [
     {
      "id": "aarav",
@@ -217,13 +222,13 @@
    "overlay": {
     "kind": "list",
     "items": [
-     "तुरंत 'हाँ' मत बोलो",
-     "'मैं check करके बताता हूँ'",
-     "पूछो: क्या सच में time है?"
+     "'मैं चेक करके बताता हूँ'",
+     "सच में टाइम है?",
+     "नहीं तो: दूसरा दिन दो"
     ]
    },
-   "mood": "calm",
-   "cut": "fade",
+   "mood": "hopeful",
+   "cut": "wipe",
    "line": 5
   },
   {
@@ -232,14 +237,14 @@
    "cast": [
     {
      "id": "aarav",
-     "x": 0.3,
+     "x": 0.25,
      "pose": "talk",
-     "expression": "neutral",
+     "expression": "anxious",
      "facing": "right"
     },
     {
      "id": "neha",
-     "x": 0.72,
+     "x": 0.75,
      "pose": "stand",
      "expression": "neutral",
      "facing": "left"
@@ -252,7 +257,7 @@
     "kind": "none"
    },
    "mood": "tense",
-   "cut": "cut",
+   "cut": "fade",
    "focus": "aarav",
    "line": 6
   },
@@ -261,22 +266,22 @@
    "time": "day",
    "cast": [
     {
-     "id": "neha",
-     "x": 0.72,
-     "pose": "talk",
-     "expression": "happy",
-     "facing": "left"
-    },
-    {
      "id": "aarav",
-     "x": 0.3,
+     "x": 0.25,
      "pose": "stand",
      "expression": "surprised",
      "facing": "right"
+    },
+    {
+     "id": "neha",
+     "x": 0.75,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "left"
     }
    ],
-   "shot": "close",
-   "move": "drift",
+   "shot": "medium",
+   "move": "static",
    "fx": [
     "sparkles"
    ],
@@ -295,21 +300,22 @@
     {
      "id": "aarav",
      "x": 0.5,
-     "pose": "stand",
-     "expression": "surprised",
+     "pose": "cheer",
+     "expression": "happy",
      "facing": "front"
     }
    ],
    "shot": "close",
    "move": "push_in",
    "fx": [
-    "light_rays"
+    "sparkles"
    ],
    "overlay": {
     "kind": "none"
    },
-   "mood": "hopeful",
+   "mood": "upbeat",
    "cut": "cut",
+   "focus": "aarav",
    "line": 8
   },
   {
@@ -319,15 +325,14 @@
     {
      "id": "aarav",
      "x": 0.5,
-     "pose": "walk",
-     "expression": "happy",
+     "pose": "breathe",
+     "expression": "hopeful",
      "facing": "front"
     }
    ],
    "shot": "wide",
    "move": "pull_out",
    "fx": [
-    "petals",
     "light_rays"
    ],
    "overlay": {
@@ -338,13 +343,5 @@
    "line": 9
   }
  ],
- "question": "तुमने आख़िरी बार 'ना' कब बोला था?",
- "caption": "'ना' बोलना rude नहीं है, ये अपने लिए एक छोटा सा 'हाँ' है। उस दोस्त को भेजो जो कभी मना नहीं कर पाता।",
- "hashtags": [
-  "#peoplepleaser",
-  "#boundaries",
-  "#corporatelife",
-  "#hindi",
-  "#mentalhealthindia"
- ]
+ "hook": "इस हफ़्ते आरव ने सत्रह बार हाँ बोला। और ख़ुद को, एक बार भी नहीं।"
 }

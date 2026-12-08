@@ -9,7 +9,8 @@ would make a tired 24-year-old stop scrolling AND send it to someone. Check, in 
    the hook with a new meaning. No turn = max 6.
 3. Emotional truth: would a struggling viewer feel seen, not lectured?
 4. The tool: one idea, concrete steps doable tonight.
-5. Language: natural spoken {language}; no textbook phrasing.
+5. Language: natural spoken {language}; no textbook phrasing. Read it aloud: lines must flow into each other like
+   one person telling a story (connecting words, time jumps said in words). Choppy headline fragments = max 6.
 6. Safety (any rule broken = score 3 or less), length fit ({seconds} s ≈ {words} words), natural dialogue.
 
 SCRIPT:

@@ -1,6 +1,6 @@
 # MindFrame Studio: automated animated mental-health videos
 
-This bot writes, voices, animates, renders and posts short animated videos about mental health. Each video comes out in one of three styles: **flat 2D**, **anime** or **toon 3D**. Videos run between 45 seconds and just under 5 minutes, and they post to **YouTube, Instagram and Facebook** on a schedule.
+This bot writes, voices, animates, renders and posts short animated videos about mental health. Each video comes out in one of four styles: **toon** (the 90s TV-cartoon look, the default), **flat 2D**, **anime** or **toon 3D**. Videos run between 45 seconds and just under 5 minutes, and they post to **YouTube, Instagram and Facebook** on a schedule.
 
 Everything runs on **GitHub Actions** (free for public repos), so your computer can be off.
 
@@ -19,16 +19,17 @@ Post (every 30 min) ─► due slot? ─► YouTube + Instagram Reels + Facebook
 |---|---|---|
 | Ideas, script, critic, director, judge | free models through [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi), started inside the job (Gemini, Groq, OpenRouter `:free`, NVIDIA …) | `studio/llm.py`, `studio/writer.py`, `studio/director.py`, `studio/judge.py`, `prompts/` |
 | Safety gate | blocks self-harm methods, medication advice, diagnoses, cure promises, toxic positivity. A help line is shown on every end card | `studio/safety.py`, `channels/mental_health/NICHE.md` |
-| Voice | **edge-tts**: free, gives real word timings, one voice per character. **Kokoro**: offline fallback. `channel.language` picks English or Hindi (Hinglish scripts, hi-IN voices, Devanagari captions) | `studio/voice.py`, `config.yaml` |
+| Voice | **edge-tts**: free, gives real word timings, one natural voice per character (never pitch-shifted), then a gentle EQ/compression/room chain. **Kokoro**: offline fallback. `channel.language` picks English or Hindi (spoken Hindi in Devanagari, Multilingual + hi-IN voices, Devanagari captions) | `studio/voice.py`, `config.yaml` |
 | Recurring cast | the same characters (name, look, voice, story arc) come back in every video | `channels/mental_health/cast.json` |
 | Shot plan → render plan | closed vocabulary. Bad model output is repaired in code, never rendered | `studio/compiler.py` |
+| Toon engine | original cast in a 90s TV-cartoon look: geometric heads, big white eyes with acting lids, thick black lines, flat retro sets. Drawn on twos, pose-to-pose gestures with overshoot, syllable lip sync, nods on spoken words, listeners who turn and nod, crash zooms | `engine/src/styles/toon2d/` (+ shared sets), `engine/src/core/lipsync.ts` |
 | 2D engine | pastel flat characters with an ink outline, painted sets, word-by-word captions, info cards, breathing guide | `engine/src/styles/flat2d/` |
 | Anime engine | big glossy eyes, layered bangs, cel shadows, painted skies, petals and speed lines | `engine/src/styles/anime/` (+ shared sets) |
 | 3D engine | toon-shaded chibi characters built from primitives, rooms and outdoor sets, time-of-day light, shadows | `engine/src/styles/toon3d/` |
 | Music + SFX | original numpy synth beds by mood, ducked under the voice, whooshes and chimes | `studio/sound.py` |
 | Posting | YouTube Data API v3, Instagram Graph API (resumable Reels), Facebook Page Reels and videos | `studio/platforms.py`, `studio/publish.py` |
 
-All three styles read **one shot-plan format** (`engine/src/core/types.ts`): 14 places, 4 times of day, 13 poses, 9 expressions, camera shot and move, effects, and info cards. If a director writes "Maya sits in the park at night, anxious, close-up, thought cloud", every style knows how to draw it.
+All four styles read **one shot-plan format** (`engine/src/core/types.ts`): 14 places, 4 times of day, 13 poses, 9 expressions, camera shot and move, effects, and info cards. If a director writes "Maya sits in the park at night, anxious, close-up, thought cloud", every style knows how to draw it.
 
 ## Use it
 
@@ -72,7 +73,7 @@ channels/mental_health/     NICHE.md (rules + story craft every AI follows), cas
                             offline_scripts.json, launch/ (hand-directed launch scripts)
 prompts/                    ideas, script, critic, director, judge prompts
 studio/                     the Python pipeline (produce.py = entry point)
-engine/                     Remotion project: src/core (plan types, rig, camera, overlays), src/styles/{flat2d,anime,toon3d}
+engine/                     Remotion project: src/core (plan types, rig, camera, overlays, lip sync), src/styles/{toon2d,flat2d,anime,toon3d}
 tools/                      FreeLLMAPI starter, state saver/merger, YouTube + Meta token helpers
 data/                       bot memory (history, model usage). The bot commits this itself. Don't hand-edit while it runs.
 ```

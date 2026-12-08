@@ -12,6 +12,7 @@ const THEME: Record<Style, {ink: string; card: string; hi: string; text: string;
   '2d': {ink: '#2b2350', card: '#fffaf2', hi: '#ff8a65', text: '#2b2350', capBg: 'rgba(255,250,242,0.0)'},
   anime: {ink: '#1d1736', card: '#ffffff', hi: '#ff5fa2', text: '#1d1736', capBg: 'rgba(255,255,255,0.0)'},
   '3d': {ink: '#1f2a44', card: '#f7fbff', hi: '#ffb547', text: '#1f2a44', capBg: 'rgba(0,0,0,0.0)'},
+  toon: {ink: '#141414', card: '#fff6dc', hi: '#ffc93c', text: '#141414', capBg: 'rgba(0,0,0,0.0)'},
 };
 
 /** word-by-word captions: a short phrase (<= 6 words) at a time, the spoken word highlighted */

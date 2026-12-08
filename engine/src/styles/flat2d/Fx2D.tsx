@@ -88,7 +88,7 @@ export const ScreenFx: React.FC<{fx: Fx[]; W: number; H: number; t: number; anim
 /** above-the-head effects, drawn in SCREEN space: (hx, hy) is the head in set space and `cam` maps it onto the frame.
  * Clouds grow with zoom only up to 1.6x; core/headfx picks their spots (in frame, off faces and the brand tag).
  * `others` = the other actors' heads (set space), so a cloud moved aside doesn't land on someone else. */
-export const ActorFx: React.FC<{fx: Fx[]; hx: number; hy: number; u: number; t: number; anime: boolean; cam: Cam; W: number; H: number; brand: Box; others: {x: number; y: number}[]}> = ({fx, hx, hy, u, t, anime, cam, W, H, brand, others}) => {
+export const ActorFx: React.FC<{fx: Fx[]; hx: number; hy: number; u: number; t: number; anime: boolean; cam: Cam; W: number; H: number; brand: Box; others: {x: number; y: number}[]; chest?: number}> = ({fx, hx, hy, u, t, anime, cam, W, H, brand, others, chest = 30}) => {
   const out: React.ReactNode[] = [];
   const ink = anime ? 'rgba(40,30,70,0.6)' : '#2b2350';
   const z = cam.z;
@@ -128,7 +128,7 @@ export const ActorFx: React.FC<{fx: Fx[]; hx: number; hy: number; u: number; t: 
     // on the chest, so it zooms with the body
     const pulse = z * (1 + 0.08 * Math.sin(t * 4));
     out.push(
-      <g key="hg" transform={`translate(${sx} ${sy + u * 30 * z}) scale(${pulse})`}>
+      <g key="hg" transform={`translate(${sx} ${sy + u * chest * z}) scale(${pulse})`}>
         <circle r={u * 22} fill="#ffb3c7" opacity={0.25} />
         <path d={`M0,${u * 5} C${-u * 12},${-u * 4} ${-u * 6},${-u * 13} 0,${-u * 6} C${u * 6},${-u * 13} ${u * 12},${-u * 4} 0,${u * 5} Z`} fill="#ff6b8b" opacity={0.85} />
       </g>,

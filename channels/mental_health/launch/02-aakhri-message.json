@@ -1,11 +1,10 @@
 {
  "slug": "02-aakhri-message",
- "style": "3d",
+ "style": "toon",
  "language": "hi",
- "title": "College group में आख़िरी message कब किया था?",
+ "title": "कॉलेज ग्रुप में आख़िरी मैसेज कब किया था?",
  "format": "story",
  "topic": "Loneliness makes us withdraw; send one small low-pressure message",
- "hook": "College वाले group में Aarav का आख़िरी message, तीन महीने पुराना है।",
  "turn": "In Pune, Kabir is staring at the same group, thinking Aarav doesn't care anymore. Both are waiting.",
  "callback": "The friend who went quiet may be waiting for your message too: send this to them.",
  "cast": [
@@ -22,50 +21,59 @@
    "role": "best friend"
   }
  ],
+ "question": "आज तुम किस दोस्त को मैसेज करोगे?",
+ "caption": "दो दोस्त, दोनों इंतज़ार में कि पहले दूसरा मैसेज करे। ये उस दोस्त को भेजो जो चुप हो गया है।",
+ "hashtags": [
+  "#loneliness",
+  "#friendship",
+  "#mentalhealthindia",
+  "#hindi",
+  "#college"
+ ],
  "lines": [
   {
    "speaker": "narrator",
-   "text": "College group में Aarav का आख़िरी message, तीन महीने पुराना है।"
+   "text": "कॉलेज ग्रुप में आरव का आख़िरी मैसेज, तीन महीने पुराना है।"
   },
   {
    "speaker": "narrator",
-   "text": "Goa trip की photos आती हैं। Aarav फ़ोन उल्टा रख देता है।"
+   "text": "आज ग्रुप में गोवा ट्रिप की फ़ोटो आईं, और आरव ने फ़ोन उल्टा रख दिया।"
   },
   {
    "speaker": "aarav",
-   "text": "सब busy हैं। अब message करूँगा तो अजीब लगेगा।"
+   "text": "सब बिज़ी हैं यार। अब अचानक मैसेज करूँगा, तो अजीब लगेगा।"
   },
   {
    "speaker": "narrator",
-   "text": "अकेलापन यही बोलता है, ताकि तुम और चुप हो जाओ।"
+   "text": "अकेलापन ऐसे ही बोलता है, ताकि हम और चुप हो जाएँ।"
   },
   {
    "speaker": "narrator",
-   "text": "उधर Pune में, Kabir उसी group को देख रहा है।"
+   "text": "पर पता है? उधर पुणे में, कबीर भी उसी ग्रुप को घूर रहा था।"
   },
   {
    "speaker": "kabir",
-   "text": "Aarav ने महीनों से कुछ नहीं भेजा। शायद अब हम close नहीं रहे।"
+   "text": "आरव ने महीनों से कुछ नहीं भेजा। शायद अब हम पहले जैसे नहीं रहे।"
   },
   {
    "speaker": "narrator",
-   "text": "दो दोस्त। दोनों इंतज़ार में, कि पहले दूसरा लिखे।"
+   "text": "दो दोस्त, दो शहर, और दोनों इंतज़ार में कि पहले दूसरा लिखे।"
   },
   {
    "speaker": "narrator",
-   "text": "तो आज बस इतना भेजो: 'ये देखा, तेरी याद आई।' Reply का pressure मत लो।"
+   "text": "तो आज बस एक छोटा सा मैसेज भेजो: ये देखा, तो तेरी याद आ गई। जवाब का प्रेशर मत लो।"
   },
   {
    "speaker": "narrator",
-   "text": "Aarav ने canteen वाली पुरानी photo भेजी।"
+   "text": "आरव ने हिम्मत की, और कैंटीन वाली पुरानी फ़ोटो भेज दी।"
   },
   {
    "speaker": "kabir",
-   "text": "भाई! मैं भी अभी तुझे message करने वाला था!"
+   "text": "भाई! मैं भी अभी तुझे मैसेज करने वाला था!"
   },
   {
    "speaker": "narrator",
-   "text": "जो दोस्त चुप है, शायद वो भी इंतज़ार में है। उसे ये भेज दो।"
+   "text": "जो दोस्त चुप हो गया है, शायद वो भी इंतज़ार में है। ये वीडियो उसे भेज दो।"
   }
  ],
  "shots": [
@@ -86,7 +94,7 @@
    "fx": [],
    "overlay": {
     "kind": "title",
-    "text": "आख़िरी message: 3 महीने पहले"
+    "text": "आख़िरी मैसेज: तीन महीने पहले"
    },
    "mood": "sad",
    "cut": "cut",
@@ -99,8 +107,8 @@
     {
      "id": "aarav",
      "x": 0.5,
-     "pose": "phone",
-     "expression": "sad",
+     "pose": "sit",
+     "expression": "tired",
      "facing": "front"
     }
    ],
@@ -112,6 +120,7 @@
    },
    "mood": "sad",
    "cut": "cut",
+   "focus": "aarav",
    "line": 1
   },
   {
@@ -121,12 +130,12 @@
     {
      "id": "aarav",
      "x": 0.5,
-     "pose": "sit",
-     "expression": "sad",
+     "pose": "head_in_hands",
+     "expression": "anxious",
      "facing": "front"
     }
    ],
-   "shot": "medium",
+   "shot": "close",
    "move": "push_in",
    "fx": [
     "thought_cloud"
@@ -134,8 +143,9 @@
    "overlay": {
     "kind": "none"
    },
-   "mood": "sad",
+   "mood": "tense",
    "cut": "cut",
+   "focus": "aarav",
    "line": 2
   },
   {
@@ -156,25 +166,26 @@
     "storm_cloud"
    ],
    "overlay": {
-    "kind": "none"
+    "kind": "keypoint",
+    "text": "अकेलापन झूठ बोलता है"
    },
    "mood": "mystery",
    "cut": "fade",
    "line": 3
   },
   {
-   "place": "living_room",
+   "place": "city_street",
    "time": "night",
    "cast": [
     {
      "id": "kabir",
      "x": 0.5,
      "pose": "phone",
-     "expression": "neutral",
-     "facing": "front"
+     "expression": "sad",
+     "facing": "left"
     }
    ],
-   "shot": "wide",
+   "shot": "medium",
    "move": "pan_left",
    "fx": [],
    "overlay": {
@@ -182,26 +193,23 @@
    },
    "mood": "mystery",
    "cut": "wipe",
-   "focus": "kabir",
    "line": 4
   },
   {
-   "place": "living_room",
+   "place": "city_street",
    "time": "night",
    "cast": [
     {
      "id": "kabir",
      "x": 0.5,
-     "pose": "talk",
+     "pose": "phone",
      "expression": "sad",
      "facing": "front"
     }
    ],
    "shot": "close",
    "move": "push_in",
-   "fx": [
-    "thought_cloud"
-   ],
+   "fx": [],
    "overlay": {
     "kind": "none"
    },
@@ -230,10 +238,8 @@
     }
    ],
    "shot": "wide",
-   "move": "pull_out",
-   "fx": [
-    "sparkles"
-   ],
+   "move": "drift",
+   "fx": [],
    "overlay": {
     "kind": "none"
    },
@@ -242,8 +248,8 @@
    "line": 6
   },
   {
-   "place": "bedroom",
-   "time": "night",
+   "place": "rooftop",
+   "time": "evening",
    "cast": [
     {
      "id": "aarav",
@@ -259,25 +265,25 @@
    "overlay": {
     "kind": "list",
     "items": [
-     "एक दोस्त चुनो",
-     "बस लिखो: 'तेरी याद आई'",
-     "Reply का pressure मत लो"
+     "एक पुरानी फ़ोटो या मीम",
+     "'ये देखा, तेरी याद आई'",
+     "जवाब का प्रेशर नहीं"
     ]
    },
    "mood": "hopeful",
-   "cut": "fade",
+   "cut": "wipe",
    "line": 7
   },
   {
-   "place": "bedroom",
-   "time": "night",
+   "place": "rooftop",
+   "time": "evening",
    "cast": [
     {
      "id": "aarav",
      "x": 0.5,
      "pose": "phone",
      "expression": "hopeful",
-     "facing": "front"
+     "facing": "right"
     }
    ],
    "shot": "close",
@@ -290,10 +296,11 @@
    },
    "mood": "hopeful",
    "cut": "cut",
+   "focus": "aarav",
    "line": 8
   },
   {
-   "place": "living_room",
+   "place": "city_street",
    "time": "night",
    "cast": [
     {
@@ -305,7 +312,7 @@
     }
    ],
    "shot": "medium",
-   "move": "push_in",
+   "move": "static",
    "fx": [
     "sparkles"
    ],
@@ -318,21 +325,28 @@
    "line": 9
   },
   {
-   "place": "bedroom",
-   "time": "night",
+   "place": "cafe",
+   "time": "day",
    "cast": [
     {
      "id": "aarav",
-     "x": 0.5,
-     "pose": "phone",
+     "x": 0.42,
+     "pose": "hug",
      "expression": "happy",
-     "facing": "front"
+     "facing": "right"
+    },
+    {
+     "id": "kabir",
+     "x": 0.58,
+     "pose": "hug",
+     "expression": "happy",
+     "facing": "left"
     }
    ],
-   "shot": "wide",
+   "shot": "medium",
    "move": "pull_out",
    "fx": [
-    "light_rays"
+    "heart_glow"
    ],
    "overlay": {
     "kind": "none"
@@ -342,13 +356,5 @@
    "line": 10
   }
  ],
- "question": "आज तुम किस दोस्त को message करोगे?",
- "caption": "दो दोस्त, दोनों इंतज़ार में कि पहले दूसरा message करे। ये उस दोस्त को भेजो जो चुप हो गया है।",
- "hashtags": [
-  "#loneliness",
-  "#friendship",
-  "#mentalhealthindia",
-  "#hindi",
-  "#college"
- ]
+ "hook": "कॉलेज ग्रुप में आरव का आख़िरी मैसेज, तीन महीने पुराना है।"
 }

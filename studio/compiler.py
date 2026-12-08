@@ -52,7 +52,7 @@ def pick(v, allowed, default):
     return v if v in allowed else default
 
 
-LOOK_KEYS = {"skin", "hair", "hairStyle", "top", "bottom", "accent", "body", "height", "glasses", "beard"}
+LOOK_KEYS = {"skin", "hair", "hairStyle", "top", "bottom", "accent", "body", "height", "glasses", "beard", "head", "outfit", "mustache", "bindi", "earrings"}
 
 
 def looks(script, seed, fixed=None):
@@ -81,6 +81,9 @@ def looks(script, seed, fixed=None):
                     "height": round((1.04 if male else 0.98) + r.uniform(-0.05, 0.05), 3),
                     "glasses": r.random() < 0.25,
                     "beard": male and r.random() < 0.25,
+                    "head": r.choice(["round", "square", "oval", "wide", "tall"]),
+                    "outfit": r.choice(["tee", "shirt", "hoodie"] if male else ["kurti", "tee", "kurti", "shirt"]),
+                    "mustache": male and r.random() < 0.2,
                 }
                 | own,
             }

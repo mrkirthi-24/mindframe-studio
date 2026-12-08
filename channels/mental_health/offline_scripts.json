@@ -208,8 +208,7 @@
    "title": "बाकी के आठ नंबर कहाँ गए?",
    "format": "story",
    "topic": "Inner critic learned from childhood marks pressure; talk back to it like a friend would",
-   "hook": "बानवे नंबर। और घर में पहला सवाल: बाकी के आठ कहाँ गए?",
-   "turn": "The manager's 'great work' turns into the same childhood question in Aarav's head; then he sees Papa said it out of fear, not lack of love.",
+   "turn": "The night of the appraisal Papa admits he was proud of the 92 and only scared for him.",
    "callback": "The eight marks were never missing; we were only taught to count what was less.",
    "cast": [
     {
@@ -223,48 +222,67 @@
      "name": "Papa",
      "gender": "male",
      "role": "father"
+    },
+    {
+     "id": "manager",
+     "name": "Manager",
+     "gender": "male",
+     "role": "Aarav's manager"
     }
+   ],
+   "question": "तुम्हारे घर का 'बाकी के आठ' वाला सवाल क्या था?",
+   "caption": "हर उस इंसान के लिए जिसे बानवे पर भी आठ का हिसाब देना पड़ा। ये अपने भाई-बहन को भेजो, वो समझेंगे।",
+   "hashtags": [
+    "#indianparents",
+    "#innercritic",
+    "#mentalhealthindia",
+    "#hindi",
+    "#selfcompassion"
    ],
    "lines": [
     {
-     "speaker": "narrator",
-     "text": "बानवे नंबर। और घर में पहला सवाल: बाकी के आठ कहाँ गए?"
-    },
-    {
      "speaker": "papa",
-     "text": "बानवे ठीक है। पर अगली बार पूरे सौ, समझे?"
+     "text": "बानवे? अच्छा है... पर बाकी के आठ कहाँ गए?"
     },
     {
      "speaker": "narrator",
-     "text": "चौदह साल बाद, manager बोला: 'Great work। बस एक-दो चीज़ें improve करो।'"
+     "text": "आरव तब चौदह का था। उस दिन उसने सीखा, कि बानवे भी काफ़ी नहीं होते।"
+    },
+    {
+     "speaker": "narrator",
+     "text": "बारह साल बाद, आरव की अप्रेज़ल मीटिंग थी।"
+    },
+    {
+     "speaker": "manager",
+     "text": "ग्रेट वर्क आरव! बस दो-तीन चीज़ें सुधारनी हैं।"
     },
     {
      "speaker": "aarav",
-     "text": "मतलब... मैं अभी भी काफ़ी नहीं हूँ।"
+     "text": "मतलब फिर वही... मैं अभी भी काफ़ी नहीं हूँ।"
     },
     {
      "speaker": "narrator",
-     "text": "आवाज़ बदली, सवाल वही। बचपन की सुनी बात, बड़े होकर inner critic बन जाती है।"
+     "text": "आवाज़ मैनेजर की थी, पर सवाल वही बचपन वाला। जो बात बार-बार सुनते हैं, वही अंदर की आवाज़ बन जाती है।"
     },
     {
      "speaker": "narrator",
-     "text": "और Papa ने वो डर से कहा था, कम प्यार से नहीं।"
-    },
-    {
-     "speaker": "narrator",
-     "text": "जब वो आवाज़ आए, पूछो: क्या दोस्त से ऐसे बात करता? फिर खुद को वही जवाब दो।"
-    },
-    {
-     "speaker": "aarav",
-     "text": "बानवे भी मेहनत थी। ये appraisal भी।"
+     "text": "उसी रात आरव ने घर फ़ोन किया, और पापा ने वो कहा जो कभी नहीं कहा था।"
     },
     {
      "speaker": "papa",
-     "text": "शाबाश बेटा। अच्छा सुन... खाना खाया?"
+     "text": "तेरे बानवे पर मैं बहुत ख़ुश था बेटा। बस डरता था, तू पीछे न रह जाए।"
+    },
+    {
+     "speaker": "aarav",
+     "text": "पापा... ये बात आज बता रहे हो?"
     },
     {
      "speaker": "narrator",
-     "text": "आठ नंबर कभी गायब नहीं थे। बस हमें कमी गिनना सिखाया गया।"
+     "text": "तो जब वो आवाज़ आए, पूछो: क्या मैं दोस्त से ऐसे बात करता? फिर ख़ुद को वही जवाब दो।"
+    },
+    {
+     "speaker": "narrator",
+     "text": "बाकी के आठ कभी गायब थे ही नहीं। हमें बस कमी गिनना सिखाया गया था।"
     }
    ],
    "shots": [
@@ -274,16 +292,16 @@
      "cast": [
       {
        "id": "papa",
-       "x": 0.32,
+       "x": 0.25,
        "pose": "sit",
        "expression": "neutral",
        "facing": "right"
       },
       {
        "id": "aarav",
-       "x": 0.72,
+       "x": 0.75,
        "pose": "stand",
-       "expression": "sad",
+       "expression": "hopeful",
        "facing": "left"
       }
      ],
@@ -292,7 +310,7 @@
      "fx": [],
      "overlay": {
       "kind": "title",
-      "text": "बाकी के 8 नंबर कहाँ गए?"
+      "text": "बाकी के आठ नंबर कहाँ गए?"
      },
      "mood": "tense",
      "cut": "cut",
@@ -304,14 +322,14 @@
      "cast": [
       {
        "id": "papa",
-       "x": 0.32,
-       "pose": "talk",
+       "x": 0.25,
+       "pose": "sit",
        "expression": "neutral",
        "facing": "right"
       },
       {
        "id": "aarav",
-       "x": 0.72,
+       "x": 0.75,
        "pose": "stand",
        "expression": "sad",
        "facing": "left"
@@ -319,28 +337,37 @@
      ],
      "shot": "close",
      "move": "push_in",
-     "fx": [],
+     "fx": [
+      "storm_cloud"
+     ],
      "overlay": {
       "kind": "none"
      },
-     "mood": "tense",
+     "mood": "sad",
      "cut": "cut",
-     "focus": "papa",
+     "focus": "aarav",
      "line": 1
     },
     {
      "place": "office",
-     "time": "night",
+     "time": "day",
      "cast": [
       {
        "id": "aarav",
-       "x": 0.5,
+       "x": 0.25,
        "pose": "sit",
-       "expression": "tired",
-       "facing": "front"
+       "expression": "hopeful",
+       "facing": "right"
+      },
+      {
+       "id": "manager",
+       "x": 0.75,
+       "pose": "stand",
+       "expression": "neutral",
+       "facing": "left"
       }
      ],
-     "shot": "medium",
+     "shot": "wide",
      "move": "pan_right",
      "fx": [],
      "overlay": {
@@ -352,14 +379,51 @@
     },
     {
      "place": "office",
-     "time": "night",
+     "time": "day",
      "cast": [
       {
        "id": "aarav",
-       "x": 0.5,
-       "pose": "head_in_hands",
+       "x": 0.25,
+       "pose": "sit",
+       "expression": "neutral",
+       "facing": "right"
+      },
+      {
+       "id": "manager",
+       "x": 0.75,
+       "pose": "talk",
+       "expression": "happy",
+       "facing": "left"
+      }
+     ],
+     "shot": "medium",
+     "move": "push_in",
+     "fx": [],
+     "overlay": {
+      "kind": "none"
+     },
+     "mood": "calm",
+     "cut": "cut",
+     "focus": "manager",
+     "line": 3
+    },
+    {
+     "place": "office",
+     "time": "day",
+     "cast": [
+      {
+       "id": "aarav",
+       "x": 0.25,
+       "pose": "sit",
        "expression": "anxious",
        "facing": "front"
+      },
+      {
+       "id": "manager",
+       "x": 0.75,
+       "pose": "stand",
+       "expression": "neutral",
+       "facing": "left"
       }
      ],
      "shot": "close",
@@ -372,7 +436,8 @@
      },
      "mood": "tense",
      "cut": "cut",
-     "line": 3
+     "focus": "aarav",
+     "line": 4
     },
     {
      "place": "mind_space",
@@ -393,25 +458,47 @@
      ],
      "overlay": {
       "kind": "keypoint",
-      "text": "Inner critic = पुरानी आवाज़, नया सच नहीं"
+      "text": "अंदर की आवाज़ = पुरानी आवाज़"
      },
      "mood": "mystery",
      "cut": "fade",
-     "line": 4
+     "line": 5
+    },
+    {
+     "place": "bedroom",
+     "time": "night",
+     "cast": [
+      {
+       "id": "aarav",
+       "x": 0.45,
+       "pose": "phone",
+       "expression": "tired",
+       "facing": "right"
+      }
+     ],
+     "shot": "medium",
+     "move": "push_in",
+     "fx": [],
+     "overlay": {
+      "kind": "none"
+     },
+     "mood": "sad",
+     "cut": "fade",
+     "line": 6
     },
     {
      "place": "living_room",
-     "time": "evening",
+     "time": "night",
      "cast": [
       {
        "id": "papa",
        "x": 0.5,
-       "pose": "sit",
+       "pose": "phone",
        "expression": "sad",
-       "facing": "front"
+       "facing": "left"
       }
      ],
-     "shot": "medium",
+     "shot": "close",
      "move": "push_in",
      "fx": [
       "heart_glow"
@@ -422,7 +509,30 @@
      "mood": "sad",
      "cut": "fade",
      "focus": "papa",
-     "line": 5
+     "line": 7
+    },
+    {
+     "place": "bedroom",
+     "time": "night",
+     "cast": [
+      {
+       "id": "aarav",
+       "x": 0.45,
+       "pose": "phone",
+       "expression": "surprised",
+       "facing": "right"
+      }
+     ],
+     "shot": "close",
+     "move": "static",
+     "fx": [],
+     "overlay": {
+      "kind": "none"
+     },
+     "mood": "hopeful",
+     "cut": "cut",
+     "focus": "aarav",
+     "line": 8
     },
     {
      "place": "rooftop",
@@ -442,29 +552,36 @@
      "overlay": {
       "kind": "list",
       "items": [
-       "आवाज़ को पहचानो",
+       "आवाज़ पहचानो",
        "पूछो: दोस्त से ऐसे बोलता?",
-       "खुद को दोस्त वाला जवाब दो"
+       "ख़ुद को दोस्त वाला जवाब दो"
       ]
      },
      "mood": "hopeful",
      "cut": "wipe",
-     "line": 6
+     "line": 9
     },
     {
-     "place": "rooftop",
-     "time": "evening",
+     "place": "living_room",
+     "time": "day",
      "cast": [
       {
+       "id": "papa",
+       "x": 0.42,
+       "pose": "hug",
+       "expression": "happy",
+       "facing": "right"
+      },
+      {
        "id": "aarav",
-       "x": 0.5,
-       "pose": "phone",
-       "expression": "hopeful",
-       "facing": "front"
+       "x": 0.58,
+       "pose": "hug",
+       "expression": "happy",
+       "facing": "left"
       }
      ],
-     "shot": "close",
-     "move": "push_in",
+     "shot": "medium",
+     "move": "pull_out",
      "fx": [
       "heart_glow"
      ],
@@ -472,76 +589,17 @@
       "kind": "none"
      },
      "mood": "hopeful",
-     "cut": "cut",
-     "line": 7
-    },
-    {
-     "place": "living_room",
-     "time": "evening",
-     "cast": [
-      {
-       "id": "papa",
-       "x": 0.5,
-       "pose": "phone",
-       "expression": "happy",
-       "facing": "front"
-      }
-     ],
-     "shot": "medium",
-     "move": "drift",
-     "fx": [
-      "sparkles"
-     ],
-     "overlay": {
-      "kind": "none"
-     },
-     "mood": "upbeat",
      "cut": "fade",
-     "focus": "papa",
-     "line": 8
-    },
-    {
-     "place": "rooftop",
-     "time": "dawn",
-     "cast": [
-      {
-       "id": "aarav",
-       "x": 0.5,
-       "pose": "phone",
-       "expression": "happy",
-       "facing": "front"
-      }
-     ],
-     "shot": "wide",
-     "move": "pull_out",
-     "fx": [
-      "light_rays",
-      "petals"
-     ],
-     "overlay": {
-      "kind": "none"
-     },
-     "mood": "hopeful",
-     "cut": "fade",
-     "line": 9
+     "line": 10
     }
    ],
-   "question": "तुम्हारे घर का 'बाकी के आठ' वाला सवाल क्या था?",
-   "caption": "हर उस इंसान के लिए जिसे बानवे पर भी आठ का हिसाब देना पड़ा। ये अपने भाई-बहन को भेजो, वो समझेंगे।",
-   "hashtags": [
-    "#indianparents",
-    "#innercritic",
-    "#mentalhealthindia",
-    "#hindi",
-    "#selfcompassion"
-   ]
+   "hook": "बानवे? अच्छा है... पर बाकी के आठ कहाँ गए?"
   },
   {
    "language": "hi",
-   "title": "College group में आख़िरी message कब किया था?",
+   "title": "कॉलेज ग्रुप में आख़िरी मैसेज कब किया था?",
    "format": "story",
    "topic": "Loneliness makes us withdraw; send one small low-pressure message",
-   "hook": "College वाले group में Aarav का आख़िरी message, तीन महीने पुराना है।",
    "turn": "In Pune, Kabir is staring at the same group, thinking Aarav doesn't care anymore. Both are waiting.",
    "callback": "The friend who went quiet may be waiting for your message too: send this to them.",
    "cast": [
@@ -558,50 +616,59 @@
      "role": "best friend"
     }
    ],
+   "question": "आज तुम किस दोस्त को मैसेज करोगे?",
+   "caption": "दो दोस्त, दोनों इंतज़ार में कि पहले दूसरा मैसेज करे। ये उस दोस्त को भेजो जो चुप हो गया है।",
+   "hashtags": [
+    "#loneliness",
+    "#friendship",
+    "#mentalhealthindia",
+    "#hindi",
+    "#college"
+   ],
    "lines": [
     {
      "speaker": "narrator",
-     "text": "College group में Aarav का आख़िरी message, तीन महीने पुराना है।"
+     "text": "कॉलेज ग्रुप में आरव का आख़िरी मैसेज, तीन महीने पुराना है।"
     },
     {
      "speaker": "narrator",
-     "text": "Goa trip की photos आती हैं। Aarav फ़ोन उल्टा रख देता है।"
+     "text": "आज ग्रुप में गोवा ट्रिप की फ़ोटो आईं, और आरव ने फ़ोन उल्टा रख दिया।"
     },
     {
      "speaker": "aarav",
-     "text": "सब busy हैं। अब message करूँगा तो अजीब लगेगा।"
+     "text": "सब बिज़ी हैं यार। अब अचानक मैसेज करूँगा, तो अजीब लगेगा।"
     },
     {
      "speaker": "narrator",
-     "text": "अकेलापन यही बोलता है, ताकि तुम और चुप हो जाओ।"
+     "text": "अकेलापन ऐसे ही बोलता है, ताकि हम और चुप हो जाएँ।"
     },
     {
      "speaker": "narrator",
-     "text": "उधर Pune में, Kabir उसी group को देख रहा है।"
+     "text": "पर पता है? उधर पुणे में, कबीर भी उसी ग्रुप को घूर रहा था।"
     },
     {
      "speaker": "kabir",
-     "text": "Aarav ने महीनों से कुछ नहीं भेजा। शायद अब हम close नहीं रहे।"
+     "text": "आरव ने महीनों से कुछ नहीं भेजा। शायद अब हम पहले जैसे नहीं रहे।"
     },
     {
      "speaker": "narrator",
-     "text": "दो दोस्त। दोनों इंतज़ार में, कि पहले दूसरा लिखे।"
+     "text": "दो दोस्त, दो शहर, और दोनों इंतज़ार में कि पहले दूसरा लिखे।"
     },
     {
      "speaker": "narrator",
-     "text": "तो आज बस इतना भेजो: 'ये देखा, तेरी याद आई।' Reply का pressure मत लो।"
+     "text": "तो आज बस एक छोटा सा मैसेज भेजो: ये देखा, तो तेरी याद आ गई। जवाब का प्रेशर मत लो।"
     },
     {
      "speaker": "narrator",
-     "text": "Aarav ने canteen वाली पुरानी photo भेजी।"
+     "text": "आरव ने हिम्मत की, और कैंटीन वाली पुरानी फ़ोटो भेज दी।"
     },
     {
      "speaker": "kabir",
-     "text": "भाई! मैं भी अभी तुझे message करने वाला था!"
+     "text": "भाई! मैं भी अभी तुझे मैसेज करने वाला था!"
     },
     {
      "speaker": "narrator",
-     "text": "जो दोस्त चुप है, शायद वो भी इंतज़ार में है। उसे ये भेज दो।"
+     "text": "जो दोस्त चुप हो गया है, शायद वो भी इंतज़ार में है। ये वीडियो उसे भेज दो।"
     }
    ],
    "shots": [
@@ -622,7 +689,7 @@
      "fx": [],
      "overlay": {
       "kind": "title",
-      "text": "आख़िरी message: 3 महीने पहले"
+      "text": "आख़िरी मैसेज: तीन महीने पहले"
      },
      "mood": "sad",
      "cut": "cut",
@@ -635,8 +702,8 @@
       {
        "id": "aarav",
        "x": 0.5,
-       "pose": "phone",
-       "expression": "sad",
+       "pose": "sit",
+       "expression": "tired",
        "facing": "front"
       }
      ],
@@ -648,6 +715,7 @@
      },
      "mood": "sad",
      "cut": "cut",
+     "focus": "aarav",
      "line": 1
     },
     {
@@ -657,12 +725,12 @@
       {
        "id": "aarav",
        "x": 0.5,
-       "pose": "sit",
-       "expression": "sad",
+       "pose": "head_in_hands",
+       "expression": "anxious",
        "facing": "front"
       }
      ],
-     "shot": "medium",
+     "shot": "close",
      "move": "push_in",
      "fx": [
       "thought_cloud"
@@ -670,8 +738,9 @@
      "overlay": {
       "kind": "none"
      },
-     "mood": "sad",
+     "mood": "tense",
      "cut": "cut",
+     "focus": "aarav",
      "line": 2
     },
     {
@@ -692,25 +761,26 @@
       "storm_cloud"
      ],
      "overlay": {
-      "kind": "none"
+      "kind": "keypoint",
+      "text": "अकेलापन झूठ बोलता है"
      },
      "mood": "mystery",
      "cut": "fade",
      "line": 3
     },
     {
-     "place": "living_room",
+     "place": "city_street",
      "time": "night",
      "cast": [
       {
        "id": "kabir",
        "x": 0.5,
        "pose": "phone",
-       "expression": "neutral",
-       "facing": "front"
+       "expression": "sad",
+       "facing": "left"
       }
      ],
-     "shot": "wide",
+     "shot": "medium",
      "move": "pan_left",
      "fx": [],
      "overlay": {
@@ -718,26 +788,23 @@
      },
      "mood": "mystery",
      "cut": "wipe",
-     "focus": "kabir",
      "line": 4
     },
     {
-     "place": "living_room",
+     "place": "city_street",
      "time": "night",
      "cast": [
       {
        "id": "kabir",
        "x": 0.5,
-       "pose": "talk",
+       "pose": "phone",
        "expression": "sad",
        "facing": "front"
       }
      ],
      "shot": "close",
      "move": "push_in",
-     "fx": [
-      "thought_cloud"
-     ],
+     "fx": [],
      "overlay": {
       "kind": "none"
      },
@@ -766,10 +833,8 @@
       }
      ],
      "shot": "wide",
-     "move": "pull_out",
-     "fx": [
-      "sparkles"
-     ],
+     "move": "drift",
+     "fx": [],
      "overlay": {
       "kind": "none"
      },
@@ -778,8 +843,8 @@
      "line": 6
     },
     {
-     "place": "bedroom",
-     "time": "night",
+     "place": "rooftop",
+     "time": "evening",
      "cast": [
       {
        "id": "aarav",
@@ -795,25 +860,25 @@
      "overlay": {
       "kind": "list",
       "items": [
-       "एक दोस्त चुनो",
-       "बस लिखो: 'तेरी याद आई'",
-       "Reply का pressure मत लो"
+       "एक पुरानी फ़ोटो या मीम",
+       "'ये देखा, तेरी याद आई'",
+       "जवाब का प्रेशर नहीं"
       ]
      },
      "mood": "hopeful",
-     "cut": "fade",
+     "cut": "wipe",
      "line": 7
     },
     {
-     "place": "bedroom",
-     "time": "night",
+     "place": "rooftop",
+     "time": "evening",
      "cast": [
       {
        "id": "aarav",
        "x": 0.5,
        "pose": "phone",
        "expression": "hopeful",
-       "facing": "front"
+       "facing": "right"
       }
      ],
      "shot": "close",
@@ -826,10 +891,11 @@
      },
      "mood": "hopeful",
      "cut": "cut",
+     "focus": "aarav",
      "line": 8
     },
     {
-     "place": "living_room",
+     "place": "city_street",
      "time": "night",
      "cast": [
       {
@@ -841,7 +907,7 @@
       }
      ],
      "shot": "medium",
-     "move": "push_in",
+     "move": "static",
      "fx": [
       "sparkles"
      ],
@@ -854,21 +920,28 @@
      "line": 9
     },
     {
-     "place": "bedroom",
-     "time": "night",
+     "place": "cafe",
+     "time": "day",
      "cast": [
       {
        "id": "aarav",
-       "x": 0.5,
-       "pose": "phone",
+       "x": 0.42,
+       "pose": "hug",
        "expression": "happy",
-       "facing": "front"
+       "facing": "right"
+      },
+      {
+       "id": "kabir",
+       "x": 0.58,
+       "pose": "hug",
+       "expression": "happy",
+       "facing": "left"
       }
      ],
-     "shot": "wide",
+     "shot": "medium",
      "move": "pull_out",
      "fx": [
-      "light_rays"
+      "heart_glow"
      ],
      "overlay": {
       "kind": "none"
@@ -878,22 +951,13 @@
      "line": 10
     }
    ],
-   "question": "आज तुम किस दोस्त को message करोगे?",
-   "caption": "दो दोस्त, दोनों इंतज़ार में कि पहले दूसरा message करे। ये उस दोस्त को भेजो जो चुप हो गया है।",
-   "hashtags": [
-    "#loneliness",
-    "#friendship",
-    "#mentalhealthindia",
-    "#hindi",
-    "#college"
-   ]
+   "hook": "कॉलेज ग्रुप में आरव का आख़िरी मैसेज, तीन महीने पुराना है।"
   },
   {
    "language": "hi",
    "title": "रात के 2:07 बजे दिमाग़ क्यों नहीं सोता?",
    "format": "story",
    "topic": "Night-time overthinking; a two-minute brain dump plus slow breathing",
-   "hook": "रात के दो बजकर सात मिनट। Body सो चुकी है, दिमाग़ नहीं।",
    "turn": "In the morning the night's mountains are just three lines on a page.",
    "callback": "At night every problem looks huge; it is not your fault, it is only the dark.",
    "cast": [
@@ -904,30 +968,39 @@
      "role": "fresh graduate"
     }
    ],
+   "question": "तुम्हारी रात के दो बजे वाली सबसे बड़ी सोच क्या है?",
+   "caption": "रात को हर प्रॉब्लम पहाड़ लगती है। ये उसे भेजो जो अभी भी जाग रहा है।",
+   "hashtags": [
+    "#overthinking",
+    "#2amthoughts",
+    "#sleep",
+    "#hindi",
+    "#mentalhealthindia"
+   ],
    "lines": [
     {
      "speaker": "narrator",
-     "text": "रात के दो बजकर सात मिनट। Body सो चुकी है, दिमाग़ नहीं।"
+     "text": "रात के दो बजकर सात मिनट। शरीर थक कर सो चुका है, पर मीरा का दिमाग़ नहीं।"
     },
     {
      "speaker": "meera",
-     "text": "Interview में वो जवाब इतना बुरा क्यों दिया?"
+     "text": "इंटरव्यू में वो जवाब इतना बेकार क्यों दिया मैंने?"
     },
     {
      "speaker": "meera",
-     "text": "अगर ये job भी नहीं मिली? सबकी लग गई, बस मेरी नहीं।"
+     "text": "और अगर ये जॉब भी नहीं मिली तो? सबकी लग गई, बस मेरी नहीं लगी।"
     },
     {
      "speaker": "narrator",
-     "text": "रात को दिमाग़ problems solve करना चाहता है, पर कर कुछ नहीं सकता। बस घूमता रहता है।"
+     "text": "रात को दिमाग़ हर प्रॉब्लम सुलझाना चाहता है, पर उस वक़्त कुछ कर नहीं सकता। तो बस गोल-गोल घूमता रहता है।"
     },
     {
      "speaker": "narrator",
-     "text": "तो Meera ने दो minute में सब कागज़ पर लिख दिया। हर line के आगे: 'कल सुबह', या 'मेरे बस में नहीं'।"
+     "text": "तो मीरा ने लाइट जलाई, और दो मिनट में सब कुछ काग़ज़ पर लिख डाला। हर लाइन के आगे: कल सुबह, या मेरे बस में नहीं।"
     },
     {
      "speaker": "narrator",
-     "text": "फिर चार second साँस अंदर... छह second बाहर। तीन बार।"
+     "text": "फिर चार सेकंड साँस अंदर, और छह सेकंड बाहर। ऐसे तीन बार।"
     },
     {
      "speaker": "meera",
@@ -935,11 +1008,11 @@
     },
     {
      "speaker": "narrator",
-     "text": "सुबह वो कागज़ पढ़ा। रात वाले पहाड़, बस तीन lines थे।"
+     "text": "सुबह उसने वो काग़ज़ फिर से पढ़ा। रात वाले पहाड़, बस तीन लाइनें निकले।"
     },
     {
      "speaker": "narrator",
-     "text": "रात हर problem को बड़ा कर देती है। तुम्हारी गलती नहीं। ये उसे भेजो, जो अभी भी जाग रहा है।"
+     "text": "रात हर प्रॉब्लम को बड़ा दिखा देती है, ये तुम्हारी गलती नहीं है। ये उसे भेजो, जो अभी भी जाग रहा है।"
     }
    ],
    "shots": [
@@ -951,7 +1024,7 @@
        "id": "meera",
        "x": 0.5,
        "pose": "lie",
-       "expression": "anxious",
+       "expression": "tired",
        "facing": "front"
       }
      ],
@@ -960,9 +1033,9 @@
      "fx": [],
      "overlay": {
       "kind": "title",
-      "text": "2:07 AM"
+      "text": "रात के 2:07"
      },
-     "mood": "tense",
+     "mood": "mystery",
      "cut": "cut",
      "line": 0
     },
@@ -973,7 +1046,7 @@
       {
        "id": "meera",
        "x": 0.5,
-       "pose": "lie",
+       "pose": "sit",
        "expression": "anxious",
        "facing": "front"
       }
@@ -988,6 +1061,7 @@
      },
      "mood": "tense",
      "cut": "cut",
+     "focus": "meera",
      "line": 1
     },
     {
@@ -1002,16 +1076,17 @@
        "facing": "front"
       }
      ],
-     "shot": "medium",
-     "move": "drift",
+     "shot": "close",
+     "move": "static",
      "fx": [
       "storm_cloud"
      ],
      "overlay": {
       "kind": "none"
      },
-     "mood": "tense",
+     "mood": "sad",
      "cut": "cut",
+     "focus": "meera",
      "line": 2
     },
     {
@@ -1029,10 +1104,11 @@
      "shot": "wide",
      "move": "pull_out",
      "fx": [
-      "thought_cloud"
+      "storm_cloud"
      ],
      "overlay": {
-      "kind": "none"
+      "kind": "keypoint",
+      "text": "रात = सोचना ज़्यादा, करना कुछ नहीं"
      },
      "mood": "mystery",
      "cut": "fade",
@@ -1056,13 +1132,13 @@
      "overlay": {
       "kind": "list",
       "items": [
-       "2 minute: सब कागज़ पर लिखो",
-       "हर बात: 'कल सुबह' या 'बस में नहीं'",
-       "कागज़ बंद, बत्ती बंद"
+       "दो मिनट: सब काग़ज़ पर",
+       "हर लाइन: 'कल सुबह'",
+       "या: 'मेरे बस में नहीं'"
       ]
      },
      "mood": "calm",
-     "cut": "fade",
+     "cut": "wipe",
      "line": 4
     },
     {
@@ -1079,9 +1155,7 @@
      ],
      "shot": "wide",
      "move": "static",
-     "fx": [
-      "sparkles"
-     ],
+     "fx": [],
      "overlay": {
       "kind": "breath"
      },
@@ -1101,27 +1175,26 @@
        "facing": "front"
       }
      ],
-     "shot": "close",
-     "move": "drift",
-     "fx": [
-      "sparkles"
-     ],
+     "shot": "medium",
+     "move": "pull_out",
+     "fx": [],
      "overlay": {
       "kind": "none"
      },
      "mood": "calm",
      "cut": "cut",
+     "focus": "meera",
      "line": 6
     },
     {
-     "place": "bedroom",
+     "place": "kitchen",
      "time": "dawn",
      "cast": [
       {
        "id": "meera",
        "x": 0.5,
-       "pose": "sit",
-       "expression": "hopeful",
+       "pose": "stand",
+       "expression": "happy",
        "facing": "front"
       }
      ],
@@ -1135,50 +1208,41 @@
      },
      "mood": "hopeful",
      "cut": "fade",
+     "focus": "meera",
      "line": 7
     },
     {
-     "place": "bedroom",
+     "place": "rooftop",
      "time": "dawn",
      "cast": [
       {
        "id": "meera",
        "x": 0.5,
-       "pose": "stand",
-       "expression": "happy",
+       "pose": "breathe",
+       "expression": "hopeful",
        "facing": "front"
       }
      ],
      "shot": "wide",
      "move": "pull_out",
      "fx": [
-      "light_rays",
-      "dust"
+      "light_rays"
      ],
      "overlay": {
       "kind": "none"
      },
      "mood": "hopeful",
-     "cut": "cut",
+     "cut": "fade",
      "line": 8
     }
    ],
-   "question": "तुम्हारी 2 AM वाली सबसे बड़ी सोच क्या है?",
-   "caption": "रात को हर problem पहाड़ लगती है। ये उसे भेजो जो अभी भी जाग रहा है।",
-   "hashtags": [
-    "#overthinking",
-    "#2amthoughts",
-    "#sleep",
-    "#hindi",
-    "#mentalhealthindia"
-   ]
+   "hook": "रात के दो बजकर सात मिनट। शरीर थक कर सो चुका है, पर मीरा का दिमाग़ नहीं।"
   },
   {
    "language": "hi",
-   "title": "'और बेटा, job लगी?' वाली शादी",
+   "title": "'और बेटा, जॉब लगी?' वाली शादी",
    "format": "story",
    "topic": "Comparison and feeling behind; compare with your past self, not someone else's highlights",
-   "hook": "शादी में हर रिश्तेदार का एक ही सवाल: 'और बेटा, job लगी?'",
    "turn": "Riya, the cousin everyone praises, admits she cries every Sunday and is just as lost.",
    "callback": "Everyone has their own timeline; even the one who looks furthest ahead is stuck somewhere.",
    "cast": [
@@ -1201,69 +1265,82 @@
      "role": "mother"
     }
    ],
+   "question": "तुम्हें सबसे ज़्यादा किससे कंपेयर किया गया?",
+   "caption": "जो सबसे आगे दिखता है, वो भी कहीं अटका है। ये उस कज़िन को भेजो जिससे तुम्हें हमेशा कंपेयर किया गया।",
+   "hashtags": [
+    "#comparison",
+    "#indianfamily",
+    "#mentalhealthindia",
+    "#hindi",
+    "#quarterlifecrisis"
+   ],
    "lines": [
     {
      "speaker": "narrator",
-     "text": "शादी में हर रिश्तेदार का एक ही सवाल: 'और बेटा, job लगी?'"
+     "text": "शादी में हर रिश्तेदार का बस एक ही सवाल था: और बेटा, जॉब लगी?"
     },
     {
      "speaker": "mummy",
-     "text": "अभी ढूँढ रही है। वैसे Riya तो इतनी बड़ी company में है।"
+     "text": "अभी ढूँढ रही है। वैसे रिया तो इतनी बड़ी कंपनी में है ना।"
     },
     {
      "speaker": "narrator",
-     "text": "Meera छत पर Riya की stories देखने लगी। Office, cafe, perfect life।"
+     "text": "मीरा चुपचाप छत पर गई, और रिया की स्टोरीज़ देखने लगी। ऑफ़िस, कैफ़े, सब परफ़ेक्ट।"
     },
     {
      "speaker": "meera",
-     "text": "सब settle हो गए। बस मैं पीछे रह गई।"
+     "text": "सब सेटल हो गए। बस मैं ही पीछे रह गई।"
     },
     {
      "speaker": "narrator",
-     "text": "हम अपनी पूरी कहानी, किसी की best photo से मिलाते हैं।"
+     "text": "हम अपनी पूरी कहानी, दूसरों की बेस्ट फ़ोटो से मिलाते हैं।"
+    },
+    {
+     "speaker": "narrator",
+     "text": "तभी रिया पीछे से आई, और धीरे से बोली..."
     },
     {
      "speaker": "riya",
-     "text": "सच बताऊँ? मैं हर Sunday रोती हूँ।"
+     "text": "सच बताऊँ? मैं हर संडे रात को रोती हूँ।"
     },
     {
      "speaker": "meera",
-     "text": "पर तुम्हारी stories तो..."
+     "text": "पर तुम्हारी स्टोरीज़ तो..."
     },
     {
      "speaker": "riya",
-     "text": "Stories में रोना थोड़ी डालते हैं, पगली।"
+     "text": "पगली, स्टोरीज़ में रोना थोड़ी डालते हैं।"
     },
     {
      "speaker": "narrator",
-     "text": "दूसरों से नहीं, दो साल पहले वाले खुद से मिलाओ। लिखो, अब क्या-क्या कर पाते हो।"
+     "text": "तो ख़ुद को दूसरों से नहीं, दो साल पहले वाले ख़ुद से मिलाओ। लिखो, अब क्या-क्या कर पाते हो।"
     },
     {
      "speaker": "meera",
-     "text": "दो साल पहले interview से डरती थी। अब तीन दे चुकी हूँ।"
+     "text": "दो साल पहले इंटरव्यू के नाम से डरती थी। अब तीन दे चुकी हूँ।"
     },
     {
      "speaker": "narrator",
-     "text": "सबकी अपनी timeline है। जो सबसे आगे दिखता है, वो भी कहीं अटका है।"
+     "text": "सबकी अपनी टाइमलाइन है। जो सबसे आगे दिखता है, वो भी कहीं अटका हुआ है।"
     }
    ],
    "shots": [
     {
-     "place": "park",
+     "place": "living_room",
      "time": "evening",
      "cast": [
       {
-       "id": "meera",
-       "x": 0.3,
+       "id": "mummy",
+       "x": 0.25,
        "pose": "stand",
-       "expression": "anxious",
+       "expression": "happy",
        "facing": "right"
       },
       {
-       "id": "mummy",
-       "x": 0.72,
+       "id": "meera",
+       "x": 0.75,
        "pose": "stand",
-       "expression": "happy",
+       "expression": "anxious",
        "facing": "left"
       }
      ],
@@ -1274,36 +1351,34 @@
      ],
      "overlay": {
       "kind": "title",
-      "text": "'और बेटा, job लगी?'"
+      "text": "'और बेटा, जॉब लगी?'"
      },
      "mood": "tense",
      "cut": "cut",
      "line": 0
     },
     {
-     "place": "park",
+     "place": "living_room",
      "time": "evening",
      "cast": [
       {
        "id": "mummy",
-       "x": 0.72,
+       "x": 0.25,
        "pose": "talk",
        "expression": "happy",
-       "facing": "left"
+       "facing": "right"
       },
       {
        "id": "meera",
-       "x": 0.3,
+       "x": 0.75,
        "pose": "stand",
        "expression": "sad",
-       "facing": "right"
+       "facing": "left"
       }
      ],
      "shot": "medium",
      "move": "drift",
-     "fx": [
-      "sparkles"
-     ],
+     "fx": [],
      "overlay": {
       "kind": "none"
      },
@@ -1314,7 +1389,7 @@
     },
     {
      "place": "rooftop",
-     "time": "evening",
+     "time": "night",
      "cast": [
       {
        "id": "meera",
@@ -1332,22 +1407,23 @@
      },
      "mood": "sad",
      "cut": "fade",
+     "focus": "meera",
      "line": 2
     },
     {
      "place": "rooftop",
-     "time": "evening",
+     "time": "night",
      "cast": [
       {
        "id": "meera",
        "x": 0.5,
-       "pose": "head_in_hands",
+       "pose": "hug_self",
        "expression": "sad",
        "facing": "front"
       }
      ],
      "shot": "close",
-     "move": "push_in",
+     "move": "static",
      "fx": [
       "storm_cloud"
      ],
@@ -1356,6 +1432,7 @@
      },
      "mood": "sad",
      "cut": "cut",
+     "focus": "meera",
      "line": 3
     },
     {
@@ -1365,19 +1442,17 @@
       {
        "id": "meera",
        "x": 0.5,
-       "pose": "stand",
+       "pose": "phone",
        "expression": "sad",
        "facing": "front"
       }
      ],
      "shot": "wide",
-     "move": "drift",
-     "fx": [
-      "sparkles"
-     ],
+     "move": "pull_out",
+     "fx": [],
      "overlay": {
       "kind": "keypoint",
-      "text": "अपनी पूरी कहानी vs उनकी best photo"
+      "text": "पूरी कहानी बनाम उनकी बेस्ट फ़ोटो"
      },
      "mood": "mystery",
      "cut": "fade",
@@ -1390,27 +1465,26 @@
       {
        "id": "meera",
        "x": 0.3,
-       "pose": "sit",
+       "pose": "stand",
        "expression": "surprised",
        "facing": "right"
       },
       {
        "id": "riya",
-       "x": 0.72,
-       "pose": "talk",
+       "x": 0.7,
+       "pose": "walk",
        "expression": "sad",
        "facing": "left"
       }
      ],
-     "shot": "medium",
-     "move": "push_in",
+     "shot": "wide",
+     "move": "drift",
      "fx": [],
      "overlay": {
       "kind": "none"
      },
-     "mood": "sad",
+     "mood": "mystery",
      "cut": "fade",
-     "focus": "riya",
      "line": 5
     },
     {
@@ -1420,27 +1494,27 @@
       {
        "id": "meera",
        "x": 0.3,
-       "pose": "talk",
+       "pose": "stand",
        "expression": "surprised",
        "facing": "right"
       },
       {
        "id": "riya",
-       "x": 0.72,
-       "pose": "sit",
+       "x": 0.7,
+       "pose": "talk",
        "expression": "sad",
        "facing": "left"
       }
      ],
      "shot": "close",
-     "move": "drift",
+     "move": "push_in",
      "fx": [],
      "overlay": {
       "kind": "none"
      },
      "mood": "sad",
      "cut": "cut",
-     "focus": "meera",
+     "focus": "riya",
      "line": 6
     },
     {
@@ -1448,31 +1522,29 @@
      "time": "night",
      "cast": [
       {
-       "id": "riya",
-       "x": 0.72,
-       "pose": "talk",
-       "expression": "happy",
-       "facing": "left"
-      },
-      {
        "id": "meera",
        "x": 0.3,
-       "pose": "sit",
-       "expression": "happy",
+       "pose": "talk",
+       "expression": "surprised",
        "facing": "right"
+      },
+      {
+       "id": "riya",
+       "x": 0.7,
+       "pose": "stand",
+       "expression": "sad",
+       "facing": "left"
       }
      ],
      "shot": "medium",
-     "move": "drift",
-     "fx": [
-      "sparkles"
-     ],
+     "move": "static",
+     "fx": [],
      "overlay": {
       "kind": "none"
      },
-     "mood": "upbeat",
+     "mood": "sad",
      "cut": "cut",
-     "focus": "riya",
+     "focus": "meera",
      "line": 7
     },
     {
@@ -1482,16 +1554,41 @@
       {
        "id": "meera",
        "x": 0.3,
-       "pose": "sit",
-       "expression": "calm",
+       "pose": "stand",
+       "expression": "sad",
        "facing": "right"
       },
       {
        "id": "riya",
-       "x": 0.72,
-       "pose": "sit",
+       "x": 0.7,
+       "pose": "talk",
        "expression": "calm",
        "facing": "left"
+      }
+     ],
+     "shot": "medium",
+     "move": "push_in",
+     "fx": [
+      "heart_glow"
+     ],
+     "overlay": {
+      "kind": "none"
+     },
+     "mood": "hopeful",
+     "cut": "cut",
+     "focus": "riya",
+     "line": 8
+    },
+    {
+     "place": "bedroom",
+     "time": "day",
+     "cast": [
+      {
+       "id": "meera",
+       "x": 0.5,
+       "pose": "sit",
+       "expression": "calm",
+       "facing": "front"
       }
      ],
      "shot": "wide",
@@ -1500,18 +1597,18 @@
      "overlay": {
       "kind": "list",
       "items": [
-       "पिछले खुद से मिलाओ",
-       "लिखो: अब क्या-क्या कर पाते हो",
-       "उनकी timeline, तुम्हारी timeline"
+       "दो साल पहले वाला 'मैं'",
+       "अब क्या-क्या कर पाता हूँ",
+       "तीन चीज़ें लिखो"
       ]
      },
      "mood": "hopeful",
-     "cut": "cut",
-     "line": 8
+     "cut": "wipe",
+     "line": 9
     },
     {
-     "place": "rooftop",
-     "time": "night",
+     "place": "bedroom",
+     "time": "day",
      "cast": [
       {
        "id": "meera",
@@ -1524,64 +1621,55 @@
      "shot": "close",
      "move": "push_in",
      "fx": [
-      "heart_glow"
+      "sparkles"
      ],
      "overlay": {
       "kind": "none"
      },
      "mood": "hopeful",
      "cut": "cut",
-     "line": 9
+     "focus": "meera",
+     "line": 10
     },
     {
      "place": "rooftop",
-     "time": "night",
+     "time": "dawn",
      "cast": [
       {
        "id": "meera",
-       "x": 0.3,
+       "x": 0.42,
        "pose": "hug",
        "expression": "happy",
        "facing": "right"
       },
       {
        "id": "riya",
-       "x": 0.72,
+       "x": 0.58,
        "pose": "hug",
        "expression": "happy",
        "facing": "left"
       }
      ],
-     "shot": "wide",
+     "shot": "medium",
      "move": "pull_out",
      "fx": [
-      "sparkles",
-      "petals"
+      "heart_glow"
      ],
      "overlay": {
       "kind": "none"
      },
      "mood": "hopeful",
-     "cut": "cut",
-     "line": 10
+     "cut": "fade",
+     "line": 11
     }
    ],
-   "question": "तुम्हें सबसे ज़्यादा किससे compare किया गया?",
-   "caption": "जो सबसे आगे दिखता है, वो भी कहीं अटका है। ये उस cousin को भेजो जिससे तुम्हें हमेशा compare किया गया।",
-   "hashtags": [
-    "#comparison",
-    "#indianfamily",
-    "#mentalhealthindia",
-    "#hindi",
-    "#quarterlifecrisis"
-   ]
+   "hook": "शादी में हर रिश्तेदार का बस एक ही सवाल था: और बेटा, जॉब लगी?"
   },
   {
    "language": "hi",
-   "title": "सत्रह बार 'हाँ', खुद को एक बार भी नहीं",
+   "title": "सत्रह बार 'हाँ', ख़ुद को एक बार भी नहीं",
    "format": "story",
    "topic": "People-pleasing; pause before yes with 'let me check and get back to you'",
-   "hook": "इस हफ़्ते Aarav ने सत्रह बार 'हाँ' कहा। खुद को एक बार भी नहीं।",
    "turn": "When Aarav finally says no, Neha simply says 'of course, Tuesday is perfect' - the fear lasted three seconds.",
    "callback": "Saying no is not rude; it is a small yes to yourself.",
    "cast": [
@@ -1598,14 +1686,23 @@
      "role": "teammate"
     }
    ],
+   "question": "तुमने आख़िरी बार 'ना' कब बोला था?",
+   "caption": "'ना' बोलना रूड नहीं है, ये अपने लिए एक छोटा सा 'हाँ' है। उस दोस्त को भेजो जो कभी मना नहीं कर पाता।",
+   "hashtags": [
+    "#peoplepleaser",
+    "#boundaries",
+    "#corporatelife",
+    "#hindi",
+    "#mentalhealthindia"
+   ],
    "lines": [
     {
      "speaker": "narrator",
-     "text": "इस हफ़्ते Aarav ने सत्रह बार 'हाँ' कहा। खुद को एक बार भी नहीं।"
+     "text": "इस हफ़्ते आरव ने सत्रह बार हाँ बोला। और ख़ुद को, एक बार भी नहीं।"
     },
     {
      "speaker": "neha",
-     "text": "Aarav, बस ये छोटा सा deck... Monday तक? Please?"
+     "text": "आरव, बस ये छोटा सा डेक... मंडे तक हो जाएगा ना? प्लीज़?"
     },
     {
      "speaker": "aarav",
@@ -1613,37 +1710,37 @@
     },
     {
      "speaker": "narrator",
-     "text": "बात थी। Kabir का birthday, Mummy का call, और पूरे weekend की नींद।"
+     "text": "पर बात थी। उस वीकेंड कबीर का बर्थडे था, मम्मी का फ़ोन आना था, और नींद भी पूरी नहीं हुई थी।"
     },
     {
      "speaker": "narrator",
-     "text": "बचपन से सीखा: अच्छे बच्चे मना नहीं करते। तो 'ना' से डर लगता है।"
+     "text": "बचपन से सिखाया गया कि अच्छे बच्चे मना नहीं करते। इसीलिए ना बोलने से डर लगता है।"
     },
     {
      "speaker": "narrator",
-     "text": "अगली बार 'हाँ' से पहले बोलो: 'मैं check करके बताता हूँ।' फिर सोचो, सच में time है?"
+     "text": "तो अगली बार हाँ से पहले बस इतना कहो: मैं चेक करके बताता हूँ। फिर सोचो, क्या सच में टाइम है?"
     },
     {
      "speaker": "aarav",
-     "text": "Neha, इस weekend नहीं हो पाएगा। Tuesday चलेगा?"
+     "text": "नेहा, इस वीकेंड नहीं हो पाएगा। ट्यूज़डे तक चलेगा?"
     },
     {
      "speaker": "neha",
-     "text": "अरे हाँ, बिल्कुल! Tuesday perfect है।"
+     "text": "अरे हाँ, बिल्कुल! ट्यूज़डे परफ़ेक्ट है।"
     },
     {
      "speaker": "narrator",
-     "text": "जिस 'ना' से Aarav सालों से डरता था, वो तीन second में ख़त्म।"
+     "text": "जिस ना से आरव सालों से डरता था, वो बस तीन सेकंड में ख़त्म हो गया।"
     },
     {
      "speaker": "narrator",
-     "text": "'ना' बोलना rude नहीं है। ये अपने लिए एक छोटा सा 'हाँ' है।"
+     "text": "ना बोलना रूड नहीं है। ये अपने लिए एक छोटा सा हाँ है।"
     }
    ],
    "shots": [
     {
      "place": "office",
-     "time": "evening",
+     "time": "day",
      "cast": [
       {
        "id": "aarav",
@@ -1658,7 +1755,7 @@
      "fx": [],
      "overlay": {
       "kind": "title",
-      "text": "17 बार 'हाँ'। खुद को 0।"
+      "text": "सत्रह बार 'हाँ'"
      },
      "mood": "tense",
      "cut": "cut",
@@ -1666,21 +1763,21 @@
     },
     {
      "place": "office",
-     "time": "evening",
+     "time": "day",
      "cast": [
       {
-       "id": "neha",
-       "x": 0.72,
-       "pose": "talk",
-       "expression": "happy",
-       "facing": "left"
-      },
-      {
        "id": "aarav",
-       "x": 0.3,
+       "x": 0.25,
        "pose": "sit",
        "expression": "neutral",
        "facing": "right"
+      },
+      {
+       "id": "neha",
+       "x": 0.75,
+       "pose": "talk",
+       "expression": "hopeful",
+       "facing": "left"
       }
      ],
      "shot": "medium",
@@ -1689,35 +1786,33 @@
      "overlay": {
       "kind": "none"
      },
-     "mood": "upbeat",
+     "mood": "tense",
      "cut": "cut",
      "focus": "neha",
      "line": 1
     },
     {
      "place": "office",
-     "time": "evening",
+     "time": "day",
      "cast": [
       {
        "id": "aarav",
-       "x": 0.3,
+       "x": 0.25,
        "pose": "talk",
-       "expression": "anxious",
+       "expression": "happy",
        "facing": "right"
       },
       {
        "id": "neha",
-       "x": 0.72,
+       "x": 0.75,
        "pose": "stand",
        "expression": "happy",
        "facing": "left"
       }
      ],
      "shot": "close",
-     "move": "push_in",
-     "fx": [
-      "thought_cloud"
-     ],
+     "move": "static",
+     "fx": [],
      "overlay": {
       "kind": "none"
      },
@@ -1727,7 +1822,7 @@
      "line": 2
     },
     {
-     "place": "office",
+     "place": "bedroom",
      "time": "night",
      "cast": [
       {
@@ -1739,7 +1834,7 @@
       }
      ],
      "shot": "medium",
-     "move": "pan_right",
+     "move": "push_in",
      "fx": [
       "storm_cloud"
      ],
@@ -1747,7 +1842,8 @@
       "kind": "none"
      },
      "mood": "sad",
-     "cut": "cut",
+     "cut": "fade",
+     "focus": "aarav",
      "line": 3
     },
     {
@@ -1764,20 +1860,18 @@
      ],
      "shot": "wide",
      "move": "pull_out",
-     "fx": [
-      "sparkles"
-     ],
+     "fx": [],
      "overlay": {
       "kind": "keypoint",
-      "text": "'ना' बोला तो लोग दूर हो जाएँगे?"
+      "text": "'अच्छे बच्चे मना नहीं करते'"
      },
      "mood": "mystery",
      "cut": "fade",
      "line": 4
     },
     {
-     "place": "office",
-     "time": "day",
+     "place": "rooftop",
+     "time": "evening",
      "cast": [
       {
        "id": "aarav",
@@ -1793,13 +1887,13 @@
      "overlay": {
       "kind": "list",
       "items": [
-       "तुरंत 'हाँ' मत बोलो",
-       "'मैं check करके बताता हूँ'",
-       "पूछो: क्या सच में time है?"
+       "'मैं चेक करके बताता हूँ'",
+       "सच में टाइम है?",
+       "नहीं तो: दूसरा दिन दो"
       ]
      },
-     "mood": "calm",
-     "cut": "fade",
+     "mood": "hopeful",
+     "cut": "wipe",
      "line": 5
     },
     {
@@ -1808,14 +1902,14 @@
      "cast": [
       {
        "id": "aarav",
-       "x": 0.3,
+       "x": 0.25,
        "pose": "talk",
-       "expression": "neutral",
+       "expression": "anxious",
        "facing": "right"
       },
       {
        "id": "neha",
-       "x": 0.72,
+       "x": 0.75,
        "pose": "stand",
        "expression": "neutral",
        "facing": "left"
@@ -1828,7 +1922,7 @@
       "kind": "none"
      },
      "mood": "tense",
-     "cut": "cut",
+     "cut": "fade",
      "focus": "aarav",
      "line": 6
     },
@@ -1837,22 +1931,22 @@
      "time": "day",
      "cast": [
       {
-       "id": "neha",
-       "x": 0.72,
-       "pose": "talk",
-       "expression": "happy",
-       "facing": "left"
-      },
-      {
        "id": "aarav",
-       "x": 0.3,
+       "x": 0.25,
        "pose": "stand",
        "expression": "surprised",
        "facing": "right"
+      },
+      {
+       "id": "neha",
+       "x": 0.75,
+       "pose": "talk",
+       "expression": "happy",
+       "facing": "left"
       }
      ],
-     "shot": "close",
-     "move": "drift",
+     "shot": "medium",
+     "move": "static",
      "fx": [
       "sparkles"
      ],
@@ -1871,21 +1965,22 @@
       {
        "id": "aarav",
        "x": 0.5,
-       "pose": "stand",
-       "expression": "surprised",
+       "pose": "cheer",
+       "expression": "happy",
        "facing": "front"
       }
      ],
      "shot": "close",
      "move": "push_in",
      "fx": [
-      "light_rays"
+      "sparkles"
      ],
      "overlay": {
       "kind": "none"
      },
-     "mood": "hopeful",
+     "mood": "upbeat",
      "cut": "cut",
+     "focus": "aarav",
      "line": 8
     },
     {
@@ -1895,15 +1990,14 @@
       {
        "id": "aarav",
        "x": 0.5,
-       "pose": "walk",
-       "expression": "happy",
+       "pose": "breathe",
+       "expression": "hopeful",
        "facing": "front"
       }
      ],
      "shot": "wide",
      "move": "pull_out",
      "fx": [
-      "petals",
       "light_rays"
      ],
      "overlay": {
@@ -1914,15 +2008,7 @@
      "line": 9
     }
    ],
-   "question": "तुमने आख़िरी बार 'ना' कब बोला था?",
-   "caption": "'ना' बोलना rude नहीं है, ये अपने लिए एक छोटा सा 'हाँ' है। उस दोस्त को भेजो जो कभी मना नहीं कर पाता।",
-   "hashtags": [
-    "#peoplepleaser",
-    "#boundaries",
-    "#corporatelife",
-    "#hindi",
-    "#mentalhealthindia"
-   ]
+   "hook": "इस हफ़्ते आरव ने सत्रह बार हाँ बोला। और ख़ुद को, एक बार भी नहीं।"
   }
  ]
 }

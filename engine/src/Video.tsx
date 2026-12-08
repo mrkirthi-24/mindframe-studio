@@ -17,9 +17,9 @@ export const Video: React.FC<{plan: Plan}> = ({plan}) => {
       {plan.style === '3d' ? (
         <Scene3D plan={plan} beat={beat} t={t} />
       ) : (
-        <Scene2D plan={plan} beat={beat} index={index} t={t} art={plan.style === 'anime' ? 'anime' : 'flat'} />
+        <Scene2D plan={plan} beat={beat} index={index} t={t} art={plan.style === 'anime' ? 'anime' : plan.style === 'toon' ? 'toon' : 'flat'} />
       )}
-      <Grade plan={plan} strength={plan.style === 'anime' ? 0.25 : 0.32} />
+      <Grade plan={plan} strength={plan.style === 'anime' ? 0.25 : plan.style === 'toon' ? 0.18 : 0.32} />
       <OverlayCard plan={plan} beat={beat} t={t} />
       <Captions plan={plan} t={t} />
       <Brand plan={plan} />

@@ -33,18 +33,18 @@ def voices_for(cfg, script):
     v = cfg["voice"]
     fixed = channel_cast(cfg)
     out = {"narrator": v["narrator"]}
-    taken = [v["narrator"]]
+    taken = {v["narrator"]["edge"]}  # compare by edge voice name: cast entries carry extra keys (rate)
     for c in script["cast"]:
         own = (fixed.get(c["id"]) or {}).get("voice") or c.get("voice")
         if isinstance(own, dict) and own.get("edge"):
             out[c["id"]] = own
-            taken.append(own)
+            taken.add(own["edge"])
     for c in script["cast"]:
         if c["id"] in out:
             continue
         pool = v["male"] if c["gender"] == "male" else v["female"]
-        out[c["id"]] = next((p for p in pool if p not in taken), pool[len(taken) % len(pool)])
-        taken.append(out[c["id"]])
+        out[c["id"]] = next((p for p in pool if p["edge"] not in taken), pool[len(taken) % len(pool)])
+        taken.add(out[c["id"]]["edge"])
     return out
 
 
@@ -121,20 +121,49 @@ def trim_silence(x, marks, head=0.08, tail=0.25, floor=0.01):
     return x[a:b], [(w, max(0.0, s - off), max(0.0, e - off)) for w, s, e in marks]
 
 
+# Gentle voice chain: cut rumble, a little warmth and presence, soften harsh "s", even out loud and quiet words,
+# and a very small room so the voices sound recorded in one place instead of dry text-to-speech. Time-neutral:
+# word timings stay where they are.
+POLISH = (
+    "highpass=f=80,"
+    "equalizer=f=180:t=q:w=1.0:g=2,"
+    "equalizer=f=3200:t=q:w=1.4:g=1.5,"
+    "equalizer=f=7500:t=q:w=1.0:g=-1.5,"
+    "deesser=i=0.4,"
+    "acompressor=threshold=-20dB:ratio=2.2:attack=10:release=140:makeup=1.5,"
+    "aecho=0.85:0.6:23|41:0.07|0.04"
+)
+
+
+def polish(x):
+    """run the voice track through POLISH (ffmpeg); returns the input unchanged if ffmpeg fails"""
+    try:
+        pcm = (np.clip(x, -1, 1) * 32767).astype("<i2").tobytes()
+        out = subprocess.run(
+            ["ffmpeg", "-v", "error", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "pipe:0", "-af", POLISH, "-f", "s16le", "-ar", str(SR), "-ac", "1", "pipe:1"],
+            input=pcm, capture_output=True, check=True,
+        ).stdout
+        y = np.frombuffer(out, dtype="<i2").astype(np.float32) / 32768.0
+        return y[: len(x)] if len(y) >= len(x) else np.concatenate([y, np.zeros(len(x) - len(y), np.float32)])
+    except Exception as e:  # the raw voice is still fine
+        log(f"voice: polish skipped ({e!r})", "WARN")
+        return x
+
+
 def _edge_all(lines, voices, rate):
     async def go():
-        sem = asyncio.Semaphore(4)
+        sem = asyncio.Semaphore(3)
 
         async def one(ln):
             async with sem:
-                for attempt in range(3):
+                for attempt in range(6):
                     try:
                         v = voices[ln["speaker"]]
                         return await _edge_line(ln["text"], v["edge"], v.get("rate", rate), v.get("pitch", "+0Hz"))
-                    except Exception as e:  # network hiccup: retry, then give up on edge for the whole video
-                        if attempt == 2:
+                    except Exception as e:  # the service drops ~1 request in 20 (close code 1006): retry, then give up on edge for the whole video
+                        if attempt == 5:
                             raise VoiceError(f"edge-tts failed: {e!r}") from None
-                        await asyncio.sleep(2 * (attempt + 1))
+                        await asyncio.sleep(1.5 * (attempt + 1))
 
         return await asyncio.gather(*(one(ln) for ln in lines))
 
@@ -223,7 +252,7 @@ def synth(cfg, script, out_dir, engine="auto"):
         pause = gap + (0.25 if ln["text"].rstrip().endswith(("?", "...", "…")) else 0) + (0.15 if ln["speaker"] != (lines[i + 1]["speaker"] if i + 1 < len(lines) else "") else 0)
         chunks.append(np.zeros(int(pause * SR), np.float32))
         t += dur + pause
-    wav = np.concatenate(chunks)
+    wav = polish(np.concatenate(chunks)) if used in ("edge", "kokoro") else np.concatenate(chunks)
     peak = float(np.max(np.abs(wav))) or 1.0
     wav = wav / peak * 0.89
     sf.write(out_dir / "voice.wav", wav, SR, subtype="PCM_16")

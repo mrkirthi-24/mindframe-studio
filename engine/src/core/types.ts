@@ -1,7 +1,7 @@
 // The shot plan: ONE format for every style. Python (studio/compiler.py) writes it, every style renders it.
 // Every id below is a closed vocabulary: studio/compiler.py maps anything else onto the nearest valid id.
 
-export type Style = '2d' | 'anime' | '3d';
+export type Style = '2d' | 'anime' | '3d' | 'toon';
 
 export type Place =
   | 'bedroom'
@@ -69,7 +69,7 @@ export type Word = {w: string; s: number; e: number};
 export type Look = {
   skin: string;
   hair: string;
-  hairStyle: 'short' | 'bob' | 'long' | 'bun' | 'curly' | 'spiky' | 'bald';
+  hairStyle: 'short' | 'bob' | 'long' | 'bun' | 'curly' | 'spiky' | 'bald' | 'receding';
   top: string;
   bottom: string;
   accent: string;
@@ -77,6 +77,12 @@ export type Look = {
   height: number; // 0.85..1.1 relative
   glasses?: boolean;
   beard?: boolean;
+  // toon style only (other styles ignore them)
+  head?: 'round' | 'square' | 'oval' | 'wide' | 'tall';
+  outfit?: 'tee' | 'shirt' | 'hoodie' | 'kurti' | 'saree';
+  mustache?: boolean;
+  bindi?: boolean;
+  earrings?: boolean;
 };
 
 export type CastMember = {id: string; name: string; look: Look};

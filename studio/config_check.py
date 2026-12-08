@@ -3,7 +3,7 @@
 import re
 import zoneinfo
 
-STYLES = ("2d", "anime", "3d")
+STYLES = ("2d", "anime", "3d", "toon")
 TIME = re.compile(r"([01]\d|2[0-3]):[0-5]\d")
 
 

@@ -11,9 +11,16 @@ Every AI (writer, critic, director, judge) reads this file first. These rules ou
 - Tone: warm, calm, honest, a little playful. Like a kind elder sibling who studied psychology, not a doctor or a guru.
 
 ## Language (channel.language in config.yaml)
-- hi: write natural spoken **Hinglish in Devanagari**: Hindi sentences with the English words young Indians really say
-  (office, job, marks, interview, manager, group chat, appraisal, overthinking, anxiety, sorry) kept in Latin letters.
-  Example: "Office में आज फिर manager ने 'quick call' बोला।" Not shuddh/textbook Hindi, not full English.
+- hi: write the way young Indians **talk**, all in Devanagari. The English words they really say stay, but are
+  spelled in Devanagari (ऑफ़िस, जॉब, मैनेजर, इंटरव्यू, मैसेज, ग्रुप, अप्रेज़ल, ओवरथिंकिंग, सॉरी), so the voice never
+  jumps between a Hindi and an English accent mid-sentence. Not shuddh/textbook Hindi ("अत्यंत", "किंतु", "हेतु"),
+  not full English.
+- **Flow like someone telling a friend a story**, not like headlines. Full spoken sentences joined by the little
+  words people use: "तो", "और फिर", "पर", "क्योंकि", "अब सोचो", "पता है क्या?", "बस". Each line picks up from the
+  one before it. Bad (choppy notes): "आवाज़ बदली, सवाल वही। बचपन की बात, inner critic।" Good: "आवाज़ मैनेजर की थी,
+  पर सवाल वही बचपन वाला। जो बात हम बार-बार सुनते हैं, वही धीरे-धीरे हमारे अंदर की आवाज़ बन जाती है।"
+- Say a time jump or a new place in words ("बारह साल बाद...", "उसी रात...", "उधर पुणे में...") so the story never
+  skips a step the viewer has to guess.
 - Numbers the voice speaks: write them as words in Devanagari ("बानवे", "दो बजकर सात मिनट").
 - Use "तुम" to talk to the viewer (warm, close). Characters talk like real families: "बेटा", "भाई", "यार", "अरे".
 - Titles, captions, card text and the comment question in the same Hinglish. Hashtags in English.

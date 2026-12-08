@@ -1,4 +1,4 @@
-// One beat of a 2D-style video (flat or anime): painted set + cast under a moving camera, effects on top.
+// One beat of a 2D-style video (flat, anime or toon): painted set + cast under a moving camera, effects on top.
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import type {Actor, Beat, Plan} from '../../core/types';
@@ -8,6 +8,8 @@ import {hash} from '../../core/util';
 import {Set2D, Seat, type Art} from './Set2D';
 import {Character2D} from './Character2D';
 import {CharacterAnime} from '../anime/CharacterAnime';
+import {CharacterToon} from '../toon2d/CharacterToon';
+import {toonHeadY} from '../toon2d/toonRig';
 import {ActorFx, ScreenFx} from './Fx2D';
 import {brandSpot} from '../../core/Overlays';
 
@@ -20,6 +22,10 @@ export const Scene2D: React.FC<{plan: Plan; beat: Beat; index: number; t: number
   const bed = def.items.find((i) => i.thing === 'bed');
   const Char = art === 'anime' ? CharacterAnime : Character2D;
   const anime = art === 'anime';
+  const toon = art === 'toon';
+  const before = index > 0 ? plan.beats[index - 1] : undefined;
+  const same = before && before.place === beat.place ? before : undefined;
+  const talker = beat.cast.find((a) => a.talking && a.speech?.length);
   const id = `${index}`;
   // where an actor stands (or lies) and where their head is, in set space
   const spot = (a: Actor) => {
@@ -31,7 +37,8 @@ export const Scene2D: React.FC<{plan: Plan; beat: Beat; index: number; t: number
         lieY = ground - 32 * unit;
       } else lieY = ground - 11 * unit;
     }
-    const headY = a.pose === 'lie' ? (lieY ?? ground) - 10 * unit : ground - (a.pose === 'sit' ? 74 : 88) * unit;
+    const look = toon && a.pose !== 'lie' ? plan.cast.find((c) => c.id === a.id)?.look : undefined;
+    const headY = a.pose === 'lie' ? (lieY ?? ground) - 10 * unit : look ? ground + toonHeadY(look, a.pose) * unit : ground - (a.pose === 'sit' ? 74 : 88) * unit;
     return {x, lieY, headY};
   };
   const focus = beat.focus ? beat.cast.find((a) => a.id === beat.focus) : beat.cast[0];
@@ -43,7 +50,7 @@ export const Scene2D: React.FC<{plan: Plan; beat: Beat; index: number; t: number
   });
   // auto anime flourish: a surprised close-up gets speed lines
   const fx = [...beat.fx];
-  if (anime && beat.shot === 'close' && beat.cast.some((a) => a.expression === 'surprised') && !fx.includes('speed_lines')) fx.push('speed_lines');
+  if ((anime || toon) && beat.shot === 'close' && beat.cast.some((a) => a.expression === 'surprised') && !fx.includes('speed_lines')) fx.push('speed_lines');
   return (
     <AbsoluteFill>
       <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute'}}>
@@ -58,13 +65,33 @@ export const Scene2D: React.FC<{plan: Plan; beat: Beat; index: number; t: number
             return (
               <g key={a.id + i}>
                 {seat && <Seat x={x} ground={ground} u={unit} color={def.accent} art={art} />}
-                <Char actor={a} who={who} x={x} ground={ground} u={unit} t={t} tBeat={t - beat.start} seed={seed} lieY={lieY} />
+                {toon ? (
+                  <CharacterToon
+                    actor={a}
+                    who={who}
+                    x={x}
+                    ground={ground}
+                    u={unit}
+                    t={t}
+                    tBeat={t - beat.start}
+                    seed={seed}
+                    lieY={lieY}
+                    words={plan.words}
+                    prev={(() => {
+                      const pa = same?.cast.find((b) => b.id === a.id);
+                      return pa && same ? {actor: pa, tEnd: same.end - same.start} : undefined;
+                    })()}
+                    lookAt={talker && talker.id !== a.id ? Math.sign(spot(talker).x - x) : 0}
+                  />
+                ) : (
+                  <Char actor={a} who={who} x={x} ground={ground} u={unit} t={t} tBeat={t - beat.start} seed={seed} lieY={lieY} />
+                )}
               </g>
             );
           })}
         </g>
         {focus && fs && (
-          <ActorFx fx={fx} hx={headX(focus, fs.x)} hy={fs.headY} u={unit} t={t} anime={anime} cam={cam} W={W} H={H} brand={brandSpot(plan).box} others={others} />
+          <ActorFx fx={fx} hx={headX(focus, fs.x)} hy={fs.headY} u={unit} t={t} anime={anime} cam={cam} W={W} H={H} brand={brandSpot(plan).box} others={others} chest={toon ? 21 : 30} />
         )}
         <ScreenFx fx={fx} W={W} H={H} t={t} anime={anime} />
       </svg>

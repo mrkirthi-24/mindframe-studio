@@ -51,7 +51,7 @@ Then follow [tools/meta_tokens.py](tools/meta_tokens.py). It turns a short-lived
 ## 4. Schedule and look (`config.yaml`)
 
 - `schedule.times` and `schedule.timezone`: when posts go out. Keep at least 3 hours between slots, because long 3D videos take a while to render.
-- `styles.rotate`: the order of styles, for example `["2d", "anime", "3d"]` or just `["anime"]`.
+- `styles.rotate`: the order of styles, for example `["toon", "2d", "anime", "3d"]` or just `["toon"]`.
 - `lengths`: length bands and how often each is used. Videos up to 180 s are vertical 9:16 (Shorts and Reels). Longer ones are horizontal 16:9 (normal YouTube videos), unless you set `frame: vertical`.
 - `channel.*`: name, brand tag, follow line and **help_line**. The help line shows on every end card, so put your audience's crisis lines there.
 - `voice.*`: edge-tts voice names (`edge-tts --list-voices`) and Kokoro fallback voices.
