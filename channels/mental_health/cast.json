@@ -1,5 +1,5 @@
 {
-  "note": "Recurring characters. Same id = same look and same voice in every video, so viewers recognise them. Rename or redesign a character here and every future video follows. Every AI writer reads the bios and arcs, so keep them true to what has already happened on the page. look.head/outfit/mustache/bindi/earrings shape the toon style; voice = one edge voice per character at its natural pitch (no pitch shifting: it made voices sound fake).",
+  "note": "Recurring characters. Same id = same look and same voice in every video, so viewers recognise them. Rename or redesign a character here and every future video follows. Every AI writer reads the bios and arcs, so keep them true to what has already happened on the page. look.head/outfit/mustache/bindi/earrings shape the toon style; voice.parler = the Indic Parler-TTS description (the first word names one of the model's fixed speakers, so the voice stays the same in every video; keep speakers unique); voice.edge / voice.kokoro = fallback voices, at natural pitch (no pitch shifting: it made voices sound fake).",
   "world": "The Sharma family from Indore. Aarav (26) moved to Bengaluru for a software job; his sister Meera (23) just finished college in Indore and is looking for her first job. Papa and Mummy still live in Indore. Kabir is Aarav's college best friend, now in Pune.",
   "cast": [
     {
@@ -25,6 +25,7 @@
         "outfit": "tee"
       },
       "voice": {
+        "parler": "Rohit, a young man, speaks in a natural Indian accent with a moderate pitch, a calm pace and a slightly expressive, gentle tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
         "edge": "en-US-BrianMultilingualNeural",
         "rate": "+0%",
         "kokoro": "hm_omega"
@@ -53,6 +54,7 @@
         "earrings": true
       },
       "voice": {
+        "parler": "Divya, a young woman, speaks in a natural Indian accent with a moderate pitch, a calm pace and a slightly expressive, warm tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
         "edge": "en-US-AvaMultilingualNeural",
         "rate": "+0%",
         "kokoro": "hf_beta"
@@ -82,6 +84,7 @@
         "mustache": true
       },
       "voice": {
+        "parler": "Aman, a middle-aged man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice at a calm, slightly slow pace and a steady tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
         "edge": "en-AU-WilliamMultilingualNeural",
         "rate": "-4%",
         "kokoro": "hm_psi"
@@ -111,6 +114,7 @@
         "earrings": true
       },
       "voice": {
+        "parler": "Rani, a middle-aged woman in her fifties, speaks in a natural Indian accent with a slightly low-pitched, warm voice at a calm pace and a caring tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
         "edge": "pt-BR-ThalitaMultilingualNeural",
         "rate": "-2%",
         "kokoro": "hf_alpha"
@@ -139,6 +143,7 @@
         "outfit": "hoodie"
       },
       "voice": {
+        "parler": "Nikhil, a young man, speaks in a natural Indian accent with a moderate pitch, a lively pace and a cheerful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
         "edge": "it-IT-GiuseppeMultilingualNeural",
         "rate": "+4%",
         "kokoro": "hm_omega"
@@ -167,6 +172,7 @@
         "earrings": true
       },
       "voice": {
+        "parler": "Sunita, a young woman, speaks in a natural Indian accent with a moderate pitch, a calm pace and a soft, slightly expressive tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
         "edge": "en-US-EmmaMultilingualNeural",
         "rate": "+0%",
         "kokoro": "hf_beta"
@@ -194,6 +200,7 @@
         "outfit": "kurti"
       },
       "voice": {
+        "parler": "Neha, a young woman, speaks in a natural Indian accent with a moderate pitch, a slightly fast pace and a friendly, expressive tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
         "edge": "hi-IN-SwaraNeural",
         "rate": "+4%",
         "kokoro": "hf_beta"

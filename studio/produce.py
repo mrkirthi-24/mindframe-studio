@@ -168,7 +168,7 @@ def main(argv):
     ap.add_argument("--style", default=None)
     ap.add_argument("--length", default=None)
     ap.add_argument("--script", default=None, help="your own script JSON (same shape as channels/*/offline_scripts.json)")
-    ap.add_argument("--voice", default="auto", choices=["auto", "edge", "kokoro", "fake"])
+    ap.add_argument("--voice", default="auto", choices=["auto", "parler", "edge", "kokoro", "fake"])
     ap.add_argument("--no-judge", action="store_true")
     ap.add_argument("--vid")
     ap.add_argument("--range")

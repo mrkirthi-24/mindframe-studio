@@ -23,6 +23,22 @@ This is one line of JSON listing your free provider keys. Add as many as you hav
 
 Without this secret, videos still get made, but they use the offline script bank and the automatic director. To check your keys, open Actions → Make video with "test" unticked and read the "Start free models" step.
 
+## 1b. Native Hindi voices: `HF_TOKEN`
+
+The voices come from **Indic Parler-TTS** (ai4bharat, free and open, runs on the GitHub runner's CPU). Its model is
+free but gated on Hugging Face, so the bot needs a token from an account that accepted its terms:
+
+1. Make a free account at huggingface.co and open huggingface.co/ai4bharat/indic-parler-tts. Click **Agree and access
+   repository**. The page should then say you have been granted access.
+2. huggingface.co/settings/tokens → **Create new token** → type **Read** → copy it. (A "fine-grained" token works only
+   if you tick "Read access to contents of all public gated repos you can access".)
+3. Add it as the secret `HF_TOKEN`.
+
+The first run downloads the model (~3.8 GB, about a minute on GitHub) and caches it. Without this secret, or if the
+download fails, videos still get made with the edge-tts voices; the "Install" step of Make video then shows a warning.
+Parler takes roughly 5-10 minutes of CPU per minute of speech on a GitHub runner (estimate: 2.2 s per second of
+speech was measured on an M4 Pro Mac; the runner's 4 vCPUs are slower).
+
 ## 2. YouTube: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`
 
 Follow the steps at the top of [tools/youtube_auth.py](tools/youtube_auth.py). In short:
@@ -54,7 +70,7 @@ Then follow [tools/meta_tokens.py](tools/meta_tokens.py). It turns a short-lived
 - `styles.rotate`: the order of styles, for example `["toon", "2d", "anime", "3d"]` or just `["toon"]`.
 - `lengths`: length bands and how often each is used. Videos up to 180 s are vertical 9:16 (Shorts and Reels). Longer ones are horizontal 16:9 (normal YouTube videos), unless you set `frame: vertical`.
 - `channel.*`: name, brand tag, follow line and **help_line**. The help line shows on every end card, so put your audience's crisis lines there.
-- `voice.*`: edge-tts voice names (`edge-tts --list-voices`) and Kokoro fallback voices.
+- `voice.*`: `engine` (parler or edge), then per voice a Parler description (its first word is one of the model's fixed speakers, e.g. Rohit, Divya, Aman, Rani for Hindi), an edge-tts fallback voice (`edge-tts --list-voices`) and a Kokoro one. Recurring characters keep theirs in `channels/mental_health/cast.json`.
 
 ## 5. First live run
 

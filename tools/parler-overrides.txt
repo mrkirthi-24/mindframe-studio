@@ -1,0 +1,5 @@
+# uv overrides for requirements-parler.txt
+# parler-tts pulls descript-audiotools from GitHub, whose checkout needs git-lfs: use the PyPI release instead.
+descript-audiotools>=0.7.2
+# that release pins protobuf<3.20 while parler-tts needs >=4; audiotools only uses it for logging.
+protobuf>=4.0.0

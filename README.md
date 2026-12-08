@@ -8,7 +8,7 @@ The animation is drawn **by code** with Remotion, SVG and three.js. No AI video 
 
 ```
 Hourly Make (when the queue is short)
-  idea ─► script (writer) ⇄ critic ─► SAFETY GATE ─► voice (edge-tts → Kokoro) ─► director (shot plan JSON)
+  idea ─► script (writer) ⇄ critic ─► SAFETY GATE ─► voice (Parler → edge-tts → Kokoro) ─► director (shot plan JSON)
   ─► compiler (fixes + rules in code) ─► judge (vision model on stills, 1 revision) ─► music + mix (-14 LUFS)
   ─► RENDER FARM: N parallel jobs, each renders a frame range ─► join + QC ─► GitHub Release (= the queue)
 
@@ -19,7 +19,7 @@ Post (every 30 min) ─► due slot? ─► YouTube + Instagram Reels + Facebook
 |---|---|---|
 | Ideas, script, critic, director, judge | free models through [FreeLLMAPI](https://github.com/tashfeenahmed/freellmapi), started inside the job (Gemini, Groq, OpenRouter `:free`, NVIDIA …) | `studio/llm.py`, `studio/writer.py`, `studio/director.py`, `studio/judge.py`, `prompts/` |
 | Safety gate | blocks self-harm methods, medication advice, diagnoses, cure promises, toxic positivity. A help line is shown on every end card | `studio/safety.py`, `channels/mental_health/NICHE.md` |
-| Voice | **edge-tts**: free, gives real word timings, one natural voice per character (never pitch-shifted), then a gentle EQ/compression/room chain. **Kokoro**: offline fallback. `channel.language` picks English or Hindi (spoken Hindi in Devanagari, Multilingual + hi-IN voices, Devanagari captions) | `studio/voice.py`, `config.yaml` |
+| Voice | **Indic Parler-TTS** (ai4bharat, free, open weights, runs on the runner's CPU): native Indian Hindi voices, one fixed speaker per character (never pitch-shifted), spoken phrase by phrase so "..." pauses land; word times are estimated per phrase. Needs the `HF_TOKEN` secret (SETUP.md). **edge-tts**: fallback with real word timings. **Kokoro**: offline last resort. One engine per video, then a gentle EQ/compression/room chain. `channel.language` picks English or Hindi (Devanagari captions) | `studio/voice.py`, `config.yaml`, `tools/install_parler.sh` |
 | Recurring cast | the same characters (name, look, voice, story arc) come back in every video | `channels/mental_health/cast.json` |
 | Shot plan → render plan | closed vocabulary. Bad model output is repaired in code, never rendered | `studio/compiler.py` |
 | Toon engine | original cast in a 90s TV-cartoon look: geometric heads, big white eyes with acting lids, thick black lines, flat retro sets. Drawn on twos, pose-to-pose gestures with overshoot, syllable lip sync, nods on spoken words, listeners who turn and nod, crash zooms | `engine/src/styles/toon2d/` (+ shared sets), `engine/src/core/lipsync.ts` |

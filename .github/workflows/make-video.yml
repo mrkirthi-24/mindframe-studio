@@ -82,15 +82,30 @@ jobs:
           cache-dependency-path: engine/package-lock.json
       - name: System packages
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 libgl1 libnss3 libgbm1 >/dev/null
-      - name: Cache the Kokoro voice
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      - name: Restore the voice models (Indic Parler-TTS + Kokoro, ~4 GB)
+        id: models
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: models
-          key: kokoro-v1.0-int8
+          key: voices-parler-660bc53-kokoro-v1.0-int8
       - name: Install
+        id: install
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}  # Parler is gated on Hugging Face; without it the video uses edge-tts
         run: |
           pip install -q -r requirements.txt
+          bash tools/install_parler.sh || echo "::warning::Parler install failed: edge-tts voices this run"
           python -m studio.fetch_models
+          if [ -f models/indic-parler-tts/model.safetensors ]; then echo "parler=true" >> "$GITHUB_OUTPUT"; else
+            echo "::warning::No Parler model (HF_TOKEN secret missing or its account has not accepted the model's terms, see SETUP.md): edge-tts voices this run"; fi
+      - name: Save the voice models (only once Parler is complete, so a run without HF_TOKEN never caches an empty folder)
+        if: steps.models.outputs.cache-hit != 'true' && steps.install.outputs.parler == 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: models
+          key: voices-parler-660bc53-kokoro-v1.0-int8
+      - name: Install the render engine
+        run: |
           cd engine && npm ci --no-audit --no-fund && npx remotion browser ensure
       - name: Start free models (FreeLLMAPI)
         if: env.TEST != 'true'

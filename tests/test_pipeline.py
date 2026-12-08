@@ -197,8 +197,10 @@ def test_guest_never_borrows_a_recurring_voice(cfg):
     script = {"cast": [{"id": "riya", "name": "Riya", "gender": "female"}, {"id": "mummy", "name": "Mummy", "gender": "female"},
                        {"id": "kabir", "name": "Kabir", "gender": "male"},
                        {"id": "g1", "name": "Guest", "gender": "female"}, {"id": "g2", "name": "Guest", "gender": "male"}]}
-    got = {k: v["edge"] for k, v in voice.voices_for(cfg, script).items()}
-    assert len(set(got.values())) == len(got), got
+    picked = voice.voices_for(cfg, script)
+    for eng in ("edge", "parler"):
+        got = {k: v[eng] for k, v in picked.items()}
+        assert len(set(got.values())) == len(got), got
 
 
 def test_toon_looks_reach_the_plan(cfg):
@@ -218,6 +220,93 @@ def test_voice_polish_keeps_length_and_timing():
     y = voice.polish(x)
     assert len(y) == len(x)
     assert abs(int(np.argmax(np.abs(y))) - voice.SR // 2) < voice.SR * 0.03
+
+
+def _speaker(v):
+    return v["parler"].split(",")[0].split()[0]
+
+
+def test_parler_voices_are_complete_and_distinct(cfg):
+    """every voice has a Parler description; its first word names one of the model's fixed speakers, and no two roles
+    share one (same speaker = same voice). The four native Hindi speakers belong to the recurring family."""
+    cast = common.channel_cast(cfg)
+    v = cfg["voice"]
+    pools = [v["narrator"], *v["female"], *v["male"], *(c["voice"] for c in cast.values())]
+    assert all(p.get("parler") and "Indian accent" in p["parler"] for p in pools)
+    names = [_speaker(p) for p in pools]
+    assert len(set(names)) == len(names), names
+    assert {_speaker(cast[c]["voice"]) for c in ("aarav", "meera", "papa", "mummy")} == {"Rohit", "Divya", "Aman", "Rani"}
+
+
+def test_voice_engine_order(cfg):
+    from studio import voice
+
+    assert voice.engines(cfg) == ["parler", "edge", "kokoro"]
+    assert voice.engines({"voice": {}}) == ["edge", "kokoro"]
+    assert voice.engines(cfg, "edge") == ["edge"] and voice.engines(cfg, "fake") == []
+
+
+def test_parler_phrases_split_at_sentence_ends_and_ellipses():
+    from studio import voice
+
+    assert voice.phrases("पापा... ये बात आज बता रहे हो?") == [("पापा...", voice.ELLIPSIS_PAUSE), ("ये बात आज बता रहे हो?", 0.0)]
+    assert [p for p, _ in voice.phrases("बानवे? अच्छा है... पर बाकी के आठ कहाँ गए?")] == ["बानवे?", "अच्छा है...", "पर बाकी के आठ कहाँ गए?"]
+    assert voice.phrases("उस दिन उसने सीखा, कि बानवे भी काफ़ी नहीं होते।") == [("उस दिन उसने सीखा, कि बानवे भी काफ़ी नहीं होते।", 0.0)]
+
+
+def test_parler_stray_sound_after_a_long_gap_is_cut():
+    import numpy as np
+
+    from studio import voice
+
+    sr = voice.SR
+    x = np.zeros(int(3.0 * sr), np.float32)
+    x[int(0.3 * sr) : int(0.6 * sr)] = 0.3  # the word
+    x[int(2.0 * sr) : int(2.25 * sr)] = 0.3  # a stray sound 1.4 s later
+    y = voice.cut_stray_sound(x)
+    assert 0.6 <= len(y) / sr <= 0.8
+    x2 = x.copy()
+    x2[int(2.0 * sr) :] = 0
+    x2[int(0.8 * sr) : int(1.2 * sr)] = 0.3  # a normal 0.2 s breath between words stays
+    assert len(voice.cut_stray_sound(x2)) == len(x2)
+
+
+def test_parler_line_times_every_word_and_adds_the_ellipsis_pause(monkeypatch):
+    import numpy as np
+
+    from studio import voice
+
+    def fake_phrase(text, desc, seed=7, tries=3):
+        n = int(len(voice._norm(text)) / 11 * voice.SR)
+        return np.concatenate([np.zeros(2400, np.float32), np.full(n, 0.3, np.float32), np.zeros(2400, np.float32)])
+
+    monkeypatch.setattr(voice, "_parler_phrase", fake_phrase)
+    text = "पापा... ये बात आज बता रहे हो?"
+    audio, marks = voice._parler_line(text, {"parler": "Rohit speaks"})
+    assert [m[0] for m in marks] == voice.tokens(text)
+    assert all(a[2] <= b[1] + 1e-6 for a, b in zip(marks, marks[1:]))  # in order, no overlap
+    assert marks[1][1] - marks[0][2] >= voice.ELLIPSIS_PAUSE  # the "..." pause is really there
+    assert marks[-1][2] <= len(audio) / voice.SR
+
+
+def test_voice_falls_back_to_edge_for_the_whole_video(cfg, monkeypatch, tmp_path):
+    import numpy as np
+
+    from studio import voice
+
+    def broken(*a, **k):
+        raise voice.VoiceError("no model")
+
+    def edge_ok(lines, voices, rate):
+        return [voice.fake_line(ln["text"]) for ln in lines]
+
+    monkeypatch.setattr(voice, "_parler_all", broken)
+    monkeypatch.setattr(voice, "_edge_all", edge_ok)
+    monkeypatch.setattr(voice, "polish", lambda x: x)
+    script = {"cast": [], "lines": [{"speaker": "narrator", "text": "हाँ।"}, {"speaker": "narrator", "text": "ठीक है।"}]}
+    data = voice.synth(cfg, script, tmp_path)
+    assert data["engine"] == "edge" and len(data["lines"]) == 2
+    assert np.isfinite(data["duration"])
 
 
 def test_script_shots_pass_through_and_compile(cfg):

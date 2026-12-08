@@ -79,15 +79,43 @@ freellm:
   judge_min_score: 7          # a video below this gets one director revision (the better one ships)
 
 # ------------------------------------------------------------
-#  VOICE — edge-tts (free, real word timings) first, Kokoro (offline) if edge fails. One engine per video.
+#  VOICE — Indic Parler-TTS first (free, open, CPU), edge-tts if Parler fails, Kokoro (offline) last. One engine per video.
 # ------------------------------------------------------------
 voice:
-  # Hindi: one natural voice per character, never pitch-shifted (pitch tricks made every voice sound fake).
-  # The *Multilingual* voices read Devanagari in a Hindi accent at a natural talking pace and sound less robotic than
-  # the two hi-IN voices, so they carry most roles. Recurring characters bring their own voice in cast.json.
-  narrator: {edge: "en-US-AndrewMultilingualNeural", rate: "+5%", kokoro: "hm_omega"}
-  female: [{edge: "en-US-EmmaMultilingualNeural", kokoro: "hf_beta"}, {edge: "pt-BR-ThalitaMultilingualNeural", kokoro: "hf_alpha"}, {edge: "hi-IN-SwaraNeural", kokoro: "hf_beta"}]
-  male: [{edge: "ko-KR-HyunsuMultilingualNeural", kokoro: "hm_omega"}, {edge: "it-IT-GiuseppeMultilingualNeural", kokoro: "hm_psi"}, {edge: "hi-IN-MadhurNeural", kokoro: "hm_omega"}]
+  # parler = native Indian voices (owner's choice after an A/B listen, 2026-12-08); edge = the previous default.
+  # Parler needs its model (python -m studio.fetch_models, HF_TOKEN secret) and packages (bash tools/install_parler.sh);
+  # without them every video quietly uses edge. Parler gives no word timings: they are estimated per phrase.
+  engine: parler
+  # One natural voice per character, never pitch-shifted (pitch tricks made every voice sound fake). parler = a
+  # description whose first word names one of the model's fixed speakers (same name = same voice in every video).
+  # Hindi has four (Rohit, Divya, Aman, Rani, all in cast.json); the rest are the model's Marathi/Gujarati/Punjabi/
+  # Indian-English speakers reading Hindi (Yash failed on Hindi narration). Keep every speaker name unique.
+  # Recurring characters bring their own voice in cast.json. New voices: render a sample and listen before shipping.
+  narrator:
+    parler: "Thoma, a man in his thirties, speaks in a natural Indian accent with a moderate, slightly low pitch, a calm, unhurried storytelling pace and a warm, slightly expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise."
+    edge: "en-US-AndrewMultilingualNeural"
+    rate: "+5%"
+    kokoro: "hm_omega"
+  female:
+    - parler: "Radha, a woman in her thirties, speaks in a natural Indian accent with a moderate pitch, a calm pace and a friendly tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise."
+      edge: "en-US-EmmaMultilingualNeural"
+      kokoro: "hf_beta"
+    - parler: "Priya, a woman in her thirties, speaks in a natural Indian accent with a moderate pitch, a calm pace and a friendly tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise."
+      edge: "pt-BR-ThalitaMultilingualNeural"
+      kokoro: "hf_alpha"
+    - parler: "Isha, a young woman, speaks in a natural Indian accent with a moderate pitch, a calm pace and a slightly expressive tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise."
+      edge: "hi-IN-SwaraNeural"
+      kokoro: "hf_beta"
+  male:
+    - parler: "Varun, a man in his forties, speaks in a natural Indian accent with a moderate pitch, a measured pace and a confident tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise."
+      edge: "ko-KR-HyunsuMultilingualNeural"
+      kokoro: "hm_omega"
+    - parler: "Raghav, a man in his forties, speaks in a natural Indian accent with a moderate pitch, a measured pace and a confident tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise."
+      edge: "it-IT-GiuseppeMultilingualNeural"
+      kokoro: "hm_psi"
+    - parler: "Divjot, a young man, speaks in a natural Indian accent with a moderate pitch, a calm pace and a friendly tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise."
+      edge: "hi-IN-MadhurNeural"
+      kokoro: "hm_omega"
   kokoro_lang: "hi"           # offline fallback language (en-us for English)
   # English instead: narrator {edge: en-US-AndrewMultilingualNeural, kokoro: am_michael}, kokoro_lang "en-us"
   rate: "+0%"

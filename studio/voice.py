@@ -1,17 +1,22 @@
-"""VOICE: edge-tts (Microsoft read-aloud voices, free, real per-word timestamps) for every line, one voice per speaker.
-If edge fails on ANY line the WHOLE video switches to Kokoro (offline, Apache-2.0) so voices never change mid-video;
-Kokoro gives no timestamps, so word times are estimated from word length.
+"""VOICE: one engine for the whole video, one voice per speaker, tried in this order (config.yaml voice.engine):
+  parler  Indic Parler-TTS (ai4bharat, Apache-2.0, open weights, runs on CPU): native Indian Hindi voices, chosen by
+          the owner over edge after an A/B listen (2026-12-08). No word timestamps: word times are estimated per phrase.
+  edge    edge-tts (Microsoft read-aloud voices, free, real per-word timestamps).
+  kokoro  offline fallback (Apache-2.0); no timestamps either.
+If an engine fails on ANY line the WHOLE video moves to the next one, so voices never change mid-video.
 
-edge-tts uses Microsoft's public service without an official licence: it can rate-limit or stop at any time, which is
-why Kokoro stays wired in (python -m studio.fetch_models downloads it; GitHub Actions caches it).
+edge-tts uses Microsoft's public service without an official licence: it can rate-limit or stop at any time.
+python -m studio.fetch_models downloads the Parler and Kokoro models; GitHub Actions caches them.
 
 Output: voice.wav (24 kHz mono) + words.json {duration, lines:[{i, speaker, text, start, end, words:[{w,s,e}]}], words:[...]}
 """
 
 import asyncio
 import difflib
+import os
 import re
 import subprocess
+import time
 
 import numpy as np
 import soundfile as sf
@@ -201,6 +206,156 @@ def _kokoro_line(text, voice, lang="en-us"):
     return x, marks
 
 
+# ---------------------------------------------------------------- Indic Parler-TTS
+
+PARLER_DIR = MODELS / "indic-parler-tts"  # ai4bharat/indic-parler-tts (gated on Hugging Face: needs HF_TOKEN to fetch)
+PARLER_TOKENIZER = MODELS / "flan-t5-tokenizer"  # the description tokenizer (google/flan-t5-large, tokenizer files only)
+PARLER_FPS = 44100 / 512  # audio-codec frames per second = generation steps per second of speech
+ELLIPSIS_PAUSE = 0.25  # extra silence after "..." (Parler reads straight through them)
+_parler = None
+
+
+def parler_ready():
+    return (PARLER_DIR / "model.safetensors").exists() and (PARLER_TOKENIZER / "tokenizer_config.json").exists()
+
+
+def _parler_load():
+    global _parler
+    if _parler is None:
+        if not parler_ready():
+            raise VoiceError("Parler model missing: run python -m studio.fetch_models (needs HF_TOKEN)")
+        os.environ.setdefault("TOKENIZERS_PARALLELISM", "false")  # ffmpeg runs as a subprocess between phrases
+        try:
+            import torch
+            from parler_tts import ParlerTTSForConditionalGeneration
+            from transformers import AutoTokenizer
+            from transformers.utils import logging as hf_logging
+        except ImportError as e:
+            raise VoiceError(f"Parler not installed ({e}): run bash tools/install_parler.sh") from None
+        hf_logging.set_verbosity_error()  # loading prints every sub-model's config otherwise
+        torch.set_num_threads(max(1, os.cpu_count() or 1))
+        t = time.time()
+        model = ParlerTTSForConditionalGeneration.from_pretrained(str(PARLER_DIR)).eval()
+        _parler = (torch, model, AutoTokenizer.from_pretrained(str(PARLER_DIR)), AutoTokenizer.from_pretrained(str(PARLER_TOKENIZER)))
+        log(f"voice: Parler loaded in {time.time() - t:.0f} s, {torch.get_num_threads()} CPU threads")
+    return _parler
+
+
+_PHRASE_END = re.compile(r"(?<=[।?!.…])\s+")
+
+
+def phrases(text):
+    """-> [(phrase, extra pause after)]. A line is spoken phrase by phrase, split after sentence ends and "...":
+    Parler reads "..." without the pause the writer meant, long inputs make it skip words, and each phrase end is
+    a timing anchor for the estimated word times."""
+    return [(p, ELLIPSIS_PAUSE if p.endswith(("...", "…")) else 0.0) for p in (s.strip() for s in _PHRASE_END.split(text.strip())) if p]
+
+
+def _resample(x, sr):
+    if sr == SR:
+        return x.astype(np.float32)
+    try:
+        out = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "pipe:0", "-f", "f32le", "-ar", str(SR), "-ac", "1", "pipe:1"],
+                             input=x.astype("<f4").tobytes(), capture_output=True, check=True).stdout
+        return np.frombuffer(out, dtype="<f4").astype(np.float32)
+    except Exception:
+        return np.interp(np.linspace(0, len(x), int(len(x) * SR / sr), endpoint=False), np.arange(len(x)), x).astype(np.float32)
+
+
+def _islands(x, frame=0.02):
+    """voiced stretches [(start_s, end_s)] by short-time energy, relative to the loudest frame"""
+    f = int(frame * SR)
+    n = len(x) // f
+    if not n:
+        return []
+    e = np.sqrt(np.mean(x[: n * f].reshape(n, f) ** 2, axis=1))
+    on = e > max(0.006, 0.08 * float(e.max()))
+    out, start = [], None
+    for i, v in enumerate(on):
+        if v and start is None:
+            start = i
+        if not v and start is not None:
+            out.append((start * frame, i * frame))
+            start = None
+    if start is not None:
+        out.append((start * frame, n * frame))
+    return out
+
+
+def cut_stray_sound(x, gap=0.6):
+    """Parler sometimes says a short phrase, goes quiet, then adds a stray sound before it stops. A phrase never holds a
+    pause this long (phrases are split at "..." and sentence ends), so drop everything after the first such gap."""
+    isl = _islands(x)
+    for (_, e0), (s1, _) in zip(isl, isl[1:]):
+        if s1 - e0 >= gap:
+            return x[: int((e0 + 0.15) * SR)]
+    return x
+
+
+def _speech_seconds(x):
+    isl = _islands(x)
+    return isl[-1][1] - isl[0][0] if isl else 0.0
+
+
+def _parler_phrase(text, description, seed=7, tries=3):
+    """one phrase -> 24 kHz audio. Retries with a new seed when the speech length is implausible for the text
+    (garbled or cut off); raises VoiceError if every try fails, which moves the whole video to the next engine."""
+    torch, model, tok, dtok = _parler_load()
+    n = max(1, len(_norm(text)))  # letters incl. vowel signs, ~11 per second of natural Hindi speech
+    lo, hi = n / 18, n / 5 + 0.6  # faster than 18 letters/s = words were dropped; slower than 5 = babble
+    d = dtok(description, return_tensors="pt")
+    p = tok(text, return_tensors="pt")
+    got = None
+    for attempt in range(tries):
+        torch.manual_seed(seed + 1000 * attempt)
+        with torch.inference_mode():
+            g = model.generate(input_ids=d.input_ids, attention_mask=d.attention_mask, prompt_input_ids=p.input_ids,
+                               prompt_attention_mask=p.attention_mask, max_new_tokens=int(PARLER_FPS * (n / 6 + 1.0)))
+        x = cut_stray_sound(_resample(g.cpu().numpy().squeeze(), model.config.sampling_rate))
+        got = _speech_seconds(x)
+        if lo <= got <= hi:
+            return x
+    raise VoiceError(f"Parler: implausible speech length {got:.2f} s for {text!r} after {tries} tries")
+
+
+def estimate_marks(words, start, end):
+    """spread words over [start, end] by letter count -> [(w, s, e)]"""
+    lens = [len(_norm(w)) + 1 for w in words]
+    t, out = start, []
+    for w, ln in zip(words, lens):
+        d = (end - start) * ln / sum(lens)
+        out.append((w, t, t + d * 0.92))
+        t += d
+    return out
+
+
+def _parler_line(text, voice, seed=7):
+    """a line, phrase by phrase -> (audio, [(word, s, e)]) with estimated word times"""
+    desc = voice.get("parler")
+    if not desc:
+        raise VoiceError("voice has no parler description")
+    pieces, marks, t = [], [], 0.0
+    for ph, pause in phrases(text):
+        x, _ = trim_silence(_parler_phrase(ph, desc, seed), [])
+        dur = len(x) / SR
+        # trim_silence leaves ~0.08 s before the speech and ~0.25 s after it
+        marks += estimate_marks(tokens(ph), t + min(0.08, dur * 0.2), t + max(dur - 0.25, dur * 0.6))
+        pieces.append(x)
+        t += dur
+        if pause:
+            pieces.append(np.zeros(int(pause * SR), np.float32))
+            t += pause
+    return np.concatenate(pieces), marks
+
+
+def _parler_all(lines, voices):
+    t = time.time()
+    out = [_parler_line(ln["text"], voices[ln["speaker"]]) for ln in lines]
+    secs = sum(len(a) for a, _ in out) / SR
+    log(f"voice: Parler {secs:.1f} s of speech in {time.time() - t:.0f} s CPU ({(time.time() - t) / max(secs, 0.1):.1f} s per s)")
+    return out
+
+
 def fake_line(text, wps=2.6):
     """test helper: a soft tone the length of the line (no network, no model)"""
     words = tokens(text)
@@ -216,27 +371,37 @@ def fake_line(text, wps=2.6):
     return x, marks
 
 
+def engines(cfg, engine="auto"):
+    """the engines to try, in order. auto = config voice.engine first (parler or edge), then edge, then Kokoro"""
+    if engine != "auto":
+        return [] if engine == "fake" else [engine]
+    first = cfg["voice"].get("engine", "edge")
+    return list(dict.fromkeys([first, "edge", "kokoro"]))
+
+
 def synth(cfg, script, out_dir, engine="auto"):
-    """-> words dict; writes out_dir/voice.wav + words.json. engine: auto | edge | kokoro | fake"""
+    """-> words dict; writes out_dir/voice.wav + words.json. engine: auto | parler | edge | kokoro | fake"""
     lines = script["lines"]
     voices = voices_for(cfg, script)
     rate = cfg["voice"].get("rate", "+0%")
-    results, used = None, engine
-    if engine in ("auto", "edge"):
+    lang = cfg["voice"].get("kokoro_lang", "en-us")
+    run = {
+        "parler": lambda: _parler_all(lines, voices),
+        "edge": lambda: _edge_all(lines, voices, rate),
+        "kokoro": lambda: [_kokoro_line(ln["text"], voices[ln["speaker"]]["kokoro"], voices[ln["speaker"]].get("lang", lang)) for ln in lines],
+    }
+    results, used = None, "fake"
+    order = engines(cfg, engine)
+    for eng in order:
         try:
-            results = _edge_all(lines, voices, rate)
-            used = "edge"
+            results, used = run[eng](), eng
+            break
         except Exception as e:
-            if engine == "edge":
+            if engine != "auto" or eng == order[-1]:
                 raise
-            log(f"voice: {e} -> Kokoro for the whole video", "WARN")
-    if results is None and engine in ("auto", "kokoro"):
-        lang = cfg["voice"].get("kokoro_lang", "en-us")
-        results = [_kokoro_line(ln["text"], voices[ln["speaker"]]["kokoro"], voices[ln["speaker"]].get("lang", lang)) for ln in lines]
-        used = "kokoro"
+            log(f"voice: {eng} failed ({e}) -> next engine for the whole video", "WARN")
     if results is None:
         results = [fake_line(ln["text"]) for ln in lines]
-        used = "fake"
     gap = float(cfg["voice"].get("gap_seconds", 0.18))
     lead = 0.35
     chunks = [np.zeros(int(lead * SR), np.float32)]
@@ -252,7 +417,7 @@ def synth(cfg, script, out_dir, engine="auto"):
         pause = gap + (0.25 if ln["text"].rstrip().endswith(("?", "...", "…")) else 0) + (0.15 if ln["speaker"] != (lines[i + 1]["speaker"] if i + 1 < len(lines) else "") else 0)
         chunks.append(np.zeros(int(pause * SR), np.float32))
         t += dur + pause
-    wav = polish(np.concatenate(chunks)) if used in ("edge", "kokoro") else np.concatenate(chunks)
+    wav = polish(np.concatenate(chunks)) if used != "fake" else np.concatenate(chunks)
     peak = float(np.max(np.abs(wav))) or 1.0
     wav = wav / peak * 0.89
     sf.write(out_dir / "voice.wav", wav, SR, subtype="PCM_16")

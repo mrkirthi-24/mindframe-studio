@@ -1,0 +1,4 @@
+# Indic Parler-TTS, the default Hindi voice (config.yaml voice.engine). Install with: bash tools/install_parler.sh
+# (CPU-only torch first, then this file with tools/parler-overrides.txt; plain pip cannot apply the overrides).
+# Pinned to the commit the owner's A/B listening test ran on.
+parler-tts @ git+https://github.com/huggingface/parler-tts.git@d108732cd57788ec86bc857d99a6cabd66663d68
