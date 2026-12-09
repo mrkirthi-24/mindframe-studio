@@ -914,6 +914,36 @@
           "scheduled": true
         }
       }
+    },
+    {
+      "id": "20261209-1929-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-1929-kahani",
+      "status": "queued",
+      "created": "2026-12-09T19:35:01+00:00",
+      "title": "बादशाह की मूँछ किसने खींची? 👑",
+      "topic": "Akbar-Birbal: Akbar asks what punishment fits the one who pulled his moustache; courtiers say jail, Birbal says sweets, because only his little grandson would dare",
+      "hook": "किसी ने बादशाह अकबर की मूँछ खींच दी! अब उसे क्या सज़ा मिले?",
+      "cast": [
+        "akbar",
+        "birbal",
+        "darbari"
+      ],
+      "style": "kahani",
+      "seconds": 58.7,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261211-2100-badshah-ki-moonchh.json",
+      "director": "script",
+      "calendar": null,
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
