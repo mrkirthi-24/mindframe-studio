@@ -1,6 +1,7 @@
 """Uploaders: YouTube Data API v3, Instagram Graph API (Reels, resumable upload) and Facebook Page videos / Reels.
 Each returns a dict {id, url}. Each raises PlatformError with a human message (token expired, quota ...)."""
 
+import datetime
 import json
 import os
 import time
@@ -26,7 +27,7 @@ def youtube_ready():
     return all(os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
 
 
-def youtube(video, meta, cfg):
+def youtube(video, meta, cfg, publish_at=None):
     from google.oauth2.credentials import Credentials
     from googleapiclient.discovery import build
     from googleapiclient.errors import HttpError
@@ -51,6 +52,9 @@ def youtube(video, meta, cfg):
             "containsSyntheticMedia": bool(yc.get("synthetic_media", False)),
         },
     }
+    if publish_at:  # private now, public at publish_at (an API project before Google's audit stays private)
+        body["status"]["privacyStatus"] = "private"
+        body["status"]["publishAt"] = publish_at.astimezone(datetime.UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
     if yc.get("language"):  # e.g. "hi": tells YouTube the title and voice are Hindi, for Hindi search and viewers
         body["snippet"]["defaultLanguage"] = body["snippet"]["defaultAudioLanguage"] = yc["language"]
     try:
@@ -179,7 +183,7 @@ def facebook_ready():
     return bool(os.environ.get("META_PAGE_TOKEN") and os.environ.get("FB_PAGE_ID"))
 
 
-def facebook(video, meta, cfg):
+def facebook(video, meta, cfg, publish_at=None):
     token, page = meta_token(), env("FB_PAGE_ID", True)
     m = meta["metadata"]["facebook"]
     reel = meta["seconds"] <= float(cfg["platforms"]["facebook"].get("reels_max_seconds", 90)) and meta["metadata"].get("short")
@@ -194,15 +198,16 @@ def facebook(video, meta, cfg):
                 timeout=900,
             )
         _check(r, "Facebook reel upload")
-        _check(
-            requests.post(f"{GRAPH}/{page}/video_reels", data={"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED", "description": m["description"], "access_token": token}, timeout=120),
-            "Facebook reel publish",
-        )
+        data = {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED", "description": m["description"], "access_token": token}
+        if publish_at:
+            data.update(video_state="SCHEDULED", scheduled_publish_time=str(int(publish_at.timestamp())))
+        _check(requests.post(f"{GRAPH}/{page}/video_reels", data=data, timeout=120), "Facebook reel publish")
         return {"id": vid, "url": f"https://www.facebook.com/reel/{vid}"}
     with open(video, "rb") as f:
         r = requests.post(
             f"https://graph-video.facebook.com/{GRAPH_VER}/{page}/videos",
-            data={"title": m["title"], "description": m["description"], "access_token": token},
+            data={"title": m["title"], "description": m["description"], "access_token": token,
+                  **({"published": "false", "scheduled_publish_time": str(int(publish_at.timestamp()))} if publish_at else {})},
             files={"source": (video.name, f, "video/mp4")},
             timeout=1800,
         )
@@ -212,6 +217,7 @@ def facebook(video, meta, cfg):
 
 READY = {"youtube": youtube_ready, "instagram": instagram_ready, "facebook": facebook_ready}
 UPLOAD = {"youtube": youtube, "instagram": instagram, "facebook": facebook}
+SCHEDULES = ("youtube", "facebook")  # can hold an upload until a set time (Instagram's API cannot)
 
 
 def summary():

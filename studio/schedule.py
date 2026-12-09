@@ -1,7 +1,9 @@
 """Upload slots (config.yaml schedule: times in schedule.timezone).
 
   python -m studio.schedule make   -> make=true when fewer than make_ahead videos are queued (the hourly Make gate)
-  python -m studio.schedule due    -> due=true when a slot time has passed (<= GRACE ago) and nothing was posted for it
+  python -m studio.schedule due    -> due=true when a slot time has passed (<= GRACE ago) and nothing was posted for it,
+                                      when a scheduled video's slot has come (its Instagram post), or when a free slot
+                                      in the next schedule.ahead_days can be given a video (scheduled now, published later)
 A video is tied to its slot (v["slot"]) the moment it is picked, so a retried Post never posts twice."""
 
 import datetime as dt
@@ -12,6 +14,7 @@ import zoneinfo
 from . import common
 
 GRACE = dt.timedelta(minutes=100)
+LEAD = dt.timedelta(minutes=30)  # schedule ahead only slots at least this far away (Facebook wants >= 10 min)
 
 
 def tz(cfg):
@@ -48,6 +51,49 @@ def slot_key(s):
     return s.strftime("%Y-%m-%d %H:%M")
 
 
+def slot_time(cfg, key):
+    """"2026-12-10 12:30" -> aware datetime in the schedule tz"""
+    return dt.datetime.strptime(key, "%Y-%m-%d %H:%M").replace(tzinfo=tz(cfg))
+
+
+def pick(queued, slot):
+    """the video planned for this slot (history "calendar" = slot key), else the oldest queued video that is not
+    planned for a later slot (a date-tied video such as a birthday story waits for its day)"""
+    for v in queued:
+        if v.get("calendar") == slot:
+            return v
+    for v in queued:
+        if not v.get("calendar") or slot.startswith("manual") or v["calendar"] <= slot:
+            return v
+    return None
+
+
+def ahead_slots(cfg, hist, now=None):
+    """free slots from now + LEAD to now + schedule.ahead_days (0 = off), each with the queued video it would get"""
+    days = float(cfg["schedule"].get("ahead_days", 0) or 0)
+    if days <= 0:
+        return []
+    now = now or dt.datetime.now(dt.UTC)
+    taken = {v.get("slot") for v in hist["videos"]}
+    queued = [v for v in hist["videos"] if v.get("status") == "queued"]
+    out = []
+    for s in slots_between(cfg, now + LEAD, now + dt.timedelta(days=days)):
+        k = slot_key(s)
+        if k in taken:
+            continue
+        v = pick(queued, k)
+        if v:
+            queued.remove(v)
+            out.append((s, v))
+    return out
+
+
+def arrived(cfg, hist, now=None):
+    """scheduled videos whose slot time has come: their remaining platforms (Instagram) post now"""
+    now = now or dt.datetime.now(dt.UTC)
+    return [v for v in hist["videos"] if v.get("status") == "scheduled" and slot_time(cfg, v["slot"]) <= now]
+
+
 def due_slot(cfg, hist, now=None):
     now = now or dt.datetime.now(dt.UTC)
     taken = {v.get("slot") for v in hist["videos"]}
@@ -56,7 +102,7 @@ def due_slot(cfg, hist, now=None):
 
 
 def need_make(cfg, hist):
-    queued = sum(v.get("status") == "queued" for v in hist["videos"])
+    queued = sum(v.get("status") in ("queued", "scheduled") for v in hist["videos"])  # scheduled = not yet public
     return queued < int(cfg["schedule"].get("make_ahead", 2))
 
 
@@ -79,4 +125,5 @@ if __name__ == "__main__":
         _out(make=str(need_make(cfg, hist)).lower())
     else:
         s = due_slot(cfg, hist)
-        _out(due=str(s is not None).lower(), slot=slot_key(s) if s else "")
+        due = s is not None or bool(arrived(cfg, hist)) or bool(ahead_slots(cfg, hist))
+        _out(due=str(due).lower(), slot=slot_key(s) if s else "")

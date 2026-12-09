@@ -110,7 +110,8 @@ def facebook(video_id, token, notes):
 
 # ---------------- putting it together ----------------
 def posted_at(v):
-    ats = [r["at"] for r in (v.get("posted") or {}).values() if r.get("id") and r.get("at")]
+    now = dt.datetime.now(dt.UTC).isoformat()
+    ats = [r["at"] for r in (v.get("posted") or {}).values() if r.get("id") and r.get("at") and r["at"] <= now]  # not scheduled ones
     return min(ats) if ats else None
 
 

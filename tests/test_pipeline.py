@@ -447,6 +447,65 @@ def test_post_sends_a_video_in_its_own_slot():
     assert publish.pick([q[1]], "manual 2026-12-01 09:00")["id"] == "maths"
 
 
+def test_schedule_ahead_then_instagram_at_the_slot(monkeypatch):
+    from studio import platforms, publish
+    cfg = {"schedule": {"timezone": "Asia/Kolkata", "times": ["12:30", "19:30"], "ahead_days": 1.5},
+           "platforms": {"youtube": {}, "instagram": {}, "facebook": {}}}
+    z = schedule.tz(cfg)
+    now = dt.datetime(2026, 12, 21, 12, 10, tzinfo=z)  # Monday, 20 min before the 12:30 slot (inside LEAD)
+    hist = {"videos": [{"id": "a", "status": "queued", "tag": "t", "title": "a"},
+                       {"id": "b", "status": "queued", "tag": "t", "title": "b"},
+                       {"id": "c", "status": "queued", "tag": "t", "title": "c", "calendar": "2026-12-25 10:00"}]}
+    got = schedule.ahead_slots(cfg, hist, now)
+    assert [(schedule.slot_key(s), v["id"]) for s, v in got] == [("2026-12-21 19:30", "a"), ("2026-12-22 12:30", "b")]
+    calls = []
+    for n in ("youtube", "instagram", "facebook"):
+        monkeypatch.setitem(platforms.READY, n, lambda: True)
+        monkeypatch.setitem(platforms.UPLOAD, n, lambda video, meta, cfg, publish_at=None, n=n: calls.append((n, publish_at)) or {"id": n, "url": n})
+    monkeypatch.setattr(publish, "download", lambda tag, d: (None, {"seconds": 50, "metadata": {}}))
+    monkeypatch.setattr(common, "save_history", lambda h: None)
+    publish.schedule_ahead(cfg, hist, now)
+    a, b, c = hist["videos"]
+    assert a["status"] == b["status"] == "scheduled" and c["status"] == "queued"
+    assert sorted(n for n, at in calls) == ["facebook", "facebook", "youtube", "youtube"]  # no Instagram yet
+    assert {at for n, at in calls} == {dt.datetime(2026, 12, 21, 19, 30, tzinfo=z), dt.datetime(2026, 12, 22, 12, 30, tzinfo=z)}
+    assert a["posted"]["youtube"]["at"].startswith("2026-12-21T14:00") and publish.yt_uploads_last_day(hist, dt.datetime.now(dt.UTC)) == 2  # counted by upload time
+    assert not schedule.ahead_slots(cfg, hist, now)  # nothing new to schedule
+    assert schedule.arrived(cfg, hist, now) == []
+    later = dt.datetime(2026, 12, 21, 19, 31, tzinfo=z)
+    assert schedule.arrived(cfg, hist, later) == [a]
+    calls.clear()
+    a["status"] = "posting"
+    publish.post_video(cfg, hist, a)
+    assert calls == [("instagram", None)] and a["status"] == "published"
+    hist["videos"].append({"id": "d", "status": "queued", "tag": "t", "title": "d"})
+    assert schedule.need_make({"schedule": {"make_ahead": 3}}, hist) is False  # 1 scheduled + 2 queued
+
+
+def test_schedule_failure_falls_back_to_posting_at_the_slot(monkeypatch):
+    from studio import platforms, publish
+    cfg = {"schedule": {"timezone": "Asia/Kolkata", "times": ["19:30"]}, "platforms": {"youtube": {"enabled": False}, "instagram": {"enabled": False}, "facebook": {}}}
+    monkeypatch.setitem(platforms.READY, "facebook", lambda: True)
+    def boom(video, meta, cfg, publish_at=None):
+        if publish_at:
+            raise platforms.PlatformError("no scheduling for reels")
+        return {"id": "f", "url": "f"}
+    monkeypatch.setitem(platforms.UPLOAD, "facebook", boom)
+    monkeypatch.setattr(publish, "download", lambda tag, d: (None, {"seconds": 50, "metadata": {}}))
+    monkeypatch.setattr(common, "save_history", lambda h: None)
+    v = {"id": "a", "status": "scheduled", "slot": "2026-12-21 19:30", "tag": "t", "title": "a"}
+    hist = {"videos": [v]}
+    at = schedule.slot_time(cfg, v["slot"])
+    publish.post_video(cfg, hist, v, publish_at=at)
+    r = v["posted"]["facebook"]
+    assert r["schedule_failed"] and r["tries"] == 0 and not r.get("id")
+    publish.post_video(cfg, hist, v, publish_at=at)  # not tried again ahead
+    assert v["posted"]["facebook"]["tries"] == 0
+    v["status"] = "posting"
+    publish.post_video(cfg, hist, v)
+    assert v["posted"]["facebook"]["id"] == "f" and v["status"] == "published"
+
+
 def test_post_keeps_the_queue_without_secrets(monkeypatch, tmp_path):
     from studio import platforms, publish
     for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN", "META_PAGE_TOKEN", "IG_USER_ID", "FB_PAGE_ID"):

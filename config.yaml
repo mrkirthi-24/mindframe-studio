@@ -42,6 +42,7 @@ schedule:
   times: ["09:00", "14:00", "19:30"]
   make_ahead: 2
   make_per_run: 1
+  ahead_days: 0               # > 0: upload that many days early to YouTube + Facebook as scheduled posts (studio/publish.py)
 
 # ------------------------------------------------------------
 #  PLATFORMS — each one only runs when its secrets exist (see SETUP.md).

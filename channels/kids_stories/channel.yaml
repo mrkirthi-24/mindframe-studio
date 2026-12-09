@@ -43,6 +43,10 @@ schedule:
   times_weekend: ["10:00", "19:30"]
   holidays: ["2026-12-25", "2027-01-01", "2027-01-26"]
   make_ahead: 4
+  # Schedule each slot this many days early: YouTube (publishAt) and Facebook (scheduled reel) get the video now and
+  # publish it on the minute even if GitHub's timer runs late; Instagram posts when its slot comes. 3 days = 6 slots,
+  # which fits YouTube's 6 uploads a day.
+  ahead_days: 3
 
 calendar: channels/content-calendar.md   # Make writes planned rows in order; Post sends each in its own slot
 formats: ["story"]

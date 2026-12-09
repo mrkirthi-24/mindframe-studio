@@ -2,6 +2,10 @@
 exist, and records each result. A platform that already succeeded for a video is never retried (no double posts);
 a failed one is retried on the next Post run, up to 3 times. YouTube keeps a rolling 24 h cap.
 
+Scheduling ahead (schedule.ahead_days > 0): every free slot in that window gets its video now, which goes to the
+platforms that can hold a post until a set time (YouTube publishAt, Facebook scheduled reel: platforms.SCHEDULES).
+The video is then "scheduled"; when its slot comes, Post sends the rest (Instagram has no API scheduling).
+
   python -m studio.publish            # post only when a slot is due (the timer)
   python -m studio.publish --now      # post the oldest queued video right now (the button)
 """
@@ -23,7 +27,8 @@ def yt_uploads_last_day(hist, now):
     n = 0
     for v in hist["videos"]:
         r = (v.get("posted") or {}).get("youtube") or {}
-        if r.get("id") and r.get("at") and now - dt.datetime.fromisoformat(r["at"]) < dt.timedelta(hours=24):
+        up = r.get("uploaded") or r.get("at")  # "at" of a scheduled upload is its future publish time
+        if r.get("id") and up and now - dt.datetime.fromisoformat(up) < dt.timedelta(hours=24):
             n += 1
     return n
 
@@ -47,10 +52,16 @@ def download(tag, d):
     return pathlib.Path(d) / "final.mp4", json.loads((pathlib.Path(d) / "meta.json").read_text())
 
 
-def post_video(cfg, hist, v):
+def post_video(cfg, hist, v, publish_at=None):
+    """publish_at (aware datetime): schedule on the platforms that can, for that time; the others wait for the slot"""
     now = dt.datetime.now(dt.UTC)
     todo = pending(v, cfg)
-    if not todo:
+    if publish_at:
+        posted = v.get("posted") or {}
+        todo = [n for n in todo if n in platforms.SCHEDULES and not (posted.get(n) or {}).get("schedule_failed")]
+        if not todo:
+            return
+    elif not todo:
         log(f"{v['id']}: nothing to post (no platform ready — check secrets) ")
         return
     with tempfile.TemporaryDirectory() as d:
@@ -74,10 +85,16 @@ def post_video(cfg, hist, v):
                     continue
             r["tries"] = int(r.get("tries", 0)) + 1
             try:
-                res = platforms.UPLOAD[name](video, meta, cfg)
-                r.update(res, at=dt.datetime.now(dt.UTC).isoformat(timespec="seconds"))
+                if publish_at:
+                    res = platforms.UPLOAD[name](video, meta, cfg, publish_at=publish_at)
+                    up = dt.datetime.now(dt.UTC).isoformat(timespec="seconds")
+                    r.update(res, at=publish_at.astimezone(dt.UTC).isoformat(timespec="seconds"), uploaded=up, scheduled=True)
+                    log(f"{name}: scheduled for {v['slot']} {res.get('url')}")
+                else:
+                    res = platforms.UPLOAD[name](video, meta, cfg)
+                    r.update(res, at=dt.datetime.now(dt.UTC).isoformat(timespec="seconds"))
+                    log(f"{name}: posted {res.get('url')}")
                 r.pop("error", None)
-                log(f"{name}: posted {res.get('url')}")
             except platforms.QuotaError as e:
                 r["tries"] -= 1  # a limit is not the video's fault
                 r["error"] = str(e)
@@ -85,23 +102,33 @@ def post_video(cfg, hist, v):
                 if name == "youtube":
                     common.write_json(common.DATA / "yt_state.json", {"pause_until": (now + dt.timedelta(hours=24)).isoformat(timespec="seconds"), "reason": str(e)})
             except Exception as e:  # one platform failing never blocks the others
-                r["error"] = str(e)[:500]
-                log(f"{name}: {e}", "ERROR")
+                if publish_at:  # could not schedule: this platform posts the normal way when the slot comes
+                    r["tries"] -= 1
+                    r["schedule_failed"] = str(e)[:500]
+                    log(f"{name}: could not schedule, will post at {v['slot']}: {e}", "WARN")
+                else:
+                    r["error"] = str(e)[:500]
+                    log(f"{name}: {e}", "ERROR")
             common.save_history(hist)  # after every platform: a crash later never causes a double post
     if not pending(v, cfg):
         v["status"] = "published"
 
 
-def pick(queued, slot):
-    """the video planned for this slot (history "calendar" = slot key), else the oldest queued video that is not
-    planned for a later slot (a date-tied video such as a birthday story waits for its day)"""
-    for v in queued:
-        if v.get("calendar") == slot:
-            return v
-    for v in queued:
-        if not v.get("calendar") or slot.startswith("manual") or v["calendar"] <= slot:
-            return v
-    return None
+pick = schedule.pick
+
+
+def schedule_ahead(cfg, hist, now):
+    """tie every free slot in the next schedule.ahead_days to a video, then schedule each scheduled video still in the
+    future on the platforms that can hold it (a YouTube upload the 24 h cap put off is tried again here)"""
+    for s, v in schedule.ahead_slots(cfg, hist, now):
+        v["status"], v["slot"] = "scheduled", schedule.slot_key(s)
+        log(f"slot {v['slot']}: {v['id']} ({v['title']})")
+    common.save_history(hist)
+    for v in hist["videos"]:
+        if v.get("status") == "scheduled":
+            at = schedule.slot_time(cfg, v["slot"])
+            if at - now >= schedule.LEAD:
+                post_video(cfg, hist, v, publish_at=at)
 
 
 def main(argv):
@@ -118,6 +145,14 @@ def main(argv):
     for v in hist["videos"]:
         if v.get("status") == "posting" and pending(v, cfg):
             post_video(cfg, hist, v)
+    # scheduled videos whose slot has come: Instagram (and anything that could not be scheduled) posts now
+    for v in schedule.arrived(cfg, hist):
+        v["status"] = "posting"
+        log(f"slot {v['slot']} has come: posting {v['id']} on the rest")
+        post_video(cfg, hist, v)
+        common.save_history(hist)
+    if "--now" not in argv:
+        schedule_ahead(cfg, hist, dt.datetime.now(dt.UTC))
     queued = [v for v in hist["videos"] if v.get("status") == "queued"]
     if not queued:
         log("no queued video")

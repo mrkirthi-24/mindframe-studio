@@ -1,6 +1,8 @@
 name: Post video
 
 # Every 30 min: posts the due slot's video (config.yaml schedule.times) to YouTube, Instagram and Facebook.
+# With schedule.ahead_days set, it also schedules the next days' slots on YouTube + Facebook early (they publish
+# on the minute by themselves) and posts Instagram when each slot comes.
 # Run it by hand with "now" ticked to post the oldest queued video immediately.
 on:
   schedule:
