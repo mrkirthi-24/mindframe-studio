@@ -728,6 +728,33 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261209-1847-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-1847-kahani",
+      "status": "queued",
+      "created": "2026-12-09T18:56:01+00:00",
+      "title": "छोटा खरगोश और घमंडी शेर 🐰",
+      "topic": "The classic Panchatantra story where a small rabbit outsmarts a mighty lion using a water well.",
+      "hook": "एक गहरा कुआँ, एक घमंडी शेर, और एक छोटा खरगोश!",
+      "cast": [
+        "sher",
+        "khargosh"
+      ],
+      "style": "kahani",
+      "seconds": 47.9,
+      "voice": "gemini",
+      "judge_score": 3.0,
+      "writer": "freellm",
+      "script_file": null,
+      "director": "freellm",
+      "calendar": "2026-12-19 10:00",
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#panchatantra",
+        "#kidsstory"
+      ]
     }
   ]
 }
