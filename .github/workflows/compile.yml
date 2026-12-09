@@ -50,4 +50,5 @@ jobs:
         run: python -m studio.compilation ${{ inputs.dry_run && '--dry-run' || '' }}
       - name: Save
         if: always()
-        run: bash tools/save_state.sh "bot: compilation $(date -u +%F)"
+        run: |
+          bash tools/save_state.sh "bot: compilation $(date -u +%F)"
