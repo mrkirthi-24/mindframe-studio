@@ -755,6 +755,36 @@
         "#panchatantra",
         "#kidsstory"
       ]
+    },
+    {
+      "id": "20261209-1900-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-1900-kahani",
+      "status": "queued",
+      "created": "2026-12-09T19:07:03+00:00",
+      "title": "तेनाली राम और मटके वाला चेहरा 🏺",
+      "topic": "Tenali Raman: the angry king says 'never show me your face'; next day Tenali comes to court with a pot over his head",
+      "hook": "राजा के दरबार में एक आदमी आया... सिर पर मटका पहनकर!",
+      "cast": [
+        "tenali",
+        "raja",
+        "darbari"
+      ],
+      "style": "kahani",
+      "seconds": 59.1,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20261210-1630-tenali-matke-wala-chehra.json",
+      "director": "script",
+      "calendar": null,
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#tenaliraman",
+        "#tenaliram",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
