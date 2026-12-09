@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<!-- Kahaani Pitara banner/cover art. Render: see brand/README.md. ?w=&h=&sw=&sh= set canvas and safe area. -->
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: 'Baloo 2'; font-weight: 800;
+  src: url('../../../engine/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Baloo 2'; font-weight: 700;
+  src: url('../../../engine/node_modules/@fontsource/baloo-2/files/baloo-2-devanagari-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Nunito'; font-weight: 900;
+  src: url('../../../engine/node_modules/@fontsource/nunito/files/nunito-latin-900-normal.woff2') format('woff2'); }
+:root { --ink:#2b1d16; --sand:#c9a26b; --brown:#a6825e; --cream:#f4dfb0; --gold:#ffd23f; --red:#b5192b;
+  --teal:#2a9d8f; --purple:#7b2cbf; --orange:#f57c00; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:var(--w); height:var(--h); overflow:hidden; }
+body { background: var(--sand); font-family: 'Nunito', 'Baloo 2', sans-serif; position:relative; }
+/* palace wall: dot circles */
+.dots { position:absolute; inset:0;
+  background-image: radial-gradient(circle, transparent calc(var(--u)*0.9), var(--cream) calc(var(--u)*0.9), var(--cream) calc(var(--u)*1.15), transparent calc(var(--u)*1.15));
+  background-size: calc(var(--u)*5) calc(var(--u)*5); opacity:.55; }
+/* row of arches along the whole width */
+.arches { position:absolute; left:0; right:0; bottom:0; top:0; display:flex; justify-content:center; gap:calc(var(--u)*3); }
+.arch { flex:0 0 calc(var(--u)*22); margin-top:calc(var(--u)*-4); height:calc(100% + var(--u)*8); background:var(--brown);
+  border:calc(var(--u)*0.8) solid var(--ink); border-radius: calc(var(--u)*11) calc(var(--u)*11) 0 0; }
+.floor { position:absolute; left:0; right:0; bottom:0; height:calc(var(--u)*6); background:var(--red); border-top:calc(var(--u)*0.8) solid var(--ink); }
+/* center plaque inside the safe area */
+.safe { position:absolute; left:50%; top:50%; width:var(--sw); height:var(--sh); transform:translate(-50%,-50%);
+  display:flex; align-items:center; justify-content:center; gap:calc(var(--sh)*0.07); }
+.medal { flex:0 0 auto; width:calc(var(--sh)*0.94); height:calc(var(--sh)*0.94); border-radius:50%;
+  border:calc(var(--sh)*0.03) solid var(--ink); box-shadow: 0 0 0 calc(var(--sh)*0.03) var(--gold), 0 0 0 calc(var(--sh)*0.05) var(--ink);
+  background:url('../kahaani-pitara-dp.png') center 30%/118% no-repeat; }
+.plaque { background:#7a1d2b; border:calc(var(--sh)*0.025) solid var(--ink); border-radius:calc(var(--sh)*0.12);
+  box-shadow: inset 0 0 0 calc(var(--sh)*0.02) var(--gold); padding: calc(var(--sh)*0.06) calc(var(--sh)*0.14) calc(var(--sh)*0.08);
+  display:flex; flex-direction:column; align-items:center; gap:calc(var(--sh)*0.03); }
+h1 { font-family:'Baloo 2'; font-weight:800; font-size:calc(var(--sh)*0.36); line-height:1.05; color:var(--gold);
+  -webkit-text-stroke: calc(var(--sh)*0.018) var(--ink); paint-order: stroke fill;
+  text-shadow: 0 calc(var(--sh)*0.02) 0 var(--ink); white-space:nowrap; }
+.sub { font-weight:900; font-size:calc(var(--sh)*0.085); color:var(--cream); letter-spacing:.04em; white-space:nowrap; }
+.chips { display:flex; gap:calc(var(--sh)*0.025); }
+.chip { font-family:'Baloo 2','Nunito'; font-weight:700; font-size:calc(var(--sh)*0.075); color:#fff; white-space:nowrap;
+  padding: calc(var(--sh)*0.004) calc(var(--sh)*0.045) 0; border-radius:999px; border:calc(var(--sh)*0.012) solid var(--ink); }
+.when { font-family:'Baloo 2','Nunito'; font-weight:800; font-size:calc(var(--sh)*0.08); color:var(--ink); background:var(--gold);
+  padding: calc(var(--sh)*0.004) calc(var(--sh)*0.06) 0; border-radius:999px; border:calc(var(--sh)*0.012) solid var(--ink); white-space:nowrap; }
+</style>
+</head>
+<body>
+<div class="dots"></div>
+<div class="arches"><div class="arch"></div><div class="arch"></div><div class="arch"></div><div class="arch"></div><div class="arch"></div><div class="arch"></div><div class="arch"></div><div class="arch"></div><div class="arch"></div><div class="arch"></div><div class="arch"></div></div>
+<div class="floor"></div>
+<div class="safe">
+  <div class="medal"></div>
+  <div class="plaque">
+    <h1>कहानी पिटारा</h1>
+    <div class="sub">KAHAANI PITARA · HINDI KAHANIYAN</div>
+    <div class="chips">
+      <span class="chip" style="background:var(--purple)">अकबर-बीरबल</span>
+      <span class="chip" style="background:var(--teal)">तेनाली राम</span>
+      <span class="chip" style="background:var(--orange)">सच्चे हीरो</span>
+      <span class="chip" style="background:var(--red)">दादी की कहानियाँ</span>
+    </div>
+    <div class="when">रोज़ नई कहानी • शाम 7:30 बजे</div>
+  </div>
+</div>
+<script>
+const q = new URLSearchParams(location.search), r = document.documentElement.style;
+const w = +q.get('w') || 2560, h = +q.get('h') || 1440, sw = +q.get('sw') || 1546, sh = +q.get('sh') || 423;
+r.setProperty('--w', w + 'px'); r.setProperty('--h', h + 'px');
+r.setProperty('--sw', sw + 'px'); r.setProperty('--sh', sh + 'px'); r.setProperty('--u', (h / 90) + 'px');
+</script>
+</body>
+</html>

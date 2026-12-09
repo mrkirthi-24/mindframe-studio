@@ -51,6 +51,8 @@ def youtube(video, meta, cfg):
             "containsSyntheticMedia": bool(yc.get("synthetic_media", False)),
         },
     }
+    if yc.get("language"):  # e.g. "hi": tells YouTube the title and voice are Hindi, for Hindi search and viewers
+        body["snippet"]["defaultLanguage"] = body["snippet"]["defaultAudioLanguage"] = yc["language"]
     try:
         req = yt.videos().insert(part="snippet,status", body=body, media_body=MediaFileUpload(str(video), chunksize=8 * 1024 * 1024, resumable=True, mimetype="video/mp4"))
         res = None
