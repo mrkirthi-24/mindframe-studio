@@ -919,7 +919,7 @@
       "id": "20261209-1929-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-1929-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T19:35:01+00:00",
       "title": "बादशाह की मूँछ किसने खींची? 👑",
       "topic": "Akbar-Birbal: Akbar asks what punishment fits the one who pulled his moustache; courtiers say jail, Birbal says sweets, because only his little grandson would dare",
@@ -943,7 +943,19 @@
         "#birbal",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2026-12-11 21:00",
+      "posted": {
+        "youtube": {},
+        "facebook": {
+          "tries": 1,
+          "id": "1441815427940968",
+          "url": "https://www.facebook.com/reel/1441815427940968",
+          "at": "2026-12-11T15:30:00+00:00",
+          "uploaded": "2026-12-09T19:35:37+00:00",
+          "scheduled": true
+        }
+      }
     }
   ]
 }
