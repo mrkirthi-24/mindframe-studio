@@ -81,7 +81,7 @@
       "id": "20261209-0555-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0555-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T06:41:46+00:00",
       "title": "बीरबल की खिचड़ी 🍲",
       "topic": "Akbar-Birbal: the man who stood in cold water all night is denied his reward because of a far-away lamp; Birbal's khichdi hung far above the fire",
@@ -104,13 +104,32 @@
         "#birbal",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": "2026-12-10 12:30",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "UKVweuEmvY8",
+          "url": "https://youtu.be/UKVweuEmvY8",
+          "at": "2026-12-10T07:00:00+00:00",
+          "uploaded": "2026-12-09T18:32:22+00:00",
+          "scheduled": true
+        },
+        "facebook": {
+          "tries": 1,
+          "id": "1131310286377235",
+          "url": "https://www.facebook.com/reel/1131310286377235",
+          "at": "2026-12-10T07:00:00+00:00",
+          "uploaded": "2026-12-09T18:32:31+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261209-0546-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0546-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T06:41:57+00:00",
       "title": "सचिन के तेरह सिक्के 🏏",
       "topic": "Sachin Tendulkar: coach Achrekar's one-rupee coin on the stumps; Sachin won 13 coins",
@@ -133,13 +152,32 @@
         "#cricket",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": "2026-12-10 19:30",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "E-jnlJVcALo",
+          "url": "https://youtu.be/E-jnlJVcALo",
+          "at": "2026-12-10T14:00:00+00:00",
+          "uploaded": "2026-12-09T18:32:35+00:00",
+          "scheduled": true
+        },
+        "facebook": {
+          "tries": 1,
+          "id": "2412781589525871",
+          "url": "https://www.facebook.com/reel/2412781589525871",
+          "at": "2026-12-10T14:00:00+00:00",
+          "uploaded": "2026-12-09T18:32:43+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261209-0543-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0543-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T06:42:07+00:00",
       "title": "लकीर छोटी करो 📏",
       "topic": "Akbar draws a line and asks to make it shorter without touching it; Birbal draws a longer line beside it",
@@ -162,13 +200,32 @@
         "#birbal",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2026-12-11 12:30",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "pqO8HLv6A8A",
+          "url": "https://youtu.be/pqO8HLv6A8A",
+          "at": "2026-12-11T07:00:00+00:00",
+          "uploaded": "2026-12-09T18:32:47+00:00",
+          "scheduled": true
+        },
+        "facebook": {
+          "tries": 1,
+          "id": "29601915346118145",
+          "url": "https://www.facebook.com/reel/29601915346118145",
+          "at": "2026-12-11T07:00:00+00:00",
+          "uploaded": "2026-12-09T18:32:54+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261209-0549-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0549-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T06:42:16+00:00",
       "title": "अख़बार वाला लड़का, जो राष्ट्रपति बना 🚀",
       "topic": "APJ Abdul Kalam: newspaper boy in Rameswaram, missed IAF pilot by one place (9th of 8 seats), built India's rockets, became President",
@@ -191,13 +248,32 @@
         "#missileman",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": "2026-12-11 19:30",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "W0VoLekC3bw",
+          "url": "https://youtu.be/W0VoLekC3bw",
+          "at": "2026-12-11T14:00:00+00:00",
+          "uploaded": "2026-12-09T18:32:58+00:00",
+          "scheduled": true
+        },
+        "facebook": {
+          "tries": 1,
+          "id": "1152970570797724",
+          "url": "https://www.facebook.com/reel/1152970570797724",
+          "at": "2026-12-11T14:00:00+00:00",
+          "uploaded": "2026-12-09T18:33:05+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261209-0603-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0603-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T06:42:27+00:00",
       "title": "कौवों की गिनती 🐦",
       "topic": "Akbar asks how many crows live in Agra; Birbal's witty answer about crows visiting relatives",
@@ -219,13 +295,32 @@
         "#birbal",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": "2026-12-12 10:00",
+      "posted": {
+        "youtube": {
+          "tries": 1,
+          "id": "2wqNHUr1kQw",
+          "url": "https://youtu.be/2wqNHUr1kQw",
+          "at": "2026-12-12T04:30:00+00:00",
+          "uploaded": "2026-12-09T18:33:08+00:00",
+          "scheduled": true
+        },
+        "facebook": {
+          "tries": 1,
+          "id": "1807049470368021",
+          "url": "https://www.facebook.com/reel/1807049470368021",
+          "at": "2026-12-12T04:30:00+00:00",
+          "uploaded": "2026-12-09T18:33:16+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261209-0614-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0614-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T06:42:36+00:00",
       "title": "टिकट कलेक्टर से कप्तान 🏏",
       "topic": "MS Dhoni: school football goalkeeper turned wicketkeeper, railway ticket collector at Kharagpur, India captain, 2011 World Cup winning six",
@@ -248,7 +343,19 @@
         "#msdhoni",
         "#cricket",
         "#kidsstories"
-      ]
+      ],
+      "slot": "2026-12-12 19:30",
+      "posted": {
+        "youtube": {},
+        "facebook": {
+          "tries": 1,
+          "id": "1782894759468561",
+          "url": "https://www.facebook.com/reel/1782894759468561",
+          "at": "2026-12-12T14:00:00+00:00",
+          "uploaded": "2026-12-09T18:33:26+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261209-0558-kahani",
