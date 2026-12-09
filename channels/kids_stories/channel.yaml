@@ -3,8 +3,8 @@
 # (or CHANNEL=kids_stories). Anything not set here comes from config.yaml.
 channel:
   language: hi
-  name: "कहानी की पोटली"       # "Kahani Ki Potli", a bag full of stories (Claude's pick, owner asked for a name 2026-12-09)
-  brand: ""                    # the page's @handle, shown top-right ("" = none until the page exists)
+  name: "कहानी पिटारा"         # "Kahaani Pitara", a treasure box of stories (owner's pick 2026-12-09; was कहानी की पोटली)
+  brand: "@kahaani.pitara"     # the page's @handle, shown top-right ("" = none)
   tag: "कहानी"                 # small label top-left; each script sets its own ("सच्ची कहानी", "मज़ेदार कहानी")
   follow_line: "ऐसी और कहानियों के लिए follow करो"
   help_line: ""                # no help line on this page (that rule is for the mental-health page)

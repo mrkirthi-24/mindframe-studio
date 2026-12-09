@@ -8,7 +8,7 @@ here disagrees.
 
 | | Kids page | Mental-health page |
 |---|---|---|
-| Name | **कहानी की पोटली** (Kahani Ki Potli, "a bag full of stories"). Claude proposed it and the owner asked for a name; no @handle checked or created yet | **MindFrame** is a working name only, not final |
+| Name | **कहानी पिटारा** (Kahaani Pitara, "a treasure box of stories"), handle **@kahaani.pitara**. Owner's pick 2026-12-09 (replaced Claude's earlier कहानी की पोटली) | **MindFrame** is a working name only, not final |
 | Audience | Indian children about 6-12, watched with a parent or older sibling, plus adults who loved these stories as kids. On Instagram the account holders are parents (13+ rule) | Young Indians 18-35 who feel anxious, stressed, lonely, burnt out or stuck, and scroll at night |
 | Promise | In under a minute a child hears a story worth retelling at dinner and keeps ONE simple idea (practice, don't give up, think smart, be kind) | In about a minute they feel understood and leave with ONE small thing to try today |
 | Tone | Warm, playful, clear, like a favourite didi telling a bedtime story. Never preachy | Warm, calm, honest, a bit playful, like a kind elder sibling who studied psychology. Never a doctor or guru |
@@ -135,7 +135,7 @@ re-render before posting.
 
 ## 7. Open decisions for the owner
 
-1. The @handles for both pages (and whether the kids page uses "कहानी की पोटली" everywhere).
+1. The @handles for both pages (kids page: @kahaani.pitara, decided 2026-12-09).
 2. A final name for the mental-health page (MindFrame is a placeholder).
 3. Whether the mental-health page switches to the `kahani` look.
 4. Re-voicing kids videos 01-05 before they are posted.

@@ -89,7 +89,7 @@ ol.chk li{margin-bottom:6px}
 <section class="band"><div class="wrap">
  <div class="top">
   <div>
-   <h1>कहानी की पोटली: launch calendar</h1>
+   <h1>कहानी पिटारा: launch calendar</h1>
    <p class="lede">Dec 9 (tonight, 19:30) to Jan 12. Every chip is one video, posted automatically the same minute to YouTube Shorts, Instagram Reels and Facebook Reels. Tap a chip for its details and caption.</p>
   </div>
   <div class="counts" id="counts"></div>
@@ -136,7 +136,7 @@ ol.chk li{margin-bottom:6px}
 <section class="band" style="background:var(--panel)"><div class="wrap">
  <h2>Bios, ready to paste</h2>
  <div class="bios" id="bios"></div>
- <p class="note">Check handles first, in this order: @kahanikipotli, @kahani.ki.potli, @kahanikipotli_hindi. Same handle on all three.</p>
+ <p class="note">Handle: @kahaani.pitara. Same handle on all three.</p>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -167,7 +167,7 @@ ol.chk li{margin-bottom:6px}
   <h2>Before tonight, 19:30</h2>
   <ol class="chk">
    <li>Pick the handle, create 3 accounts. Instagram as Creator, linked to the Facebook Page; YouTube set to "made for kids".</li>
-   <li>Paste names and bios; profile picture = the storybook narrator or a red potli on a plain colour.</li>
+   <li>Paste names and bios; profile picture = Akbar and Birbal in the palace (kahaani-pitara-dp.png).</li>
    <li>Run the two token helpers with --gh: the keys go straight into GitHub secrets.</li>
    <li>Submit the YouTube API audit form; until it clears, switch each upload to Public in YouTube Studio.</li>
    <li>From Dec 19 the bot writes and renders 2 new stories a day itself, in calendar order.</li>
@@ -211,9 +211,9 @@ function detail(){
   document.getElementById('detail').innerHTML = `<dl><dt>Date</dt><dd>${esc(r.dow)} ${dt.getDate()} ${mon[dt.getMonth()]}, ${esc(r.time)} IST</dd><dt>Video</dt><dd>${esc(r.video)}</dd><dt>Series</dt><dd>${esc(r.series)}</dd><dt>Status</dt><dd>${esc(r.status)}</dd><dt>Where</dt><dd>YouTube Shorts, Instagram Reels, Facebook Reels</dd><dt>Note</dt><dd>${esc(yt)}</dd></dl><div><h3>Caption starting point</h3><pre id="cap">${esc(capK(r))}</pre><p class="note">Each script's own comment question replaces the generic one. <button class="copy" id="capcopy">Copy caption</button></p></div>`;
 }
 const bios = [
- ['Kids · Instagram','Name: Kahani Ki Potli | Hindi Kahaniyan\n\nहर दिन एक छोटी कहानी 🎒\nअकबर-बीरबल • तेनाली राम • सच्चे हीरो\n1 मिनट, 1 सीख, बच्चों के साथ देखिए\nनई कहानी रोज़ शाम 7:30 🌙'],
- ['Kids · YouTube','Kahani Ki Potli - Hindi Kahaniyan\n\nकहानी की पोटली में हर दिन एक नई कहानी: अकबर-बीरबल की मज़ेदार कहानियाँ, तेनाली राम की चतुराई, और भारत के सच्चे हीरो (कलाम, सचिन, कल्पना चावला, रामानुजन) के बचपन की कहानियाँ। हर कहानी एक मिनट की, और हर कहानी में एक सीख जो बच्चे खाने की मेज़ पर दोहराएँ।\n\nHindi kahaniyan for kids | Akbar Birbal ki kahani | Tenali Raman stories | Moral stories in Hindi | Bacchon ki kahani\n\nनई कहानी रोज़ दोपहर 12:30 और शाम 7:30।'],
- ['Kids · Facebook','कहानी की पोटली - Kahani Ki Potli\nCategory: Video Creator\n\nबचपन वाली कहानियाँ, नए अंदाज़ में 🎒 अकबर-बीरबल, तेनाली राम, सच्चे हीरो। रोज़ नई कहानी।']
+ ['Kids · Instagram','Name: Kahaani Pitara | Hindi Kahaniyan\n\nहर दिन एक छोटी कहानी 🎒\nअकबर-बीरबल • तेनाली राम • सच्चे हीरो\n1 मिनट, 1 सीख, बच्चों के साथ देखिए\nनई कहानी रोज़ शाम 7:30 🌙'],
+ ['Kids · YouTube','Kahaani Pitara - Hindi Kahaniyan\n\nकहानी पिटारा में हर दिन एक नई कहानी: अकबर-बीरबल की मज़ेदार कहानियाँ, तेनाली राम की चतुराई, और भारत के सच्चे हीरो (कलाम, सचिन, कल्पना चावला, रामानुजन) के बचपन की कहानियाँ। हर कहानी एक मिनट की, और हर कहानी में एक सीख जो बच्चे खाने की मेज़ पर दोहराएँ।\n\nHindi kahaniyan for kids | Akbar Birbal ki kahani | Tenali Raman stories | Moral stories in Hindi | Bacchon ki kahani\n\nनई कहानी रोज़ दोपहर 12:30 और शाम 7:30।'],
+ ['Kids · Facebook','कहानी पिटारा - Kahaani Pitara\nCategory: Video Creator\n\nबचपन वाली कहानियाँ, नए अंदाज़ में 🎒 अकबर-बीरबल, तेनाली राम, सच्चे हीरो। रोज़ नई कहानी।']
 ];
 document.getElementById('bios').innerHTML = bios.map(([t,b],i) => `<div class="bio"><header><h3>${esc(t)}</h3><button class="copy" data-b="${i}" id="b${i}">Copy</button></header><pre>${esc(b)}</pre></div>`).join('');
 const goal = [['Jan 13',0.25,1],['Feb 13',1.2,3.5],['Mar 13',3,8],['Apr 13',5,16],['May 13',7,30],['Jun 13',10,50]];

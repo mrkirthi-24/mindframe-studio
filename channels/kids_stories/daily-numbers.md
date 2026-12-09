@@ -1,4 +1,4 @@
-# कहानी की पोटली: daily numbers
+# कहानी पिटारा: daily numbers
 
 Numbers are now pulled automatically every morning at 07:30 IST (Analytics workflow -> data/performance.json and
 data/learnings.md). This file is only for what the platforms' APIs don't give, mainly YouTube's "Viewed vs swiped

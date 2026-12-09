@@ -1,4 +1,4 @@
-# Growth playbook: कहानी की पोटली on YouTube, Instagram and Facebook (Dec 2026 to Jun 2027)
+# Growth playbook: कहानी पिटारा (@kahaani.pitara) on YouTube, Instagram and Facebook (Dec 2026 to Jun 2027)
 
 Written 2026-12-09, kids page only (owner, 2026-12-09: "ignore the mental health part right now, focus on the kids
 part"). Builds on [STRATEGY_BRIEF.md](STRATEGY_BRIEF.md) (what exists) and
@@ -138,11 +138,11 @@ pin the best answer. Switch on Instagram's Hidden Words filter.
 
 ## 6. Names and bios
 
-Instagram's **Name** field is searchable, so it carries keywords. Bio max 150 characters. Handles to check, in this
-order: `@kahanikipotli`, `@kahani.ki.potli`, `@kahanikipotli_hindi`. Use the same one on all three platforms.
+Instagram's **Name** field is searchable, so it carries keywords. Bio max 150 characters. Handle: `@kahaani.pitara`
+(owner's pick 2026-12-09). Use the same one on all three platforms.
 
 **Instagram**
-- Name: `Kahani Ki Potli | Hindi Kahaniyan`
+- Name: `Kahaani Pitara | Hindi Kahaniyan`
 - Bio:
   ```
   हर दिन एक छोटी कहानी 🎒
@@ -153,10 +153,10 @@ order: `@kahanikipotli`, `@kahani.ki.potli`, `@kahanikipotli_hindi`. Use the sam
 - Link: the YouTube channel.
 
 **YouTube**
-- Channel name: `Kahani Ki Potli - Hindi Kahaniyan`
+- Channel name: `Kahaani Pitara - Hindi Kahaniyan`
 - Description:
   ```
-  कहानी की पोटली में हर दिन एक नई कहानी: अकबर-बीरबल की मज़ेदार कहानियाँ, तेनाली राम की चतुराई, और भारत के
+  कहानी पिटारा में हर दिन एक नई कहानी: अकबर-बीरबल की मज़ेदार कहानियाँ, तेनाली राम की चतुराई, और भारत के
   सच्चे हीरो (कलाम, सचिन, कल्पना चावला, रामानुजन) के बचपन की कहानियाँ। हर कहानी एक मिनट की, और हर कहानी में
   एक सीख जो बच्चे खाने की मेज़ पर दोहराएँ।
 
@@ -167,7 +167,7 @@ order: `@kahanikipotli`, `@kahani.ki.potli`, `@kahanikipotli_hindi`. Use the sam
   ```
 
 **Facebook Page**
-- Page name: `कहानी की पोटली - Kahani Ki Potli`. Category: Video Creator.
+- Page name: `कहानी पिटारा - Kahaani Pitara`. Category: Video Creator.
 - Intro (101 characters max): `बचपन वाली कहानियाँ, नए अंदाज़ में 🎒 अकबर-बीरबल, तेनाली राम, सच्चे हीरो। रोज़ नई कहानी।`
 
 ---
@@ -229,11 +229,62 @@ Every 3rd day, one slot is a **SEQUEL slot**, filled 2 days ahead with a copy of
 
 ---
 
+## 11. AI content rules (checked 9 Dec 2026)
+
+Source: a study of @aansh.ai (109K, AI-animation creator) and his free guide
+[priyaanshai.vercel.app/ai-label](https://priyaanshai.vercel.app/ai-label), checked against the news coverage of the
+platforms' own announcements. Rules change: re-check every quarter.
+
+### What the platforms now enforce
+
+| Platform | Rule | Penalty | Applies to us? |
+|---|---|---|---|
+| Instagram + Facebook (since 2 Dec 2026) | Realistic AI images, video or **realistic-sounding audio** must carry the AI label | Not removal: the post stops being recommended to non-followers. Repeat offenders lose recommendations on the whole account | Visuals: no (cartoon/storybook is exempt). **Voice: yes, arguably**: Gemini Puck sounds like a real person |
+| Instagram + Facebook | The label itself costs no reach (Meta's own statement). Adding it later restores eligibility | | Labelling is free insurance |
+| Instagram + Facebook | Instagram reads hidden C2PA/IPTC "made with AI" metadata and can label a post itself | | Never strip metadata to dodge it |
+| Instagram (since Apr 2026) | Originality is judged across the account's month of posts; reposts and light edits lose reach | No recommendations | We are 100% original. Keep it that way: no clips, no reposts of others |
+| YouTube (inauthentic content, clarified Jul 2026) | Generic, repetitive or template-made videos can't be monetized; judged on the **whole channel**. AI tools are fine; mass-produced near-identical videos are not | Demonetized; 16 big AI channels were terminated in Jan 2026 | **Our biggest risk.** A bot posting 2-3 a day in one look is what this rule hunts |
+| YouTube (made for kids) | A channel focused on low-quality "made for kids" content can be removed from the Partner Programme. AI-made kids content reaches the YouTube Kids app only from a small set of vetted channels | | Quality bar matters more here than anywhere |
+| YouTube | Realistic altered/synthetic content must be disclosed (`containsSyntheticMedia`); clearly unrealistic animation is exempt | | Visuals exempt; see the decision below for the voice |
+| India (IT Rules amended Feb 2026, per the guide's sources) | Synthetic content must be labelled; unlawful deepfakes come down within hours | | Another reason to label |
+
+### Our rules
+
+1. **Label the AI voice.** Instagram/Facebook: `is_ai_generated=true` on every post (the Content Publishing API has
+   supported it since Jun 2026; it can only be set at publish time). YouTube: `synthetic_media: true`. Owner decision
+   pending; until then the pipeline posts unlabelled.
+2. **Never strip AI metadata** from any file, and never re-export to "clean" it.
+3. **Real people in सच्चे हीरो:** cartoon only, facts only. No invented quotes presented as things they really said;
+   every fact must be checkable. Put one source line in the caption ("स्रोत: ..."), as aansh does on his Ramayan series.
+4. **No real person's face or voice, ever.** No celebrity voice clones, no lookalike of a real child.
+5. **Characters are ours.** Folk characters (Akbar, Birbal, Tenali, Sheikh Chilli, Panchatantra animals) are public
+   domain. Never draw a copyrighted cartoon (Chhota Bheem, Motu Patlu, Doraemon) or copy another creator's look.
+6. **Audio is ours or licensed.** No film songs or trending audio under the narration.
+7. **Fight "template" on YouTube:** every video a different story, setting and cast mix; rotate series; never reuse a
+   script shape twice in a row; the critic gate stays strict; the owner watches 3 random videos every Sunday. If
+   quality drops at 3/day, stay at 2.
+8. **Text stays in the safe zone:** captions between x 130 and 950, and outside the top 250 px and bottom 420 px of a
+   1080×1920 frame, so the app's buttons never cover them.
+9. **If a post is labelled or restricted wrongly, appeal** (request a review); don't delete and re-upload.
+
+### Growth tactics worth borrowing from @aansh.ai
+
+- **Comment-to-DM.** His reels say "Comment PROMPT and I'll DM it". That drives 1K-12K comments a reel, and comments are
+  the strongest reach signal. Kids-page version: "Comment कहानी and we'll DM you today's colouring sheet". Needs a DM
+  auto-reply (Meta private replies) plus a printable per story; not built.
+- **Hook in 2 seconds, cut every pause, end on the punchline** (our rules 1-2 already cover this).
+- **Keyword line in the caption.** He adds a line of the phrases people search ("Akbar Birbal ki kahani, Hindi moral
+  story for kids..."). Instagram search reads captions.
+- **One look that is clearly yours.** The default AI look reads as "slop"; our kahani storybook style is the asset.
+  Don't drift from it.
+
+---
+
 ## Before day 1 (Dec 9, first post 19:30)
 
 1. Pick the handle and create the 3 accounts. Instagram as a Creator account, linked to the Facebook Page. YouTube
    channel set to "made for kids".
-2. Fill in names, bios, profile picture (the storybook narrator or a लाल पोटली on a plain colour).
+2. Fill in names, bios, profile picture (Akbar and Birbal in the palace: `channels/kids_stories/kahaani-pitara-dp.png`).
 3. Add the posting tokens from [SETUP.md](../SETUP.md) to GitHub Actions secrets.
 4. Set the posting times in `channels/kids_stories/channel.yaml`.
 5. Confirm all 20 videos are the Gemini Puck renders (latest renders are in `out/2026120*-kahani/`; only 5 are copied

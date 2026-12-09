@@ -1,4 +1,4 @@
-# Content calendar: कहानी की पोटली (kids page only; mental-health page paused 2026-12-09)
+# Content calendar: कहानी पिटारा (kids page only; mental-health page paused 2026-12-09)
 
 Home: artifact (https://claude.ai/artifact/Th9TBqif4LzLde7rSiS3ew, slug d828907b-3e3e-476c-a40e-10d38f3e6738)
 
