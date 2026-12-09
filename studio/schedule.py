@@ -1,6 +1,8 @@
 """Upload slots (config.yaml schedule: times in schedule.timezone).
 
-  python -m studio.schedule make   -> make=true when fewer than make_ahead videos are queued (the hourly Make gate)
+  python -m studio.schedule make   -> make=true when fewer than make_ahead videos are queued, or when a slot in the next
+                                      schedule.make_days has no video and the inbox holds a script (the Make gate).
+                                      Never without a script source: an inbox script, or free models (HAS_LLM=true).
   python -m studio.schedule due    -> due=true when a slot time has passed (<= GRACE ago) and nothing was posted for it,
                                       when a scheduled video's slot has come (its Instagram post), or when a free slot
                                       in the next schedule.ahead_days can be given a video (scheduled now, published later)
@@ -101,9 +103,44 @@ def due_slot(cfg, hist, now=None):
     return past[-1] if past else None
 
 
-def need_make(cfg, hist):
-    queued = sum(v.get("status") in ("queued", "scheduled") for v in hist["videos"])  # scheduled = not yet public
-    return queued < int(cfg["schedule"].get("make_ahead", 2))
+def inbox_scripts(cfg, hist):
+    """scripts waiting in channels/<page>/inbox/ (written ahead, one video each) that no video was made from yet"""
+    d = common.niche_dir(cfg) / "inbox"
+    used = {v.get("script_file") for v in hist["videos"]}
+    return [p for p in sorted(d.glob("*.json")) if p.name not in used] if d.is_dir() else []
+
+
+def empty_slots(cfg, hist, now=None):
+    """slots in the next schedule.make_days that no ready video can fill (a date-tied video waits for its day)"""
+    days = float(cfg["schedule"].get("make_days", 0) or 0)
+    if days <= 0:
+        return []
+    now = now or dt.datetime.now(dt.UTC)
+    taken = {v.get("slot") for v in hist["videos"]}
+    queued = [v for v in hist["videos"] if v.get("status") == "queued"]
+    out = []
+    for s in slots_between(cfg, now, now + dt.timedelta(days=days)):
+        k = slot_key(s)
+        if k in taken:
+            continue
+        v = pick(queued, k)
+        if v:
+            queued.remove(v)
+        else:
+            out.append(s)
+    return out
+
+
+def need_make(cfg, hist, now=None, has_llm=False):
+    ready = sum(v.get("status") in ("queued", "scheduled") for v in hist["videos"])  # scheduled = not yet public
+    inbox = bool(inbox_scripts(cfg, hist))
+    if not inbox and not has_llm:
+        return False  # nothing to make from (the offline bank would only repeat old stories)
+    if ready >= int(cfg["schedule"].get("make_max", 40)):
+        return False
+    if ready < int(cfg["schedule"].get("make_ahead", 2)):
+        return True
+    return inbox and bool(empty_slots(cfg, hist, now))
 
 
 def _out(**kv):
@@ -122,7 +159,7 @@ if __name__ == "__main__":
     if cfg.get("paused"):
         _out(make="false", due="false")
     elif what == "make":
-        _out(make=str(need_make(cfg, hist)).lower())
+        _out(make=str(need_make(cfg, hist, has_llm=os.environ.get("HAS_LLM") == "true")).lower())
     else:
         s = due_slot(cfg, hist)
         due = s is not None or bool(arrived(cfg, hist)) or bool(ahead_slots(cfg, hist))

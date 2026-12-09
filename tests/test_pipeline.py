@@ -479,7 +479,24 @@ def test_schedule_ahead_then_instagram_at_the_slot(monkeypatch):
     publish.post_video(cfg, hist, a)
     assert calls == [("instagram", None)] and a["status"] == "published"
     hist["videos"].append({"id": "d", "status": "queued", "tag": "t", "title": "d"})
-    assert schedule.need_make({"schedule": {"make_ahead": 3}}, hist) is False  # 1 scheduled + 2 queued
+    assert schedule.need_make({"channel": {"niche": "kids_stories"}, "schedule": {"make_ahead": 3}}, hist, has_llm=True) is False  # 1 scheduled + 2 queued
+
+
+def test_make_fills_empty_slots_from_the_inbox(monkeypatch, tmp_path):
+    monkeypatch.setattr(common, "CHANNELS", tmp_path)
+    (tmp_path / "kids" / "inbox").mkdir(parents=True)
+    cfg = {"channel": {"niche": "kids"}, "schedule": {"timezone": "Asia/Kolkata", "times": ["12:30", "16:30"], "make_ahead": 1, "make_days": 1}}
+    now = dt.datetime(2026, 12, 21, 9, 0, tzinfo=schedule.tz(cfg))
+    hist = {"videos": [{"id": "a", "status": "queued", "calendar": "2026-12-21 12:30"}, {"id": "b", "status": "queued", "calendar": "2026-12-25 10:00"}]}
+    assert [schedule.slot_key(s) for s in schedule.empty_slots(cfg, hist, now)] == ["2026-12-21 16:30"]  # b waits for its day
+    assert not schedule.need_make(cfg, hist, now, has_llm=True)  # enough ready, and no inbox script for the gaps
+    (tmp_path / "kids" / "inbox" / "01-x.json").write_text("{}")
+    assert schedule.need_make(cfg, hist, now)  # gap + a script waiting
+    hist["videos"].append({"id": "c", "status": "queued", "script_file": "01-x.json"})
+    assert schedule.inbox_scripts(cfg, hist) == [] and not schedule.need_make(cfg, hist, now)
+    (tmp_path / "kids" / "inbox" / "01-x.json").unlink()
+    assert not schedule.need_make(cfg, {"videos": []}, now)  # nothing to make from: no inbox, no models
+    assert schedule.need_make(cfg, {"videos": []}, now, has_llm=True)
 
 
 def test_schedule_failure_falls_back_to_posting_at_the_slot(monkeypatch):

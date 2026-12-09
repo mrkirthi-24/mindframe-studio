@@ -54,6 +54,8 @@ jobs:
         with:
           python-version: "3.12"
       - id: gate
+        env:
+          HAS_LLM: ${{ secrets.FREELLMAPI_KEYS != '' }}  # free models can write a script when the inbox is empty
         run: |
           pip install -q pyyaml
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.chain }}" != "true" ]; then

@@ -18,7 +18,7 @@ import os
 import random
 import sys
 
-from . import common, compiler, director, judge, llm, metadata, qc, render, sound, voice, writer
+from . import common, compiler, director, judge, llm, metadata, qc, render, schedule, sound, voice, writer
 from .common import OUT, log
 
 
@@ -52,8 +52,12 @@ def prepare(cfg, args):
     work.mkdir(parents=True, exist_ok=True)
     log(f"=== {vid}: style {style}, length band {band} (~{seconds:.0f} s){' TEST' if args.test else ''}")
     sess = None if args.test else llm.session_or_none(cfg, seed)
+    nxt = None if (args.script or args.test) else next(iter(schedule.inbox_scripts(cfg, common.load_history())), None)
     if args.script:
         script, info = writer.fix_cast(cfg, writer.normalize(json.loads(open(args.script).read()))), {"source": "file"}
+    elif nxt:  # a script written ahead (channels/<page>/inbox/): it brings its own shots
+        log(f"script from the inbox: {nxt.name}")
+        script, info = writer.fix_cast(cfg, writer.normalize(json.loads(nxt.read_text()))), {"source": "inbox", "file": nxt.name}
     else:
         script, info = writer.write(cfg, sess, seconds, seed)
     from .safety import check_script
@@ -164,6 +168,7 @@ def queue(cfg, vid, tag, meta, script=None, calendar=None):
         "voice": meta["voice"],
         "judge_score": meta.get("judge_score"),
         "writer": meta["writer"].get("source"),
+        "script_file": meta["writer"].get("file"),
         "director": meta["director"].get("director"),
         "calendar": calendar or ((meta.get("writer") or {}).get("idea") or {}).get("calendar"),
         "label": script.get("tag", ""),

@@ -37,16 +37,19 @@ captions:
     "मज़ेदार कहानी": "Mazedar Kahani"
 
 schedule:
-  # IST. Weekdays 12:30 (parents' lunch scroll) + 19:30 (family time); weekends and holidays 10:00 + 19:30.
-  # channels/GROWTH_PLAYBOOK.md section 3 explains; add "16:30" to both lists for 3 a day.
-  times: ["12:30", "19:30"]
-  times_weekend: ["10:00", "19:30"]
+  # IST, 4 a day (owner 2026-12-10: "at least four, six videos every day"; YouTube's API allows 6 uploads a day, so 4
+  # leaves room for retries). Weekdays: 12:30 lunch scroll, 16:30 after school, 19:30 family time (the bio's
+  # "रोज़ शाम 7:30"), 21:00 bedtime story. Weekends and holidays: 10:00, 13:30, 16:30, 19:30.
+  times: ["12:30", "16:30", "19:30", "21:00"]
+  times_weekend: ["10:00", "13:30", "16:30", "19:30"]
   holidays: ["2026-12-25", "2027-01-01", "2027-01-26"]
   make_ahead: 4
+  make_days: 2                 # Make also runs while a slot in the next 2 days has no video and the inbox has a script
+  make_max: 40                 # never more than this many made-but-unposted videos
   # Schedule each slot this many days early: YouTube (publishAt) and Facebook (scheduled reel) get the video now and
-  # publish it on the minute even if GitHub's timer runs late; Instagram posts when its slot comes. 3 days = 6 slots,
-  # which fits YouTube's 6 uploads a day.
-  ahead_days: 3
+  # publish it on the minute even if GitHub's timer runs late; Instagram posts when its slot comes. YouTube's 24 h cap
+  # (6 uploads) holds the rest back until the next run.
+  ahead_days: 2
 
 calendar: channels/content-calendar.md   # Make writes planned rows in order; Post sends each in its own slot
 formats: ["story"]

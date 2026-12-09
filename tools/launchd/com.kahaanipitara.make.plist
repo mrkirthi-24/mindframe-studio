@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Mac timer for the Make workflow, every 2 h: GitHub's hourly timer fires only a few times a day. chain=true means
+     "check first": Make only runs when the queue is short or a slot in the next days has no video and the inbox has
+     a script; a finished Make starts the next one by itself while still short. Install / remove like the post plist. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.kahaanipitara.make</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/opt/homebrew/bin/gh</string><string>workflow</string><string>run</string><string>make-video.yml</string>
+    <string>-R</string><string>mrkirthi-24/mindframe-studio</string><string>-f</string><string>chain=true</string>
+  </array>
+  <key>StartInterval</key><integer>7200</integer>
+  <key>StandardOutPath</key><string>/tmp/kahaanipitara-make.log</string>
+  <key>StandardErrorPath</key><string>/tmp/kahaanipitara-make.log</string>
+</dict>
+</plist>
