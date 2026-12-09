@@ -40,6 +40,7 @@ grew up on Akbar-Birbal), then **Instagram Reels** (parents, through shares).
 | YouTube Shorts | Average % viewed | above 90% (a loop pushes it over 100%) | same |
 | Instagram | Shares (sends) per 1,000 reach | above 10 | Reel > View insights |
 | Instagram | Skip rate | below 50% | same (shown for recent reels) |
+| Instagram | Average watch time vs reel length | the higher the better; data/learnings.md reports the median % | same |
 | Facebook | 1-minute views vs 3-second views | 1-min above 30% of 3-sec | Meta Business Suite > Insights |
 
 If the first number on a line is weak, the hook is the problem. If it is healthy but views are low, the topic or the
@@ -119,17 +120,23 @@ YouTube's "When your viewers are on YouTube" (Studio > Audience) replace them.
 
 ## 5. Captions, hashtags and comments
 
-**Caption shape:** line 1 = for whom ("ये कहानी बच्चों को आज रात सुनाइए"), plus the story's tease. Line 2 = the
-script's comment question, addressed through the parent. Then 3-5 hashtags.
+**Caption shape (Instagram, Facebook; the pipeline builds it, `captions:` in channel.yaml):** line 1 = for whom ("ये
+कहानी बच्चों को आज रात सुनाइए"), plus the story's tease. Then the comment question through the parent, a "send it to a
+parent" line (sends per reach is Instagram's strongest signal for reaching non-followers), a line of Roman-script
+search phrases, and 3 hashtags.
 
 ```
-ये कहानी बच्चों को आज रात सुनाइए 🍲 दूर के दीये से गर्मी मिलती है? बीरबल ने कैसे समझाया, देखिए।
+ये कहानी बच्चों को आज रात सुनाइए ✨ दूर के दीये से गर्मी मिलती है? तो दूर की आग से खिचड़ी भी पकेगी!
 बच्चे से पूछिए: तुम्हें बीरबल की कौन सी कहानी सबसे अच्छी लगती है?
-#akbarbirbal #hindikahani #moralstories #bacchonkikahani #kahani
+किसी parent को भेजिए जिनके बच्चे को कहानियाँ पसंद हैं 💌
+Akbar Birbal Ki Kahani | Hindi Moral Story for Kids | Bacchon Ki Kahani
+#akbarbirbal #birbal #hindikahani
 ```
 
-**Hashtags:** 3-5, never 30. Base: `#hindikahani #moralstories #bacchonkikahani #kahani`, plus one per series:
-`#akbarbirbal`, `#tenaliraman`, `#truestory`, `#panchatantra`.
+**Hashtags no longer add reach** (Instagram caps them at 5 since Dec 2025; they help search a little). Keywords in the
+caption, the spoken words and the on-screen title do the search work. Instagram/Facebook: 3 tags. YouTube: 5 tags.
+Base: `#hindikahani #moralstories #bacchonkikahani #kahani`, plus one per series: `#akbarbirbal`, `#tenaliraman`,
+`#truestory`, `#panchatantra`.
 
 **Comments, first 60 minutes after each post (Instagram, Facebook):** reply to every comment with a question back;
 pin the best answer. Switch on Instagram's Hidden Words filter.
@@ -269,14 +276,28 @@ platforms' own announcements. Rules change: re-check every quarter.
 
 ### Growth tactics worth borrowing from @aansh.ai
 
-- **Comment-to-DM.** His reels say "Comment PROMPT and I'll DM it". That drives 1K-12K comments a reel, and comments are
-  the strongest reach signal. Kids-page version: "Comment कहानी and we'll DM you today's colouring sheet". Needs a DM
+- **Comment-to-DM.** His reels say "Comment PROMPT and I'll DM it". That drives 1K-12K comments a reel, and comments and
+  DM sends lift reach. Kids-page version: "Comment कहानी and we'll DM you today's colouring sheet". Needs a DM
   auto-reply (Meta private replies) plus a printable per story; not built.
 - **Hook in 2 seconds, cut every pause, end on the punchline** (our rules 1-2 already cover this).
 - **Keyword line in the caption.** He adds a line of the phrases people search ("Akbar Birbal ki kahani, Hindi moral
   story for kids..."). Instagram search reads captions.
 - **One look that is clearly yours.** The default AI look reads as "slop"; our kahani storybook style is the asset.
   Don't drift from it.
+
+### What @artgrowthclub teaches (598K, art-growth coach), checked 9 Dec 2026
+
+| His claim | Checked against | Verdict | What we do |
+|---|---|---|---|
+| "Hashtags are dead; use keywords in the reel and caption" | 5-hashtag cap since Dec 2025; Instagram's own search guidance says keywords in the caption | Mostly true: tags help search a little, add no reach | Done: 3 tags + a search-phrase line (section 5) |
+| "Views don't matter; average watch time does" | Mosseri names watch time, likes per reach and sends per reach as the top signals | True | Done: data/learnings.md now reports Instagram watch % and shares per reach |
+| "Make reels 15-30 s" | No Instagram statement; a coach's opinion. Shorter reels do get higher watch % | Unproven | Test it on our numbers before changing the 1-minute stories (owner decision) |
+| "No B-roll; put a voiceover on it" | Matches "add something original" (originality rule) | True for us | Already: every video is narrated |
+| "Use Add Topic, alt text, engagement options" | Topics and alt text are set in the app; not offered for Reels by the publishing API | Small, manual | Not automated |
+
+His own account shows what not to do: the same "hashtags are dead" reel reposted about 10 times got 143K likes the first
+time and 300-3,600 now. Instagram's originality rule (judged per month) and viewer fatigue punish repeats. Our rule
+stands: re-hook a flop with a new first line, never repost the same file.
 
 ---
 

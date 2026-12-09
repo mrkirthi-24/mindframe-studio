@@ -12,8 +12,11 @@ channel:
 
 # Captions and titles shaped like channels/GROWTH_PLAYBOOK.md section 5 (studio/metadata.py reads this).
 captions:
-  max_tags: 5
+  max_tags: 5                  # YouTube tags
+  social_max_tags: 3           # Instagram/Facebook caption hashtags: keywords now do the search work (playbook s.5)
   script_tags: 2               # the script's own first 2 hashtags, then the channel's
+  send_line: "किसी parent को भेजिए जिनके बच्चे को कहानियाँ पसंद हैं 💌"
+  search_line: "{keyword} | Hindi Moral Story for Kids | Bacchon Ki Kahani"   # Roman-script phrases parents search
   lead: "ये कहानी बच्चों को आज रात सुनाइए ✨"
   facebook_lead: "बचपन वाली कहानी, आज फिर से ✨"
   question_prefix: "बच्चे से पूछिए: "

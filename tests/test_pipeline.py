@@ -408,6 +408,10 @@ def test_kids_captions_follow_the_playbook():
     assert "बच्चे से पूछिए: तुम क्या करते?" in m["instagram"]["caption"]
     assert m["facebook"]["description"].startswith("बचपन वाली कहानी")
     assert len(m["youtube"]["tags"]) == 5 and m["youtube"]["tags"][:2] == ["akbarbirbal", "birbal"]
+    ig = m["instagram"]["caption"]
+    assert "किसी parent को भेजिए" in ig  # sends per reach
+    assert "Akbar Birbal Ki Kahani | Hindi Moral Story for Kids" in ig  # Roman search phrases: Instagram search reads captions
+    assert ig.rstrip().endswith("#akbarbirbal #birbal #hindikahani") and ig.count("#") == 3
 
 
 def test_mental_health_captions_unchanged():
@@ -539,3 +543,19 @@ def test_instagram_without_public_url_reports_error(monkeypatch, tmp_path):
     with pytest.raises(platforms.PlatformError):
         platforms.instagram(video, meta, cfg)
     assert not calls["published"]
+
+
+def test_learnings_report_watch_and_length_test():
+    from studio import analytics
+    now = dt.datetime(2026, 12, 20, tzinfo=dt.UTC)
+
+    def rec(i, secs, views, watch):
+        r = {"title": f"v{i}", "label": "x", "hook": "h", "seconds": secs, "posted_at": (now - dt.timedelta(days=3)).isoformat(),
+             "platforms": {"instagram": {"views": views, "reach": views, "shares": 20, "avg_seconds": watch}}}
+        r["score"], r["views"] = analytics.score(r, now)
+        return r
+    vids = {str(i): rec(i, 30, 3000, 24) for i in range(3)} | {str(i): rec(i, 58, 1000, 29) for i in range(3, 6)}
+    perf = {"updated": now.isoformat(), "totals": {"all": 1, "youtube": 0, "instagram": 1, "facebook": 0}, "videos": vids}
+    text = analytics.learnings(perf, now)
+    assert "accounts reached" in text and "% of the reel watched" in text
+    assert "short (35 s or less)" in text and "Instagram watch 80%" in text and "Instagram watch 50%" in text

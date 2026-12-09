@@ -186,12 +186,43 @@ def learnings(perf, now):
         med = statistics.median(pcts)
         lines.append(f"YouTube average % viewed (median): {med:.0f}% (healthy above {HEALTHY['yt_avg_pct']:.0f}%)."
                      + ("" if med >= HEALTHY["yt_avg_pct"] else " Below healthy: make the first 2 seconds stronger and the end card shorter."))
-    sh = [(v["platforms"].get("instagram", {}).get("shares"), v["platforms"].get("instagram", {}).get("views")) for v in vids]
+    # sends per reach: Instagram's strongest signal for non-followers (Mosseri); reach falls back to views
+    sh = [(ig.get("shares"), ig.get("reach") or ig.get("views")) for ig in (v["platforms"].get("instagram", {}) for v in vids)]
     sh = [s / max(n, 1) * 1000 for s, n in sh if s is not None and n]
     if sh:
         med = statistics.median(sh)
-        lines.append(f"Instagram shares per 1,000 views (median): {med:.1f} (healthy above {HEALTHY['ig_shares_per_1k']:.0f}).")
+        lines.append(f"Instagram shares per 1,000 accounts reached (median): {med:.1f} (healthy above {HEALTHY['ig_shares_per_1k']:.0f}).")
+    wp = {v["title"]: ig_watch_pct(v) for v in vids}
+    wp = {k: p for k, p in wp.items() if p is not None}
+    if wp:
+        lines.append(f"Instagram average % of the reel watched (median): {statistics.median(wp.values()):.0f}%. "
+                     "Watch time is Instagram's top ranking signal.")
+    lines += length_test(vids)
     return "\n".join(lines) + "\n"
+
+
+def ig_watch_pct(v):
+    ig = v["platforms"].get("instagram", {})
+    if ig.get("avg_seconds") is None or not v.get("seconds"):
+        return None
+    return min(100.0, ig["avg_seconds"] / v["seconds"] * 100)
+
+
+SHORT_MAX = 35  # seconds: the "15-30 s reels" claim, tested on our own numbers instead of taken on faith
+
+
+def length_test(vids):
+    """short vs normal reels, once both sides have 3+ videos: views a day and Instagram watch %"""
+    sides = {"short (35 s or less)": [v for v in vids if v.get("seconds") and v["seconds"] <= SHORT_MAX],
+             "normal (over 35 s)": [v for v in vids if v.get("seconds") and v["seconds"] > SHORT_MAX]}
+    if any(len(s) < 3 for s in sides.values()):
+        return []
+    out = ["Length test (videos at least 48 h old):"]
+    for name, s in sides.items():
+        pcts = [p for p in map(ig_watch_pct, s) if p is not None]
+        pct = f", Instagram watch {statistics.median(pcts):.0f}%" if pcts else ""
+        out.append(f"- {name}: {statistics.mean(v['score'] for v in s):,.0f} views a day over {len(s)} videos{pct}")
+    return out
 
 
 def main(argv):

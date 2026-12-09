@@ -2,7 +2,10 @@
 
 A channel may add a `captions:` block (channels/kids_stories/channel.yaml does) to shape them like its playbook:
 a lead line for parents, a prefix on the comment question, a Roman-script search keyword in the YouTube title, its own
-YouTube end line (made-for-kids channels have comments off) and a tag cap. Without the block nothing changes."""
+YouTube end line (made-for-kids channels have comments off) and a tag cap. Instagram/Facebook can also get a "send this
+to ..." line (sends per reach is Instagram's strongest signal for reaching non-followers), a line of Roman-script search
+phrases (Instagram search reads captions; hashtags no longer add reach) and their own, smaller tag cap
+(social_max_tags). Without the block nothing changes."""
 
 
 def _tags(cfg, script, cap, from_script=None):
@@ -52,9 +55,12 @@ def build(cfg, script, plan):
         yt_end = cc.get("youtube_end", q)
         yt_desc = "\n\n".join(p for p in [caption, yt_end, help_line, cc.get("youtube_about", ""), " ".join(tags)] if p)
 
+        social_tags = tags[: int(cc.get("social_max_tags", len(tags)))]
+        search = cc.get("search_line", "").format(keyword=kw or cc.get("keyword_default", "")).strip(" |")
+
         def social_for(lead):
             body = f"{lead} {caption}".strip() if lead else caption
-            return "\n\n".join(p for p in [body, q, help_line, " ".join(tags)] if p)
+            return "\n\n".join(p for p in [body, q, cc.get("send_line", ""), help_line, search, " ".join(social_tags)] if p)
 
         social = social_for(cc.get("lead", ""))
         fb = social_for(cc.get("facebook_lead", cc.get("lead", "")))
