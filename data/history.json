@@ -872,6 +872,36 @@
           "scheduled": true
         }
       }
+    },
+    {
+      "id": "20261209-1922-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-1922-kahani",
+      "status": "queued",
+      "created": "2026-12-09T19:27:45+00:00",
+      "title": "सात का पहाड़ा ✏️",
+      "topic": "Original school story: Pinky always gets stuck at 7x7; Dadi says say it once every morning; weeks later she answers the hardest question in the class test",
+      "hook": "सात का पहाड़ा... और पिंकी हर बार 'सात सत्ते' पर अटक जाती थी!",
+      "cast": [
+        "pinky",
+        "dadi",
+        "madam"
+      ],
+      "style": "kahani",
+      "seconds": 62.4,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261211-1630-saat-ka-pahada.json",
+      "director": "script",
+      "calendar": null,
+      "label": "स्कूल की कहानी",
+      "hashtags": [
+        "#schoolstory",
+        "#maths",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
