@@ -1,0 +1,14 @@
+{
+  "updated": "2026-12-09T06:45:45+00:00",
+  "totals": {
+    "youtube": 0,
+    "instagram": 0,
+    "facebook": 0,
+    "all": 0
+  },
+  "notes": [
+    "Instagram/Facebook: META_PAGE_TOKEN missing, skipped",
+    "YouTube: secrets missing, skipped"
+  ],
+  "videos": {}
+}
