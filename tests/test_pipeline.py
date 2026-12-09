@@ -389,9 +389,9 @@ def test_hug_pair_stands_close_and_labels_follow_language(cfg, scripts):
 # ---------------- kids page automation: schedule, captions, calendar, poster, analytics ----------------
 def test_weekend_and_holiday_times():
     cfg = common.load_config("kids_stories")
-    assert schedule.times_for(cfg, dt.date(2026, 12, 23)) == ["12:30", "19:30"]  # Wednesday
-    assert schedule.times_for(cfg, dt.date(2026, 12, 26)) == ["10:00", "19:30"]  # Saturday
-    assert schedule.times_for(cfg, dt.date(2026, 12, 25)) == ["10:00", "19:30"]  # holiday on a Friday
+    assert schedule.times_for(cfg, dt.date(2026, 12, 23)) == ["12:30", "16:30", "19:30", "21:00"]  # Wednesday
+    assert schedule.times_for(cfg, dt.date(2026, 12, 26)) == ["10:00", "13:30", "16:30", "19:30"]  # Saturday
+    assert schedule.times_for(cfg, dt.date(2026, 12, 25)) == ["10:00", "13:30", "16:30", "19:30"]  # holiday on a Friday
     cfg["schedule"]["start"] = "2026-12-24"
     assert schedule.times_for(cfg, dt.date(2026, 12, 23)) == []
 
