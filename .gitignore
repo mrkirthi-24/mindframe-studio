@@ -10,3 +10,6 @@ test-videos/
 
 # 8 AM briefs are written on the owner's Mac only
 channels/kids_stories/briefs/
+
+# Private research notes, kept on the owner's Mac only
+channels/mental_health/RESEARCH.md
