@@ -57,7 +57,10 @@ def prepare(cfg, args):
         script, info = writer.fix_cast(cfg, writer.normalize(json.loads(open(args.script).read()))), {"source": "file"}
     elif nxt:  # a script written ahead (channels/<page>/inbox/): it brings its own shots
         log(f"script from the inbox: {nxt.name}")
-        script, info = writer.fix_cast(cfg, writer.normalize(json.loads(nxt.read_text()))), {"source": "inbox", "file": nxt.name}
+        raw = json.loads(nxt.read_text())
+        script, info = writer.fix_cast(cfg, writer.normalize(raw)), {"source": "inbox", "file": nxt.name}
+        if raw.get("calendar"):  # "YYYY-MM-DD HH:MM": made for that content-calendar row, posted in that slot
+            info["idea"] = {"calendar": raw["calendar"]}
     else:
         script, info = writer.write(cfg, sess, seconds, seed)
     from .safety import check_script
