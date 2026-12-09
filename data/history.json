@@ -3,7 +3,7 @@
     {
       "id": "20261207-0155-2d",
       "tag": "video-20261207-0155-2d",
-      "status": "queued",
+      "status": "dropped",
       "created": "2026-12-07T01:58:36+00:00",
       "title": "Box breathing: a 1-minute reset",
       "topic": "Box breathing",
@@ -17,7 +17,7 @@
     {
       "id": "20261207-0200-anime",
       "tag": "video-20261207-0200-anime",
-      "status": "queued",
+      "status": "dropped",
       "created": "2026-12-07T02:04:39+00:00",
       "title": "Why your brain won't switch off at 2 AM",
       "topic": "Overthinking at night",
@@ -27,6 +27,579 @@
       "judge_score": null,
       "writer": "offline",
       "director": "auto"
+    },
+    {
+      "id": "20261209-0552-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0552-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:41:36+00:00",
+      "title": "एक आदमी, एक हथौड़ा, बाईस साल ⛰️",
+      "topic": "Dashrath Manjhi, the Mountain Man of Gehlaur: 22 years with hammer and chisel cut a path through a hill; 55 km became 15 km",
+      "hook": "एक आदमी, एक हथौड़ा, और बाईस साल।",
+      "cast": [
+        "manjhi",
+        "gaonwala"
+      ],
+      "style": "kahani",
+      "seconds": 59.1,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-09 19:30",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#dashrathmanjhi",
+        "#mountainman",
+        "#kidsstories",
+        "#hindikahani"
+      ]
+    },
+    {
+      "id": "20261209-0555-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0555-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:41:46+00:00",
+      "title": "बीरबल की खिचड़ी 🍲",
+      "topic": "Akbar-Birbal: the man who stood in cold water all night is denied his reward because of a far-away lamp; Birbal's khichdi hung far above the fire",
+      "hook": "सर्दी की रात, ठंडे तालाब में खड़ा एक ग़रीब आदमी... सिर्फ़ इनाम के लिए।",
+      "cast": [
+        "akbar",
+        "birbal",
+        "garib"
+      ],
+      "style": "kahani",
+      "seconds": 57.7,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-10 12:30",
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#kidsstories",
+        "#hindikahani"
+      ]
+    },
+    {
+      "id": "20261209-0546-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0546-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:41:57+00:00",
+      "title": "सचिन के तेरह सिक्के 🏏",
+      "topic": "Sachin Tendulkar: coach Achrekar's one-rupee coin on the stumps; Sachin won 13 coins",
+      "hook": "एक रुपये का सिक्का... और एक बच्चा, जो उसके लिए दिन भर आउट नहीं हुआ।",
+      "cast": [
+        "sachin",
+        "achrekar",
+        "sachin_big"
+      ],
+      "style": "kahani",
+      "seconds": 56.4,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-10 19:30",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#sachintendulkar",
+        "#cricket",
+        "#kidsstories",
+        "#hindikahani"
+      ]
+    },
+    {
+      "id": "20261209-0543-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0543-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:42:07+00:00",
+      "title": "लकीर छोटी करो 📏",
+      "topic": "Akbar draws a line and asks to make it shorter without touching it; Birbal draws a longer line beside it",
+      "hook": "एक दिन बादशाह अकबर ने दरबार के फ़र्श पर, चॉक से एक लंबी लकीर खींच दी।",
+      "cast": [
+        "akbar",
+        "birbal",
+        "darbari"
+      ],
+      "style": "kahani",
+      "seconds": 46.5,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-11 12:30",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
+    },
+    {
+      "id": "20261209-0549-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0549-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:42:16+00:00",
+      "title": "अख़बार वाला लड़का, जो राष्ट्रपति बना 🚀",
+      "topic": "APJ Abdul Kalam: newspaper boy in Rameswaram, missed IAF pilot by one place (9th of 8 seats), built India's rockets, became President",
+      "hook": "सुबह-सुबह, रामेश्वरम की गलियों में, एक आठ साल का लड़का अख़बार बाँटता था।",
+      "cast": [
+        "kalam_kid",
+        "kalam",
+        "kalam_old"
+      ],
+      "style": "kahani",
+      "seconds": 57.0,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-11 19:30",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#apjabdulkalam",
+        "#missileman",
+        "#kidsstories",
+        "#hindikahani"
+      ]
+    },
+    {
+      "id": "20261209-0603-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0603-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:42:27+00:00",
+      "title": "कौवों की गिनती 🐦",
+      "topic": "Akbar asks how many crows live in Agra; Birbal's witty answer about crows visiting relatives",
+      "hook": "एक दिन बादशाह अकबर बाग़ में टहल रहे थे। चारों तरफ़ कौवे ही कौवे!",
+      "cast": [
+        "akbar",
+        "birbal"
+      ],
+      "style": "kahani",
+      "seconds": 51.7,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-12 10:00",
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#kidsstories",
+        "#hindikahani"
+      ]
+    },
+    {
+      "id": "20261209-0614-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0614-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:42:36+00:00",
+      "title": "टिकट कलेक्टर से कप्तान 🏏",
+      "topic": "MS Dhoni: school football goalkeeper turned wicketkeeper, railway ticket collector at Kharagpur, India captain, 2011 World Cup winning six",
+      "hook": "राँची का एक लड़का, स्कूल की फ़ुटबॉल टीम का गोलकीपर। नाम था महेंद्र सिंह धोनी।",
+      "cast": [
+        "mahi_kid",
+        "coach",
+        "dhoni"
+      ],
+      "style": "kahani",
+      "seconds": 54.6,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-12 19:30",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#dhoni",
+        "#msdhoni",
+        "#cricket",
+        "#kidsstories"
+      ]
+    },
+    {
+      "id": "20261209-0558-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0558-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:42:45+00:00",
+      "title": "तेनाली राम और कुएँ वाले चोर 🪣",
+      "topic": "Tenali Raman tricks the thieves in his garden into drawing water from the well all night by pretending his jewels are in a chest in the well",
+      "hook": "आधी रात, तेनाली राम के बगीचे में दो चोर छिपे बैठे थे।",
+      "cast": [
+        "tenali",
+        "chor",
+        "chor2"
+      ],
+      "style": "kahani",
+      "seconds": 58.1,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-13 10:00",
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#tenaliraman",
+        "#tenaliram",
+        "#kidsstories",
+        "#hindikahani"
+      ]
+    },
+    {
+      "id": "20261209-0626-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0626-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:42:53+00:00",
+      "title": "गोल-मटोल लड़का, गोल्ड मेडल 🥇",
+      "topic": "Neeraj Chopra: overweight boy from Khandra village (Panipat) started running to get fit, found the javelin at Panipat's stadium, won Olympic gold in Tokyo 2021 (87.58 m)",
+      "hook": "हरियाणा के खंडरा गाँव में एक गोल-मटोल सा लड़का था, नीरज। ग्यारह साल में अस्सी किलो!",
+      "cast": [
+        "neeraj_kid",
+        "chacha",
+        "neeraj"
+      ],
+      "style": "kahani",
+      "seconds": 57.2,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-13 19:30",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#neerajchopra",
+        "#javelin",
+        "#olympics",
+        "#kidsstories"
+      ]
+    },
+    {
+      "id": "20261209-0617-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0617-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:43:02+00:00",
+      "title": "हथेली पर बाल क्यों नहीं? ✋",
+      "topic": "Akbar asks why there is no hair on his palm; Birbal: you give so much charity; mine from receiving; the courtiers rub their hands in envy",
+      "hook": "एक दिन भरे दरबार में, बादशाह अकबर अपनी हथेली को ग़ौर से देख रहे थे।",
+      "cast": [
+        "akbar",
+        "birbal"
+      ],
+      "style": "kahani",
+      "seconds": 55.5,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-14 12:30",
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
+    },
+    {
+      "id": "20261209-0601-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0601-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:43:09+00:00",
+      "title": "तारों वाली लड़की 🚀",
+      "topic": "Kalpana Chawla: the girl from Karnal who loved planes and stars became the first India-born woman in space (1997)",
+      "hook": "करनाल का एक छोटा सा घर... और छत पर बैठी एक लड़की, जो रोज़ तारे गिनती थी।",
+      "cast": [
+        "kalpana_kid",
+        "papa",
+        "kalpana"
+      ],
+      "style": "kahani",
+      "seconds": 57.8,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-14 19:30",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#kalpanachawla",
+        "#space",
+        "#kidsstories",
+        "#hindikahani"
+      ]
+    },
+    {
+      "id": "20261209-0629-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0629-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:43:17+00:00",
+      "title": "मुर्ग़ा कौन? 🥚",
+      "topic": "Akbar's egg prank at the pond: every courtier comes up with a hidden egg; Birbal crows that they are hens and he is the rooster",
+      "hook": "एक दिन बादशाह अकबर ने सोचा, आज बीरबल के साथ थोड़ा मज़ाक किया जाए।",
+      "cast": [
+        "akbar",
+        "birbal",
+        "darbari"
+      ],
+      "style": "kahani",
+      "seconds": 51.6,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-15 12:30",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
+    },
+    {
+      "id": "20261209-0623-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0623-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:43:25+00:00",
+      "title": "ईमानदार लकड़हारा 🪓",
+      "topic": "Folk tale: a poor woodcutter drops his axe in the river; the river goddess offers gold and silver axes; he refuses and gets all three",
+      "hook": "एक गाँव में रामू नाम का एक ग़रीब लकड़हारा रहता था। उसके पास बस एक पुरानी कुल्हाड़ी थी।",
+      "cast": [
+        "ramu",
+        "devi"
+      ],
+      "style": "kahani",
+      "seconds": 58.8,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-15 19:30",
+      "label": "प्रेरक कहानी",
+      "hashtags": [
+        "#honesty",
+        "#moralstory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
+    },
+    {
+      "id": "20261209-0634-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0634-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:43:35+00:00",
+      "title": "पेड़ की गवाही 🌳",
+      "topic": "A farmer's money taken by a cheating merchant; Birbal sends the farmer to call the tree as witness; the merchant gives himself away",
+      "hook": "एक दिन एक ग़रीब किसान रोता हुआ, अकबर के दरबार में आया।",
+      "cast": [
+        "birbal",
+        "kisan",
+        "seth"
+      ],
+      "style": "kahani",
+      "seconds": 51.1,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-16 12:30",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
+    },
+    {
+      "id": "20261209-0612-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0612-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:43:43+00:00",
+      "title": "नदी पार वाला स्कूल 🏫",
+      "topic": "Lal Bahadur Shastri as a boy swam across the river to school with no money for the boat; later Prime Minister, 'Jai Jawan Jai Kisan'",
+      "hook": "कहते हैं, एक छोटा सा लड़का रोज़ स्कूल जाने के लिए पूरी नदी तैरकर पार करता था।",
+      "cast": [
+        "lal",
+        "naavik",
+        "shastri"
+      ],
+      "style": "kahani",
+      "seconds": 52.9,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-16 19:30",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#lalbahadurshastri",
+        "#jaijawanjaikisan",
+        "#kidsstories",
+        "#hindikahani"
+      ]
+    },
+    {
+      "id": "20261209-0631-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0631-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:43:56+00:00",
+      "title": "सच और झूठ में फ़र्क 👂👁️",
+      "topic": "Akbar asks the difference between truth and lies; Birbal puts four fingers between eye and ear: what you see vs what you only hear",
+      "hook": "एक दिन भरे दरबार में, बादशाह अकबर ने एक अजीब सवाल पूछा।",
+      "cast": [
+        "akbar",
+        "birbal",
+        "darbari"
+      ],
+      "style": "kahani",
+      "seconds": 50.2,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-17 12:30",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
+    },
+    {
+      "id": "20261209-0637-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0637-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:44:05+00:00",
+      "title": "ऊँट की गर्दन टेढ़ी क्यों? 🐪",
+      "topic": "Akbar forgets his promise of land to Birbal; on a walk Birbal says the camel's neck is crooked because it forgot a promise; Akbar remembers",
+      "hook": "एक बार बादशाह अकबर ने बीरबल से वादा किया, कि उन्हें इनाम में ज़मीन देंगे।",
+      "cast": [
+        "akbar",
+        "birbal"
+      ],
+      "style": "kahani",
+      "seconds": 51.3,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-17 19:30",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
+    },
+    {
+      "id": "20261209-0620-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0620-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:44:13+00:00",
+      "title": "समुद्र नीला क्यों है? 🌊",
+      "topic": "C.V. Raman on a 1921 ship voyage wondered why the sea is blue; discovered the Raman effect (28 Feb 1928, National Science Day); Nobel Prize 1930",
+      "hook": "उन्नीस सौ इक्कीस। समुद्र में चलते एक जहाज़ पर खड़े थे, सी. वी. रमन।",
+      "cast": [
+        "raman",
+        "student"
+      ],
+      "style": "kahani",
+      "seconds": 56.1,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-18 12:30",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#cvraman",
+        "#science",
+        "#nationalscienceday",
+        "#kidsstories"
+      ]
+    },
+    {
+      "id": "20261209-0609-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0609-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:44:20+00:00",
+      "title": "शेख़चिल्ली के सपने 🏺",
+      "topic": "Sheikh Chilli carries a pot of ghee, daydreams of getting rich, shakes his head and breaks the pot",
+      "hook": "एक दिन एक सेठ ने शेख़चिल्ली को घी का घड़ा दिया, बाज़ार तक पहुँचाने के लिए।",
+      "cast": [
+        "chilli",
+        "seth"
+      ],
+      "style": "kahani",
+      "seconds": 55.5,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-18 19:30",
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#shekhchilli",
+        "#funnystory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
+    },
+    {
+      "id": "20261209-0606-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261209-0606-kahani",
+      "status": "queued",
+      "created": "2026-12-09T06:44:27+00:00",
+      "title": "गिनती का जादूगर 🔢",
+      "topic": "Srinivasa Ramanujan: slate and elbow, failed other subjects, clerk job, letter to Hardy, Cambridge, taxi number 1729",
+      "hook": "तमिलनाडु का एक लड़का, जिसे खिलौनों से ज़्यादा प्यारे थे... नंबर!",
+      "cast": [
+        "ramanujan_kid",
+        "ramanujan",
+        "hardy"
+      ],
+      "style": "kahani",
+      "seconds": 55.6,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "director": "script",
+      "calendar": "2026-12-22 10:00",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#ramanujan",
+        "#maths",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
