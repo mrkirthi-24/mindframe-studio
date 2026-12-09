@@ -87,6 +87,12 @@ def prepare(cfg, args):
             log(f"judge: revision wins ({score2} > {score})")
             plan, score, sheet = plan2, score2, sheet2
             render.write_plan(plan, plan_path)
+    floor = float(cfg["freellm"].get("judge_floor", 5))
+    if score is not None and score < floor:  # a clearly broken video never reaches the queue (kids' quality rules)
+        if info.get("source") == "inbox":
+            log(f"judge: {score} < {floor} on a reviewed inbox script, shipping anyway", "WARN")
+        else:
+            raise SystemExit(f"judge score {score} < judge_floor {floor}: not made (notes: {str(notes)[:300]})")
     sound.mix(cfg, plan, work / "voice.wav", work / "master.wav", seed=seed % 1000)
     meta = {
         "id": vid,

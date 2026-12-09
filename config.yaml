@@ -78,6 +78,7 @@ freellm:
     judge:    {prefer: ["gemini-3.5-flash", "gemini-3-flash", "gemini-3.1-flash-lite", "gemini-2.5-flash-lite"], temperature: 0.2, rotate_top: 2}
   critic_min_score: 7.5       # a script below this gets one rewrite
   judge_min_score: 7          # a video below this gets one director revision (the better one ships)
+  judge_floor: 5              # below this even after the revision: not made at all (inbox scripts only warn)
 
 # ------------------------------------------------------------
 #  VOICE — Gemini TTS Puck first (free AI Studio tier), edge-tts Madhur if Gemini fails, Kokoro (offline) last.

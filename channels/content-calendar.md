@@ -31,7 +31,7 @@ Gap starting: Jan 13 2027
 | 2026-12-17 | Thu | 19:30 | Kids | #20 ऊँट की गर्दन टेढ़ी क्यों? | बीरबल फ़ाइल्स #8 | ready (Puck render) |
 | 2026-12-18 | Fri | 12:30 | Kids | #13 समुद्र नीला क्यों है? (सी. वी. रमन) | सच्चे हीरो #9 | ready (Puck render) |
 | 2026-12-18 | Fri | 19:30 | Kids | #09 शेख़चिल्ली के सपने | शेख़चिल्ली #1 | ready (Puck render) |
-| 2026-12-19 | Sat | 10:00 | Kids | NEW शेर और खरगोश (Panchatantra) | दादी की कहानियाँ | make by Dec 18 |
+| 2026-12-19 | Sat | 10:00 | Kids | NEW जादुई मटका (folk tale) | दादी की कहानियाँ | make by Dec 18 |
 | 2026-12-19 | Sat | 19:30 | Kids | NEW तेनाली राम और बैंगन | तेनाली | make by Dec 18 |
 | 2026-12-20 | Sun | 10:00 | Kids | NEW पी. टी. उषा: नंगे पाँव वाली दौड़ (check facts) | सच्चे हीरो | make by Dec 19 |
 | 2026-12-20 | Sun | 19:30 | Kids | NEW बीरबल: आधा इनाम (classic, gentle) | बीरबल फ़ाइल्स | make by Dec 19 |
@@ -41,15 +41,15 @@ Gap starting: Jan 13 2027
 | 2026-12-22 | Tue | 19:30 | Kids | SEQUEL slot: best Birbal shape | sequel | make by Dec 21 |
 | 2026-12-23 | Wed | 12:30 | Kids | NEW original: नानी की रेलगाड़ी | घर की कहानी | make by Dec 22 |
 | 2026-12-23 | Wed | 19:30 | Kids | NEW बीरबल फ़ाइल्स (production picks a classic) | बीरबल फ़ाइल्स | make by Dec 22 |
-| 2026-12-24 | Thu | 12:30 | Kids | NEW प्यासा कौआ | दादी की कहानियाँ | make by Dec 23 |
+| 2026-12-24 | Thu | 12:30 | Kids | NEW बूढ़ों की बुद्धि (folk tale: the king who sent the old away) | दादी की कहानियाँ | make by Dec 23 |
 | 2026-12-24 | Thu | 19:30 | Kids | NEW मूर्खों की सूची | बीरबल फ़ाइल्स | make by Dec 23 |
 | 2026-12-25 | Fri | 10:00 | Kids | NEW ध्यानचंद: चाँद की रोशनी में प्रैक्टिस | सच्चे हीरो | make by Dec 24 |
 | 2026-12-25 | Fri | 19:30 | Kids | NEW तेनाली राम और बिल्ली | तेनाली | make by Dec 24 |
-| 2026-12-26 | Sat | 10:00 | Kids | NEW शेर और चूहा | दादी की कहानियाँ | make by Dec 25 |
+| 2026-12-26 | Sat | 10:00 | Kids | NEW ईमानदार व्यापारी (Jataka, human tale) | दादी की कहानियाँ | make by Dec 25 |
 | 2026-12-26 | Sat | 19:30 | Kids | NEW रेत और चीनी | बीरबल फ़ाइल्स | make by Dec 25 |
 | 2026-12-27 | Sun | 10:00 | Kids | NEW विश्वनाथन आनंद: माँ से सीखा शतरंज | सच्चे हीरो | make by Dec 26 |
 | 2026-12-27 | Sun | 19:30 | Kids | NEW कुएँ का पानी किसका? | बीरबल फ़ाइल्स | make by Dec 26 |
-| 2026-12-28 | Mon | 12:30 | Kids | NEW खरगोश और कछुआ | दादी की कहानियाँ | make by Dec 27 |
+| 2026-12-28 | Mon | 12:30 | Kids | NEW हवाई महल (Panchatantra human tale: the dreaming Brahmin) | दादी की कहानियाँ | make by Dec 27 |
 | 2026-12-28 | Mon | 19:30 | Kids | NEW आसमान में कितने तारे? | बीरबल फ़ाइल्स | make by Dec 27 |
 | 2026-12-29 | Tue | 12:30 | Kids | SEQUEL slot: copy the week's top video's shape | sequel | make by Dec 28 |
 | 2026-12-29 | Tue | 19:30 | Kids | NEW शेख़चिल्ली #2 | शेख़चिल्ली | make by Dec 28 |
@@ -59,13 +59,13 @@ Gap starting: Jan 13 2027
 | 2026-12-31 | Thu | 19:30 | Kids | NEW तेनाली राम और घोड़ा | तेनाली | make by Dec 30 |
 | 2027-01-01 | Fri | 10:00 | Kids | NEW original: टिफ़िन वाला दोस्त (sharing) | स्कूल की कहानी | make by Dec 31 |
 | 2027-01-01 | Fri | 19:30 | Kids | NEW बीरबल फ़ाइल्स (production picks a classic) | बीरबल फ़ाइल्स | make by Dec 31 |
-| 2027-01-02 | Sat | 10:00 | Kids | NEW बंदर और मगरमच्छ | दादी की कहानियाँ | make by Jan 01 |
+| 2027-01-02 | Sat | 10:00 | Kids | NEW चतुर किसान और लालची साहूकार (folk tale) | दादी की कहानियाँ | make by Jan 01 |
 | 2027-01-02 | Sat | 19:30 | Kids | NEW बीरबल फ़ाइल्स | बीरबल फ़ाइल्स | make by Jan 01 |
 | 2027-01-03 | Sun | 10:00 | Kids | NEW सावित्रीबाई फुले: पहली महिला शिक्षिका (her birthday) | सच्चे हीरो | make by Jan 02 |
 | 2027-01-03 | Sun | 19:30 | Kids | NEW तेनाली | तेनाली | make by Jan 02 |
 | 2027-01-04 | Mon | 12:30 | Kids | NEW original: पहली बार स्टेज पर (stage fear) | स्कूल की कहानी | make by Jan 03 |
 | 2027-01-04 | Mon | 19:30 | Kids | SEQUEL slot | sequel | make by Jan 03 |
-| 2027-01-05 | Tue | 12:30 | Kids | NEW चतुर लोमड़ी और अंगूर | दादी की कहानियाँ | make by Jan 04 |
+| 2027-01-05 | Tue | 12:30 | Kids | NEW मेहनत का फल (folk tale: the farmer's buried treasure) | दादी की कहानियाँ | make by Jan 04 |
 | 2027-01-05 | Tue | 19:30 | Kids | NEW बीरबल फ़ाइल्स | बीरबल फ़ाइल्स | make by Jan 04 |
 | 2027-01-06 | Wed | 12:30 | Kids | NEW original: दादी का बगीचा (patience) | गाँव की कहानी | make by Jan 05 |
 | 2027-01-06 | Wed | 19:30 | Kids | NEW बीरबल फ़ाइल्स | बीरबल फ़ाइल्स | make by Jan 05 |

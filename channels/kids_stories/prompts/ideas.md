@@ -12,8 +12,9 @@ PLANNED NEXT (from the posting calendar; if this is set, every idea must be this
 
 TASK: pitch 8 story ideas for ONE under-a-minute video for Indian children (6-12), watched with a parent.
 Mix the three kinds unless PLANNED NEXT says otherwise: clever folk tales (Akbar-Birbal, Tenali Raman, Sheikh Chilli,
-Panchatantra, Jataka, classic versions only), true childhood stories of great Indians (only facts that are widely
+Panchatantra and Jataka human tales, classic versions only), true childhood stories of great Indians (only facts that are widely
 documented; never invented quotes), and original small stories set in an Indian school, village or home.
+ONLY HUMAN CHARACTERS: the storybook engine draws people, not animals (a camel prop is the one exception), so never pick a story whose heroes are animals (no lion/rabbit/crow/monkey fables). Panchatantra and Jataka only for their human tales.
 
 Already made (do NOT repeat these stories or close variants):
 {recent}

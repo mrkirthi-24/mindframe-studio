@@ -12,7 +12,9 @@ Every AI (writer, critic, director, judge) reads this file first. These rules ou
 1. **True stories of great people** (Indian first): a childhood moment, a struggle, a turn, the result. Every fact
    (names, places, ages, numbers, quotes) must be true and widely documented. Never invent a quote for a real person;
    let the narrator tell it, or use a line the person is known to have said.
-2. **Funny / clever folk tales**: Akbar-Birbal, Tenali Raman, Panchatantra, Jataka. Keep the classic version.
+2. **Funny / clever folk tales**: Akbar-Birbal, Tenali Raman, Sheikh Chilli, and the human tales of Panchatantra and
+   Jataka. Keep the classic version. Only human characters: the engine draws people, not animals (a camel prop is
+   the one exception), so animal fables are out.
 3. **Original small stories** with a clear moral, set in an Indian school, village or home.
 
 ## Language
