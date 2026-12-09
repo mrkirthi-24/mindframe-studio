@@ -20,7 +20,7 @@ on:
         description: "Style (auto = rotation in config.yaml)"
         type: choice
         default: auto
-        options: [auto, toon, 2d, anime, 3d]
+        options: [auto, kahani, toon, 2d, anime, 3d]
       length:
         description: "Length band (auto = random by weight)"
         type: choice
@@ -40,6 +40,7 @@ permissions:
 
 env:
   TEST: ${{ github.event_name == 'workflow_dispatch' && inputs.test && !inputs.chain }}
+  CHANNEL: ${{ vars.CHANNEL }}  # repo variable: which page this repo runs (channels/<name>/channel.yaml); empty = config.yaml only
 
 jobs:
   gate:
@@ -116,12 +117,13 @@ jobs:
       - name: Prepare (script, voice, plan, judge, sound)
         id: prep
         env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}  # Gemini TTS (voice Puck); without it the video uses edge-tts
           STYLE: ${{ inputs.style }}
           LENGTH: ${{ inputs.length }}
         run: |
           ARGS=()
           if [ "$TEST" = "true" ]; then ARGS+=(--test); fi
-          case "$STYLE" in toon|2d|anime|3d) ARGS+=(--style "$STYLE") ;; esac
+          case "$STYLE" in kahani|toon|2d|anime|3d) ARGS+=(--style "$STYLE") ;; esac
           case "$LENGTH" in short|medium|long) ARGS+=(--length "$LENGTH") ;; esac
           python -m studio.produce prepare "${ARGS[@]}"
       - name: Hand the work folder to the render farm

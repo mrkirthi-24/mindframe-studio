@@ -6,7 +6,7 @@ Registered by tools/save_state.sh; .gitattributes maps data/*.json to it."""
 import json
 import sys
 
-RANK = {"queued": 0, "posting": 1, "published": 2}
+RANK = {"queued": 0, "posting": 1, "published": 2, "dropped": 3}
 
 
 def merge_history(a, b):

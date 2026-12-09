@@ -64,9 +64,26 @@ Then follow [tools/meta_tokens.py](tools/meta_tokens.py). It turns a short-lived
 - Facebook gets a Reel for videos of 90 s or less, and a normal Page video for longer ones.
 - Your app needs `instagram_content_publish` and `pages_manage_posts`. While the app is in Development mode, it can only post to accounts with a role on the app (yours). That's enough for your own channel.
 
+## 3b. Which page this repo runs: repo variable `CHANNEL`
+
+Settings → Secrets and variables → Actions → **Variables** → New repository variable `CHANNEL` = `kids_stories`.
+Make, Post and Analytics then load `channels/kids_stories/channel.yaml` on top of `config.yaml` (its schedule, captions,
+voices, prompts and posting calendar). Leave it unset to run the mental-health page from `config.yaml` alone.
+
+## 3c. Numbers: the Analytics workflow
+
+Runs daily at 07:30 IST, read-only: `studio/analytics.py` writes `data/performance.json` and `data/learnings.md`; the
+next Make feeds the learnings into its idea and script prompts. It uses the same secrets as Post, but the tokens need
+read scopes: run `tools/youtube_auth.py` (adds `yt-analytics.readonly`) and `tools/meta_tokens.py` (adds
+`instagram_manage_insights`, `read_insights`) as their docstrings say. A missing permission is noted, not fatal.
+
+**YouTube API audit.** Google keeps every video uploaded through the API by an unaudited project **private**. Submit the
+free "YouTube API Services Audit and Quota Extension" form for your Cloud project. Until it clears, switch each upload
+to Public in YouTube Studio (the 8 AM brief lists them).
+
 ## 4. Schedule and look (`config.yaml`)
 
-- `schedule.times` and `schedule.timezone`: when posts go out. Keep at least 3 hours between slots, because long 3D videos take a while to render.
+- `schedule.times` and `schedule.timezone`: when posts go out. Optional: `times_weekend` (Sat, Sun and `holidays`, ISO dates) and `start` (no slots before that date). A channel file can set its own `schedule`. Keep at least 3 hours between slots, because long 3D videos take a while to render.
 - `styles.rotate`: the order of styles, for example `["toon", "2d", "anime", "3d"]` or just `["toon"]`.
 - `lengths`: length bands and how often each is used. Videos up to 180 s are vertical 9:16 (Shorts and Reels). Longer ones are horizontal 16:9 (normal YouTube videos), unless you set `frame: vertical`.
 - `channel.*`: name, brand tag, follow line and **help_line**. The help line shows on every end card, so put your audience's crisis lines there.

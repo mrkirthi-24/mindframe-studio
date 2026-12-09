@@ -18,6 +18,16 @@ def tz(cfg):
     return zoneinfo.ZoneInfo(cfg["schedule"].get("timezone", "UTC"))
 
 
+def times_for(cfg, day):
+    """the slot times for one date: schedule.times, or schedule.times_weekend on Sat/Sun and on schedule.holidays
+    (ISO dates). schedule.start (ISO date) skips every day before it."""
+    sc = cfg["schedule"]
+    if sc.get("start") and day < dt.date.fromisoformat(str(sc["start"])):
+        return []
+    off = day.weekday() >= 5 or day.isoformat() in {str(h) for h in sc.get("holidays") or []}
+    return (sc.get("times_weekend") or sc["times"]) if off else sc["times"]
+
+
 def slots_between(cfg, a, b):
     """slot datetimes (aware, schedule tz) in [a, b]"""
     z = tz(cfg)
@@ -25,7 +35,7 @@ def slots_between(cfg, a, b):
     out = []
     day = a.date() - dt.timedelta(days=1)
     while day <= b.date():
-        for t in cfg["schedule"]["times"]:
+        for t in times_for(cfg, day):
             hh, mm = map(int, t.split(":"))
             s = dt.datetime(day.year, day.month, day.day, hh, mm, tzinfo=z)
             if a <= s <= b:

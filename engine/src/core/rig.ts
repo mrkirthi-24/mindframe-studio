@@ -128,6 +128,14 @@ export function poseAngles(pose: Pose, t: number, tt: number, seed: number): Ang
       a.tilt = -3 * b;
       break;
     }
+    case 'work': {
+      const w = (t * 1.5 + seed * 0.01) % 1;
+      const up = w < 0.65 ? Math.sin((w / 0.65) * Math.PI * 0.5) : 1 - Math.pow((w - 0.65) / 0.35, 2);
+      a.arm[1] = [60 + up * 100, 20 + up * 30];
+      a.arm[0] = [55, 25];
+      a.tilt = -4;
+      break;
+    }
     case 'wave': {
       const w = Math.sin(t * Math.PI * 2 * 1.6);
       a.arm[1] = [150 + w * 12, 25 + w * 15];

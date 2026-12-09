@@ -26,7 +26,7 @@ def choose(cfg, style=None, length=None, seed=0):
     hist = common.load_history()["videos"]
     rot = cfg["styles"]["rotate"]
     made = [v for v in hist if v.get("status") in ("queued", "published", "posting")]
-    style = style if style in ("2d", "anime", "3d", "toon") else rot[len(made) % len(rot)]
+    style = style if style in compiler.STYLES else rot[len(made) % len(rot)]
     bands = cfg["lengths"]
     rng = random.Random(seed)
     band = next((b for b in bands if b["name"] == length), None) or rng.choices(bands, weights=[float(b.get("weight", 1)) for b in bands])[0]
@@ -138,9 +138,20 @@ def assemble(cfg, args):
         log(f"done (not queued): {final}")
         return final
     tag = release(args.vid, work, meta)
+    script = json.loads((work / "script.json").read_text()) if (work / "script.json").exists() else {}
+    queue(cfg, args.vid, tag, meta, script)
+    log(f"queued {tag}")
+    return final
+
+
+def queue(cfg, vid, tag, meta, script=None, calendar=None):
+    """add a released video to data/history.json as queued (Post picks the oldest queued one per slot). The script's
+    tag label and hashtags ride along so studio/analytics.py can compare series."""
+    script = script or {}
     h = common.load_history()
     h["videos"].append({
-        "id": args.vid,
+        "id": vid,
+        "channel": cfg["channel"].get("niche", ""),
         "tag": tag,
         "status": "queued",
         "created": dt.datetime.now(dt.UTC).isoformat(timespec="seconds"),
@@ -154,10 +165,11 @@ def assemble(cfg, args):
         "judge_score": meta.get("judge_score"),
         "writer": meta["writer"].get("source"),
         "director": meta["director"].get("director"),
+        "calendar": calendar or ((meta.get("writer") or {}).get("idea") or {}).get("calendar"),
+        "label": script.get("tag", ""),
+        "hashtags": list(script.get("hashtags") or [])[:4],
     })
     common.save_history(h)
-    log(f"queued {tag}")
-    return final
 
 
 def main(argv):
@@ -168,12 +180,13 @@ def main(argv):
     ap.add_argument("--style", default=None)
     ap.add_argument("--length", default=None)
     ap.add_argument("--script", default=None, help="your own script JSON (same shape as channels/*/offline_scripts.json)")
-    ap.add_argument("--voice", default="auto", choices=["auto", "parler", "edge", "kokoro", "fake"])
+    ap.add_argument("--voice", default="auto", choices=["auto", "gemini", "parler", "edge", "kokoro", "fake"])
+    ap.add_argument("--channel", default=None, help="channels/<name>/channel.yaml on top of config.yaml (or set CHANNEL)")
     ap.add_argument("--no-judge", action="store_true")
     ap.add_argument("--vid")
     ap.add_argument("--range")
     args = ap.parse_args(argv)
-    cfg = common.load_config()
+    cfg = common.load_config(args.channel)
     if cfg.get("paused") and not args.test:
         log("paused: true in config.yaml -> nothing made")
         return

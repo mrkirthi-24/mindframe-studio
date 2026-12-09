@@ -1,0 +1,444 @@
+{
+ "slug": "10-nadi-paar-school",
+ "tag": "सच्ची कहानी",
+ "title": "नदी पार वाला स्कूल 🏫",
+ "topic": "Lal Bahadur Shastri as a boy swam across the river to school with no money for the boat; later Prime Minister, 'Jai Jawan Jai Kisan'",
+ "question": "तुम्हारा स्कूल कितनी दूर है? कमेंट में बताओ!",
+ "caption": "किराया नहीं था, तो नदी तैरकर स्कूल गया... वही बच्चा आगे चलकर भारत का प्रधानमंत्री बना। लाल बहादुर शास्त्री की कहानी।",
+ "hashtags": [
+  "#lalbahadurshastri",
+  "#jaijawanjaikisan",
+  "#kidsstories",
+  "#hindikahani",
+  "#motivation"
+ ],
+ "cast": [
+  {
+   "id": "lal",
+   "name": "Lal Bahadur",
+   "gender": "male",
+   "role": "schoolboy",
+   "voice": {
+    "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "kid": true,
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#f4f1ea",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#2a9d8f",
+    "body": "slim",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false,
+    "mustache": false
+   }
+  },
+  {
+   "id": "naavik",
+   "name": "Boatman",
+   "gender": "male",
+   "role": "boatman",
+   "voice": {
+    "parler": "Divjot, a man in his fifties, speaks in a natural Indian accent with a slightly low pitch, a lively pace and a loud, comic tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#4a4a4a",
+    "skin": "#7d4f33",
+    "top": "#457b9d",
+    "outfit": "tee",
+    "bottom": "#f4f1ea",
+    "accent": "#e9c46a",
+    "hat": "gamchha",
+    "mustache": true,
+    "body": "average",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false
+   }
+  },
+  {
+   "id": "shastri",
+   "name": "Shastri ji",
+   "gender": "male",
+   "role": "Prime Minister",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "receding",
+    "hair": "#4a4a4a",
+    "skin": "#b07850",
+    "top": "#f4f1ea",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#2a9d8f",
+    "body": "slim",
+    "height": 0.92,
+    "glasses": false,
+    "beard": false,
+    "mustache": false
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "कहते हैं, एक छोटा सा लड़का रोज़ स्कूल जाने के लिए पूरी नदी तैरकर पार करता था।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "नाम था लाल बहादुर। घर में पैसे कम थे, और नाव का किराया भी नहीं।"
+  },
+  {
+   "speaker": "naavik",
+   "text": "बेटा, नाव का किराया लगता है। पैसे हैं तुम्हारे पास?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "लाल बहादुर ने किताबें सिर पर बाँधीं, और कूद पड़े गंगा में!"
+  },
+  {
+   "speaker": "lal",
+   "text": "स्कूल तो मैं जाऊँगा, चाहे कुछ भी हो!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "धूप हो या बारिश, वो समय पर स्कूल पहुँचते, और मन लगाकर पढ़ते।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "वही छोटा सा लड़का बड़ा होकर, भारत का प्रधानमंत्री बना।"
+  },
+  {
+   "speaker": "shastri",
+   "text": "जय जवान! जय किसान!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "पूरे देश ने उनका ये नारा दोहराया, और आज भी ये नारा गूँजता है।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "रास्ता मुश्किल हो, पर पढ़ने की लगन हो... तो नदी भी छोटी पड़ जाती है।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "lake",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "lal",
+     "x": 0.4,
+     "pose": "walk",
+     "expression": "hopeful",
+     "facing": "right",
+     "hold": "book"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "नदी पार वाला स्कूल"
+   },
+   "props": [
+    {
+     "id": "birds",
+     "x": 0.6
+    }
+   ],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut"
+  },
+  {
+   "line": 1,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "lal",
+     "x": 0.45,
+     "pose": "stand",
+     "expression": "sad",
+     "facing": "right",
+     "hold": "book"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "stat",
+    "text": "जेब में पैसे",
+    "items": [
+     "0"
+    ]
+   },
+   "props": [],
+   "fx": [],
+   "mood": "sad",
+   "cut": "cut"
+  },
+  {
+   "line": 2,
+   "place": "lake",
+   "time": "day",
+   "cast": [
+    {
+     "id": "naavik",
+     "x": 0.7,
+     "pose": "talk",
+     "expression": "neutral",
+     "facing": "left",
+     "hold": "rope"
+    },
+    {
+     "id": "lal",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "sad",
+     "facing": "right",
+     "hold": "book"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "naavik",
+   "bubble": "पैसे हैं तुम्हारे पास?"
+  },
+  {
+   "line": 3,
+   "place": "lake",
+   "time": "day",
+   "cast": [
+    {
+     "id": "lal",
+     "x": 0.5,
+     "pose": "cheer",
+     "expression": "angry",
+     "facing": "front",
+     "hold": "book"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "speed_lines"
+   ],
+   "mood": "tense",
+   "cut": "cut"
+  },
+  {
+   "line": 4,
+   "place": "lake",
+   "time": "day",
+   "cast": [
+    {
+     "id": "lal",
+     "x": 0.5,
+     "pose": "talk",
+     "expression": "angry",
+     "facing": "front",
+     "hold": "book"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "lal",
+   "bubble": "स्कूल तो जाऊँगा!"
+  },
+  {
+   "line": 5,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "lal",
+     "x": 0.5,
+     "pose": "work",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "book"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.2
+    }
+   ],
+   "fx": [
+    "rain"
+   ],
+   "mood": "hopeful",
+   "cut": "wipe"
+  },
+  {
+   "line": 6,
+   "place": "city_street",
+   "time": "day",
+   "cast": [
+    {
+     "id": "shastri",
+     "x": 0.5,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "stat",
+    "text": "प्रधानमंत्री बने",
+    "items": [
+     "1964"
+    ]
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.5
+    }
+   ],
+   "fx": [
+    "light_rays"
+   ],
+   "mood": "upbeat",
+   "cut": "fade"
+  },
+  {
+   "line": 7,
+   "place": "city_street",
+   "time": "day",
+   "cast": [
+    {
+     "id": "shastri",
+     "x": 0.5,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.5
+    }
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "shastri",
+   "bubble": "जय जवान! जय किसान!"
+  },
+  {
+   "line": 8,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "shastri",
+     "x": 0.5,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_right",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "जय जवान, जय किसान"
+   },
+   "props": [
+    {
+     "id": "plants",
+     "x": 0.2
+    },
+    {
+     "id": "cart",
+     "x": 0.8
+    }
+   ],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 9,
+   "place": "lake",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "lal",
+     "x": 0.5,
+     "pose": "cheer",
+     "expression": "hopeful",
+     "facing": "front",
+     "hold": "book"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "लगन हो, तो नदी भी छोटी"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "hopeful",
+   "cut": "fade"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}

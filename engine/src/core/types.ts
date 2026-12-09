@@ -1,7 +1,7 @@
 // The shot plan: ONE format for every style. Python (studio/compiler.py) writes it, every style renders it.
 // Every id below is a closed vocabulary: studio/compiler.py maps anything else onto the nearest valid id.
 
-export type Style = '2d' | 'anime' | '3d' | 'toon';
+export type Style = '2d' | 'anime' | '3d' | 'toon' | 'kahani';
 
 export type Place =
   | 'bedroom'
@@ -17,7 +17,14 @@ export type Place =
   | 'beach'
   | 'forest'
   | 'bus_stop'
-  | 'mind_space';
+  | 'mind_space'
+  // story places (kids' stories and any tale set in a small town, a court or the outdoors)
+  | 'village'
+  | 'mountain'
+  | 'palace'
+  | 'cricket_ground'
+  | 'launch_pad'
+  | 'lake';
 
 export type TimeOfDay = 'day' | 'evening' | 'night' | 'dawn';
 
@@ -34,7 +41,8 @@ export type Pose =
   | 'phone'
   | 'talk'
   | 'cheer'
-  | 'hug';
+  | 'hug'
+  | 'work'; // hammering / pulling / digging: one arm swings up and strikes down
 
 export type Expression =
   | 'neutral'
@@ -62,7 +70,35 @@ export type Fx =
   | 'speed_lines'
   | 'light_rays';
 
-export type OverlayKind = 'none' | 'title' | 'keypoint' | 'breath' | 'quote' | 'list';
+export type OverlayKind = 'none' | 'title' | 'keypoint' | 'breath' | 'quote' | 'list' | 'stat';
+
+/** story props: objects the story needs on screen (drawn in front of the set, behind or beside the cast) */
+export type PropId =
+  | 'coin'
+  | 'stumps'
+  | 'bat'
+  | 'ball'
+  | 'newspapers'
+  | 'birds'
+  | 'rocket'
+  | 'airplane'
+  | 'hammer'
+  | 'rocks'
+  | 'pot_fire'
+  | 'diya'
+  | 'chest'
+  | 'bucket'
+  | 'books'
+  | 'trophy'
+  | 'crowd'
+  | 'plants'
+  | 'stars'
+  | 'cart'
+  | 'chalk_line' // label 'two': a second, longer line is drawn beside it
+  | 'camel' // walks slowly to the right
+  | 'pass'; // not drawn: tells the mountain set to show the path cut clean through
+
+export type Prop = {id: PropId; x: number; s?: number; label?: string};
 
 export type Word = {w: string; s: number; e: number};
 
@@ -83,6 +119,10 @@ export type Look = {
   mustache?: boolean;
   bindi?: boolean;
   earrings?: boolean;
+  // kahani style only
+  hat?: 'none' | 'crown' | 'turban' | 'cap' | 'gamchha';
+  kid?: boolean; // a child: shorter, bigger head
+  pattern?: 'plain' | 'checks' | 'stripes';
 };
 
 export type CastMember = {id: string; name: string; look: Look};
@@ -96,8 +136,11 @@ export type Actor = {
   talking: boolean;
   /** absolute seconds this actor's mouth moves (the words they speak in this beat) */
   speech?: Array<[number, number]>;
+  /** kahani style: an object in the hand (pose 'work' holds a hammer unless told otherwise) */
+  hold?: 'bat' | 'hammer' | 'newspaper' | 'coin' | 'rope' | 'book' | 'pot' | 'javelin' | 'egg';
 };
 
+/** stat = a label (text) over one big value (items[0]), e.g. "बाईस साल" / "₹1" */
 export type Overlay = {kind: OverlayKind; text?: string; items?: string[]};
 
 export type Beat = {
@@ -114,6 +157,9 @@ export type Beat = {
   fx: Fx[];
   mood: 'calm' | 'hopeful' | 'tense' | 'sad' | 'upbeat' | 'mystery';
   cut: 'cut' | 'fade' | 'wipe';
+  props?: Prop[];
+  /** kahani style: show the spoken line in a speech bubble over the speaker (dialogue beats) */
+  bubble?: string;
 };
 
 export type Plan = {
@@ -138,4 +184,5 @@ export type Plan = {
   };
   audio?: string; // optional: file in public/ for Studio preview (final renders are muted, audio muxed later)
   labels?: {breathIn: string; breathOut: string}; // on-screen words in the video's language (English when absent)
+  tag?: string; // small label top-left, e.g. "सच्ची कहानी"
 };

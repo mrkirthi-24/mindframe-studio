@@ -88,6 +88,18 @@ def post_video(cfg, hist, v):
         v["status"] = "published"
 
 
+def pick(queued, slot):
+    """the video planned for this slot (history "calendar" = slot key), else the oldest queued video that is not
+    planned for a later slot (a date-tied video such as a birthday story waits for its day)"""
+    for v in queued:
+        if v.get("calendar") == slot:
+            return v
+    for v in queued:
+        if not v.get("calendar") or slot.startswith("manual") or v["calendar"] <= slot:
+            return v
+    return None
+
+
 def main(argv):
     cfg = common.load_config()
     if cfg.get("paused"):
@@ -95,6 +107,9 @@ def main(argv):
         return
     hist = common.load_history()
     log(f"platform secrets present: {platforms.summary()}")
+    if not any((cfg["platforms"].get(n) or {}).get("enabled", True) and ready() for n, ready in platforms.READY.items()):
+        log("no platform has its secrets yet: the queue is kept as it is (see SETUP.md)", "WARN")
+        return
     # retries first: videos already tied to a slot that still have platforms to do
     for v in hist["videos"]:
         if v.get("status") == "posting" and pending(v, cfg):
@@ -113,7 +128,11 @@ def main(argv):
             common.save_history(hist)
             return
         slot = schedule.slot_key(s)
-    v = queued[0]
+    v = pick(queued, slot)
+    if v is None:
+        log(f"slot {slot}: every queued video is planned for a later slot")
+        common.save_history(hist)
+        return
     v["status"] = "posting"
     v["slot"] = slot
     common.save_history(hist)

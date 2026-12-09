@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Launch Posting Calendar</title>
+<meta name="claude:search" content="A five-week posting calendar for a Hindi kids' story page across YouTube Shorts, Instagram Reels and Facebook Reels. Shows each day's videos with times and readiness, posting times, six-month view targets, ready-to-copy bios and the daily routine. Looks like a printed wall planner with marigold story chips.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Hind:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday planning tool for one owner, warm and clear
+   IDEA a printed wall planner, the kind pinned above a desk, with stickers per post
+   PICTURE the 30-day month grid itself, marigold chips for the kids page, indigo for mental health
+   COLOUR white paper, ink #1d1b2f, marigold #f0a020, indigo #3b3a8f, pink #e8336d marks work still to do
+   TYPE Baloo 2 display (storybook Devanagari) + Hind text
+   LAYOUT title and counts across the top, grid full width; phone: grid becomes a day list */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15142a);--ink:light-dark(#1d1b2f,#efeefa);--mut:light-dark(#5d5a72,#a9a7c4);--line:light-dark(#e4e2ee,#2e2c4d);--kid:light-dark(#fde7b8,#5a4210);--kidk:light-dark(#b86e00,#ffc65a);--mh:light-dark(#dcdcf7,#2d2c66);--mhk:light-dark(#3b3a8f,#b9b8ff);--pink:light-dark(#d81b5c,#ff6b9a);--ok:light-dark(#1f7a4a,#5ad393);--panel:light-dark(#f7f6fb,#1d1c38)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Hind,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",Hind,sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(32px,4.6vw,50px);font-weight:800;text-wrap:balance}
+h2{font-size:28px;font-weight:800;margin-bottom:14px}
+h3{font-size:19px;font-weight:600;margin-bottom:6px}
+.band{padding:clamp(24px,3.5vw,52px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:22px}
+.lede{color:var(--mut);margin:10px 0 0;max-width:62ch}
+.counts{display:flex;flex-wrap:wrap;gap:10px}.counts .cnt{flex:1 1 7em}
+.cnt{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.cnt b{display:block;font:800 30px/1 "Baloo 2",sans-serif}
+.cnt span{font-size:13px;color:var(--mut)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.bar button{font:600 15px Hind,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.bar button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar button:focus-visible,.copy:focus-visible,.chip:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.key{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;color:var(--mut);margin-left:auto}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.dh{font:600 13px Hind,sans-serif;color:var(--mut);padding:6px 8px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--panel)}
+.day{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:6px;min-height:150px;display:flex;flex-direction:column;gap:5px}
+.day.off{background:var(--panel)}
+.dn{display:flex;justify-content:space-between;font:800 18px/1 "Baloo 2",sans-serif}
+.dn small{font:600 12px Hind,sans-serif;color:var(--pink);text-align:right;max-width:70%}
+.chip{all:unset;display:block;cursor:pointer;border-radius:8px;padding:5px 7px 5px 9px;font-size:13px;line-height:1.3;position:relative}
+.chip.k{background:var(--kid)}
+.chip.m{background:var(--mh)}
+.chip .t{font-weight:600;white-space:nowrap}
+.chip.k .t{color:var(--kidk)}
+.chip.m .t{color:var(--mhk)}
+.chip .s{position:absolute;right:6px;top:8px;width:8px;height:8px;border-radius:50%}
+.chip .v{display:block;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.chip.sel{box-shadow:0 0 0 2px var(--ink)}
+.detail{margin-top:16px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px}
+.detail dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 14px;margin:0;font-size:15px}
+.detail dt{color:var(--mut)}
+.detail dd{margin:0}
+pre{white-space:pre-wrap;font:15px/1.5 Hind,sans-serif;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin:6px 0 0}
+.copy{font:600 14px Hind,sans-serif;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.slots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.slot{border-left:6px solid var(--kidk);padding:4px 0 4px 16px}
+.slot.m{border-color:var(--mhk)}
+.times{display:flex;flex-wrap:wrap;gap:20px;margin:6px 0}
+.times div b{display:block;font:800 34px/1 "Baloo 2",sans-serif;white-space:nowrap}
+.times div span{font-size:13px;color:var(--mut)}
+.row{display:grid;grid-template-columns:6.5em minmax(0,1fr) 7em;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
+.track{height:22px;background:var(--panel);border-radius:4px;position:relative;overflow:hidden}
+.fl{position:absolute;inset:0 auto 0 0;background:var(--mhk);opacity:.85}
+.st{position:absolute;inset:0 auto 0 0;background:var(--kidk);opacity:.35}
+.row .n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.bios{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+.bio{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}
+.bio header{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(17em,1fr));gap:14px 26px;padding:0;margin:0;list-style:none}
+.rules li b{display:block;font-family:"Baloo 2",sans-serif;font-size:18px}
+.rules li{color:var(--mut)}
+.rules li b{color:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:600}
+.note{font-size:13px;color:var(--mut);margin-top:8px}
+ol.chk{margin:0;padding-left:1.3em}
+ol.chk li{margin-bottom:6px}
+@media(max-width:900px){.bios{grid-template-columns:repeat(2,minmax(0,1fr))}.top{grid-template-columns:minmax(0,1fr)}.key{margin-left:0}}
+@media(max-width:760px){.grid{display:block;border:0}.dh,.day.blank{display:none}.day{border:0;border-bottom:1px solid var(--line);min-height:0;padding:10px 0;display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:6px 10px}.day .dn{grid-row:span 4;flex-direction:column;gap:4px}.chip .v{-webkit-line-clamp:3}.detail,.two,.slots{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.bios{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:5.5em minmax(0,1fr) 6em;font-size:14px}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0}.stack td::before{content:attr(data-l);color:var(--mut);flex:none}}
+@media(prefers-reduced-motion:no-preference){.chip{transition:transform .12s}.chip:hover{transform:translateY(-1px)}}
+</style></head><body>
+
+<section class="band"><div class="wrap">
+ <div class="top">
+  <div>
+   <h1>कहानी की पोटली: launch calendar</h1>
+   <p class="lede">Dec 9 (tonight, 19:30) to Jan 12. Every chip is one video, posted automatically the same minute to YouTube Shorts, Instagram Reels and Facebook Reels. Tap a chip for its details and caption.</p>
+  </div>
+  <div class="counts" id="counts"></div>
+ </div>
+ <div class="bar">
+  <button id="f-all" aria-pressed="true" data-f="all">All stories</button>
+  <button id="f-b" aria-pressed="false" data-f="बीरबल">बीरबल फ़ाइल्स</button>
+  <button id="f-h" aria-pressed="false" data-f="सच्चे हीरो">सच्चे हीरो</button>
+  <button id="f-o" aria-pressed="false" data-f="other">Fables, Tenali, originals</button>
+  <div class="key"><span><i class="dot" style="background:var(--ok)"></i>Video ready</span><span><i class="dot" style="background:var(--mhk)"></i>SEQUEL slot, decided by data</span><span><i class="dot" style="background:var(--pink)"></i>Still to make</span></div>
+ </div>
+ <div class="grid" id="grid"></div>
+ <div class="detail" id="detail"></div>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap">
+ <h2>When to post (IST)</h2>
+ <div class="slots">
+  <div class="slot"><h3>Dec 9 to Jan 12: twice a day</h3><div class="times"><div><b>12:30</b><span>weekdays, parents' lunch scroll</span></div><div><b>10:00</b><span>weekends and holidays, TV time</span></div><div><b>19:30</b><span>every day, family time before bed</span></div></div></div>
+  <div class="slot m"><h3>From Jan 13: three a day</h3><div class="times"><div><b>16:30</b><span>after school and homework</span></div><div><b>11:00</b><span>summer holidays only, if production allows</span></div></div><p class="note">Never two posts less than 3 hours apart.</p></div>
+ </div>
+ <p class="note">A starting bet. After 14 days, replace with Instagram's "Most active times" and YouTube's "When your viewers are on YouTube". Keep Instagram's "share to Facebook" switched off: the pipeline already posts to Facebook.</p>
+</div></section>
+
+<section class="band"><div class="wrap two">
+ <div>
+  <h2>Six-month view targets</h2>
+  <div id="goal"></div>
+  <p class="note">Cumulative views across all three platforms. Indigo is the floor, the pale bar the stretch. A target, not a promise: 10M needs about 6,500 views per post across ~1,550 posts; 50M needs 3-5 breakout videos plus weekly YouTube compilations.</p>
+ </div>
+ <div>
+  <h2>The numbers that predict views</h2>
+  <table class="stack"><thead><tr><th>Platform</th><th>Watch</th><th>Healthy</th></tr></thead><tbody>
+   <tr><td>YouTube Shorts</td><td>Viewed vs swiped away</td><td>above 70%</td></tr>
+   <tr><td>YouTube Shorts</td><td>Average % viewed</td><td>above 90%</td></tr>
+   <tr><td>Instagram</td><td>Shares per 1,000 reach</td><td>above 10</td></tr>
+   <tr><td>Instagram</td><td>Skip rate</td><td>below 50%</td></tr>
+   <tr><td>Facebook</td><td>1-min views vs 3-sec views</td><td>above 30%</td></tr>
+  </tbody></table>
+  <p class="note">Weak first number: fix the hook. Healthy but few views: fix the topic or title. Don't judge before 48 hours.</p>
+ </div>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap">
+ <h2>Bios, ready to paste</h2>
+ <div class="bios" id="bios"></div>
+ <p class="note">Check handles first, in this order: @kahanikipotli, @kahani.ki.potli, @kahanikipotli_hindi. Same handle on all three.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+ <h2>Seven rules that make these videos travel</h2>
+ <ul class="rules">
+  <li><b>The first 2 seconds decide it</b>Character mid-action and hook text from frame 1, never a still title card.</li>
+  <li><b>End on the hook, so it loops</b>The callback ending starts a rewatch. Keep the end card under 3 seconds.</li>
+  <li><b>Series beat one-offs</b>बीरबल फ़ाइल्स #4, सच्चे हीरो #7, दादी की कहानियाँ #2. A child who liked one asks for the next.</li>
+  <li><b>Write for the send</b>Parents share to family groups. Caption line 1: "ये कहानी बच्चों को आज रात सुनाइए".</li>
+  <li><b>Sequel a hit within 7 days</b>Top 20% after 48 hours gets 3 more in the same shape. That's what the SEQUEL slots are for.</li>
+  <li><b>Re-hook flops after 30 days</b>New first line, post again on YouTube; on Instagram as a Trial Reel.</li>
+  <li><b>Hindi title, Roman keywords</b>बीरबल की खिचड़ी 🍲 | Akbar Birbal Ki Kahani | Hindi Moral Story #shorts</li>
+ </ul>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap two">
+ <div>
+  <h2>Your 10 minutes a day</h2>
+  <table class="stack"><thead><tr><th>When</th><th>What</th></tr></thead><tbody>
+   <tr><td>08:10</td><td>Read the brief: numbers (pulled automatically at 07:30), today's posts, anything that needs you.</td></tr>
+   <tr><td>Until the audit</td><td>Switch new YouTube uploads to Public (the brief lists them).</td></tr>
+   <tr><td>After each post</td><td>Reply to the first comments for 3 minutes; pin the best answer.</td></tr>
+   <tr><td>Evening</td><td>One Instagram Story: a poll ("कल बीरबल या तेनाली?") or a question box.</td></tr>
+   <tr><td>Sunday</td><td>The brief adds a week review against the targets.</td></tr>
+  </tbody></table>
+ </div>
+ <div>
+  <h2>Before tonight, 19:30</h2>
+  <ol class="chk">
+   <li>Pick the handle, create 3 accounts. Instagram as Creator, linked to the Facebook Page; YouTube set to "made for kids".</li>
+   <li>Paste names and bios; profile picture = the storybook narrator or a red potli on a plain colour.</li>
+   <li>Run the two token helpers with --gh: the keys go straight into GitHub secrets.</li>
+   <li>Submit the YouTube API audit form; until it clears, switch each upload to Public in YouTube Studio.</li>
+   <li>From Dec 19 the bot writes and renders 2 new stories a day itself, in calendar order.</li>
+   <li>Follow and comment on 30-50 Hindi parenting, teacher and kids-story accounts for a few days.</li>
+  </ol>
+ </div>
+</div></section>
+
+<script>
+{
+const rows = [{"date": "2026-12-09", "dow": "Wed", "time": "19:30", "page": "Kids", "video": "#03 एक आदमी, एक हथौड़ा, बाईस साल", "series": "सच्चे हीरो #1", "status": "ready (Puck render)"}, {"date": "2026-12-10", "dow": "Thu", "time": "12:30", "page": "Kids", "video": "#04 बीरबल की खिचड़ी", "series": "बीरबल फ़ाइल्स #1", "status": "ready (Puck render)"}, {"date": "2026-12-10", "dow": "Thu", "time": "19:30", "page": "Kids", "video": "#01 सचिन के तेरह सिक्के", "series": "सच्चे हीरो #2", "status": "ready (Puck render)"}, {"date": "2026-12-11", "dow": "Fri", "time": "12:30", "page": "Kids", "video": "#16 लकीर छोटी करो", "series": "बीरबल फ़ाइल्स #2", "status": "ready (Puck render)"}, {"date": "2026-12-11", "dow": "Fri", "time": "19:30", "page": "Kids", "video": "#02 अख़बार वाला लड़का (कलाम)", "series": "सच्चे हीरो #3", "status": "ready (Puck render)"}, {"date": "2026-12-12", "dow": "Sat", "time": "10:00", "page": "Kids", "video": "#07 कौवों की गिनती", "series": "बीरबल फ़ाइल्स #3", "status": "ready (Puck render)"}, {"date": "2026-12-12", "dow": "Sat", "time": "19:30", "page": "Kids", "video": "#11 टिकट कलेक्टर से कप्तान (धोनी)", "series": "सच्चे हीरो #4", "status": "ready (Puck render)"}, {"date": "2026-12-13", "dow": "Sun", "time": "10:00", "page": "Kids", "video": "#05 तेनाली राम और कुएँ वाले चोर", "series": "तेनाली #1", "status": "ready (Puck render)"}, {"date": "2026-12-13", "dow": "Sun", "time": "19:30", "page": "Kids", "video": "#15 गोल-मटोल लड़का, गोल्ड मेडल (नीरज)", "series": "सच्चे हीरो #5", "status": "ready (Puck render)"}, {"date": "2026-12-14", "dow": "Mon", "time": "12:30", "page": "Kids", "video": "#12 हथेली पर बाल क्यों नहीं?", "series": "बीरबल फ़ाइल्स #4", "status": "ready (Puck render)"}, {"date": "2026-12-14", "dow": "Mon", "time": "19:30", "page": "Kids", "video": "#06 तारों वाली लड़की (कल्पना चावला)", "series": "सच्चे हीरो #6", "status": "ready (Puck render)"}, {"date": "2026-12-15", "dow": "Tue", "time": "12:30", "page": "Kids", "video": "#17 मुर्ग़ा कौन?", "series": "बीरबल फ़ाइल्स #5", "status": "ready (Puck render)"}, {"date": "2026-12-15", "dow": "Tue", "time": "19:30", "page": "Kids", "video": "#14 ईमानदार लकड़हारा", "series": "दादी की कहानियाँ #1", "status": "ready (Puck render)"}, {"date": "2026-12-16", "dow": "Wed", "time": "12:30", "page": "Kids", "video": "#19 पेड़ की गवाही", "series": "बीरबल फ़ाइल्स #6", "status": "ready (Puck render)"}, {"date": "2026-12-16", "dow": "Wed", "time": "19:30", "page": "Kids", "video": "#10 नदी पार वाला स्कूल (शास्त्री)", "series": "सच्चे हीरो #7", "status": "ready (Puck render)"}, {"date": "2026-12-17", "dow": "Thu", "time": "12:30", "page": "Kids", "video": "#18 सच और झूठ में फ़र्क", "series": "बीरबल फ़ाइल्स #7", "status": "ready (Puck render)"}, {"date": "2026-12-17", "dow": "Thu", "time": "19:30", "page": "Kids", "video": "#20 ऊँट की गर्दन टेढ़ी क्यों?", "series": "बीरबल फ़ाइल्स #8", "status": "ready (Puck render)"}, {"date": "2026-12-18", "dow": "Fri", "time": "12:30", "page": "Kids", "video": "#13 समुद्र नीला क्यों है? (सी. वी. रमन)", "series": "सच्चे हीरो #9", "status": "ready (Puck render)"}, {"date": "2026-12-18", "dow": "Fri", "time": "19:30", "page": "Kids", "video": "#09 शेख़चिल्ली के सपने", "series": "शेख़चिल्ली #1", "status": "ready (Puck render)"}, {"date": "2026-12-19", "dow": "Sat", "time": "10:00", "page": "Kids", "video": "NEW शेर और खरगोश (Panchatantra)", "series": "दादी की कहानियाँ", "status": "make by Dec 18"}, {"date": "2026-12-19", "dow": "Sat", "time": "19:30", "page": "Kids", "video": "NEW तेनाली राम और बैंगन", "series": "तेनाली", "status": "make by Dec 18"}, {"date": "2026-12-20", "dow": "Sun", "time": "10:00", "page": "Kids", "video": "NEW पी. टी. उषा: नंगे पाँव वाली दौड़ (check facts)", "series": "सच्चे हीरो", "status": "make by Dec 19"}, {"date": "2026-12-20", "dow": "Sun", "time": "19:30", "page": "Kids", "video": "NEW बीरबल: आधा इनाम (classic, gentle)", "series": "बीरबल फ़ाइल्स", "status": "make by Dec 19"}, {"date": "2026-12-21", "dow": "Mon", "time": "12:30", "page": "Kids", "video": "SEQUEL slot: copy the week's top video's shape", "series": "sequel", "status": "make by Dec 20"}, {"date": "2026-12-21", "dow": "Mon", "time": "19:30", "page": "Kids", "video": "NEW शेख़चिल्ली और कुआँ", "series": "शेख़चिल्ली", "status": "make by Dec 20"}, {"date": "2026-12-22", "dow": "Tue", "time": "10:00", "page": "Kids", "video": "#08 गिनती का जादूगर (रामानुजन) — National Maths Day", "series": "सच्चे हीरो", "status": "ready (Puck render)"}, {"date": "2026-12-22", "dow": "Tue", "time": "19:30", "page": "Kids", "video": "SEQUEL slot: best Birbal shape", "series": "sequel", "status": "make by Dec 21"}, {"date": "2026-12-23", "dow": "Wed", "time": "12:30", "page": "Kids", "video": "NEW original: नानी की रेलगाड़ी", "series": "घर की कहानी", "status": "make by Dec 22"}, {"date": "2026-12-23", "dow": "Wed", "time": "19:30", "page": "Kids", "video": "NEW बीरबल फ़ाइल्स (production picks a classic)", "series": "बीरबल फ़ाइल्स", "status": "make by Dec 22"}, {"date": "2026-12-24", "dow": "Thu", "time": "12:30", "page": "Kids", "video": "NEW प्यासा कौआ", "series": "दादी की कहानियाँ", "status": "make by Dec 23"}, {"date": "2026-12-24", "dow": "Thu", "time": "19:30", "page": "Kids", "video": "NEW मूर्खों की सूची", "series": "बीरबल फ़ाइल्स", "status": "make by Dec 23"}, {"date": "2026-12-25", "dow": "Fri", "time": "10:00", "page": "Kids", "video": "NEW ध्यानचंद: चाँद की रोशनी में प्रैक्टिस", "series": "सच्चे हीरो", "status": "make by Dec 24"}, {"date": "2026-12-25", "dow": "Fri", "time": "19:30", "page": "Kids", "video": "NEW तेनाली राम और बिल्ली", "series": "तेनाली", "status": "make by Dec 24"}, {"date": "2026-12-26", "dow": "Sat", "time": "10:00", "page": "Kids", "video": "NEW शेर और चूहा", "series": "दादी की कहानियाँ", "status": "make by Dec 25"}, {"date": "2026-12-26", "dow": "Sat", "time": "19:30", "page": "Kids", "video": "NEW रेत और चीनी", "series": "बीरबल फ़ाइल्स", "status": "make by Dec 25"}, {"date": "2026-12-27", "dow": "Sun", "time": "10:00", "page": "Kids", "video": "NEW विश्वनाथन आनंद: माँ से सीखा शतरंज", "series": "सच्चे हीरो", "status": "make by Dec 26"}, {"date": "2026-12-27", "dow": "Sun", "time": "19:30", "page": "Kids", "video": "NEW कुएँ का पानी किसका?", "series": "बीरबल फ़ाइल्स", "status": "make by Dec 26"}, {"date": "2026-12-28", "dow": "Mon", "time": "12:30", "page": "Kids", "video": "NEW खरगोश और कछुआ", "series": "दादी की कहानियाँ", "status": "make by Dec 27"}, {"date": "2026-12-28", "dow": "Mon", "time": "19:30", "page": "Kids", "video": "NEW आसमान में कितने तारे?", "series": "बीरबल फ़ाइल्स", "status": "make by Dec 27"}, {"date": "2026-12-29", "dow": "Tue", "time": "12:30", "page": "Kids", "video": "SEQUEL slot: copy the week's top video's shape", "series": "sequel", "status": "make by Dec 28"}, {"date": "2026-12-29", "dow": "Tue", "time": "19:30", "page": "Kids", "video": "NEW शेख़चिल्ली #2", "series": "शेख़चिल्ली", "status": "make by Dec 28"}, {"date": "2026-12-30", "dow": "Wed", "time": "12:30", "page": "Kids", "video": "NEW एकलव्य की लगन", "series": "दादी की कहानियाँ", "status": "make by Dec 29"}, {"date": "2026-12-30", "dow": "Wed", "time": "19:30", "page": "Kids", "video": "SEQUEL slot: best Birbal shape", "series": "sequel", "status": "make by Dec 29"}, {"date": "2026-12-31", "dow": "Thu", "time": "12:30", "page": "Kids", "video": "NEW मिल्खा सिंह की दौड़ (gentle, running only)", "series": "सच्चे हीरो", "status": "make by Dec 30"}, {"date": "2026-12-31", "dow": "Thu", "time": "19:30", "page": "Kids", "video": "NEW तेनाली राम और घोड़ा", "series": "तेनाली", "status": "make by Dec 30"}, {"date": "2027-01-01", "dow": "Fri", "time": "10:00", "page": "Kids", "video": "NEW original: टिफ़िन वाला दोस्त (sharing)", "series": "स्कूल की कहानी", "status": "make by Dec 31"}, {"date": "2027-01-01", "dow": "Fri", "time": "19:30", "page": "Kids", "video": "NEW बीरबल फ़ाइल्स (production picks a classic)", "series": "बीरबल फ़ाइल्स", "status": "make by Dec 31"}, {"date": "2027-01-02", "dow": "Sat", "time": "10:00", "page": "Kids", "video": "NEW बंदर और मगरमच्छ", "series": "दादी की कहानियाँ", "status": "make by Jan 01"}, {"date": "2027-01-02", "dow": "Sat", "time": "19:30", "page": "Kids", "video": "NEW बीरबल फ़ाइल्स", "series": "बीरबल फ़ाइल्स", "status": "make by Jan 01"}, {"date": "2027-01-03", "dow": "Sun", "time": "10:00", "page": "Kids", "video": "NEW सावित्रीबाई फुले: पहली महिला शिक्षिका (her birthday)", "series": "सच्चे हीरो", "status": "make by Jan 02"}, {"date": "2027-01-03", "dow": "Sun", "time": "19:30", "page": "Kids", "video": "NEW तेनाली", "series": "तेनाली", "status": "make by Jan 02"}, {"date": "2027-01-04", "dow": "Mon", "time": "12:30", "page": "Kids", "video": "NEW original: पहली बार स्टेज पर (stage fear)", "series": "स्कूल की कहानी", "status": "make by Jan 03"}, {"date": "2027-01-04", "dow": "Mon", "time": "19:30", "page": "Kids", "video": "SEQUEL slot", "series": "sequel", "status": "make by Jan 03"}, {"date": "2027-01-05", "dow": "Tue", "time": "12:30", "page": "Kids", "video": "NEW चतुर लोमड़ी और अंगूर", "series": "दादी की कहानियाँ", "status": "make by Jan 04"}, {"date": "2027-01-05", "dow": "Tue", "time": "19:30", "page": "Kids", "video": "NEW बीरबल फ़ाइल्स", "series": "बीरबल फ़ाइल्स", "status": "make by Jan 04"}, {"date": "2027-01-06", "dow": "Wed", "time": "12:30", "page": "Kids", "video": "NEW original: दादी का बगीचा (patience)", "series": "गाँव की कहानी", "status": "make by Jan 05"}, {"date": "2027-01-06", "dow": "Wed", "time": "19:30", "page": "Kids", "video": "NEW बीरबल फ़ाइल्स", "series": "बीरबल फ़ाइल्स", "status": "make by Jan 05"}, {"date": "2027-01-07", "dow": "Thu", "time": "12:30", "page": "Kids", "video": "SEQUEL slot", "series": "sequel", "status": "make by Jan 06"}, {"date": "2027-01-07", "dow": "Thu", "time": "19:30", "page": "Kids", "video": "NEW तेनाली", "series": "तेनाली", "status": "make by Jan 06"}, {"date": "2027-01-08", "dow": "Fri", "time": "12:30", "page": "Kids", "video": "NEW कलाम #2: रॉकेट जो पहली बार फ़ेल हुआ", "series": "सच्चे हीरो", "status": "make by Jan 07"}, {"date": "2027-01-08", "dow": "Fri", "time": "19:30", "page": "Kids", "video": "SEQUEL slot", "series": "sequel", "status": "make by Jan 07"}, {"date": "2027-01-09", "dow": "Sat", "time": "10:00", "page": "Kids", "video": "SEQUEL slot", "series": "sequel", "status": "make by Jan 08"}, {"date": "2027-01-09", "dow": "Sat", "time": "19:30", "page": "Kids", "video": "NEW बीरबल फ़ाइल्स", "series": "बीरबल फ़ाइल्स", "status": "make by Jan 08"}, {"date": "2027-01-10", "dow": "Sun", "time": "10:00", "page": "Kids", "video": "NEW original: गुल्लक और नई साइकिल (saving)", "series": "घर की कहानी", "status": "make by Jan 09"}, {"date": "2027-01-10", "dow": "Sun", "time": "19:30", "page": "Kids", "video": "NEW शेख़चिल्ली #3", "series": "शेख़चिल्ली", "status": "make by Jan 09"}, {"date": "2027-01-11", "dow": "Mon", "time": "12:30", "page": "Kids", "video": "NEW original: सबसे ऊँची पतंग (Lohri/Sankranti eve)", "series": "गाँव की कहानी", "status": "make by Jan 10"}, {"date": "2027-01-11", "dow": "Mon", "time": "19:30", "page": "Kids", "video": "NEW बीरबल फ़ाइल्स", "series": "बीरबल फ़ाइल्स", "status": "make by Jan 10"}, {"date": "2027-01-12", "dow": "Tue", "time": "12:30", "page": "Kids", "video": "NEW विवेकानंद का बचपन (National Youth Day)", "series": "सच्चे हीरो", "status": "make by Jan 11"}, {"date": "2027-01-12", "dow": "Tue", "time": "19:30", "page": "Kids", "video": "NEW बीरबल फ़ाइल्स", "series": "बीरबल फ़ाइल्स", "status": "make by Jan 11"}];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const stat = (s, r) => r && r.series === 'sequel' ? 'mhk' : s.startsWith('ready') ? 'ok' : 'pink';
+const inF = r => filter === 'all' || (filter === 'other' ? !/बीरबल|सच्चे हीरो/.test(r.series) : r.series.includes(filter));
+const special = {'2026-12-09':'Launch','2026-12-22':'Maths Day','2026-12-25':'Holiday','2027-01-01':'New Year','2027-01-03':'Savitribai Phule','2027-01-12':'Youth Day'};
+const pd = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y, m-1, d); };
+const mon = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+let filter = 'all', sel = null;
+const ready = rows.filter(r => stat(r.status, r) === 'ok').length;
+const seq = rows.filter(r => r.series === 'sequel').length;
+const birbal = rows.filter(r => r.series.includes('बीरबल')).length;
+document.getElementById('counts').innerHTML = [[rows.length,'videos planned'],[ready,'ready now'],[rows.length-ready-seq,'new to make'],[seq,'sequel slots'],[birbal,'बीरबल फ़ाइल्स']].map(([n,l]) => `<div class="cnt"><b>${n}</b><span>${l}</span></div>`).join('');
+const days = [...new Set(rows.map(r => r.date))];
+function grid(){
+  const first = pd(days[0]); const lead = (first.getDay()+6)%7;
+  let h = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(d => `<div class="dh">${d}</div>`).join('');
+  for (let i=0;i<lead;i++) h += '<div class="day blank"></div>';
+  days.forEach(ds => {
+    const dt = pd(ds); const wk = dt.getDay()===0 || dt.getDay()===6;
+    const items = rows.map((r,i)=>[r,i]).filter(([r]) => r.date===ds && inF(r));
+    h += `<div class="day${wk?' off':''}"><div class="dn">${dt.getDate()} ${dt.getDate()===1||ds===days[0]?mon[dt.getMonth()]:''}<small>${esc(special[ds]||'')}</small></div>` +
+      items.map(([r,i]) => `<button class="chip ${r.page==='Kids'?'k':'m'}${sel===i?' sel':''}" data-i="${i}" id="c${i}"><span class="t">${esc(r.time)}</span><i class="s" style="background:var(--${stat(r.status, r)})"></i><span class="v">${esc(r.video)}</span></button>`).join('') + '</div>';
+  });
+  const tail = (7 - (lead + days.length)%7)%7; for (let i=0;i<tail;i++) h += '<div class="day blank"></div>';
+  document.getElementById('grid').innerHTML = h;
+}
+const capK = r => `ये कहानी बच्चों को आज रात सुनाइए ✨ ${r.video.replace(/^(NEW |#\d+ )/,'')}\nबच्चे से पूछिए: तुम होते तो क्या करते? कमेंट में बताइए!\n#hindikahani #akbarbirbal #moralstories #bacchonkikahani #kahani`;
+function detail(){
+  const r = rows[sel ?? 0]; const dt = pd(r.date);
+  const yt = 'Made for kids: comments are off on YouTube, so the end line there is "Subscribe करो". The comment question works on Instagram and Facebook.';
+  document.getElementById('detail').innerHTML = `<dl><dt>Date</dt><dd>${esc(r.dow)} ${dt.getDate()} ${mon[dt.getMonth()]}, ${esc(r.time)} IST</dd><dt>Video</dt><dd>${esc(r.video)}</dd><dt>Series</dt><dd>${esc(r.series)}</dd><dt>Status</dt><dd>${esc(r.status)}</dd><dt>Where</dt><dd>YouTube Shorts, Instagram Reels, Facebook Reels</dd><dt>Note</dt><dd>${esc(yt)}</dd></dl><div><h3>Caption starting point</h3><pre id="cap">${esc(capK(r))}</pre><p class="note">Each script's own comment question replaces the generic one. <button class="copy" id="capcopy">Copy caption</button></p></div>`;
+}
+const bios = [
+ ['Kids · Instagram','Name: Kahani Ki Potli | Hindi Kahaniyan\n\nहर दिन एक छोटी कहानी 🎒\nअकबर-बीरबल • तेनाली राम • सच्चे हीरो\n1 मिनट, 1 सीख, बच्चों के साथ देखिए\nनई कहानी रोज़ शाम 7:30 🌙'],
+ ['Kids · YouTube','Kahani Ki Potli - Hindi Kahaniyan\n\nकहानी की पोटली में हर दिन एक नई कहानी: अकबर-बीरबल की मज़ेदार कहानियाँ, तेनाली राम की चतुराई, और भारत के सच्चे हीरो (कलाम, सचिन, कल्पना चावला, रामानुजन) के बचपन की कहानियाँ। हर कहानी एक मिनट की, और हर कहानी में एक सीख जो बच्चे खाने की मेज़ पर दोहराएँ।\n\nHindi kahaniyan for kids | Akbar Birbal ki kahani | Tenali Raman stories | Moral stories in Hindi | Bacchon ki kahani\n\nनई कहानी रोज़ दोपहर 12:30 और शाम 7:30।'],
+ ['Kids · Facebook','कहानी की पोटली - Kahani Ki Potli\nCategory: Video Creator\n\nबचपन वाली कहानियाँ, नए अंदाज़ में 🎒 अकबर-बीरबल, तेनाली राम, सच्चे हीरो। रोज़ नई कहानी।']
+];
+document.getElementById('bios').innerHTML = bios.map(([t,b],i) => `<div class="bio"><header><h3>${esc(t)}</h3><button class="copy" data-b="${i}" id="b${i}">Copy</button></header><pre>${esc(b)}</pre></div>`).join('');
+const goal = [['Jan 13',0.25,1],['Feb 13',1.2,3.5],['Mar 13',3,8],['Apr 13',5,16],['May 13',7,30],['Jun 13',10,50]];
+document.getElementById('goal').innerHTML = goal.map(([m,f,s]) => `<div class="row"><span>${m}</span><div class="track"><div class="st" style="width:${s*2}%"></div><div class="fl" style="width:${Math.max(f*2,1)}%"></div></div><span class="n">${f}M – ${s}M</span></div>`).join('');
+async function cp(btn, text){ try { await navigator.clipboard.writeText(text); btn.textContent = 'Copied'; } catch(e) { btn.textContent = 'Select and copy'; } setTimeout(() => btn.textContent = btn.dataset.b ? 'Copy' : 'Copy caption', 1600); }
+document.addEventListener('click', e => {
+  const c = e.target.closest('.chip'); if (c) { sel = +c.dataset.i; grid(); detail(); return; }
+  const f = e.target.closest('.bar button'); if (f) { filter = f.dataset.f; document.querySelectorAll('.bar button').forEach(b => b.setAttribute('aria-pressed', b===f)); grid(); return; }
+  const b = e.target.closest('.bio .copy'); if (b) { cp(b, bios[+b.dataset.b][1]); return; }
+  if (e.target.id === 'capcopy') cp(e.target, document.getElementById('cap').textContent);
+});
+sel = 0; grid(); detail();
+}
+</script>
+</body></html>

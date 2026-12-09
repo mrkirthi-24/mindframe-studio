@@ -211,6 +211,17 @@ export function toonPose(pose: Pose, b: Body, t: number, tt: number, seed: numbe
       p.gaze = 0.4;
       break;
     }
+    case 'work': {
+      // hammering: the near hand holds the chisel low, the far hand swings up and strikes down
+      const w = (tt * 1.5 + hash(seed)) % 1;
+      const up = w < 0.65 ? Math.sin((w / 0.65) * Math.PI * 0.5) : 1 - Math.pow((w - 0.65) / 0.35, 2);
+      p.hands = mirror([{x: b.sw + 8, y: hipY - 4}, {x: b.sw + 12 - up * 4, y: hipY - 2 - up * (b.torso + 16)}], d);
+      p.lean = d * (2.5 - up * 1.5);
+      p.nod = 1.5;
+      p.tilt = d * 3;
+      p.gaze = -0.7;
+      break;
+    }
     case 'hug':
       p.hands = mirror([{x: b.sw + 4, y: ny() + 13}, {x: b.sw + 12, y: ny() + 9}], d);
       p.lean = d * 3;

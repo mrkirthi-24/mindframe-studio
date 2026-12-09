@@ -1,14 +1,17 @@
 // Painted sets for the 2D styles. art='flat' = pastel shapes with a dark ink outline (explainer look);
 // art='anime' = soft painted gradients, big clouds, glow, thin lines (anime background look).
 // art='toon' = 90s TV-cartoon backgrounds: flat colour bands, thick black lines, retro wall patterns.
+// art='kahani' = storybook sets with depth: soft sky, hazy far hills, lit ground with texture and contact shadows,
+// thinner warm-dark lines (the look of a lit 3D street drawn in 2D).
 import React from 'react';
-import type {Place, TimeOfDay} from '../../core/types';
+import type {Place, Prop, TimeOfDay} from '../../core/types';
+import {drawStoryThing} from '../kahani/storyThings';
 import {PLACES, SKIES, type Item, type PlaceDef} from '../../core/world';
 import {hash, mix, shade} from '../../core/util';
 
-export type Art = 'flat' | 'anime' | 'toon';
+export type Art = 'flat' | 'anime' | 'toon' | 'kahani';
 
-type Ctx = {
+export type Ctx = {
   W: number;
   H: number;
   ground: number;
@@ -24,6 +27,7 @@ type Ctx = {
 
 const INK = '#2b2350';
 const TOON_INK = '#141414';
+const KAHANI_INK = '#2a1d17';
 
 function SkyFill({c, top}: {c: Ctx; top: number}) {
   const sky = SKIES[c.time];
@@ -122,6 +126,24 @@ function tree(c: Ctx, x: number, s: number, i: number) {
   const g = c.ground;
   const u = c.u * s;
   const leaf = c.time === 'night' ? '#2f5a4a' : i % 2 ? '#5fae6a' : '#4f9d62';
+  if (c.art === 'kahani') {
+    // a bushy storybook tree: shaded leaf clumps with a soft outline, a forked trunk, a contact shadow
+    const dark = shade(leaf, -0.22);
+    const clumps = [[-26, 92, 30], [24, 96, 28], [0, 122, 34], [-34, 62, 22], [34, 66, 24], [6, 70, 30]];
+    return (
+      <g>
+        <ellipse cx={x} cy={g + u * 2} rx={u * 40} ry={u * 5} fill="#000" opacity={0.16} />
+        <path d={`M${x - u * 6},${g} L${x - u * 4},${g - u * 60} L${x - u * 18},${g - u * 82} M${x + u * 6},${g} L${x + u * 4},${g - u * 64} L${x + u * 16},${g - u * 88}`} stroke={c.ink} strokeWidth={c.sw} fill="none" />
+        <path d={`M${x - u * 6},${g} L${x - u * 4},${g - u * 66} L${x + u * 4},${g - u * 66} L${x + u * 6},${g} Z`} fill="#8a5a44" stroke={c.ink} strokeWidth={c.sw} />
+        {clumps.map(([dx, dy, r], k) => (
+          <circle key={k} cx={x + dx * u} cy={g - dy * u} r={r * u} fill={k % 2 ? dark : leaf} stroke={c.ink} strokeWidth={c.sw} />
+        ))}
+        {clumps.map(([dx, dy, r], k) => (
+          <circle key={`h${k}`} cx={x + dx * u - r * u * 0.3} cy={g - dy * u - r * u * 0.3} r={r * u * 0.45} fill={mix(leaf, '#e9ffb0', 0.35)} opacity={0.55} />
+        ))}
+      </g>
+    );
+  }
   if (c.art === 'anime')
     return (
       <g>
@@ -406,14 +428,90 @@ function drawItem(c: Ctx, it: Item, i: number): React.ReactNode {
         </g>
       );
     default:
-      return null;
+      return drawStoryThing(c, it, i);
   }
 }
 
-export const Set2D: React.FC<{place: Place; time: TimeOfDay; W: number; H: number; ground: number; u: number; t: number; art: Art; id: string}> = (p) => {
-  const def = PLACES[p.place] ?? PLACES.living_room;
+/** kahani ground: lit near the horizon, darker toward the camera, with texture that fits the place */
+function KahaniGround({c, place, L, span}: {c: Ctx; place: Place; L: number; span: number}) {
+  const g = c.ground;
+  const u = c.u;
+  const gid = `kg-${c.id}`;
+  const floor = c.def.floor;
+  const water = place === 'lake';
+  return (
+    <g>
+      <defs>
+        <linearGradient id={gid} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor={mix(floor, '#ffffff', water ? 0.12 : 0.18)} />
+          <stop offset="1" stopColor={shade(floor, -0.22)} />
+        </linearGradient>
+      </defs>
+      <rect x={L} y={g} width={span} height={c.H - g + 10} fill={`url(#${gid})`} />
+      {water
+        ? Array.from({length: 22}).map((_, k) => {
+            const y = g + (k * k * 0.45 + 4) * u;
+            const x = L + hash(k + 3) * span + Math.sin(c.t * 0.8 + k) * 12 * u;
+            return <path key={k} d={`M${x - 30 * u},${y} q${15 * u},${-3 * u} ${30 * u},0 t${30 * u},0`} stroke="#9fd3ef" strokeWidth={u * 1.1} fill="none" opacity={0.45} />;
+          })
+        : Array.from({length: 46}).map((_, k) => {
+            const x = L + hash(k + 21) * span;
+            const y = g + (4 + hash(k + 41) ** 1.6 * 150) * u;
+            const grassy = place === 'cricket_ground' || place === 'village' || place === 'park' || place === 'forest' || place === 'mountain';
+            return grassy && k % 3 === 0 ? (
+              <path key={k} d={`M${x},${y} l${-3 * u},${-7 * u} M${x},${y} l${0},${-9 * u} M${x},${y} l${3 * u},${-7 * u}`} stroke={shade(floor, place === 'cricket_ground' ? -0.25 : -0.3)} strokeWidth={u * 0.9} />
+            ) : (
+              <ellipse key={k} cx={x} cy={y} rx={(2 + hash(k) * 5) * u} ry={(1 + hash(k + 5)) * u} fill={shade(floor, -0.14)} opacity={0.55} />
+            );
+          })}
+      {place === 'cricket_ground' && (
+        <g>
+          <path d={`M${c.W * 0.5 - 40 * u},${g + 6 * u} L${c.W * 0.5 + 40 * u},${g + 6 * u} L${c.W * 0.5 + 95 * u},${c.H + 10} L${c.W * 0.5 - 95 * u},${c.H + 10} Z`} fill="#d9c38f" />
+          <line x1={c.W * 0.5 - 52 * u} y1={g + 40 * u} x2={c.W * 0.5 + 52 * u} y2={g + 40 * u} stroke="#ffffff" strokeWidth={u * 1.6} />
+        </g>
+      )}
+      {place === 'palace' && (
+        <g>
+          <path d={`M${c.W * 0.5 - 60 * u},${g} L${c.W * 0.5 + 60 * u},${g} L${c.W * 0.5 + 140 * u},${c.H + 10} L${c.W * 0.5 - 140 * u},${c.H + 10} Z`} fill="#c1121f" />
+          <path d={`M${c.W * 0.5 - 52 * u},${g} L${c.W * 0.5 - 122 * u},${c.H + 10} M${c.W * 0.5 + 52 * u},${g} L${c.W * 0.5 + 122 * u},${c.H + 10}`} stroke="#f4c430" strokeWidth={u * 2.4} />
+        </g>
+      )}
+      {place === 'village' && (
+        <path d={`M${L},${g + 50 * u} Q${c.W * 0.5},${g + 20 * u} ${L + span},${g + 60 * u} L${L + span},${g + 80 * u} Q${c.W * 0.5},${g + 44 * u} ${L},${g + 72 * u} Z`} fill={shade(floor, 0.1)} opacity={0.6} />
+      )}
+      {/* soft light from the sun's side */}
+      <rect x={L} y={g} width={span} height={c.H - g + 10} fill="#ffffff" opacity={0.05} />
+    </g>
+  );
+}
+
+function KahaniSkyExtras({c}: {c: Ctx}) {
+  const sky = SKIES[c.time];
+  const gid = `ks-${c.id}`;
+  if (!sky.sunUp) return null;
+  const sx = c.W * 0.82;
+  const sy = c.ground - c.u * 300;
+  return (
+    <g>
+      <defs>
+        <radialGradient id={gid}>
+          <stop offset="0" stopColor="#fff6d0" stopOpacity={0.9} />
+          <stop offset="1" stopColor="#fff6d0" stopOpacity={0} />
+        </radialGradient>
+      </defs>
+      <circle cx={sx} cy={sy} r={c.u * 120} fill={`url(#${gid})`} />
+      <circle cx={sx} cy={sy} r={c.u * 22} fill="#fff3c4" />
+    </g>
+  );
+}
+
+export const Set2D: React.FC<{place: Place; time: TimeOfDay; W: number; H: number; ground: number; u: number; t: number; art: Art; id: string; props?: Prop[]}> = (p) => {
+  const base = PLACES[p.place] ?? PLACES.living_room;
+  // a story can swap a set piece: the mountain with the path cut through it
+  const def = p.props?.some((q) => q.id === 'pass') ? {...base, items: base.items.map((it) => (it.thing === 'cliff' ? {...it, thing: 'pass' as const} : it))} : base;
+  const kahani = p.art === 'kahani';
   const toon = p.art === 'toon';
-  const c: Ctx = {...p, def, ink: p.art === 'anime' ? 'rgba(40,30,70,0.55)' : toon ? TOON_INK : INK, sw: p.art === 'anime' ? p.u * 0.5 : toon ? p.u * 1.45 : p.u * 1.1};
+  const c: Ctx = {...p, def, ink: p.art === 'anime' ? 'rgba(40,30,70,0.55)' : toon ? TOON_INK : kahani ? KAHANI_INK : INK, sw: p.art === 'anime' ? p.u * 0.5 : toon ? p.u * 1.45 : kahani ? p.u * 0.95 : p.u * 1.1};
   const sky = SKIES[p.time];
   const L = -0.4 * p.W;
   const span = p.W * 1.8;
@@ -423,7 +521,25 @@ export const Set2D: React.FC<{place: Place; time: TimeOfDay; W: number; H: numbe
       {def.indoor ? (
         <>
           <rect x={L} y={-p.H * 0.2} width={span} height={p.ground + p.H * 0.2} fill={wallTint} />
-          {toon ? (
+          {kahani ? (
+            <>
+              {/* plaster wall: soft blotches, a painted dado band, a skirting, a lit floor */}
+              {Array.from({length: 30}).map((_, k) => (
+                <ellipse key={k} cx={L + hash(k + 5) * span} cy={-p.H * 0.1 + hash(k + 17) * (p.ground + p.H * 0.1)} rx={p.u * (20 + hash(k) * 40)} ry={p.u * (8 + hash(k + 2) * 16)} fill={def.wall2} opacity={0.18} />
+              ))}
+              {p.place !== 'palace' && (
+                <>
+                  <rect x={L} y={p.ground - p.u * 44} width={span} height={p.u * 44} fill={shade(def.wall2, -0.05)} />
+                  <rect x={L} y={p.ground - p.u * 46} width={span} height={p.u * 4} fill={def.accent} stroke={KAHANI_INK} strokeWidth={c.sw * 0.6} />
+                </>
+              )}
+              <rect x={L} y={p.ground - p.u * 6} width={span} height={p.u * 6} fill={shade(def.floor, -0.3)} />
+              <KahaniGround c={c} place={p.place} L={L} span={span} />
+              {Array.from({length: 7}).map((_, i) => (
+                <line key={i} x1={L} y1={p.ground + p.u * (10 + i * i * 4.5)} x2={L + span} y2={p.ground + p.u * (10 + i * i * 4.5)} stroke={shade(def.floor, -0.1)} strokeWidth={p.u * 0.7} opacity={0.6} />
+              ))}
+            </>
+          ) : toon ? (
             <>
               {/* retro wallpaper: rows of little diamonds and boomerang ticks, a dado rail, a dark skirting board */}
               {Array.from({length: 14}).map((_, r) =>
@@ -465,13 +581,15 @@ export const Set2D: React.FC<{place: Place; time: TimeOfDay; W: number; H: numbe
         <>
           <SkyFill c={c} top={p.ground} />
           {p.art === 'anime' && sky.sunUp && <Clouds c={c} y={p.ground * 0.25} n={6} />}
+          {kahani && <KahaniSkyExtras c={c} />}
+          {kahani && sky.sunUp && <Clouds c={{...c, art: 'anime'}} y={p.ground * 0.22} n={5} />}
           {p.place !== 'mind_space' && (
             <>
-              <path d={`M${L},${p.ground - p.u * 40} Q${p.W * 0.2},${p.ground - p.u * 85} ${p.W * 0.55},${p.ground - p.u * 45} T${L + span},${p.ground - p.u * 50} V${p.ground} H${L} Z`} fill={mix(def.wall, sky.top, 0.35)} stroke={toon ? TOON_INK : 'none'} strokeWidth={c.sw} />
+              <path d={`M${L},${p.ground - p.u * 40} Q${p.W * 0.2},${p.ground - p.u * 85} ${p.W * 0.55},${p.ground - p.u * 45} T${L + span},${p.ground - p.u * 50} V${p.ground} H${L} Z`} fill={mix(def.wall, sky.top, kahani ? 0.5 : 0.35)} stroke={toon ? TOON_INK : 'none'} strokeWidth={c.sw} />
               <path d={`M${L},${p.ground - p.u * 18} Q${p.W * 0.35},${p.ground - p.u * 50} ${p.W * 0.8},${p.ground - p.u * 22} T${L + span},${p.ground - p.u * 20} V${p.ground} H${L} Z`} fill={mix(def.wall2, sky.top, 0.15)} stroke={toon ? TOON_INK : 'none'} strokeWidth={c.sw} />
             </>
           )}
-          <rect x={L} y={p.ground} width={span} height={p.H - p.ground + 10} fill={def.floor} />
+          {kahani ? <KahaniGround c={c} place={p.place} L={L} span={span} /> : <rect x={L} y={p.ground} width={span} height={p.H - p.ground + 10} fill={def.floor} />}
           {toon && <line x1={L} y1={p.ground} x2={L + span} y2={p.ground} stroke={TOON_INK} strokeWidth={c.sw} />}
           {p.place === 'city_street' || p.place === 'bus_stop' ? (
             <>
@@ -499,7 +617,7 @@ export const Set2D: React.FC<{place: Place; time: TimeOfDay; W: number; H: numbe
 
 /** a seat under a sitting actor when the set has none nearby */
 export const Seat: React.FC<{x: number; ground: number; u: number; color: string; art: Art}> = ({x, ground, u, color, art}) => (
-  <g stroke={art === 'anime' ? 'none' : art === 'toon' ? TOON_INK : INK} strokeWidth={u * (art === 'toon' ? 1.45 : 1.1)}>
+  <g stroke={art === 'anime' ? 'none' : art === 'toon' ? TOON_INK : art === 'kahani' ? KAHANI_INK : INK} strokeWidth={u * (art === 'toon' ? 1.45 : art === 'kahani' ? 0.95 : 1.1)}>
     <rect x={x - u * 20} y={ground - u * 32} width={u * 40} height={u * 10} fill={color} rx={u * 4} />
     <rect x={x - u * 16} y={ground - u * 22} width={u * 4} height={u * 22} fill="#5a4636" />
     <rect x={x + u * 12} y={ground - u * 22} width={u * 4} height={u * 22} fill="#5a4636" />

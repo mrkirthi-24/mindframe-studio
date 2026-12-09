@@ -1,0 +1,43 @@
+name: Analytics
+
+# Daily 07:30 IST: pulls each posted video's numbers from YouTube, Instagram and Facebook into data/performance.json
+# and writes data/learnings.md, which the next Make reads (ideas + scripts lean towards what works) and the 8 AM
+# brief summarises. Read-only on the platforms: it never posts or edits a video.
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: analytics
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  CHANNEL: ${{ vars.CHANNEL }}
+
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: pip install -q requests pyyaml google-api-python-client google-auth
+      - name: Pull the numbers
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python -m studio.analytics
+      - name: Save
+        run: bash tools/save_state.sh "bot: analytics $(date -u +%F)"

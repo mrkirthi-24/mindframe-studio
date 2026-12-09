@@ -8,14 +8,20 @@ Script lines (index: speaker: text):
 {lines}
 
 Vocabulary — use ONLY these ids:
-- place: bedroom, living_room, kitchen, office, classroom, cafe, therapy_room, park, city_street, rooftop, beach, forest, bus_stop, mind_space
+- place: bedroom, living_room, kitchen, office, classroom, cafe, therapy_room, park, city_street, rooftop, beach, forest, bus_stop, mind_space,
+  village, mountain, palace, cricket_ground, launch_pad, lake
 - time: day, evening, night, dawn
-- pose: stand, sit, walk, lie, hug_self, head_in_hands, breathe, wave, point, phone, talk, cheer, hug
+- pose: stand, sit, walk, lie, hug_self, head_in_hands, breathe, wave, point, phone, talk, cheer, hug, work (hammering / pulling / digging)
 - expression: neutral, happy, sad, anxious, calm, surprised, tired, angry, hopeful
 - shot: wide, medium, close        move: static, push_in, pull_out, pan_left, pan_right, drift
 - fx (0-2): rain, snow, sparkles, petals, dust, thought_cloud, heart_glow, storm_cloud, speed_lines, light_rays
 - overlay: none | title (big text, the hook or a section title) | keypoint (one key idea, <= 8 words) |
-  list (2-4 short steps) | quote (a kind sentence) | breath (animated breathing guide, for breathing exercises)
+  list (2-4 short steps) | quote (a kind sentence) | breath (animated breathing guide, for breathing exercises) |
+  stat (a small label in "text" over ONE big value in items[0], e.g. text "कुल मेहनत", items ["बाईस साल"])
+- props (0-4, optional): coin, stumps, bat, ball, newspapers, birds, rocket (label "launch" = it lifts off), airplane,
+  hammer, rocks, pot_fire, diya, chest (label "open" = full of stones), bucket, books, trophy, crowd, plants (label "wet"
+  = watered and blooming), stars, cart, chalk_line (on the floor; label "two" draws a longer one beside it), camel (walks by), pass (mountain only: the path cut through). {"id": "...", "x": 0..1, "label": "..."}
+- bubble (optional, "kahani" style): a short speech bubble (<= 6 words) over the speaker on a dialogue line
 - mood: calm, hopeful, tense, sad, upbeat, mystery        cut: cut, fade, wipe (fade/wipe only when the place changes)
 
 Directing rules:
@@ -29,4 +35,4 @@ Directing rules:
 Reply with ONE JSON object:
 {"shots": [{"line": 0, "place": "...", "time": "...", "cast": [{"id": "...", "x": 0.5, "pose": "...", "expression": "...",
  "facing": "front | left | right", "talking": false}], "shot": "...", "move": "...", "focus": "<actor id>", "fx": [],
- "overlay": {"kind": "...", "text": "...", "items": []}, "mood": "...", "cut": "..."}]}
+ "overlay": {"kind": "...", "text": "...", "items": []}, "props": [], "mood": "...", "cut": "..."}]}

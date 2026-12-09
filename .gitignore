@@ -7,3 +7,6 @@ __pycache__/
 .DS_Store
 engine/public/projects/
 test-videos/
+
+# 8 AM briefs are written on the owner's Mac only
+channels/kids_stories/briefs/

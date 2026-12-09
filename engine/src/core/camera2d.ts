@@ -2,6 +2,7 @@ import type {Beat, Plan} from './types';
 import {bandX} from './world';
 import {clamp, lerp, smooth} from './util';
 import {toonHeadY} from '../styles/toon2d/toonRig';
+import {kahaniHeadY} from '../styles/kahani/CharacterKahani';
 
 export type Cam = {cx: number; cy: number; z: number};
 
@@ -21,22 +22,24 @@ export function camera2d(plan: Plan, beat: Beat, t: number): Cam {
   const {W, H, vertical, ground, unit} = stageMetrics(plan);
   const p = smooth(t, beat.start, beat.end);
   const focus = beat.cast.find((a) => a.id === beat.focus) ?? beat.cast[0];
-  let z = ZOOM[beat.shot] ?? 1;
+  // kahani keeps the set in view (story props matter): gentler medium and close-ups
+  let z = (plan.style === 'kahani' ? {wide: 1, medium: 1.35, close: 1.85}[beat.shot] : ZOOM[beat.shot]) ?? 1;
   let cx = W / 2;
   let cy = H / 2;
   if (beat.shot !== 'wide' && focus) {
     const ax = bandX(focus.x, W, vertical);
     const lying = focus.pose === 'lie';
     cx = ax;
-    const look = plan.style === 'toon' ? plan.cast.find((c) => c.id === focus.id)?.look : undefined;
-    const headY = lying ? ground - 14 * unit : look ? ground + (toonHeadY(look, focus.pose) - 1) * unit : ground - (focus.pose === 'sit' ? 72 : 86) * unit;
+    const look = plan.style === 'toon' || plan.style === 'kahani' ? plan.cast.find((c) => c.id === focus.id)?.look : undefined;
+    const hy = look ? (plan.style === 'kahani' ? kahaniHeadY(look, focus.pose) : toonHeadY(look, focus.pose)) : 0;
+    const headY = lying ? ground - 14 * unit : look ? ground + (hy - 1) * unit : ground - (focus.pose === 'sit' ? 72 : 86) * unit;
     cy = beat.shot === 'close' ? headY + 8 * unit : headY + 30 * unit;
   } else if (beat.cast.length) {
     // wide: centre the group a little
     const xs = beat.cast.map((a) => bandX(a.x, W, vertical));
     cx = lerp(W / 2, (Math.min(...xs) + Math.max(...xs)) / 2, 0.35);
   }
-  if (plan.style === 'toon') {
+  if (plan.style === 'toon' || plan.style === 'kahani') {
     // cartoon camera: moves land fast and hold (ease-out), and a shocked or scared close-up gets a crash zoom
     const q = smooth(t, beat.start, beat.start + 0.9);
     const snap = 1 - Math.pow(1 - q, 3);

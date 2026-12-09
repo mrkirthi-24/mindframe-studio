@@ -1,0 +1,82 @@
+# Kids' stories page: short inspiring Hindi stories for children (true stories of great Indians + funny folk tales).
+# Loaded ON TOP of config.yaml when a run names this channel: python -m studio.produce all --channel kids_stories
+# (or CHANNEL=kids_stories). Anything not set here comes from config.yaml.
+channel:
+  language: hi
+  name: "कहानी की पोटली"       # "Kahani Ki Potli", a bag full of stories (Claude's pick, owner asked for a name 2026-12-09)
+  brand: ""                    # the page's @handle, shown top-right ("" = none until the page exists)
+  tag: "कहानी"                 # small label top-left; each script sets its own ("सच्ची कहानी", "मज़ेदार कहानी")
+  follow_line: "ऐसी और कहानियों के लिए follow करो"
+  help_line: ""                # no help line on this page (that rule is for the mental-health page)
+  hashtags: ["#hindikahani", "#moralstories", "#bacchonkikahani", "#kahani"]
+
+# Captions and titles shaped like channels/GROWTH_PLAYBOOK.md section 5 (studio/metadata.py reads this).
+captions:
+  max_tags: 5
+  script_tags: 2               # the script's own first 2 hashtags, then the channel's
+  lead: "ये कहानी बच्चों को आज रात सुनाइए ✨"
+  facebook_lead: "बचपन वाली कहानी, आज फिर से ✨"
+  question_prefix: "बच्चे से पूछिए: "
+  youtube_suffix: "Hindi Moral Story"
+  youtube_end: "अगली कहानी देखने के लिए Subscribe करो 🎒 रोज़ नई कहानी।"   # made for kids: comments are off on YouTube
+  youtube_about: "Hindi kahaniyan for kids | Moral stories in Hindi | Bacchon ki kahani"
+  keyword_default: "Hindi Kahani"
+  keywords:                    # first script hashtag found here becomes the Roman-script search phrase in the title
+    akbarbirbal: "Akbar Birbal Ki Kahani"
+    birbal: "Akbar Birbal Ki Kahani"
+    tenaliraman: "Tenali Raman Ki Kahani"
+    tenali: "Tenali Raman Ki Kahani"
+    shekhchilli: "Sheikh Chilli Ki Kahani"
+    panchatantra: "Panchatantra Ki Kahani"
+    truestory: "Sacchi Kahani"
+  tag_keywords:                # else by the script's tag label
+    "सच्ची कहानी": "Sacchi Prerak Kahani"
+    "मज़ेदार कहानी": "Mazedar Kahani"
+
+schedule:
+  # IST. Weekdays 12:30 (parents' lunch scroll) + 19:30 (family time); weekends and holidays 10:00 + 19:30.
+  # channels/GROWTH_PLAYBOOK.md section 3 explains; add "16:30" to both lists for 3 a day.
+  times: ["12:30", "19:30"]
+  times_weekend: ["10:00", "19:30"]
+  holidays: ["2026-12-25", "2027-01-01", "2027-01-26"]
+  make_ahead: 4
+
+calendar: channels/content-calendar.md   # Make writes planned rows in order; Post sends each in its own slot
+formats: ["story"]
+
+writer:
+  ideas: "You are the head writer of a Hindi children's story channel (folk tales and true stories of great Indians). JSON only."
+  script: "You write short, warm, funny or inspiring Hindi stories for Indian children aged 6-12, told like a favourite didi at bedtime: a surprising hook, one hero, a clever turn, an ending that pays off the hook. JSON only."
+  critic: "You are a strict, kind editor of children's stories. JSON only."
+
+styles:
+  rotate: ["kahani"]           # storybook sets, pill-body characters, speech bubbles, number cards
+
+lengths:
+  - {name: short, seconds: [40, 55], weight: 1}   # under a minute with the end card
+
+platforms:
+  youtube:
+    made_for_kids: true        # COPPA: a channel for children must say so
+
+voice:
+  # Indian voices only. Owner, 2026-12-09: "Use varun for male voice narration" (the Varun sample they heard).
+  narrator:
+    parler: "Varun, a man in his thirties, speaks in a natural Indian accent with a moderate, slightly low pitch, a calm, unhurried storytelling pace and a warm, slightly expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise."
+    edge: "hi-IN-MadhurNeural"
+    rate: "+4%"
+    kokoro: "hm_omega"
+  female:
+    - parler: "Rani, a woman in her forties, speaks in a natural Indian accent with a moderate pitch, a calm pace and a warm, caring tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise."
+      edge: "hi-IN-SwaraNeural"
+      kokoro: "hf_beta"
+    - parler: "Sunita, a young woman, speaks in a natural Indian accent with a moderate pitch, a lively pace and a cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise."
+      edge: "hi-IN-SwaraNeural"
+      kokoro: "hf_beta"
+  male:
+    - parler: "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise."
+      edge: "hi-IN-MadhurNeural"
+      kokoro: "hm_omega"
+    - parler: "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise."
+      edge: "hi-IN-MadhurNeural"
+      kokoro: "hm_psi"

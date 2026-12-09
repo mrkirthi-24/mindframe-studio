@@ -13,6 +13,7 @@ const THEME: Record<Style, {ink: string; card: string; hi: string; text: string;
   anime: {ink: '#1d1736', card: '#ffffff', hi: '#ff5fa2', text: '#1d1736', capBg: 'rgba(255,255,255,0.0)'},
   '3d': {ink: '#1f2a44', card: '#f7fbff', hi: '#ffb547', text: '#1f2a44', capBg: 'rgba(0,0,0,0.0)'},
   toon: {ink: '#141414', card: '#fff6dc', hi: '#ffc93c', text: '#141414', capBg: 'rgba(0,0,0,0.0)'},
+  kahani: {ink: '#1e1410', card: '#fff4dc', hi: '#ffd23f', text: '#2a1d17', capBg: 'rgba(0,0,0,0.0)'},
 };
 
 /** word-by-word captions: a short phrase (<= 6 words) at a time, the spoken word highlighted */
@@ -36,7 +37,8 @@ export const Captions: React.FC<{plan: Plan; t: number}> = ({plan, t}) => {
   const g = groups.find(([a, b]) => i >= a && i <= b);
   if (!g) return null;
   if (t > words[g[1]].e + 0.6) return null;
-  const size = vertical ? 64 : 56;
+  const kahani = plan.style === 'kahani';
+  const size = vertical ? (kahani ? 72 : 64) : kahani ? 60 : 56;
   return (
     <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'center', paddingBottom: plan.height * (vertical ? 0.2 : 0.07)}}>
       <div
@@ -48,9 +50,9 @@ export const Captions: React.FC<{plan: Plan; t: number}> = ({plan, t}) => {
           fontSize: size,
           lineHeight: 1.18,
           color: '#ffffff',
-          WebkitTextStroke: `${Math.round(size * 0.16)}px ${th.ink}`,
+          WebkitTextStroke: `${Math.round(size * (kahani ? 0.2 : 0.16))}px ${th.ink}`,
           paintOrder: 'stroke fill',
-          textShadow: `0 ${size * 0.08}px 0 ${th.ink}`,
+          textShadow: kahani ? `0 ${size * 0.1}px 0 ${th.ink}, 0 ${size * 0.14}px ${size * 0.2}px rgba(0,0,0,0.45)` : `0 ${size * 0.08}px 0 ${th.ink}`,
         }}
       >
         {words.slice(g[0], g[1] + 1).map((w: Word, k) => {
@@ -149,6 +151,31 @@ export const OverlayCard: React.FC<{plan: Plan; beat: Beat; t: number}> = ({plan
       </div>
     );
   }
+  if (o.kind === 'stat') {
+    const value = o.items?.[0] ?? '';
+    const pop = spring({frame: local - 6, fps, config: {damping: 9, stiffness: 160}});
+    return (
+      <div style={{...base, textAlign: 'center', display: 'flex', justifyContent: 'center'}}>
+        <div style={{...card, display: 'inline-block', padding: vertical ? '22px 54px 26px' : '18px 40px 22px', minWidth: W * 0.5}}>
+          {o.text ? <div style={{fontSize: vertical ? 40 : 32, fontWeight: 800, lineHeight: 1.1, opacity: 0.85, marginBottom: 6}}>{o.text}</div> : null}
+          <div
+            style={{
+              fontSize: vertical ? 104 : 80,
+              fontWeight: 900,
+              lineHeight: 1.05,
+              color: '#1b7f3b',
+              WebkitTextStroke: `4px ${th.ink}`,
+              paintOrder: 'stroke fill',
+              transform: `scale(${0.6 + 0.4 * pop})`,
+              display: 'inline-block',
+            }}
+          >
+            {value}
+          </div>
+        </div>
+      </div>
+    );
+  }
   // keypoint
   return (
     <div style={{...base}}>
@@ -172,6 +199,30 @@ export function brandSpot(plan: Plan) {
   const box = {x0: plan.width - right - w, y0: top - 6, x1: plan.width - right + 6, y1: top + size * 1.4};
   return {top, right, size, box};
 }
+
+/** small label top-left ("सच्ची कहानी"): what kind of story this is */
+export const Tag: React.FC<{plan: Plan}> = ({plan}) => {
+  if (!plan.tag) return null;
+  const vertical = plan.height > plan.width;
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        left: plan.width * (vertical ? 0.08 : 0.05),
+        top: plan.height * (vertical ? 0.1 : 0.06),
+        fontFamily: FONT,
+        fontWeight: 800,
+        fontSize: vertical ? 32 : 26,
+        color: '#ffffff',
+        background: 'rgba(20,14,10,0.55)',
+        borderRadius: 999,
+        padding: '8px 22px',
+      }}
+    >
+      {plan.tag}
+    </div>
+  );
+};
 
 export const Brand: React.FC<{plan: Plan}> = ({plan}) => {
   if (!plan.brand) return null;
@@ -222,7 +273,7 @@ export const EndCard: React.FC<{plan: Plan; t: number}> = ({plan, t}) => {
         >
           {plan.endcard.follow}
         </div>
-        <div style={{fontSize: 34 * fs, fontWeight: 700, lineHeight: 1.35, opacity: 0.92}}>{plan.endcard.help}</div>
+        {plan.endcard.help ? <div style={{fontSize: 34 * fs, fontWeight: 700, lineHeight: 1.35, opacity: 0.92}}>{plan.endcard.help}</div> : null}
       </div>
     </AbsoluteFill>
   );

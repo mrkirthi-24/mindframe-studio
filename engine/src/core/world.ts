@@ -31,7 +31,20 @@ export type Thing =
   | 'orbs'
   | 'mug'
   | 'clock'
-  | 'armchair';
+  | 'armchair'
+  // story places (drawn by styles/kahani/storyThings.tsx in every 2D art)
+  | 'hut'
+  | 'well'
+  | 'palm'
+  | 'arches'
+  | 'pillar'
+  | 'throne'
+  | 'pavilion'
+  | 'launch_tower'
+  | 'cliff'
+  | 'pass'
+  | 'fort'
+  | 'stall';
 
 export type Item = {thing: Thing; x: number; s?: number; back?: boolean}; // x = -0.3..1.3 across the set, back = behind people
 
@@ -240,6 +253,85 @@ export const PLACES: Record<Place, PlaceDef> = {
     floor: '#2a2148',
     accent: '#ffd1f0',
     items: [{thing: 'orbs', x: 0.5, back: true}],
+  },
+  village: {
+    indoor: false,
+    wall: '#a8c98f',
+    wall2: '#86b47a',
+    floor: '#d9b88a',
+    accent: '#e76f51',
+    items: [
+      {thing: 'stall', x: -0.3, back: true, s: 1.3},
+      {thing: 'hut', x: 0.0, back: true, s: 1.6},
+      {thing: 'tree', x: 0.42, back: true, s: 1.6},
+      {thing: 'hut', x: 0.78, back: true, s: 1.45},
+      {thing: 'well', x: 0.92, back: true, s: 1.1},
+      {thing: 'palm', x: 1.25, back: true, s: 1.3},
+    ],
+  },
+  mountain: {
+    indoor: false,
+    wall: '#b7c4a0',
+    wall2: '#93a67e',
+    floor: '#c4a57d',
+    accent: '#8d6e63',
+    items: [
+      {thing: 'cliff', x: 0.5, back: true},
+      {thing: 'tree', x: -0.22, back: true, s: 0.9},
+      {thing: 'tree', x: 1.2, back: true, s: 1.1},
+    ],
+  },
+  palace: {
+    indoor: true,
+    wall: '#f2d49b',
+    wall2: '#e3b66f',
+    floor: '#b4492f',
+    accent: '#2a9d8f',
+    items: [
+      {thing: 'arches', x: 0.5, back: true},
+      {thing: 'throne', x: 0.5, back: true},
+      {thing: 'pillar', x: 0.04, back: true},
+      {thing: 'pillar', x: 0.96, back: true},
+    ],
+  },
+  cricket_ground: {
+    indoor: false,
+    wall: '#a7d39a',
+    wall2: '#7fbf6e',
+    floor: '#78b856',
+    accent: '#f4a261',
+    items: [
+      {thing: 'building', x: -0.2, back: true, s: 1.2},
+      {thing: 'pavilion', x: 0.22, back: true, s: 1.25},
+      {thing: 'tree', x: 0.62, back: true, s: 0.9},
+      {thing: 'building', x: 0.92, back: true, s: 1.35},
+      {thing: 'building', x: 1.2, back: true, s: 1.0},
+    ],
+  },
+  launch_pad: {
+    indoor: false,
+    wall: '#c8c0a8',
+    wall2: '#b0a68a',
+    floor: '#cfc6ae',
+    accent: '#d64550',
+    items: [
+      {thing: 'palm', x: -0.05, back: true},
+      {thing: 'launch_tower', x: 0.8, back: true},
+      {thing: 'building', x: 1.15, back: true, s: 0.7},
+      {thing: 'palm', x: 1.3, back: true},
+    ],
+  },
+  lake: {
+    indoor: false,
+    wall: '#4f6d7a',
+    wall2: '#3e5c69',
+    floor: '#2f5d7c',
+    accent: '#ffd166',
+    items: [
+      {thing: 'tree', x: -0.15, back: true, s: 1.2},
+      {thing: 'fort', x: 0.72, back: true, s: 0.8},
+      {thing: 'tree', x: 1.25, back: true, s: 1.1},
+    ],
   },
 };
 

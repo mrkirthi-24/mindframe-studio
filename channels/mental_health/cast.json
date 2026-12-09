@@ -1,210 +1,210 @@
 {
-  "note": "Recurring characters. Same id = same look and same voice in every video, so viewers recognise them. Rename or redesign a character here and every future video follows. Every AI writer reads the bios and arcs, so keep them true to what has already happened on the page. look.head/outfit/mustache/bindi/earrings shape the toon style; voice.parler = the Indic Parler-TTS description (the first word names one of the model's fixed speakers, so the voice stays the same in every video; keep speakers unique); voice.edge / voice.kokoro = fallback voices, at natural pitch (no pitch shifting: it made voices sound fake).",
-  "world": "The Sharma family from Indore. Aarav (26) moved to Bengaluru for a software job; his sister Meera (23) just finished college in Indore and is looking for her first job. Papa and Mummy still live in Indore. Kabir is Aarav's college best friend, now in Pune.",
-  "cast": [
-    {
-      "id": "aarav",
-      "name": "Aarav",
-      "gender": "male",
-      "age": 26,
-      "role": "software engineer in Bengaluru, eldest child",
-      "bio": "Quiet, kind, says yes to everyone, replays conversations at night. Funny only with people he trusts. Calls home every Sunday and always says 'main theek hoon'.",
-      "arc": "Learning that being enough is not the same as being perfect.",
-      "look": {
-        "skin": "#c68b62",
-        "hair": "#1f1a24",
-        "hairStyle": "short",
-        "top": "#2a9d8f",
-        "bottom": "#3d405b",
-        "accent": "#ffb347",
-        "body": "average",
-        "height": 1.05,
-        "glasses": false,
-        "beard": false,
-        "head": "tall",
-        "outfit": "tee"
-      },
-      "voice": {
-        "parler": "Rohit, a young man, speaks in a natural Indian accent with a moderate pitch, a calm pace and a slightly expressive, gentle tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
-        "edge": "en-US-BrianMultilingualNeural",
-        "rate": "+0%",
-        "kokoro": "hm_omega"
-      }
-    },
-    {
-      "id": "meera",
-      "name": "Meera",
-      "gender": "female",
-      "age": 23,
-      "role": "Aarav's younger sister, fresh graduate in Indore, job hunting",
-      "bio": "Sharp, funny, says out loud what everyone is thinking, protective of her brother. Hides her own worry behind jokes and overthinks at 2 AM.",
-      "arc": "Learning that her life has its own timeline.",
-      "look": {
-        "skin": "#c68b62",
-        "hair": "#1f1a24",
-        "hairStyle": "long",
-        "top": "#d1495b",
-        "bottom": "#4d5b8a",
-        "accent": "#ff8fab",
-        "body": "slim",
-        "height": 0.97,
-        "glasses": false,
-        "head": "oval",
-        "outfit": "kurti",
-        "earrings": true
-      },
-      "voice": {
-        "parler": "Divya, a young woman, speaks in a natural Indian accent with a moderate pitch, a calm pace and a slightly expressive, warm tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
-        "edge": "en-US-AvaMultilingualNeural",
-        "rate": "+0%",
-        "kokoro": "hf_beta"
-      }
-    },
-    {
-      "id": "papa",
-      "name": "Papa",
-      "gender": "male",
-      "age": 56,
-      "role": "father, bank officer in Indore",
-      "bio": "Strict on the outside, scared for his children's future on the inside. Shows love by asking 'khana khaya?' instead of saying it.",
-      "arc": "Slowly learning to say 'I'm proud of you' out loud.",
-      "look": {
-        "skin": "#a66e4a",
-        "hair": "#55505c",
-        "hairStyle": "receding",
-        "top": "#6f86d6",
-        "bottom": "#2f3e46",
-        "accent": "#b39ddb",
-        "body": "round",
-        "height": 1.02,
-        "glasses": true,
-        "beard": false,
-        "head": "wide",
-        "outfit": "shirt",
-        "mustache": true
-      },
-      "voice": {
-        "parler": "Aman, a middle-aged man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice at a calm, slightly slow pace and a steady tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
-        "edge": "en-AU-WilliamMultilingualNeural",
-        "rate": "-4%",
-        "kokoro": "hm_psi"
-      }
-    },
-    {
-      "id": "mummy",
-      "name": "Mummy",
-      "gender": "female",
-      "age": 51,
-      "role": "mother, school teacher in Indore",
-      "bio": "Warm, notices everything from one 'hello' on the phone, compares her kids with relatives' kids without meaning to hurt.",
-      "arc": "Admitting she is sometimes not okay either.",
-      "look": {
-        "skin": "#a66e4a",
-        "hair": "#1f1a24",
-        "hairStyle": "bun",
-        "top": "#8e5bb5",
-        "bottom": "#5c4b51",
-        "accent": "#ffb347",
-        "body": "average",
-        "height": 0.95,
-        "glasses": false,
-        "head": "round",
-        "outfit": "saree",
-        "bindi": true,
-        "earrings": true
-      },
-      "voice": {
-        "parler": "Rani, a middle-aged woman in her fifties, speaks in a natural Indian accent with a slightly low-pitched, warm voice at a calm pace and a caring tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
-        "edge": "pt-BR-ThalitaMultilingualNeural",
-        "rate": "-2%",
-        "kokoro": "hf_alpha"
-      }
-    },
-    {
-      "id": "kabir",
-      "name": "Kabir",
-      "gender": "male",
-      "age": 26,
-      "role": "Aarav's college best friend, works in Pune",
-      "bio": "Loud, warm, the one who used to plan every trip. Moved cities too and is lonelier than he lets anyone see.",
-      "arc": "Reconnecting with Aarav.",
-      "look": {
-        "skin": "#e0ac84",
-        "hair": "#3b2a4a",
-        "hairStyle": "curly",
-        "top": "#f2d16b",
-        "bottom": "#344e41",
-        "accent": "#6fa8dc",
-        "body": "average",
-        "height": 1.03,
-        "glasses": true,
-        "beard": true,
-        "head": "square",
-        "outfit": "hoodie"
-      },
-      "voice": {
-        "parler": "Nikhil, a young man, speaks in a natural Indian accent with a moderate pitch, a lively pace and a cheerful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
-        "edge": "it-IT-GiuseppeMultilingualNeural",
-        "rate": "+4%",
-        "kokoro": "hm_omega"
-      }
-    },
-    {
-      "id": "riya",
-      "name": "Riya",
-      "gender": "female",
-      "age": 25,
-      "role": "Aarav and Meera's cousin, the one every relative praises",
-      "bio": "Big-company job, perfect photos, the 'dekho Riya ko' example at every family function. Privately just as lost.",
-      "arc": "Being honest that her life is not her Instagram.",
-      "look": {
-        "skin": "#e0ac84",
-        "hair": "#5a3825",
-        "hairStyle": "bob",
-        "top": "#5fb3b3",
-        "bottom": "#4a4e69",
-        "accent": "#ff8fab",
-        "body": "slim",
-        "height": 0.98,
-        "glasses": false,
-        "head": "oval",
-        "outfit": "tee",
-        "earrings": true
-      },
-      "voice": {
-        "parler": "Sunita, a young woman, speaks in a natural Indian accent with a moderate pitch, a calm pace and a soft, slightly expressive tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
-        "edge": "en-US-EmmaMultilingualNeural",
-        "rate": "+0%",
-        "kokoro": "hf_beta"
-      }
-    },
-    {
-      "id": "neha",
-      "name": "Neha",
-      "gender": "female",
-      "age": 28,
-      "role": "Aarav's teammate in Bengaluru",
-      "bio": "Friendly, busy, always racing a deadline; asks for favours without noticing how much they cost.",
-      "arc": "Becoming the colleague who also asks 'are you okay?'",
-      "look": {
-        "skin": "#a66e4a",
-        "hair": "#1f1a24",
-        "hairStyle": "bun",
-        "top": "#9b8ce0",
-        "bottom": "#2f3e46",
-        "accent": "#4db6ac",
-        "body": "average",
-        "height": 0.99,
-        "glasses": true,
-        "head": "round",
-        "outfit": "kurti"
-      },
-      "voice": {
-        "parler": "Neha, a young woman, speaks in a natural Indian accent with a moderate pitch, a slightly fast pace and a friendly, expressive tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
-        "edge": "hi-IN-SwaraNeural",
-        "rate": "+4%",
-        "kokoro": "hf_beta"
-      }
-    }
-  ]
+ "note": "Recurring characters. Same id = same look and same voice in every video, so viewers recognise them. Rename or redesign a character here and every future video follows. Every AI writer reads the bios and arcs, so keep them true to what has already happened on the page. look.head/outfit/mustache/bindi/earrings shape the toon style; voice.parler = the Indic Parler-TTS description (the first word names one of the model's fixed speakers, so the voice stays the same in every video; keep speakers unique); voice.edge / voice.kokoro = fallback voices, at natural pitch (no pitch shifting: it made voices sound fake).",
+ "world": "The Sharma family from Indore. Aarav (26) moved to Bengaluru for a software job; his sister Meera (23) just finished college in Indore and is looking for her first job. Papa and Mummy still live in Indore. Kabir is Aarav's college best friend, now in Pune.",
+ "cast": [
+  {
+   "id": "aarav",
+   "name": "Aarav",
+   "gender": "male",
+   "age": 26,
+   "role": "software engineer in Bengaluru, eldest child",
+   "bio": "Quiet, kind, says yes to everyone, replays conversations at night. Funny only with people he trusts. Calls home every Sunday and always says 'main theek hoon'.",
+   "arc": "Learning that being enough is not the same as being perfect.",
+   "look": {
+    "skin": "#c68b62",
+    "hair": "#1f1a24",
+    "hairStyle": "short",
+    "top": "#2a9d8f",
+    "bottom": "#3d405b",
+    "accent": "#ffb347",
+    "body": "average",
+    "height": 1.05,
+    "glasses": false,
+    "beard": false,
+    "head": "tall",
+    "outfit": "tee"
+   },
+   "voice": {
+    "parler": "Rohit, a young man, speaks in a natural Indian accent with a moderate pitch, a calm pace and a slightly expressive, gentle tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "rate": "+0%",
+    "kokoro": "hm_omega"
+   }
+  },
+  {
+   "id": "meera",
+   "name": "Meera",
+   "gender": "female",
+   "age": 23,
+   "role": "Aarav's younger sister, fresh graduate in Indore, job hunting",
+   "bio": "Sharp, funny, says out loud what everyone is thinking, protective of her brother. Hides her own worry behind jokes and overthinks at 2 AM.",
+   "arc": "Learning that her life has its own timeline.",
+   "look": {
+    "skin": "#c68b62",
+    "hair": "#1f1a24",
+    "hairStyle": "long",
+    "top": "#d1495b",
+    "bottom": "#4d5b8a",
+    "accent": "#ff8fab",
+    "body": "slim",
+    "height": 0.97,
+    "glasses": false,
+    "head": "oval",
+    "outfit": "kurti",
+    "earrings": true
+   },
+   "voice": {
+    "parler": "Divya, a young woman, speaks in a natural Indian accent with a moderate pitch, a calm pace and a slightly expressive, warm tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-SwaraNeural",
+    "rate": "+0%",
+    "kokoro": "hf_beta"
+   }
+  },
+  {
+   "id": "papa",
+   "name": "Papa",
+   "gender": "male",
+   "age": 56,
+   "role": "father, bank officer in Indore",
+   "bio": "Strict on the outside, scared for his children's future on the inside. Shows love by asking 'khana khaya?' instead of saying it.",
+   "arc": "Slowly learning to say 'I'm proud of you' out loud.",
+   "look": {
+    "skin": "#a66e4a",
+    "hair": "#55505c",
+    "hairStyle": "receding",
+    "top": "#6f86d6",
+    "bottom": "#2f3e46",
+    "accent": "#b39ddb",
+    "body": "round",
+    "height": 1.02,
+    "glasses": true,
+    "beard": false,
+    "head": "wide",
+    "outfit": "shirt",
+    "mustache": true
+   },
+   "voice": {
+    "parler": "Aman, a middle-aged man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice at a calm, slightly slow pace and a steady tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "rate": "-4%",
+    "kokoro": "hm_psi"
+   }
+  },
+  {
+   "id": "mummy",
+   "name": "Mummy",
+   "gender": "female",
+   "age": 51,
+   "role": "mother, school teacher in Indore",
+   "bio": "Warm, notices everything from one 'hello' on the phone, compares her kids with relatives' kids without meaning to hurt.",
+   "arc": "Admitting she is sometimes not okay either.",
+   "look": {
+    "skin": "#a66e4a",
+    "hair": "#1f1a24",
+    "hairStyle": "bun",
+    "top": "#8e5bb5",
+    "bottom": "#5c4b51",
+    "accent": "#ffb347",
+    "body": "average",
+    "height": 0.95,
+    "glasses": false,
+    "head": "round",
+    "outfit": "saree",
+    "bindi": true,
+    "earrings": true
+   },
+   "voice": {
+    "parler": "Rani, a middle-aged woman in her fifties, speaks in a natural Indian accent with a slightly low-pitched, warm voice at a calm pace and a caring tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-SwaraNeural",
+    "rate": "-2%",
+    "kokoro": "hf_alpha"
+   }
+  },
+  {
+   "id": "kabir",
+   "name": "Kabir",
+   "gender": "male",
+   "age": 26,
+   "role": "Aarav's college best friend, works in Pune",
+   "bio": "Loud, warm, the one who used to plan every trip. Moved cities too and is lonelier than he lets anyone see.",
+   "arc": "Reconnecting with Aarav.",
+   "look": {
+    "skin": "#e0ac84",
+    "hair": "#3b2a4a",
+    "hairStyle": "curly",
+    "top": "#f2d16b",
+    "bottom": "#344e41",
+    "accent": "#6fa8dc",
+    "body": "average",
+    "height": 1.03,
+    "glasses": true,
+    "beard": true,
+    "head": "square",
+    "outfit": "hoodie"
+   },
+   "voice": {
+    "parler": "Nikhil, a young man, speaks in a natural Indian accent with a moderate pitch, a lively pace and a cheerful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "rate": "+4%",
+    "kokoro": "hm_omega"
+   }
+  },
+  {
+   "id": "riya",
+   "name": "Riya",
+   "gender": "female",
+   "age": 25,
+   "role": "Aarav and Meera's cousin, the one every relative praises",
+   "bio": "Big-company job, perfect photos, the 'dekho Riya ko' example at every family function. Privately just as lost.",
+   "arc": "Being honest that her life is not her Instagram.",
+   "look": {
+    "skin": "#e0ac84",
+    "hair": "#5a3825",
+    "hairStyle": "bob",
+    "top": "#5fb3b3",
+    "bottom": "#4a4e69",
+    "accent": "#ff8fab",
+    "body": "slim",
+    "height": 0.98,
+    "glasses": false,
+    "head": "oval",
+    "outfit": "tee",
+    "earrings": true
+   },
+   "voice": {
+    "parler": "Sunita, a young woman, speaks in a natural Indian accent with a moderate pitch, a calm pace and a soft, slightly expressive tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-SwaraNeural",
+    "rate": "+0%",
+    "kokoro": "hf_beta"
+   }
+  },
+  {
+   "id": "neha",
+   "name": "Neha",
+   "gender": "female",
+   "age": 28,
+   "role": "Aarav's teammate in Bengaluru",
+   "bio": "Friendly, busy, always racing a deadline; asks for favours without noticing how much they cost.",
+   "arc": "Becoming the colleague who also asks 'are you okay?'",
+   "look": {
+    "skin": "#a66e4a",
+    "hair": "#1f1a24",
+    "hairStyle": "bun",
+    "top": "#9b8ce0",
+    "bottom": "#2f3e46",
+    "accent": "#4db6ac",
+    "body": "average",
+    "height": 0.99,
+    "glasses": true,
+    "head": "round",
+    "outfit": "kurti"
+   },
+   "voice": {
+    "parler": "Neha, a young woman, speaks in a natural Indian accent with a moderate pitch, a slightly fast pace and a friendly, expressive tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-SwaraNeural",
+    "rate": "+4%",
+    "kokoro": "hf_beta"
+   }
+  }
+ ]
 }

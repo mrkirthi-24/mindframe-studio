@@ -19,7 +19,7 @@ channel:
 #  STYLES — every video picks one. rotate = slot by slot in this order; the Make button can force one.
 # ------------------------------------------------------------
 styles:
-  rotate: ["toon"]            # toon = 90s TV-cartoon look (owner's choice, 2026-12-08); "2d", "anime", "3d" still work with --style
+  rotate: ["toon"]            # toon = 90s TV-cartoon look (owner's choice, 2026-12-08); "kahani" (storybook sets, pill-body cast), "2d", "anime", "3d" work with --style
 
 # ------------------------------------------------------------
 #  LENGTH — every video draws one band (weights = how often). Max 290 s (under 5 min).
@@ -79,45 +79,48 @@ freellm:
   judge_min_score: 7          # a video below this gets one director revision (the better one ships)
 
 # ------------------------------------------------------------
-#  VOICE — Indic Parler-TTS first (free, open, CPU), edge-tts if Parler fails, Kokoro (offline) last. One engine per video.
+#  VOICE — Gemini TTS Puck first (free AI Studio tier), edge-tts Madhur if Gemini fails, Kokoro (offline) last.
+#  One engine per video. Parler (the previous default) stays available with --voice parler.
 # ------------------------------------------------------------
 voice:
   # parler = native Indian voices (owner's choice after an A/B listen, 2026-12-08); edge = the previous default.
   # Parler needs its model (python -m studio.fetch_models, HF_TOKEN secret) and packages (bash tools/install_parler.sh);
   # without them every video quietly uses edge. Parler gives no word timings: they are estimated per phrase.
-  engine: parler
+  engine: gemini
+  # Owner, 2026-12-09, after a Hindi A/B of Gemini Puck / edge Madhur / Kokoro hm_omega: "Puck and Madhur are the
+  # best ones"; Puck reads every male line (narrator + characters), Madhur only when Gemini fails. Women and girls
+  # keep edge Swara (no Gemini female voice approved yet). Key: GEMINI_API_KEY secret (a no-billing AI Studio key).
+  gemini:
+    model: "gemini-3.1-flash-tts-preview"
+    voice: "Puck"
   # One natural voice per character, never pitch-shifted (pitch tricks made every voice sound fake). parler = a
   # description whose first word names one of the model's fixed speakers (same name = same voice in every video).
-  # Hindi has four (Rohit, Divya, Aman, Rani, all in cast.json); the rest are the model's Marathi/Gujarati/Punjabi/
-  # Indian-English speakers reading Hindi (Yash failed on Hindi narration). Keep every speaker name unique.
+  # Hindi has four (Rohit, Divya, Aman, Rani, all in cast.json); the rest are the model's Marathi/Gujarati/Punjabi
+  # speakers reading Hindi (Yash failed on Hindi narration). Only Indian speakers: the English-set ones (Thoma, Priya,
+  # Raghav) sound foreign in Hindi. Keep every speaker name unique. edge fallbacks are the two hi-IN voices.
   # Recurring characters bring their own voice in cast.json. New voices: render a sample and listen before shipping.
   narrator:
-    parler: "Thoma, a man in his thirties, speaks in a natural Indian accent with a moderate, slightly low pitch, a calm, unhurried storytelling pace and a warm, slightly expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise."
-    edge: "en-US-AndrewMultilingualNeural"
-    rate: "+5%"
+    # Indian voices only (owner, 2026-12-08: "no US accent"). Varun replaced Thoma, an English-set speaker.
+    parler: "Varun, a man in his thirties, speaks in a natural Indian accent with a moderate, slightly low pitch, a calm, unhurried storytelling pace and a warm, slightly expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise."
+    edge: "hi-IN-MadhurNeural"
+    rate: "+4%"
     kokoro: "hm_omega"
   female:
     - parler: "Radha, a woman in her thirties, speaks in a natural Indian accent with a moderate pitch, a calm pace and a friendly tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise."
-      edge: "en-US-EmmaMultilingualNeural"
-      kokoro: "hf_beta"
-    - parler: "Priya, a woman in her thirties, speaks in a natural Indian accent with a moderate pitch, a calm pace and a friendly tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise."
-      edge: "pt-BR-ThalitaMultilingualNeural"
-      kokoro: "hf_alpha"
-    - parler: "Isha, a young woman, speaks in a natural Indian accent with a moderate pitch, a calm pace and a slightly expressive tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise."
       edge: "hi-IN-SwaraNeural"
       kokoro: "hf_beta"
+    - parler: "Isha, a young woman, speaks in a natural Indian accent with a moderate pitch, a calm pace and a slightly expressive tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise."
+      edge: "hi-IN-SwaraNeural"
+      kokoro: "hf_alpha"
   male:
-    - parler: "Varun, a man in his forties, speaks in a natural Indian accent with a moderate pitch, a measured pace and a confident tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise."
-      edge: "ko-KR-HyunsuMultilingualNeural"
-      kokoro: "hm_omega"
-    - parler: "Raghav, a man in his forties, speaks in a natural Indian accent with a moderate pitch, a measured pace and a confident tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise."
-      edge: "it-IT-GiuseppeMultilingualNeural"
-      kokoro: "hm_psi"
     - parler: "Divjot, a young man, speaks in a natural Indian accent with a moderate pitch, a calm pace and a friendly tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise."
+      edge: "hi-IN-MadhurNeural"
+      kokoro: "hm_psi"
+    - parler: "Sanjay, a man in his forties, speaks in a natural Indian accent with a moderate pitch, a measured pace and a confident tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise."
       edge: "hi-IN-MadhurNeural"
       kokoro: "hm_omega"
   kokoro_lang: "hi"           # offline fallback language (en-us for English)
-  # English instead: narrator {edge: en-US-AndrewMultilingualNeural, kokoro: am_michael}, kokoro_lang "en-us"
+  # English instead: narrator {edge: en-IN-PrabhatNeural, kokoro: am_michael}, kokoro_lang "en-us"
   rate: "+0%"
   gap_seconds: 0.18           # pause between lines
 

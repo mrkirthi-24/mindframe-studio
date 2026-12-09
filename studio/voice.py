@@ -1,4 +1,6 @@
 """VOICE: one engine for the whole video, one voice per speaker, tried in this order (config.yaml voice.engine):
+  gemini  Gemini TTS (free AI Studio tier, voice Puck), the owner's pick after an A/B listen (2026-12-09). Female
+          speakers stay on edge Swara inside a Gemini video. Word times are estimated per line.
   parler  Indic Parler-TTS (ai4bharat, Apache-2.0, open weights, runs on CPU): native Indian Hindi voices, chosen by
           the owner over edge after an A/B listen (2026-12-08). No word timestamps: word times are estimated per phrase.
   edge    edge-tts (Microsoft read-aloud voices, free, real per-word timestamps).
@@ -32,25 +34,34 @@ class VoiceError(RuntimeError):
 
 def voices_for(cfg, script):
     """speaker -> voice entry {edge, kokoro, rate?, pitch?, lang?}. A recurring character (cast.json) always keeps its own
-    voice; anyone else gets the next voice of their gender from config.yaml, skipping voices already used in this video."""
+    voice; anyone else gets the next voice of their gender from config.yaml, skipping voices already used in this video.
+    A script's own "narrator_voice" replaces the channel narrator for that video."""
     from .common import channel_cast
 
     v = cfg["voice"]
     fixed = channel_cast(cfg)
-    out = {"narrator": v["narrator"]}
-    taken = {v["narrator"]["edge"]}  # compare by edge voice name: cast entries carry extra keys (rate)
+    narr = script.get("narrator_voice")  # a script may bring its own narrator (needs an edge fallback like any voice)
+    out = {"narrator": narr if isinstance(narr, dict) and narr.get("edge") else v["narrator"]}
+    taken = {voice_key(out["narrator"])}
     for c in script["cast"]:
         own = (fixed.get(c["id"]) or {}).get("voice") or c.get("voice")
         if isinstance(own, dict) and own.get("edge"):
             out[c["id"]] = own
-            taken.add(own["edge"])
+            taken.add(voice_key(own))
     for c in script["cast"]:
         if c["id"] in out:
             continue
         pool = v["male"] if c["gender"] == "male" else v["female"]
-        out[c["id"]] = next((p for p in pool if p["edge"] not in taken), pool[len(taken) % len(pool)])
-        taken.add(out[c["id"]]["edge"])
+        out[c["id"]] = next((p for p in pool if voice_key(p) not in taken), pool[len(taken) % len(pool)])
+        taken.add(voice_key(out[c["id"]]))
     return out
+
+
+def voice_key(entry):
+    """who a voice is: the Parler speaker name (first word of the description) when there is one, else the edge
+    voice. Only two Hindi edge voices exist, so several Parler speakers share one edge fallback."""
+    name = str(entry.get("parler") or "").split(",")[0].strip()
+    return name or entry["edge"]
 
 
 def tokens(text):
@@ -173,6 +184,91 @@ def _edge_all(lines, voices, rate):
         return await asyncio.gather(*(one(ln) for ln in lines))
 
     return asyncio.run(go())
+
+
+# ---------------------------------------------------------------- Gemini TTS
+
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+
+
+def gemini_key():
+    """GEMINI_API_KEY (CI secret), else ~/.config/gemini/api_key (local runs). Never logged."""
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        p = os.path.expanduser("~/.config/gemini/api_key")
+        key = open(p).read().strip() if os.path.exists(p) else ""
+    if not key:
+        raise VoiceError("no Gemini key: set GEMINI_API_KEY or ~/.config/gemini/api_key")
+    return key
+
+
+def gemini_voice(entry, gcfg):
+    """the Gemini voice for a speaker: its own "gemini" key, else the channel voice (Puck) for every male voice.
+    Female voices (edge Swara) have no approved Gemini voice yet, so they stay on edge inside a Gemini video."""
+    if entry.get("gemini"):
+        return entry["gemini"]
+    return None if "Swara" in entry.get("edge", "") else gcfg.get("voice", "Puck")
+
+
+def _gemini_request(text, voice, model, key, tries=6):
+    import json as _json
+    import urllib.error
+    import urllib.request
+
+    body = {"contents": [{"parts": [{"text": text}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"],
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
+    req = urllib.request.Request(GEMINI_URL.format(model=model), data=_json.dumps(body).encode(),
+                                 headers={"Content-Type": "application/json", "x-goog-api-key": key})
+    for attempt in range(tries):
+        try:
+            r = _json.load(urllib.request.urlopen(req, timeout=120))
+            part = r["candidates"][0]["content"]["parts"][0]["inlineData"]
+            import base64
+
+            sr = int(re.search(r"rate=(\d+)", part.get("mimeType", "")).group(1)) if "rate=" in part.get("mimeType", "") else 24000
+            x = np.frombuffer(base64.b64decode(part["data"]), dtype="<i2").astype(np.float32) / 32768.0
+            return x if sr == SR else np.interp(np.linspace(0, len(x), int(len(x) * SR / sr), endpoint=False), np.arange(len(x)), x).astype(np.float32)
+        except urllib.error.HTTPError as e:
+            msg = e.read().decode(errors="replace")[:300]
+            if e.code in (429, 500, 503) and attempt < tries - 1:
+                m = re.search(r'"retryDelay":\s*"(\d+)', msg)  # free tier: per-minute limit -> wait what the API asks
+                time.sleep(min(70, int(m.group(1)) + 1) if m else 5 * (attempt + 1))
+                continue
+            raise VoiceError(f"Gemini TTS HTTP {e.code}: {msg}") from None
+        except (KeyError, IndexError, TypeError, ValueError, OSError) as e:  # no audio part, or a dropped connection
+            if attempt < tries - 1:
+                time.sleep(3 * (attempt + 1))
+                continue
+            raise VoiceError(f"Gemini TTS gave no audio: {e!r}") from None
+
+
+def _gemini_line(text, voice, model, key, tries=3):
+    """a line -> (audio, estimated word marks). Retries when the speech length is implausible for the text."""
+    n = max(1, len(_norm(text)))
+    lo, hi = n / 20, n / 5 + 1.0
+    got = 0.0
+    for _ in range(tries):
+        x, _m = trim_silence(_gemini_request(text, voice, model, key), [])
+        got = _speech_seconds(x)
+        if lo <= got <= hi:
+            dur = len(x) / SR
+            return x, estimate_marks(tokens(text), min(0.08, dur * 0.2), max(dur - 0.25, dur * 0.6))
+    raise VoiceError(f"Gemini: implausible speech length {got:.2f} s for {text!r}")
+
+
+def _gemini_all(lines, voices, cfg, rate):
+    """Gemini for every speaker with a Gemini voice; female speakers on edge (real word timings). Any failure moves
+    the whole video to the next engine (edge), so the narrator never changes voice mid-video."""
+    gcfg = cfg["voice"].get("gemini") or {}
+    model, key = gcfg.get("model", "gemini-3.1-flash-tts-preview"), gemini_key()
+    t = time.time()
+    edge_idx = [i for i, ln in enumerate(lines) if not gemini_voice(voices[ln["speaker"]], gcfg)]
+    edge_out = dict(zip(edge_idx, _edge_all([lines[i] for i in edge_idx], voices, rate))) if edge_idx else {}
+    out = [edge_out[i] if i in edge_out else _gemini_line(ln["text"], gemini_voice(voices[ln["speaker"]], gcfg), model, key)
+           for i, ln in enumerate(lines)]
+    log(f"voice: Gemini {model} ({len(lines) - len(edge_idx)} lines) + edge ({len(edge_idx)} lines) in {time.time() - t:.0f} s")
+    return out
 
 
 _kokoro = None
@@ -372,7 +468,7 @@ def fake_line(text, wps=2.6):
 
 
 def engines(cfg, engine="auto"):
-    """the engines to try, in order. auto = config voice.engine first (parler or edge), then edge, then Kokoro"""
+    """the engines to try, in order. auto = config voice.engine first (gemini, parler or edge), then edge, then Kokoro"""
     if engine != "auto":
         return [] if engine == "fake" else [engine]
     first = cfg["voice"].get("engine", "edge")
@@ -380,12 +476,13 @@ def engines(cfg, engine="auto"):
 
 
 def synth(cfg, script, out_dir, engine="auto"):
-    """-> words dict; writes out_dir/voice.wav + words.json. engine: auto | parler | edge | kokoro | fake"""
+    """-> words dict; writes out_dir/voice.wav + words.json. engine: auto | gemini | parler | edge | kokoro | fake"""
     lines = script["lines"]
     voices = voices_for(cfg, script)
     rate = cfg["voice"].get("rate", "+0%")
     lang = cfg["voice"].get("kokoro_lang", "en-us")
     run = {
+        "gemini": lambda: _gemini_all(lines, voices, cfg, rate),
         "parler": lambda: _parler_all(lines, voices),
         "edge": lambda: _edge_all(lines, voices, rate),
         "kokoro": lambda: [_kokoro_line(ln["text"], voices[ln["speaker"]]["kokoro"], voices[ln["speaker"]].get("lang", lang)) for ln in lines],

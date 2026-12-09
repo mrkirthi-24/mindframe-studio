@@ -52,10 +52,27 @@ def log(msg, level="INFO"):
         print(f"::{'warning' if level == 'WARN' else 'error'}::{redact(msg)[:900]}", flush=True)
 
 
-def load_config():
+def _merge(base, over):
+    """deep merge: dicts merge key by key, anything else (lists too) is replaced"""
+    out = dict(base)
+    for k, v in (over or {}).items():
+        out[k] = _merge(out[k], v) if isinstance(v, dict) and isinstance(out.get(k), dict) else v
+    return out
+
+
+def load_config(channel=None):
+    """config.yaml, plus channels/<channel>/channel.yaml on top when a channel is named (argument or CHANNEL env):
+    one repo can run several pages (mental health, kids' stories) that share the engine, schedule and voices."""
     from . import config_check
 
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text(encoding="utf-8"))
+    channel = channel or os.environ.get("CHANNEL", "").strip()
+    if channel:
+        extra = CHANNELS / channel / "channel.yaml"
+        if not extra.exists():
+            raise SystemExit(f"unknown channel {channel!r}: {extra} is missing")
+        cfg = _merge(cfg, yaml.safe_load(extra.read_text(encoding="utf-8")) or {})
+        cfg["channel"]["niche"] = channel
     config_check.validate(cfg)
     return cfg
 
@@ -148,7 +165,12 @@ def channel_cast(cfg):
     return {c["id"]: c for c in data.get("cast", []) if isinstance(c, dict) and c.get("id")}
 
 
-def prompt(name):
+def prompt(name, cfg=None):
+    """prompts/<name>, or channels/<niche>/prompts/<name> when that channel has its own version"""
+    if cfg is not None:
+        own = niche_dir(cfg) / "prompts" / name
+        if own.exists():
+            return own.read_text(encoding="utf-8")
     return (PROMPTS / name).read_text(encoding="utf-8")
 
 

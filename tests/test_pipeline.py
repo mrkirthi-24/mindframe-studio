@@ -181,13 +181,18 @@ def test_recurring_cast_keeps_look_and_voice(cfg):
 
 
 def test_voices_are_natural_and_distinct(cfg):
-    """no pitch tricks (they made every voice sound fake) and no two recurring characters share a voice"""
+    """no pitch tricks (they made every voice sound fake), no two recurring characters share a speaker, and every
+    voice is Indian: a Parler speaker from the Indian sets, hi-IN edge fallbacks (owner: "no US accent")"""
+    from studio import voice
+
     cast = common.channel_cast(cfg)
-    voices = [c["voice"]["edge"] for c in cast.values()]
+    voices = [voice.voice_key(c["voice"]) for c in cast.values()]
     assert len(set(voices)) == len(voices)
     pools = [cfg["voice"]["narrator"], *cfg["voice"]["female"], *cfg["voice"]["male"], *(c["voice"] for c in cast.values())]
     assert all(p.get("pitch", "+0Hz") in ("+0Hz", "0Hz") for p in pools)
-    assert cfg["voice"]["narrator"]["edge"] not in voices
+    assert voice.voice_key(cfg["voice"]["narrator"]) not in voices
+    assert all(p["edge"].startswith("hi-IN-") for p in pools)
+    assert not {voice.voice_key(p) for p in pools} & {"Thoma", "Mary", "Priya", "Raghav"}
 
 
 def test_guest_never_borrows_a_recurring_voice(cfg):
@@ -198,9 +203,21 @@ def test_guest_never_borrows_a_recurring_voice(cfg):
                        {"id": "kabir", "name": "Kabir", "gender": "male"},
                        {"id": "g1", "name": "Guest", "gender": "female"}, {"id": "g2", "name": "Guest", "gender": "male"}]}
     picked = voice.voices_for(cfg, script)
-    for eng in ("edge", "parler"):
-        got = {k: v[eng] for k, v in picked.items()}
-        assert len(set(got.values())) == len(got), got
+    got = {k: voice.voice_key(v) for k, v in picked.items()}  # two hi-IN edge voices exist, so only Parler can be unique
+    assert len(set(got.values())) == len(got), got
+
+
+def test_script_can_bring_its_own_narrator(cfg):
+    """a script's narrator_voice wins over the channel narrator, and no guest is given that voice"""
+    from studio import voice
+
+    first_male = voice.voice_key(cfg["voice"]["male"][0])
+    own = {"parler": f"{first_male}, a man, speaks with a deep voice.", "edge": "hi-IN-MadhurNeural"}
+    script = {"narrator_voice": own, "cast": [{"id": f"g{i}", "name": "Guest", "gender": "male"} for i in range(1)]}
+    picked = voice.voices_for(cfg, script)
+    assert picked["narrator"] is own
+    assert all(voice.voice_key(picked[f"g{i}"]) != first_male for i in range(1))
+    assert voice.voices_for(cfg, {"cast": []})["narrator"] == cfg["voice"]["narrator"]
 
 
 def test_toon_looks_reach_the_plan(cfg):
@@ -241,7 +258,7 @@ def test_parler_voices_are_complete_and_distinct(cfg):
 def test_voice_engine_order(cfg):
     from studio import voice
 
-    assert voice.engines(cfg) == ["parler", "edge", "kokoro"]
+    assert voice.engines(cfg) == ["gemini", "edge", "kokoro"]
     assert voice.engines({"voice": {}}) == ["edge", "kokoro"]
     assert voice.engines(cfg, "edge") == ["edge"] and voice.engines(cfg, "fake") == []
 
@@ -300,13 +317,32 @@ def test_voice_falls_back_to_edge_for_the_whole_video(cfg, monkeypatch, tmp_path
     def edge_ok(lines, voices, rate):
         return [voice.fake_line(ln["text"]) for ln in lines]
 
-    monkeypatch.setattr(voice, "_parler_all", broken)
+    monkeypatch.setattr(voice, "_gemini_all", broken)
     monkeypatch.setattr(voice, "_edge_all", edge_ok)
     monkeypatch.setattr(voice, "polish", lambda x: x)
     script = {"cast": [], "lines": [{"speaker": "narrator", "text": "हाँ।"}, {"speaker": "narrator", "text": "ठीक है।"}]}
     data = voice.synth(cfg, script, tmp_path)
     assert data["engine"] == "edge" and len(data["lines"]) == 2
     assert np.isfinite(data["duration"])
+
+
+def test_gemini_reads_men_and_leaves_women_on_edge(cfg, monkeypatch, tmp_path):
+    """owner, 2026-12-09: Puck reads every male line (narrator and characters); female voices stay on edge Swara"""
+    from studio import voice
+
+    g = cfg["voice"]["gemini"]
+    assert voice.gemini_voice(cfg["voice"]["narrator"], g) == "Puck"
+    assert all(voice.gemini_voice(v, g) == "Puck" for v in cfg["voice"]["male"])
+    assert all(voice.gemini_voice(v, g) is None for v in cfg["voice"]["female"])
+    calls = []
+    monkeypatch.setattr(voice, "gemini_key", lambda: "k")
+    monkeypatch.setattr(voice, "_gemini_line", lambda text, v, m, k: calls.append(v) or voice.fake_line(text))
+    monkeypatch.setattr(voice, "_edge_all", lambda lines, voices, rate: [voice.fake_line(ln["text"]) for ln in lines])
+    monkeypatch.setattr(voice, "polish", lambda x: x)
+    script = {"cast": [{"id": "maa", "name": "Maa", "gender": "female"}, {"id": "raju", "name": "Raju", "gender": "male"}],
+              "lines": [{"speaker": "narrator", "text": "एक दिन।"}, {"speaker": "maa", "text": "आओ।"}, {"speaker": "raju", "text": "हाँ।"}]}
+    data = voice.synth(cfg, script, tmp_path)
+    assert data["engine"] == "gemini" and calls == ["Puck", "Puck"] and len(data["lines"]) == 3
 
 
 def test_script_shots_pass_through_and_compile(cfg):
@@ -348,3 +384,88 @@ def test_hug_pair_stands_close_and_labels_follow_language(cfg, scripts):
         cast = compiler.compile_plan(cfg, s3, fake_words(s3), shots, "2d", "h3")["beats"][0]["cast"]
         pos = {x["id"]: x["x"] for x in cast}
         assert min(abs(pos["c"] - pos["a"]), abs(pos["c"] - pos["b"])) >= 0.25, (cx, pos)
+
+
+# ---------------- kids page automation: schedule, captions, calendar, poster, analytics ----------------
+def test_weekend_and_holiday_times():
+    cfg = common.load_config("kids_stories")
+    assert schedule.times_for(cfg, dt.date(2026, 12, 23)) == ["12:30", "19:30"]  # Wednesday
+    assert schedule.times_for(cfg, dt.date(2026, 12, 26)) == ["10:00", "19:30"]  # Saturday
+    assert schedule.times_for(cfg, dt.date(2026, 12, 25)) == ["10:00", "19:30"]  # holiday on a Friday
+    cfg["schedule"]["start"] = "2026-12-24"
+    assert schedule.times_for(cfg, dt.date(2026, 12, 23)) == []
+
+
+def test_kids_captions_follow_the_playbook():
+    from studio import metadata
+    cfg = common.load_config("kids_stories")
+    script = {"title": "बीरबल की खिचड़ी 🍲", "tag": "अकबर-बीरबल", "caption": "दूर के दीये से गर्मी?", "question": "तुम क्या करते?",
+              "hashtags": ["#akbarbirbal", "#birbal", "#funnystory"]}
+    m = metadata.build(cfg, script, {"duration": 50, "width": 1080, "height": 1920})
+    assert m["youtube"]["title"] == "बीरबल की खिचड़ी 🍲 | Akbar Birbal Ki Kahani | Hindi Moral Story #shorts"
+    assert "कमेंट" not in m["youtube"]["description"] and "Subscribe" in m["youtube"]["description"]  # made for kids: comments off
+    assert m["instagram"]["caption"].startswith("ये कहानी बच्चों को आज रात सुनाइए")
+    assert "बच्चे से पूछिए: तुम क्या करते?" in m["instagram"]["caption"]
+    assert m["facebook"]["description"].startswith("बचपन वाली कहानी")
+    assert len(m["youtube"]["tags"]) == 5 and m["youtube"]["tags"][:2] == ["akbarbirbal", "birbal"]
+
+
+def test_mental_health_captions_unchanged():
+    from studio import metadata
+    cfg = common.load_config()
+    m = metadata.build(cfg, {"title": "T", "caption": "C", "question": "Q"}, {"duration": 50, "width": 1080, "height": 1920})
+    assert m["youtube"]["title"] == "T #shorts" and m["instagram"]["caption"].startswith("C\n\nQ\n.")
+
+
+def test_calendar_drives_the_next_idea(tmp_path, monkeypatch):
+    from studio import agenda
+    cal = tmp_path / "cal.md"
+    cal.write_text("| Date | Day | Time | Page | Video | Series | Status |\n|---|---|---|---|---|---|---|\n"
+                   "| 2030-01-01 | Tue | 12:30 | Kids | #01 पुराना | सच्चे हीरो | ready |\n"
+                   "| 2030-01-01 | Tue | 19:30 | Kids | NEW प्यासा कौआ (fable) | दादी की कहानियाँ | make by Dec 31 |\n"
+                   "| 2030-01-02 | Wed | 12:30 | Kids | SEQUEL slot | sequel | make by Jan 01 |\n", encoding="utf-8")
+    monkeypatch.setattr(common, "ROOT", tmp_path)
+    cfg = {"calendar": "cal.md", "schedule": {"timezone": "Asia/Kolkata"}}
+    today = dt.date(2029, 12, 30)
+    r = agenda.next_planned(cfg, {"videos": []}, today)
+    assert r["key"] == "2030-01-01 19:30" and agenda.title_of(r["video"]) == "प्यासा कौआ (fable)"
+    r = agenda.next_planned(cfg, {"videos": [{"calendar": "2030-01-01 19:30"}]}, today)
+    assert r["sequel"] and r["key"] == "2030-01-02 12:30"
+    assert agenda.next_planned(cfg, {"videos": [{"calendar": "2030-01-01 19:30"}, {"calendar": "2030-01-02 12:30"}]}, today) is None
+
+
+def test_post_sends_a_video_in_its_own_slot():
+    from studio import publish
+    q = [{"id": "a"}, {"id": "maths", "calendar": "2026-12-22 10:00"}, {"id": "b", "calendar": "2026-12-21 19:30"}]
+    assert publish.pick(q, "2026-12-22 10:00")["id"] == "maths"
+    assert publish.pick(q, "2026-12-21 12:30")["id"] == "a"
+    assert publish.pick([q[1]], "2026-12-21 19:30") is None  # a date-tied video waits for its day
+    assert publish.pick([q[1]], "manual 2026-12-01 09:00")["id"] == "maths"
+
+
+def test_post_keeps_the_queue_without_secrets(monkeypatch, tmp_path):
+    from studio import platforms, publish
+    for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN", "META_PAGE_TOKEN", "IG_USER_ID", "FB_PAGE_ID"):
+        monkeypatch.delenv(k, raising=False)
+    saved = []
+    monkeypatch.setattr(common, "load_history", lambda: {"videos": [{"id": "x", "status": "queued", "tag": "t", "title": "x"}]})
+    monkeypatch.setattr(common, "save_history", lambda h: saved.append(h))
+    publish.main(["--now"])
+    assert not saved  # nothing taken off the queue
+
+
+def test_learnings_rank_story_types():
+    from studio import analytics
+    now = dt.datetime(2026, 12, 20, tzinfo=dt.UTC)
+    def rec(t, label, views, days):
+        r = {"title": t, "label": label, "hook": "h", "posted_at": (now - dt.timedelta(days=days)).isoformat(),
+             "platforms": {"youtube": {"views": views, "avg_pct": 95.0}, "instagram": {"views": 100, "shares": 2}}}
+        r["score"], r["views"] = analytics.score(r, now)
+        return r
+    perf = {"updated": now.isoformat(), "totals": {"all": 1, "youtube": 1, "instagram": 0, "facebook": 0},
+            "videos": {"1": rec("बीरबल", "अकबर-बीरबल", 9000, 3), "2": rec("कलाम", "सच्ची कहानी", 900, 3), "3": rec("नया", "सच्ची कहानी", 50000, 1)}}
+    text = analytics.learnings(perf, now)
+    assert "Too early" in text  # only 2 videos are 48 h old
+    perf["videos"]["4"] = rec("तेनाली", "तेनाली राम", 3000, 4)
+    text = analytics.learnings(perf, now)
+    assert text.index("अकबर-बीरबल") < text.index("सच्ची कहानी") and "नया" not in text

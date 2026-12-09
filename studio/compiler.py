@@ -12,14 +12,19 @@ import random
 
 from .common import channel_cast, language, log, stable_seed
 
-PLACES = ["bedroom", "living_room", "kitchen", "office", "classroom", "cafe", "therapy_room", "park", "city_street", "rooftop", "beach", "forest", "bus_stop", "mind_space"]
+PLACES = ["bedroom", "living_room", "kitchen", "office", "classroom", "cafe", "therapy_room", "park", "city_street", "rooftop", "beach", "forest", "bus_stop", "mind_space",
+          "village", "mountain", "palace", "cricket_ground", "launch_pad", "lake"]
 TIMES = ["day", "evening", "night", "dawn"]
-POSES = ["stand", "sit", "walk", "lie", "hug_self", "head_in_hands", "breathe", "wave", "point", "phone", "talk", "cheer", "hug"]
+POSES = ["stand", "sit", "walk", "lie", "hug_self", "head_in_hands", "breathe", "wave", "point", "phone", "talk", "cheer", "hug", "work"]
 EXPRS = ["neutral", "happy", "sad", "anxious", "calm", "surprised", "tired", "angry", "hopeful"]
 SHOTS = ["wide", "medium", "close"]
 MOVES = ["static", "push_in", "pull_out", "pan_left", "pan_right", "drift"]
 FX = ["rain", "snow", "sparkles", "petals", "dust", "thought_cloud", "heart_glow", "storm_cloud", "speed_lines", "light_rays"]
-OVERLAYS = ["none", "title", "keypoint", "breath", "quote", "list"]
+OVERLAYS = ["none", "title", "keypoint", "breath", "quote", "list", "stat"]
+PROPS = ["coin", "stumps", "bat", "ball", "newspapers", "birds", "rocket", "airplane", "hammer", "rocks", "pot_fire", "diya", "chest", "bucket", "books",
+         "trophy", "crowd", "plants", "stars", "cart", "chalk_line", "camel", "pass"]
+STYLES = ["2d", "anime", "3d", "toon", "kahani"]
+HOLDS = ["bat", "hammer", "newspaper", "coin", "rope", "book", "pot", "javelin", "egg"]
 MOODS = ["calm", "hopeful", "tense", "sad", "upbeat", "mystery"]
 CUTS = ["cut", "fade", "wipe"]
 
@@ -34,6 +39,10 @@ SYN = {
     "full": "wide", "establishing": "wide", "zoom_in": "push_in", "dolly_in": "push_in", "zoom_out": "pull_out", "dolly_out": "pull_out",
     "pan": "pan_right", "hold": "static", "sparkle": "sparkles", "hearts": "heart_glow", "cloud": "thought_cloud", "thoughts": "thought_cloud",
     "dissolve": "fade", "crossfade": "fade", "slide": "wipe",
+    "court": "palace", "darbar": "palace", "fort": "palace", "hill": "mountain", "hills": "mountain", "river": "lake", "pond": "lake",
+    "stadium": "cricket_ground", "ground": "cricket_ground", "maidan": "cricket_ground", "rocket_site": "launch_pad", "gaon": "village",
+    "farm": "village", "hammering": "work", "digging": "work", "working": "work", "pulling": "work", "number": "stat", "big_number": "stat",
+    "newspaper": "newspapers", "paper": "newspapers", "bird": "birds", "plane": "airplane", "box": "chest", "lamp": "diya", "star": "stars",
 }
 
 SKIN = ["#f6d5bd", "#f2c7a5", "#e0ac84", "#c68b62", "#a66e4a", "#7d4f33", "#5c3a24"]
@@ -52,7 +61,8 @@ def pick(v, allowed, default):
     return v if v in allowed else default
 
 
-LOOK_KEYS = {"skin", "hair", "hairStyle", "top", "bottom", "accent", "body", "height", "glasses", "beard", "head", "outfit", "mustache", "bindi", "earrings"}
+LOOK_KEYS = {"skin", "hair", "hairStyle", "top", "bottom", "accent", "body", "height", "glasses", "beard", "head", "outfit", "mustache", "bindi", "earrings",
+             "hat", "kid", "pattern"}
 
 
 def looks(script, seed, fixed=None):
@@ -88,6 +98,8 @@ def looks(script, seed, fixed=None):
                 | own,
             }
         )
+        if cast[-1]["look"].get("kid"):  # a child never gets a beard or moustache
+            cast[-1]["look"].update(beard=False, mustache=False)
     return cast
 
 
@@ -103,14 +115,18 @@ def _overlay(o, beat_len):
         kind = "list" if items else "none"
     if kind == "list" and len(items) < 2:
         kind, text = ("keypoint", items[0]) if items else ("none", "")
-    limit = {"title": 48, "keypoint": 60, "quote": 110}.get(kind, 0)
+    if kind == "stat" and not items:
+        kind = "keypoint" if text else "none"
+    limit = {"title": 48, "keypoint": 60, "quote": 110, "stat": 40}.get(kind, 0)
     if limit and len(text) > limit:
         text = text[:limit].rsplit(" ", 1)[0] + "…"
     out = {"kind": kind}
-    if text and kind in ("title", "keypoint", "quote"):
+    if text and kind in ("title", "keypoint", "quote", "stat"):
         out["text"] = text
     if kind == "list":
         out["items"] = items
+    if kind == "stat":
+        out["items"] = [items[0][:16]]
     return out
 
 
@@ -133,6 +149,7 @@ def _actors(raw, cast_ids, speaker, place, rng):
                 "facing": a.get("facing") if a.get("facing") in ("left", "right", "front") else "front",
                 "talking": False,
             }
+            | ({"hold": a["hold"]} if a.get("hold") in HOLDS else {})
         )
     if speaker in cast_ids and speaker not in seen:
         actors.insert(0, {"id": speaker, "x": 0.5, "pose": "talk", "expression": "neutral", "facing": "front", "talking": True})
@@ -160,7 +177,7 @@ def _actors(raw, cast_ids, speaker, place, rng):
         a["talking"] = a["id"] == speaker
         if a["pose"] == "hug" and len(actors) < 2:
             a["pose"] = "hug_self"
-        if a["pose"] == "lie" and place not in ("bedroom", "park", "beach", "living_room", "mind_space"):
+        if a["pose"] == "lie" and place not in ("bedroom", "park", "beach", "living_room", "mind_space", "village", "forest"):
             a["pose"] = "sit"
         if len(actors) > 1 and a["facing"] == "front" and a["talking"]:
             a["facing"] = "right" if a["x"] < 0.5 else "left"
@@ -169,6 +186,31 @@ def _actors(raw, cast_ids, speaker, place, rng):
             if a["pose"] == "lie":
                 a["pose"] = "sit"
     return actors
+
+
+def _props(raw, place):
+    """story props: known ids only, at most 4, x clamped; 'pass' only on the mountain"""
+    out = []
+    for q in raw if isinstance(raw, list) else []:
+        if not isinstance(q, dict):
+            continue
+        pid = pick(q.get("id"), PROPS, "")
+        if not pid or (pid == "pass" and place != "mountain") or any(o["id"] == pid for o in out):
+            continue
+        try:
+            x = min(1.0, max(0.0, float(q.get("x", 0.5))))
+        except (TypeError, ValueError):
+            x = 0.5
+        one = {"id": pid, "x": x}
+        if q.get("label"):
+            one["label"] = str(q["label"])[:12]
+        if q.get("s"):
+            try:
+                one["s"] = min(2.5, max(0.4, float(q["s"])))
+            except (TypeError, ValueError):
+                pass
+        out.append(one)
+    return out[:4]
 
 
 def frame_for(cfg, seconds):
@@ -233,10 +275,17 @@ def compile_plan(cfg, script, words, shots, style, vid):
             "mood": pick(s.get("mood"), MOODS, "calm"),
             "cut": cut,
         }
+        props = _props(s.get("props"), place)
+        if props:
+            beat["props"] = props
+        bub = " ".join(str(s.get("bubble") or "").split())
+        if bub and speaker in cast_ids:  # a bubble belongs to the character speaking this line
+            beat["bubble"] = bub if len(bub) <= 44 else bub[:44].rsplit(" ", 1)[0] + "…"
         # split long beats so the camera keeps telling the story
         if end - start > 8 and overlay["kind"] not in ("breath", "list"):
             mid = round(start + (end - start) * 0.5, 3)
             b2 = dict(beat, start=mid, cut="cut", overlay={"kind": "none"}, shot="close" if shot != "close" else "medium", move=rng.choice(["push_in", "drift", "pan_left", "pan_right"]))
+            b2.pop("bubble", None)
             b2["cast"] = [dict(a) for a in actors]
             beats += [dict(beat, end=mid), b2]
             hist += [(shot, move), (b2["shot"], b2["move"])]
@@ -264,6 +313,9 @@ def compile_plan(cfg, script, words, shots, style, vid):
         "endcard": {"seconds": endcard_s, "question": script.get("question") or "How are you feeling today?", "follow": ch.get("follow_line", "Follow for more"), "help": ch["help_line"]},
         "labels": LABELS.get(language(cfg), LABELS["en"]),
     }
+    tag = script.get("tag") or ch.get("tag")
+    if tag:
+        plan["tag"] = str(tag)[:40]
     log(f"plan: {style} {w}x{h}@{fps}, {duration:.1f} s, {len(beats)} beats, places {sorted({b['place'] for b in beats})}")
     return plan
 
@@ -296,4 +348,6 @@ def check(plan):
             p.append(f"beat {i}: card without wide shot")
         if len(beat["cast"]) > 3:
             p.append(f"beat {i}: more than 3 actors")
+        if len(beat.get("props", [])) > 4:
+            p.append(f"beat {i}: more than 4 props")
     return p

@@ -19,6 +19,9 @@ concurrency:
 permissions:
   contents: write
 
+env:
+  CHANNEL: ${{ vars.CHANNEL }}  # repo variable: which page this repo runs (channels/<name>/channel.yaml)
+
 jobs:
   post:
     runs-on: ubuntu-latest

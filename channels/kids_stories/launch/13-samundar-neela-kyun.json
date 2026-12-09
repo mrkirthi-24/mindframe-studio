@@ -1,0 +1,424 @@
+{
+ "slug": "13-samundar-neela-kyun",
+ "tag": "सच्ची कहानी",
+ "title": "समुद्र नीला क्यों है? 🌊",
+ "topic": "C.V. Raman on a 1921 ship voyage wondered why the sea is blue; discovered the Raman effect (28 Feb 1928, National Science Day); Nobel Prize 1930",
+ "question": "तुम्हारे मन में कौन सा 'क्यों' आता है? कमेंट में लिखो!",
+ "caption": "एक सवाल, समुद्र नीला क्यों है? और उसी सवाल से भारत को मिला विज्ञान का नोबेल पुरस्कार। सी. वी. रमन की कहानी।",
+ "hashtags": [
+  "#cvraman",
+  "#science",
+  "#nationalscienceday",
+  "#kidsstories",
+  "#hindikahani"
+ ],
+ "cast": [
+  {
+   "id": "raman",
+   "name": "Raman",
+   "gender": "male",
+   "role": "scientist",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#8d5a3b",
+    "top": "#3d405b",
+    "outfit": "shirt",
+    "bottom": "#f4f1ea",
+    "accent": "#e9c46a",
+    "hat": "turban",
+    "mustache": true,
+    "body": "slim",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false
+   }
+  },
+  {
+   "id": "student",
+   "name": "Student",
+   "gender": "male",
+   "role": "young student",
+   "voice": {
+    "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "kid": true,
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#f4f1ea",
+    "outfit": "shirt",
+    "bottom": "#3d405b",
+    "accent": "#e76f51",
+    "body": "slim",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false,
+    "mustache": false
+   }
+  }
+ ],
+ "narrator_voice": {
+  "parler": "Aman, a man in his forties, speaks in a natural Indian accent with a deep, low-pitched voice, a moderate pace and a bold, powerful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+  "edge": "hi-IN-MadhurNeural",
+  "kokoro": "hm_psi"
+ },
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "उन्नीस सौ इक्कीस। समुद्र में चलते एक जहाज़ पर खड़े थे, सी. वी. रमन।"
+  },
+  {
+   "speaker": "raman",
+   "text": "ये समुद्र इतना नीला क्यों है? ज़रूर कोई राज़ है!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "लोग कहते थे, समुद्र बस आसमान का रंग दिखाता है। पर रमन को यक़ीन नहीं हुआ।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "भारत लौटकर वो अपनी छोटी सी लैब में, दिन-रात रोशनी पर प्रयोग करने लगे।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "और फिर एक दिन, उन्होंने देखा कि रोशनी पानी से टकराकर अपना रंग बदल लेती है!"
+  },
+  {
+   "speaker": "raman",
+   "text": "मिल गया! यही है जवाब!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "इस खोज को दुनिया ने नाम दिया, रमन इफ़ेक्ट। और उन्हें मिला नोबेल पुरस्कार!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "आज भी अट्ठाईस फ़रवरी को, पूरा भारत राष्ट्रीय विज्ञान दिवस मनाता है।"
+  },
+  {
+   "speaker": "student",
+   "text": "तो मैं भी हर चीज़ से पूछूँगा, क्यों?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "हर बड़ी खोज, एक छोटे से 'क्यों' से शुरू होती है। तो सवाल पूछते रहो!"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "id": "raman",
+     "x": 0.36,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "समुद्र नीला क्यों है?"
+   },
+   "props": [
+    {
+     "id": "birds",
+     "x": 0.7
+    }
+   ],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut"
+  },
+  {
+   "line": 1,
+   "place": "beach",
+   "time": "day",
+   "cast": [
+    {
+     "id": "raman",
+     "x": 0.45,
+     "pose": "point",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "raman",
+   "bubble": "समुद्र नीला क्यों है?"
+  },
+  {
+   "line": 2,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "raman",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "anxious",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.2
+    }
+   ],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "mystery",
+   "cut": "cut"
+  },
+  {
+   "line": 3,
+   "place": "office",
+   "time": "night",
+   "cast": [
+    {
+     "id": "raman",
+     "x": 0.45,
+     "pose": "work",
+     "expression": "calm",
+     "facing": "right",
+     "hold": "book"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "diya",
+     "x": 0.78
+    },
+    {
+     "id": "books",
+     "x": 0.2
+    }
+   ],
+   "fx": [],
+   "mood": "tense",
+   "cut": "wipe"
+  },
+  {
+   "line": 4,
+   "place": "office",
+   "time": "night",
+   "cast": [
+    {
+     "id": "raman",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "light_rays",
+    "sparkles"
+   ],
+   "mood": "hopeful",
+   "cut": "cut"
+  },
+  {
+   "line": 5,
+   "place": "office",
+   "time": "night",
+   "cast": [
+    {
+     "id": "raman",
+     "x": 0.5,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "speed_lines",
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "raman",
+   "bubble": "मिल गया!"
+  },
+  {
+   "line": 6,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "raman",
+     "x": 0.5,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "stat",
+    "text": "नोबेल पुरस्कार",
+    "items": [
+     "1930"
+    ]
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.5
+    },
+    {
+     "id": "trophy",
+     "x": 0.8
+    }
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "fade"
+  },
+  {
+   "line": 7,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "student",
+     "x": 0.5,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "book"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "stat",
+    "text": "राष्ट्रीय विज्ञान दिवस",
+    "items": [
+     "28 फ़रवरी"
+    ]
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.2
+    }
+   ],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 8,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "student",
+     "x": 0.5,
+     "pose": "talk",
+     "expression": "hopeful",
+     "facing": "front",
+     "hold": "book"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "hopeful",
+   "cut": "cut",
+   "focus": "student",
+   "bubble": "मैं भी पूछूँगा, क्यों?"
+  },
+  {
+   "line": 9,
+   "place": "beach",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "student",
+     "x": 0.5,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "सवाल पूछते रहो!"
+   },
+   "props": [
+    {
+     "id": "birds",
+     "x": 0.6
+    }
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "hopeful",
+   "cut": "fade"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}

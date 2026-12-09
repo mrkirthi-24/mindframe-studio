@@ -4,7 +4,7 @@ the score is low, then the code safety gate and shape checks. Without models: th
 import json
 import random
 
-from . import common, safety
+from . import agenda, common, safety
 from .common import log
 from .llm import LLMUnavailable
 
@@ -57,26 +57,51 @@ def fix_cast(cfg, script):
     return script
 
 
+def system_text(cfg, key):
+    """channel.yaml writer.<key> overrides the default system message (the kids page has its own)"""
+    return (cfg.get("writer") or {}).get(key) or SYSTEM[key]
+
+
+SYSTEM = {
+    "ideas": "You are the head writer of a mental-health animation channel. JSON only.",
+    "script": "You write warm, emotionally honest short films for an animated mental-health channel: every script has a specific hook, a turn and an ending that pays off the hook. JSON only.",
+    "critic": "You are a strict, kind script editor. JSON only.",
+}
+
+
 def pick_idea(cfg, sess, rng):
+    """an idea for the next video. With a posting calendar (channel.yaml `calendar:`) it is the earliest planned row
+    nobody has made yet (a SEQUEL row copies the best recent video's shape); the idea carries the row's key so Post
+    sends it in that slot."""
     recent = recent_topics()
+    row, plan = agenda.plan_brief(cfg, common.load_history())
     ideas = []
     if sess:
         try:
             hooks = recent_hooks()
-            r = sess.json("writer", "You are the head writer of a mental-health animation channel. JSON only.",
-                          common.fill(common.prompt("ideas.md"), niche=niche_text(cfg), cast=cast_text(cfg),
+            r = sess.json("writer", system_text(cfg, "ideas"),
+                          common.fill(common.prompt("ideas.md", cfg), niche=niche_text(cfg), cast=cast_text(cfg),
                                       recent="\n".join(f"- {t}" for t in recent[-40:]) or "- (none yet)",
-                                      hooks="\n".join(f"- {h}" for h in hooks[-40:]) or "- (none yet)"))
+                                      hooks="\n".join(f"- {h}" for h in hooks[-40:]) or "- (none yet)",
+                                      learnings=agenda.learnings_text(), plan=plan))
             ideas = [i for i in r.get("ideas", []) if isinstance(i, dict) and i.get("title")]
         except LLMUnavailable as e:
             log(f"ideas: {e}", "WARN")
+    if row and not row["sequel"]:
+        t = agenda.title_of(row["video"])
+        ideas.append({"title": t, "topic": t, "format": "story", "series": row["series"]})
     bank = json.loads((common.niche_dir(cfg) / "topics.json").read_text())["topics"]
-    ideas += [{"title": t, "topic": t, "format": rng.choice(["story", "explainer", "story", "guided"])} for t in rng.sample(bank, len(bank))]
+    formats = cfg.get("formats") or ["story", "explainer", "story", "guided"]
+    ideas += [{"title": t, "topic": t, "format": rng.choice(formats)} for t in rng.sample(bank, len(bank))]
+    pick = ideas[0]
     for idea in ideas:
         text = f"{idea.get('title')} {idea.get('topic', '')}"
         if all(common.similarity(text, r) < 0.45 for r in recent):
-            return idea
-    return ideas[0]
+            pick = idea
+            break
+    if row:
+        pick = {**pick, "calendar": row["key"], "series": pick.get("series") or row["series"]}
+    return pick
 
 
 def shape_problems(script, lo, hi, rate=WPS["en"]):
@@ -144,8 +169,9 @@ def write(cfg, sess, seconds, seed):
         words = int(seconds * rate)
         n_lines = max(6, round(seconds / 6.5))
         ask = common.fill(
-            common.prompt("script.md"),
+            common.prompt("script.md", cfg),
             niche=niche,
+            learnings=agenda.learnings_text(),
             cast=cast_text(cfg),
             language=language_text(cfg),
             idea=json.dumps(idea, ensure_ascii=False),
@@ -157,15 +183,15 @@ def write(cfg, sess, seconds, seed):
             min_lines=max(5, int(n_lines * 0.75)),
             max_lines=int(n_lines * 1.3) + 1,
         )
-        system = "You write warm, emotionally honest short films for an animated mental-health channel: every script has a specific hook, a turn and an ending that pays off the hook. JSON only."
+        system = system_text(cfg, "script")
         best, best_score, notes = None, -1.0, {}
         script = fix_cast(cfg, normalize(sess.json("writer", system, ask)))
         for rnd in range(2):
             problems = safety.check_script(script) + shape_problems(script, lo, hi, rate)
             review = {}
             try:
-                review = sess.json("critic", "You are a strict, kind script editor. JSON only.",
-                                   common.fill(common.prompt("critic.md"), niche=niche, seconds=int(seconds), words=words, language=language_text(cfg),
+                review = sess.json("critic", system_text(cfg, "critic"),
+                                   common.fill(common.prompt("critic.md", cfg), niche=niche, seconds=int(seconds), words=words, language=language_text(cfg),
                                                script=json.dumps(script, ensure_ascii=False, indent=1)), max_tokens=2000)
             except LLMUnavailable as e:
                 log(f"critic: {e}", "WARN")

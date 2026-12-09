@@ -1,0 +1,428 @@
+{
+ "slug": "09-shekhchilli-ke-sapne",
+ "tag": "मज़ेदार कहानी",
+ "title": "शेख़चिल्ली के सपने 🏺",
+ "topic": "Sheikh Chilli carries a pot of ghee, daydreams of getting rich, shakes his head and breaks the pot",
+ "question": "तुमने कभी दिन में सपने देखे हैं? कमेंट में बताओ!",
+ "caption": "घी का घड़ा, और सपनों का महल! शेख़चिल्ली की मज़ेदार कहानी।",
+ "hashtags": [
+  "#shekhchilli",
+  "#funnystory",
+  "#kidsstories",
+  "#hindikahani",
+  "#kahani"
+ ],
+ "cast": [
+  {
+   "id": "chilli",
+   "name": "Sheikh Chilli",
+   "gender": "male",
+   "role": "dreamy young man",
+   "voice": {
+    "parler": "Nikhil, a young man, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, dreamy tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "spiky",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#e9c46a",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#e76f51",
+    "body": "slim",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false,
+    "mustache": false
+   }
+  },
+  {
+   "id": "seth",
+   "name": "Seth",
+   "gender": "male",
+   "role": "rich merchant",
+   "voice": {
+    "parler": "Divjot, a man in his fifties, speaks in a natural Indian accent with a slightly low pitch, a lively pace and a loud, comic tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "bald",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#f4f1ea",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#d62828",
+    "hat": "turban",
+    "mustache": true,
+    "body": "round",
+    "height": 0.98,
+    "glasses": false,
+    "beard": false
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "एक दिन एक सेठ ने शेख़चिल्ली को घी का घड़ा दिया, बाज़ार तक पहुँचाने के लिए।"
+  },
+  {
+   "speaker": "seth",
+   "text": "संभल के ले जाना! बदले में तुम्हें दो आने मिलेंगे।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "घड़ा सिर पर रखकर शेख़चिल्ली चल पड़े, और लगे सपने देखने।"
+  },
+  {
+   "speaker": "chilli",
+   "text": "दो आने से मुर्ग़ी लूँगा! मुर्ग़ी अंडे देगी, अंडों से और मुर्ग़ियाँ!"
+  },
+  {
+   "speaker": "chilli",
+   "text": "फिर बकरी, फिर गाय, फिर बड़ा सा घर! मैं बनूँगा सबसे अमीर सेठ!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "सपने में उनका बेटा भी आ गया, जो खाने के लिए बुला रहा था।"
+  },
+  {
+   "speaker": "chilli",
+   "text": "अभी नहीं बेटा! अभी बिल्कुल नहीं!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "और ज़ोर से सिर हिलाया... धड़ाम! घड़ा ज़मीन पर, और सारा घी मिट्टी में!"
+  },
+  {
+   "speaker": "seth",
+   "text": "अरे! मेरा घी! ये क्या कर दिया?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "सपने देखना अच्छा है, पर पहले आज का काम, पूरे ध्यान से करो!"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "seth",
+     "x": 0.68,
+     "pose": "point",
+     "expression": "neutral",
+     "facing": "left"
+    },
+    {
+     "id": "chilli",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "pot"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "शेख़चिल्ली के सपने"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 1,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "seth",
+     "x": 0.68,
+     "pose": "talk",
+     "expression": "angry",
+     "facing": "left"
+    },
+    {
+     "id": "chilli",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "pot"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "stat",
+    "text": "मज़दूरी",
+    "items": [
+     "2 आने"
+    ]
+   },
+   "props": [],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "seth",
+   "bubble": "संभल के ले जाना!"
+  },
+  {
+   "line": 2,
+   "place": "park",
+   "time": "day",
+   "cast": [
+    {
+     "id": "chilli",
+     "x": 0.4,
+     "pose": "walk",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "pot"
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_right",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "plants",
+     "x": 0.75
+    }
+   ],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 3,
+   "place": "park",
+   "time": "day",
+   "cast": [
+    {
+     "id": "chilli",
+     "x": 0.45,
+     "pose": "walk",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "pot"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "chilli",
+   "bubble": "मुर्ग़ी, अंडे, और मुर्ग़ियाँ!"
+  },
+  {
+   "line": 4,
+   "place": "park",
+   "time": "day",
+   "cast": [
+    {
+     "id": "chilli",
+     "x": 0.5,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "pot"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "list",
+    "text": "सपनों की सीढ़ी",
+    "items": [
+     "मुर्ग़ी",
+     "बकरी",
+     "गाय",
+     "बड़ा घर"
+    ]
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "chilli"
+  },
+  {
+   "line": 5,
+   "place": "park",
+   "time": "day",
+   "cast": [
+    {
+     "id": "chilli",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "pot"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud",
+    "heart_glow"
+   ],
+   "mood": "calm",
+   "cut": "cut",
+   "focus": "chilli"
+  },
+  {
+   "line": 6,
+   "place": "park",
+   "time": "day",
+   "cast": [
+    {
+     "id": "chilli",
+     "x": 0.5,
+     "pose": "talk",
+     "expression": "angry",
+     "facing": "front",
+     "hold": "pot"
+    }
+   ],
+   "shot": "close",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "speed_lines"
+   ],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "chilli",
+   "bubble": "अभी नहीं बेटा!"
+  },
+  {
+   "line": 7,
+   "place": "park",
+   "time": "day",
+   "cast": [
+    {
+     "id": "chilli",
+     "x": 0.5,
+     "pose": "head_in_hands",
+     "expression": "surprised",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "static",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "rocks",
+     "x": 0.56
+    }
+   ],
+   "fx": [
+    "dust",
+    "speed_lines"
+   ],
+   "mood": "tense",
+   "cut": "cut"
+  },
+  {
+   "line": 8,
+   "place": "park",
+   "time": "day",
+   "cast": [
+    {
+     "id": "seth",
+     "x": 0.7,
+     "pose": "talk",
+     "expression": "angry",
+     "facing": "left"
+    },
+    {
+     "id": "chilli",
+     "x": 0.32,
+     "pose": "stand",
+     "expression": "sad",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "rocks",
+     "x": 0.5
+    }
+   ],
+   "fx": [
+    "storm_cloud"
+   ],
+   "mood": "sad",
+   "cut": "cut",
+   "focus": "seth",
+   "bubble": "मेरा घी!"
+  },
+  {
+   "line": 9,
+   "place": "village",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "chilli",
+     "x": 0.5,
+     "pose": "work",
+     "expression": "calm",
+     "facing": "front",
+     "hold": "pot"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "पहले काम, फिर सपने"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "hopeful",
+   "cut": "fade"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}

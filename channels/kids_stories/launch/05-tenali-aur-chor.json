@@ -1,0 +1,487 @@
+{
+ "slug": "05-tenali-aur-chor",
+ "tag": "मज़ेदार कहानी",
+ "title": "तेनाली राम और कुएँ वाले चोर 🪣",
+ "topic": "Tenali Raman tricks the thieves in his garden into drawing water from the well all night by pretending his jewels are in a chest in the well",
+ "question": "तेनाली की ये चाल तुम्हें कैसी लगी? कमेंट में बताओ!",
+ "caption": "चोर आए ख़ज़ाना लूटने, और पूरी रात तेनाली राम का बगीचा सींचते रहे! दिमाग़ की जीत वाली मज़ेदार कहानी।",
+ "hashtags": [
+  "#tenaliraman",
+  "#tenaliram",
+  "#kidsstories",
+  "#hindikahani",
+  "#funnystory"
+ ],
+ "cast": [
+  {
+   "id": "tenali",
+   "name": "Tenali",
+   "gender": "male",
+   "role": "Tenali Raman",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "bald",
+    "hair": "#1f1a24",
+    "skin": "#a66e4a",
+    "top": "#f4d35e",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#d62828",
+    "mustache": true,
+    "body": "average",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false
+   }
+  },
+  {
+   "id": "chor",
+   "name": "Chor",
+   "gender": "male",
+   "role": "thief",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "spiky",
+    "hair": "#111111",
+    "skin": "#7d4f33",
+    "top": "#2b2d42",
+    "pattern": "stripes",
+    "outfit": "tee",
+    "bottom": "#343a40",
+    "accent": "#6c757d",
+    "mustache": true,
+    "body": "average",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false
+   }
+  },
+  {
+   "id": "chor2",
+   "name": "Chor 2",
+   "gender": "male",
+   "role": "second thief",
+   "voice": {
+    "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "curly",
+    "hair": "#111111",
+    "skin": "#8a5a3c",
+    "top": "#5c4b51",
+    "pattern": "stripes",
+    "outfit": "tee",
+    "bottom": "#343a40",
+    "accent": "#adb5bd",
+    "body": "round",
+    "height": 0.96,
+    "glasses": false,
+    "beard": false,
+    "mustache": false
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "आधी रात, तेनाली राम के बगीचे में दो चोर छिपे बैठे थे।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "पर तेनाली ने उन्हें देख लिया। और ज़ोर से, घर के अंदर अपनी पत्नी से बोले..."
+  },
+  {
+   "speaker": "tenali",
+   "text": "सुनो! आजकल चोर बहुत हैं। सारे गहने संदूक में भरकर कुएँ में डाल देते हैं!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "फिर उन्होंने एक संदूक में पत्थर भरे, और धड़ाम से कुएँ में डाल दिया।"
+  },
+  {
+   "speaker": "chor",
+   "text": "हा हा! अब ख़ज़ाना हमारा!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "चोर पूरी रात कुएँ से बाल्टी भर-भरकर पानी निकालते रहे। और वो पानी बहकर... सीधा बगीचे में।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "सुबह होते-होते संदूक बाहर आया। खोला, तो उसमें निकले... पत्थर!"
+  },
+  {
+   "speaker": "tenali",
+   "text": "धन्यवाद दोस्तों! मेरे बगीचे में पानी देने के लिए। मज़दूरी भी लोगे?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "चोर ऐसे भागे, कि फिर कभी उस गली में नहीं दिखे।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "ताक़त से नहीं, दिमाग़ से हर मुश्किल का हल निकलता है।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "village",
+   "time": "night",
+   "cast": [
+    {
+     "id": "chor",
+     "x": 0.3,
+     "pose": "sit",
+     "expression": "anxious",
+     "facing": "right"
+    },
+    {
+     "id": "chor2",
+     "x": 0.58,
+     "pose": "sit",
+     "expression": "anxious",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "तेनाली राम और चोर"
+   },
+   "props": [
+    {
+     "id": "plants",
+     "x": 0.12
+    }
+   ],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut"
+  },
+  {
+   "line": 1,
+   "place": "village",
+   "time": "night",
+   "cast": [
+    {
+     "id": "tenali",
+     "x": 0.72,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    },
+    {
+     "id": "chor",
+     "x": 0.22,
+     "pose": "sit",
+     "expression": "anxious",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "plants",
+     "x": 0.1
+    }
+   ],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "tenali"
+  },
+  {
+   "line": 2,
+   "place": "village",
+   "time": "night",
+   "cast": [
+    {
+     "id": "tenali",
+     "x": 0.62,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "front"
+    },
+    {
+     "id": "chor",
+     "x": 0.15,
+     "pose": "sit",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "tenali",
+   "bubble": "गहने कुएँ में डाल दो!"
+  },
+  {
+   "line": 3,
+   "place": "village",
+   "time": "night",
+   "cast": [
+    {
+     "id": "tenali",
+     "x": 0.55,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "chest",
+     "x": 0.78
+    }
+   ],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 4,
+   "place": "village",
+   "time": "night",
+   "cast": [
+    {
+     "id": "chor",
+     "x": 0.35,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "chor2",
+     "x": 0.65,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "chor",
+   "bubble": "ख़ज़ाना हमारा!"
+  },
+  {
+   "line": 5,
+   "place": "village",
+   "time": "night",
+   "cast": [
+    {
+     "id": "chor",
+     "x": 0.55,
+     "pose": "work",
+     "expression": "tired",
+     "facing": "right",
+     "hold": "rope"
+    },
+    {
+     "id": "chor2",
+     "x": 0.28,
+     "pose": "work",
+     "expression": "tired",
+     "facing": "right",
+     "hold": "rope"
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_left",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "bucket",
+     "x": 0.75
+    },
+    {
+     "id": "plants",
+     "x": 0.05,
+     "label": "wet"
+    }
+   ],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 6,
+   "place": "village",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "chor",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    },
+    {
+     "id": "chor2",
+     "x": 0.75,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "chest",
+     "x": 0.52,
+     "label": "open"
+    }
+   ],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "fade",
+   "focus": "chor"
+  },
+  {
+   "line": 7,
+   "place": "village",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "tenali",
+     "x": 0.74,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "left"
+    },
+    {
+     "id": "chor",
+     "x": 0.28,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "plants",
+     "x": 0.08,
+     "label": "wet"
+    }
+   ],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "tenali",
+   "bubble": "धन्यवाद दोस्तों!"
+  },
+  {
+   "line": 8,
+   "place": "village",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "chor",
+     "x": 0.22,
+     "pose": "walk",
+     "expression": "anxious",
+     "facing": "left"
+    },
+    {
+     "id": "chor2",
+     "x": 0.52,
+     "pose": "walk",
+     "expression": "anxious",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_left",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "speed_lines",
+    "dust"
+   ],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 9,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "tenali",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "ताक़त नहीं, दिमाग़!"
+   },
+   "props": [
+    {
+     "id": "plants",
+     "x": 0.18,
+     "label": "wet"
+    }
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "hopeful",
+   "cut": "cut"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}

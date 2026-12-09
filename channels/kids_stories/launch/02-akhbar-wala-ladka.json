@@ -1,0 +1,455 @@
+{
+ "slug": "02-akhbar-wala-ladka",
+ "tag": "सच्ची कहानी",
+ "title": "अख़बार वाला लड़का, जो राष्ट्रपति बना 🚀",
+ "topic": "APJ Abdul Kalam: newspaper boy in Rameswaram, missed IAF pilot by one place (9th of 8 seats), built India's rockets, became President",
+ "question": "तुम बड़े होकर क्या बनना चाहते हो?",
+ "caption": "पायलट नहीं बन पाए, तो पूरे देश के रॉकेट्स को उड़ान दे दी। डॉ. कलाम की सच्ची कहानी, हर बच्चे को सुनाओ।",
+ "hashtags": [
+  "#apjabdulkalam",
+  "#missileman",
+  "#kidsstories",
+  "#hindikahani",
+  "#motivation"
+ ],
+ "cast": [
+  {
+   "id": "kalam_kid",
+   "name": "Kalam",
+   "gender": "male",
+   "role": "8-year-old Kalam",
+   "voice": {
+    "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "kid": true,
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#8a5a3c",
+    "top": "#f4f1ea",
+    "outfit": "shirt",
+    "bottom": "#3d5a80",
+    "accent": "#e76f51",
+    "body": "slim",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false,
+    "mustache": false
+   }
+  },
+  {
+   "id": "kalam",
+   "name": "Kalam",
+   "gender": "male",
+   "role": "young scientist",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "bob",
+    "hair": "#1f1a24",
+    "skin": "#8a5a3c",
+    "top": "#f4f1ea",
+    "outfit": "shirt",
+    "bottom": "#2b2d42",
+    "accent": "#3f88c5",
+    "body": "slim",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false,
+    "mustache": false
+   }
+  },
+  {
+   "id": "kalam_old",
+   "name": "Dr. Kalam",
+   "gender": "male",
+   "role": "President",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "bob",
+    "hair": "#e8e8e8",
+    "skin": "#8a5a3c",
+    "top": "#2b4c9b",
+    "outfit": "shirt",
+    "bottom": "#2b2d42",
+    "accent": "#e9c46a",
+    "body": "slim",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false,
+    "mustache": false
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "सुबह-सुबह, रामेश्वरम की गलियों में, एक आठ साल का लड़का अख़बार बाँटता था।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "नाम था अब्दुल कलाम। घर की मदद के लिए, यही उसकी पहली कमाई थी।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "शाम को वो समंदर किनारे बैठकर उड़ते पंछियों को देखता, और सोचता..."
+  },
+  {
+   "speaker": "kalam_kid",
+   "text": "एक दिन मैं भी ऐसे ही आसमान में उड़ूँगा!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बड़ा होकर उसने पायलट बनने का इंटरव्यू दिया। सीटें थीं आठ, और कलाम आए नौवें नंबर पर।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "सपना टूट गया। पर उन्होंने हार नहीं मानी।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "वो वैज्ञानिक बने, और भारत के रॉकेट बनाने लगे।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "जो लड़का पायलट नहीं बन पाया, उसने पूरे देश के रॉकेट्स को उड़ान दे दी।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "लोग उन्हें मिसाइल मैन कहने लगे। और फिर, वो भारत के राष्ट्रपति बने।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "तो अगर कभी कोई दरवाज़ा बंद हो जाए... याद रखना, आसमान बहुत बड़ा है।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "village",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "kalam_kid",
+     "x": 0.35,
+     "pose": "walk",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "newspaper"
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_right",
+   "overlay": {
+    "kind": "title",
+    "text": "अख़बार वाला लड़का"
+   },
+   "props": [
+    {
+     "id": "newspapers",
+     "x": 0.78
+    },
+    {
+     "id": "birds",
+     "x": 0.5
+    }
+   ],
+   "fx": [],
+   "mood": "hopeful",
+   "cut": "cut"
+  },
+  {
+   "line": 1,
+   "place": "village",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "kalam_kid",
+     "x": 0.45,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "newspaper"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "stat",
+    "text": "अब्दुल कलाम",
+    "items": [
+     "8 साल"
+    ]
+   },
+   "props": [
+    {
+     "id": "newspapers",
+     "x": 0.8
+    }
+   ],
+   "fx": [],
+   "mood": "hopeful",
+   "cut": "cut"
+  },
+  {
+   "line": 2,
+   "place": "beach",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "kalam_kid",
+     "x": 0.38,
+     "pose": "sit",
+     "expression": "hopeful",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "birds",
+     "x": 0.6
+    }
+   ],
+   "fx": [],
+   "mood": "calm",
+   "cut": "fade"
+  },
+  {
+   "line": 3,
+   "place": "beach",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "kalam_kid",
+     "x": 0.45,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "birds",
+     "x": 0.5
+    }
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "kalam_kid",
+   "bubble": "मैं भी उड़ूँगा!"
+  },
+  {
+   "line": 4,
+   "place": "office",
+   "time": "day",
+   "cast": [
+    {
+     "id": "kalam",
+     "x": 0.4,
+     "pose": "stand",
+     "expression": "anxious",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "stat",
+    "text": "आठ सीटें, कलाम का नंबर",
+    "items": [
+     "9"
+    ]
+   },
+   "props": [
+    {
+     "id": "airplane",
+     "x": 0.5
+    }
+   ],
+   "fx": [],
+   "mood": "tense",
+   "cut": "fade"
+  },
+  {
+   "line": 5,
+   "place": "beach",
+   "time": "night",
+   "cast": [
+    {
+     "id": "kalam",
+     "x": 0.45,
+     "pose": "sit",
+     "expression": "sad",
+     "facing": "right"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "sad",
+   "cut": "fade",
+   "focus": "kalam"
+  },
+  {
+   "line": 6,
+   "place": "launch_pad",
+   "time": "day",
+   "cast": [
+    {
+     "id": "kalam",
+     "x": 0.3,
+     "pose": "point",
+     "expression": "hopeful",
+     "facing": "right",
+     "hold": "book"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "rocket",
+     "x": 0.68
+    }
+   ],
+   "fx": [],
+   "mood": "hopeful",
+   "cut": "fade"
+  },
+  {
+   "line": 7,
+   "place": "launch_pad",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "kalam",
+     "x": 0.25,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "static",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "rocket",
+     "x": 0.66,
+     "label": "launch"
+    },
+    {
+     "id": "crowd",
+     "x": 0.5
+    }
+   ],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 8,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "kalam_old",
+     "x": 0.5,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "stat",
+    "text": "भारत के राष्ट्रपति",
+    "items": [
+     "2002"
+    ]
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.5
+    }
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "fade"
+  },
+  {
+   "line": 9,
+   "place": "beach",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "kalam_kid",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "hopeful",
+     "facing": "front",
+     "hold": "newspaper"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "आसमान बहुत बड़ा है"
+   },
+   "props": [
+    {
+     "id": "birds",
+     "x": 0.5
+    },
+    {
+     "id": "airplane",
+     "x": 0.3
+    }
+   ],
+   "fx": [
+    "light_rays"
+   ],
+   "mood": "hopeful",
+   "cut": "fade"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}
