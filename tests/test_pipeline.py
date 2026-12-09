@@ -635,3 +635,30 @@ def test_learnings_report_watch_and_length_test():
     text = analytics.learnings(perf, now)
     assert "accounts reached" in text and "% of the reel watched" in text
     assert "short (35 s or less)" in text and "Instagram watch 80%" in text and "Instagram watch 50%" in text
+
+
+def test_compilation_picks_unused_shorts_and_a_sunday_slot():
+    from studio import compilation
+    cfg = {"schedule": {"timezone": "Asia/Kolkata"}, "channel": {"hashtags": ["#kahani"]}, "captions": {},
+           "compilation": {"weekday": 6, "time": "11:30", "min_parts": 3, "max_parts": 4,
+                           "series": {"अकबर-बीरबल": {"title": "अकबर बीरबल की {n} कहानियाँ", "keyword": "Akbar Birbal Ki Kahani"}},
+                           "mix": {"title": "{n} नई कहानियाँ", "keyword": "Hindi Kahaniyan"}}}
+    def short(i, label, yt=True, status="published"):
+        return {"id": f"v{i}", "label": label, "status": status, "title": f"t{i}", "posted": {"youtube": {"id": "y"} if yt else {}}}
+    hist = {"videos": [short(1, "अकबर-बीरबल"), short(2, "सच्ची कहानी"), short(3, "अकबर-बीरबल"), short(4, "अकबर-बीरबल", yt=False),
+                       short(5, "अकबर-बीरबल", status="queued"), short(6, "अकबर-बीरबल")]}
+    group, parts = compilation.choose(cfg, hist)
+    assert group["keyword"] == "Akbar Birbal Ki Kahani" and [v["id"] for v in parts] == ["v1", "v3", "v6"]
+    hist["videos"].append({"id": "c1", "kind": "compilation", "parts": ["v1", "v3", "v6"]})
+    assert compilation.choose(cfg, hist) == (None, [])  # only v2 left unused
+    hist["videos"] += [short(7, "मज़ेदार कहानी"), short(8, "सच्ची कहानी")]
+    group, parts = compilation.choose(cfg, hist)
+    assert group["title"] == "{n} नई कहानियाँ" and [v["id"] for v in parts] == ["v2", "v7", "v8"]  # a mix
+    z = schedule.tz(cfg)
+    key, at = compilation.next_slot(cfg, dt.datetime(2026, 12, 12, 8, 30, tzinfo=z))  # Saturday morning
+    assert key == "2026-12-13 11:30"
+    key, _ = compilation.next_slot(cfg, dt.datetime(2026, 12, 13, 10, 0, tzinfo=z))  # Sunday, too close
+    assert key == "2026-12-20 11:30"
+    m = compilation.metadata(cfg, group, parts, [(0, "t2"), (56.2, "t7"), (3725, "t8")], 3780)
+    assert m["short"] is False and "0:00 t2\n0:56 t7\n1:02:05 t8" in m["youtube"]["description"]
+    assert m["youtube"]["title"].startswith("3 नई कहानियाँ | Hindi Kahaniyan")

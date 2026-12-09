@@ -51,6 +51,20 @@ schedule:
   # (6 uploads) holds the rest back until the next run.
   ahead_days: 2
 
+# Weekly long-form compilation (studio/compilation.py, workflow compile.yml): published Shorts joined into one 16:9
+# video with chapters, scheduled on YouTube + Facebook. Long-form earns YouTube watch hours (Shorts never do) and pays
+# more per view. The biggest series with min_parts unused Shorts wins; otherwise a mix.
+compilation:
+  weekday: 6                   # Sunday (Monday = 0)
+  time: "11:30"                # IST, weekend family TV time
+  min_parts: 8                 # 8 x ~55 s = 7-8 min; 10+ crosses 8 min, where mid-roll ads unlock
+  max_parts: 12
+  series:
+    "अकबर-बीरबल": {title: "अकबर बीरबल की {n} मज़ेदार कहानियाँ 🍲", keyword: "Akbar Birbal Ki Kahani"}
+    "सच्ची कहानी": {title: "{n} सच्चे हीरो की प्रेरक कहानियाँ 🌟", keyword: "Sacchi Prerak Kahani"}
+    "मज़ेदार कहानी": {title: "{n} मज़ेदार हिंदी कहानियाँ 😄", keyword: "Mazedar Kahani"}
+  mix: {title: "{n} नई हिंदी कहानियाँ 📚", keyword: "Hindi Kahaniyan"}
+
 calendar: channels/content-calendar.md   # Make writes planned rows in order; Post sends each in its own slot
 formats: ["story"]
 

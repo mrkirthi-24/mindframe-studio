@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Mac timer for the weekly compilation (compile.yml): Saturday 09:00 and 13:00 IST, in case GitHub's Saturday timer is
+     late. A second run that week does nothing. Install / remove like the post plist. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.kahaanipitara.compile</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/opt/homebrew/bin/gh</string><string>workflow</string><string>run</string><string>compile.yml</string>
+    <string>-R</string><string>mrkirthi-24/mindframe-studio</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Weekday</key><integer>6</integer><key>Hour</key><integer>9</integer><key>Minute</key><integer>0</integer></dict>
+    <dict><key>Weekday</key><integer>6</integer><key>Hour</key><integer>13</integer><key>Minute</key><integer>0</integer></dict>
+  </array>
+  <key>StandardOutPath</key><string>/tmp/kahaanipitara-compile.log</string>
+  <key>StandardErrorPath</key><string>/tmp/kahaanipitara-compile.log</string>
+</dict>
+</plist>

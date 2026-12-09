@@ -1,0 +1,53 @@
+name: Weekly compilation
+
+# Saturday morning: joins the week's published Shorts into one long-form 16:9 video with chapters
+# (studio/compilation.py) and schedules it on YouTube + Facebook for the channel's compilation slot (kids: Sun 11:30 IST).
+# Long-form earns YouTube watch hours (Shorts views never count toward the 4,000-hour gate) and pays more per view.
+on:
+  schedule:
+    - cron: "0 3 * * 6"   # Sat 08:30 IST (GitHub's timer runs late or skips; the Mac timer starts it too)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only list which Shorts would go in"
+        type: boolean
+        default: false
+
+concurrency:
+  group: post-video        # shares the queue with Post: never both at once
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  CHANNEL: ${{ vars.CHANNEL }}
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q requests pyyaml google-api-python-client google-auth
+      - name: Compile and schedule
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python -m studio.compilation ${{ inputs.dry_run && '--dry-run' || '' }}
+      - name: Save
+        if: always()
+        run: bash tools/save_state.sh "bot: compilation $(date -u +%F)"

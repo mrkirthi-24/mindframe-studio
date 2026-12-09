@@ -132,7 +132,7 @@ def empty_slots(cfg, hist, now=None):
 
 
 def need_make(cfg, hist, now=None, has_llm=False):
-    ready = sum(v.get("status") in ("queued", "scheduled") for v in hist["videos"])  # scheduled = not yet public
+    ready = sum(v.get("status") in ("queued", "scheduled") and v.get("kind") != "compilation" for v in hist["videos"])
     inbox = bool(inbox_scripts(cfg, hist))
     if not inbox and not has_llm:
         return False  # nothing to make from (the offline bank would only repeat old stories)
