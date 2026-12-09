@@ -760,7 +760,7 @@
       "id": "20261209-1900-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-1900-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T19:07:03+00:00",
       "title": "तेनाली राम और मटके वाला चेहरा 🏺",
       "topic": "Tenali Raman: the angry king says 'never show me your face'; next day Tenali comes to court with a pot over his head",
@@ -784,7 +784,19 @@
         "#tenaliram",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": "2026-12-10 16:30",
+      "posted": {
+        "youtube": {},
+        "facebook": {
+          "tries": 1,
+          "id": "1652675532409210",
+          "url": "https://www.facebook.com/reel/1652675532409210",
+          "at": "2026-12-10T11:00:00+00:00",
+          "uploaded": "2026-12-09T19:07:34+00:00",
+          "scheduled": true
+        }
+      }
     }
   ]
 }
