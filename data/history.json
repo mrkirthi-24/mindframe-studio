@@ -32,7 +32,7 @@
       "id": "20261209-0552-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0552-kahani",
-      "status": "posting",
+      "status": "published",
       "created": "2026-12-09T06:41:36+00:00",
       "title": "एक आदमी, एक हथौड़ा, बाईस साल ⛰️",
       "topic": "Dashrath Manjhi, the Mountain Man of Gehlaur: 22 years with hammer and chisel cut a path through a hill; 55 km became 15 km",
@@ -64,8 +64,10 @@
           "at": "2026-12-09T14:50:05+00:00"
         },
         "instagram": {
-          "tries": 1,
-          "error": "Instagram upload failed (400): {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}"
+          "tries": 2,
+          "id": "18141969109734194",
+          "url": "https://www.instagram.com/reel/Dgu10hiSmJ6/",
+          "at": "2026-12-09T14:55:35+00:00"
         },
         "facebook": {
           "tries": 1,
