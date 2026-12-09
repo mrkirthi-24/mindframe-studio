@@ -763,7 +763,7 @@
       "id": "20261209-1847-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-1847-kahani",
-      "status": "queued",
+      "status": "dropped",
       "created": "2026-12-09T18:56:01+00:00",
       "title": "छोटा खरगोश और घमंडी शेर 🐰",
       "topic": "The classic Panchatantra story where a small rabbit outsmarts a mighty lion using a water well.",
@@ -786,7 +786,8 @@
         "#kidsstory"
       ],
       "slot": null,
-      "posted": {}
+      "posted": {},
+      "dropped": "lion+rabbit drawn as humans (engine has no animals), judge 3/10"
     },
     {
       "id": "20261209-1900-kahani",
