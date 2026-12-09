@@ -877,7 +877,7 @@
       "id": "20261209-1922-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-1922-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T19:27:45+00:00",
       "title": "सात का पहाड़ा ✏️",
       "topic": "Original school story: Pinky always gets stuck at 7x7; Dadi says say it once every morning; weeks later she answers the hardest question in the class test",
@@ -901,7 +901,19 @@
         "#maths",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": "2026-12-11 16:30",
+      "posted": {
+        "youtube": {},
+        "facebook": {
+          "tries": 1,
+          "id": "1167528052802886",
+          "url": "https://www.facebook.com/reel/1167528052802886",
+          "at": "2026-12-11T11:00:00+00:00",
+          "uploaded": "2026-12-09T19:28:18+00:00",
+          "scheduled": true
+        }
+      }
     }
   ]
 }
