@@ -662,3 +662,18 @@ def test_compilation_picks_unused_shorts_and_a_sunday_slot():
     m = compilation.metadata(cfg, group, parts, [(0, "t2"), (56.2, "t7"), (3725, "t8")], 3780)
     assert m["short"] is False and "0:00 t2\n0:56 t7\n1:02:05 t8" in m["youtube"]["description"]
     assert m["youtube"]["title"].startswith("3 नई कहानियाँ | Hindi Kahaniyan")
+
+
+def test_check_script_catches_unknown_names():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("check_script", common.ROOT / "tools" / "check_script.py")
+    cs = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(cs)
+    cfg = common.load_config("kids_stories")
+    good = common.ROOT / "channels" / "kids_stories" / "launch" / "04-birbal-ki-khichdi.json"
+    probs, notes, secs = cs.check(cfg, good)
+    assert probs == [] and 40 < secs < 62
+    shots = json.loads(good.read_text())["shots"]
+    shots[0]["place"], shots[1]["cast"][0]["pose"] = "moon_base", "fly"
+    assert cs.vocab(shots) == ["shot 0: unknown place 'moon_base'", f"shot 1: {shots[1]['cast'][0]['id']} unknown pose 'fly'"]
+    assert cs.known("work", cs.compiler.POSES) and cs.known("darbar", cs.compiler.PLACES)

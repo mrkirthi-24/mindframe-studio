@@ -1,0 +1,71 @@
+name: Land cloud-task files
+
+# Claude's cloud scheduled tasks (writer, strategy study, daily report) push to their own claude/* branch. This copies
+# ONLY their files onto main: channels/<page>/inbox/*.json (scripts, re-checked here), research/*.md, briefs/*.md and
+# STRATEGY_NOTES.md. Anything else on the branch stops the landing. New scripts then start Make.
+on:
+  push:
+    branches: ["claude/**"]
+
+concurrency:
+  group: land-claude
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  land:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      CHANNEL: ${{ vars.CHANNEL }}
+      BRANCH: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Which files, and are they allowed?
+        id: files
+        run: |
+          git fetch -q origin main
+          base=$(git merge-base origin/main HEAD)
+          git diff --name-only --diff-filter=AM "$base" HEAD > changed.txt
+          cat changed.txt
+          if [ ! -s changed.txt ]; then echo "nothing to land"; echo "n=0" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if grep -vE '^channels/[a-z0-9_]+/(inbox/[A-Za-z0-9_.-]+\.json|research/[A-Za-z0-9_.-]+\.md|briefs/[A-Za-z0-9_.-]+\.md|STRATEGY_NOTES\.md)$' changed.txt; then
+            echo "::error::the branch changes files a cloud task may not land (listed above)"; exit 1
+          fi
+          echo "n=$(wc -l < changed.txt)" >> "$GITHUB_OUTPUT"
+          if grep -q '/inbox/' changed.txt; then echo "scripts=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Re-check new scripts
+        if: steps.files.outputs.scripts == 'true'
+        run: |
+          pip install -q pyyaml
+          python tools/check_script.py $(grep '/inbox/' changed.txt)
+      - name: Copy onto main and push
+        if: steps.files.outputs.n != '0'
+        run: |
+          git config user.name "mindframe-bot"
+          git config user.email "mindframe-bot@users.noreply.github.com"
+          mkdir -p /tmp/land
+          while read -r f; do mkdir -p "/tmp/land/$(dirname "$f")"; cp "$f" "/tmp/land/$f"; done < changed.txt
+          git checkout -q -B main origin/main
+          for attempt in 1 2 3 4 5; do
+            git reset -q --hard origin/main
+            (cd /tmp/land && find . -type f) | while read -r f; do mkdir -p "$(dirname "$f")"; cp "/tmp/land/$f" "$f"; done
+            git add -A channels
+            if git diff --cached --quiet; then echo "already on main"; break; fi
+            git commit -q -m "Land $BRANCH: $(paste -sd' ' changed.txt | cut -c1-200)"
+            if git push -q origin HEAD:main; then echo "landed (attempt $attempt)"; break; fi
+            sleep $((attempt * 5)); git fetch -q origin main
+          done
+          git push -q origin --delete "$BRANCH" || true
+      - name: Start Make for the new scripts
+        if: steps.files.outputs.scripts == 'true'
+        run: gh workflow run make-video.yml --ref main -f chain=true -f test=false
