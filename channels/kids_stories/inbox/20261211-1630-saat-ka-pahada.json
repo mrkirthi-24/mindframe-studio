@@ -1,0 +1,490 @@
+{
+ "slug": "saat-ka-pahada",
+ "tag": "स्कूल की कहानी",
+ "title": "सात का पहाड़ा ✏️",
+ "topic": "Original school story: Pinky always gets stuck at 7x7; Dadi says say it once every morning; weeks later she answers the hardest question in the class test",
+ "question": "तुम्हें कौन सा पहाड़ा सबसे मुश्किल लगता है? कमेंट में बताओ!",
+ "caption": "पिंकी हर बार 'सात सत्ते' पर अटक जाती थी। फिर दादी ने बताया एक छोटा सा तरीका। हर बच्चे के लिए, जिसे पहाड़े मुश्किल लगते हैं।",
+ "hashtags": [
+  "#schoolstory",
+  "#maths",
+  "#kidsstories",
+  "#hindikahani",
+  "#motivation"
+ ],
+ "cast": [
+  {
+   "id": "pinky",
+   "name": "Pinky",
+   "gender": "female",
+   "role": "schoolgirl who fears the table of 7",
+   "voice": {
+    "parler": "Sunita, a young girl, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-SwaraNeural",
+    "kokoro": "hf_beta"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "kid": true,
+    "hairStyle": "long",
+    "hair": "#1f1a24",
+    "skin": "#c68b62",
+    "top": "#ff8fab",
+    "outfit": "kurti",
+    "bottom": "#3d405b",
+    "accent": "#ffd166",
+    "body": "slim",
+    "height": 1.0
+   }
+  },
+  {
+   "id": "dadi",
+   "name": "Dadi",
+   "gender": "female",
+   "role": "grandmother",
+   "voice": {
+    "parler": "Rani, a woman in her sixties, speaks in a natural Indian accent with a moderate pitch, a calm pace and a warm, caring tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-SwaraNeural",
+    "kokoro": "hf_beta"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": true,
+    "hairStyle": "bun",
+    "hair": "#d9d9d9",
+    "skin": "#b07850",
+    "top": "#8fc28a",
+    "outfit": "saree",
+    "bottom": "#8fc28a",
+    "accent": "#e9c46a",
+    "bindi": true,
+    "body": "round",
+    "height": 0.96
+   }
+  },
+  {
+   "id": "madam",
+   "name": "Madam",
+   "gender": "female",
+   "role": "class teacher",
+   "voice": {
+    "parler": "Sunita, a young woman, speaks in a natural Indian accent with a moderate pitch, a lively pace and a cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-SwaraNeural",
+    "kokoro": "hf_beta"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "hairStyle": "bun",
+    "hair": "#1f1a24",
+    "skin": "#d9a066",
+    "top": "#9b8ce0",
+    "outfit": "kurti",
+    "bottom": "#3d405b",
+    "accent": "#f4c430",
+    "earrings": true,
+    "body": "slim",
+    "height": 1.0
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "सात का पहाड़ा... और पिंकी हर बार 'सात सत्ते' पर अटक जाती थी!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "क्लास में मैडम पहाड़ा पूछतीं, तो पिंकी का दिल धक-धक करने लगता।"
+  },
+  {
+   "speaker": "pinky",
+   "text": "दादी, सात का पहाड़ा मुझसे कभी याद नहीं होगा!"
+  },
+  {
+   "speaker": "dadi",
+   "text": "रोज़ सुबह, बस एक बार बोलना। सिर्फ़ एक बार। फिर देखना।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "अगले दिन पिंकी ने बोला, उसके अगले दिन भी। ब्रश करते हुए, झूला झूलते हुए..."
+  },
+  {
+   "speaker": "narrator",
+   "text": "एक हफ़्ता बीता, फिर दो। और एक दिन, पूरा पहाड़ा फ़र्राटे से निकल गया!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "फिर आया क्लास टेस्ट। और मैडम ने सबसे मुश्किल सवाल पूछा।"
+  },
+  {
+   "speaker": "madam",
+   "text": "बताओ बच्चो, सात अट्ठे कितने?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "पूरी क्लास चुप। तभी पीछे से एक हाथ ऊपर उठा।"
+  },
+  {
+   "speaker": "pinky",
+   "text": "सात अट्ठे छप्पन, मैडम! और सात सत्ते उनचास!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "रोज़ थोड़ा-थोड़ा करो, तो मुश्किल भी आसान हो जाती है।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "pinky",
+     "x": 0.4,
+     "pose": "head_in_hands",
+     "expression": "anxious",
+     "facing": "front",
+     "hold": "book"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "सात सत्ते... कितने?"
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.78
+    }
+   ],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "tense",
+   "cut": "cut"
+  },
+  {
+   "line": 1,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "madam",
+     "x": 0.72,
+     "pose": "point",
+     "expression": "neutral",
+     "facing": "left"
+    },
+    {
+     "id": "pinky",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "anxious",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "speed_lines"
+   ],
+   "mood": "tense",
+   "cut": "cut"
+  },
+  {
+   "line": 2,
+   "place": "living_room",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "pinky",
+     "x": 0.3,
+     "pose": "talk",
+     "expression": "sad",
+     "facing": "right",
+     "hold": "book"
+    },
+    {
+     "id": "dadi",
+     "x": 0.72,
+     "pose": "sit",
+     "expression": "calm",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "sad",
+   "cut": "fade",
+   "focus": "pinky",
+   "bubble": "कभी याद नहीं होगा!"
+  },
+  {
+   "line": 3,
+   "place": "living_room",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "dadi",
+     "x": 0.68,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "left"
+    },
+    {
+     "id": "pinky",
+     "x": 0.3,
+     "pose": "sit",
+     "expression": "hopeful",
+     "facing": "right"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "रोज़ सुबह, बस एक बार"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "hopeful",
+   "cut": "cut",
+   "focus": "dadi",
+   "bubble": "बस एक बार रोज़!"
+  },
+  {
+   "line": 4,
+   "place": "park",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "pinky",
+     "x": 0.5,
+     "pose": "walk",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_right",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "fade"
+  },
+  {
+   "line": 5,
+   "place": "bedroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "pinky",
+     "x": 0.5,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "book"
+    }
+   ],
+   "shot": "medium",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "stat",
+    "text": "रोज़ एक बार",
+    "items": [
+     "14 दिन"
+    ]
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "fade"
+  },
+  {
+   "line": 6,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "madam",
+     "x": 0.7,
+     "pose": "stand",
+     "expression": "neutral",
+     "facing": "left"
+    },
+    {
+     "id": "pinky",
+     "x": 0.3,
+     "pose": "sit",
+     "expression": "calm",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.5
+    }
+   ],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "fade"
+  },
+  {
+   "line": 7,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "madam",
+     "x": 0.5,
+     "pose": "talk",
+     "expression": "neutral",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "stat",
+    "text": "सवाल",
+    "items": [
+     "7 × 8 = ?"
+    ]
+   },
+   "props": [],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "madam",
+   "bubble": "सात अट्ठे कितने?"
+  },
+  {
+   "line": 8,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "pinky",
+     "x": 0.5,
+     "pose": "wave",
+     "expression": "hopeful",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut"
+  },
+  {
+   "line": 9,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "pinky",
+     "x": 0.3,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "madam",
+     "x": 0.72,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "stat",
+    "text": "सात अट्ठे",
+    "items": [
+     "56"
+    ]
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "pinky",
+   "bubble": "छप्पन, मैडम!"
+  },
+  {
+   "line": 10,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "pinky",
+     "x": 0.3,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "book"
+    },
+    {
+     "id": "madam",
+     "x": 0.72,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "रोज़ थोड़ा-थोड़ा"
+   },
+   "props": [],
+   "fx": [
+    "heart_glow"
+   ],
+   "mood": "hopeful",
+   "cut": "cut"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}

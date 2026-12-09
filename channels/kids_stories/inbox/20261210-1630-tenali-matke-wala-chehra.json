@@ -1,0 +1,490 @@
+{
+ "slug": "tenali-matke-wala-chehra",
+ "tag": "मज़ेदार कहानी",
+ "title": "तेनाली राम और मटके वाला चेहरा 🏺",
+ "topic": "Tenali Raman: the angry king says 'never show me your face'; next day Tenali comes to court with a pot over his head",
+ "question": "अगर तुम तेनाली होते, तो क्या करते? कमेंट में बताओ!",
+ "caption": "राजा ने कहा: अपना चेहरा मत दिखाना! अगले दिन तेनाली मटका पहनकर दरबार आ गए। हँसी से भरी तेनाली राम की कहानी।",
+ "hashtags": [
+  "#tenaliraman",
+  "#tenaliram",
+  "#kidsstories",
+  "#hindikahani",
+  "#funnystory"
+ ],
+ "cast": [
+  {
+   "id": "tenali",
+   "name": "Tenali",
+   "gender": "male",
+   "role": "Tenali Raman",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "bald",
+    "hair": "#1f1a24",
+    "skin": "#a66e4a",
+    "top": "#f4d35e",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#d62828",
+    "mustache": true,
+    "body": "average",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false
+   }
+  },
+  {
+   "id": "raja",
+   "name": "Raja",
+   "gender": "male",
+   "role": "King Krishnadevaraya",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "beard": false,
+    "mustache": true,
+    "glasses": false,
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#a66e4a",
+    "top": "#f77f00",
+    "outfit": "shirt",
+    "bottom": "#f4f1ea",
+    "accent": "#e9c46a",
+    "hat": "crown",
+    "body": "round",
+    "height": 1.04
+   }
+  },
+  {
+   "id": "darbari",
+   "name": "Darbari",
+   "gender": "male",
+   "role": "courtier",
+   "voice": {
+    "parler": "Divjot, a man in his fifties, speaks in a natural Indian accent with a slightly low pitch, a lively pace and a loud, comic tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#e76f51",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f4c430",
+    "hat": "turban",
+    "mustache": true,
+    "body": "round",
+    "height": 0.98,
+    "glasses": false,
+    "beard": false
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "राजा के दरबार में एक आदमी आया... सिर पर मटका पहनकर!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "एक दिन पहले, तेनाली के एक मज़ाक से राजा कृष्णदेवराय नाराज़ हो गए थे।"
+  },
+  {
+   "speaker": "raja",
+   "text": "तेनाली! जाओ, और कल से मुझे अपना चेहरा मत दिखाना!"
+  },
+  {
+   "speaker": "darbari",
+   "text": "हा हा! अब ये दरबार में कभी नहीं आएगा!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "पर अगली सुबह, तेनाली फिर दरबार में थे। सिर पर बड़ा सा मटका, आँखों के लिए दो छेद!"
+  },
+  {
+   "speaker": "darbari",
+   "text": "महाराज! इसने आपका हुक्म तोड़ दिया!"
+  },
+  {
+   "speaker": "raja",
+   "text": "तेनाली! मैंने मना किया था ना?"
+  },
+  {
+   "speaker": "tenali",
+   "text": "महाराज, आपने चेहरा दिखाने से मना किया था। देखिए, चेहरा तो मटके के अंदर है!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "पूरा दरबार हँस पड़ा, और सबसे ज़ोर से हँसे... ख़ुद राजा।"
+  },
+  {
+   "speaker": "raja",
+   "text": "तुम्हारी अक्ल का जवाब नहीं, तेनाली! अब मटका उतारो।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "गुस्से को भी हँसी में बदल दे, वही असली समझदारी है।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "tenali",
+     "x": 0.32,
+     "pose": "walk",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "pot"
+    },
+    {
+     "id": "darbari",
+     "x": 0.74,
+     "pose": "point",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "सिर पर मटका?!"
+   },
+   "props": [],
+   "fx": [
+    "speed_lines"
+   ],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 1,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "raja",
+     "x": 0.5,
+     "pose": "sit",
+     "expression": "angry",
+     "facing": "front"
+    },
+    {
+     "id": "tenali",
+     "x": 0.18,
+     "pose": "stand",
+     "expression": "sad",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "tense",
+   "cut": "fade"
+  },
+  {
+   "line": 2,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "raja",
+     "x": 0.62,
+     "pose": "point",
+     "expression": "angry",
+     "facing": "left"
+    },
+    {
+     "id": "tenali",
+     "x": 0.24,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "raja",
+   "bubble": "चेहरा मत दिखाना!"
+  },
+  {
+   "line": 3,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "darbari",
+     "x": 0.5,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "darbari",
+   "bubble": "हा हा!"
+  },
+  {
+   "line": 4,
+   "place": "palace",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "tenali",
+     "x": 0.4,
+     "pose": "walk",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "pot"
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_right",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "अगली सुबह... फिर दरबार में!"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "mystery",
+   "cut": "fade"
+  },
+  {
+   "line": 5,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "darbari",
+     "x": 0.22,
+     "pose": "point",
+     "expression": "angry",
+     "facing": "right"
+    },
+    {
+     "id": "raja",
+     "x": 0.62,
+     "pose": "sit",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "darbari",
+   "bubble": "हुक्म तोड़ दिया!"
+  },
+  {
+   "line": 6,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "raja",
+     "x": 0.5,
+     "pose": "talk",
+     "expression": "angry",
+     "facing": "left"
+    },
+    {
+     "id": "tenali",
+     "x": 0.18,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "right",
+     "hold": "pot"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "raja",
+   "bubble": "मना किया था ना?"
+  },
+  {
+   "line": 7,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "tenali",
+     "x": 0.3,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "pot"
+    },
+    {
+     "id": "raja",
+     "x": 0.7,
+     "pose": "sit",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "tenali",
+   "bubble": "चेहरा तो मटके में है!"
+  },
+  {
+   "line": 8,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "darbari",
+     "x": 0.18,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    },
+    {
+     "id": "raja",
+     "x": 0.5,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "front"
+    },
+    {
+     "id": "tenali",
+     "x": 0.82,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left",
+     "hold": "pot"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 9,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "raja",
+     "x": 0.62,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "left"
+    },
+    {
+     "id": "tenali",
+     "x": 0.24,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "raja",
+   "bubble": "अब मटका उतारो!"
+  },
+  {
+   "line": 10,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "tenali",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "pot"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "गुस्से को हँसी में बदलो"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "hopeful",
+   "cut": "cut"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}
