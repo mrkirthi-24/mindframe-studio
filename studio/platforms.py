@@ -99,34 +99,71 @@ def instagram_ready():
     return bool(os.environ.get("META_PAGE_TOKEN") and os.environ.get("IG_USER_ID"))
 
 
-def instagram(video, meta, cfg):
-    token, ig = meta_token(), env("IG_USER_ID", True)
-    caption = meta["metadata"]["instagram"]["caption"]
-    share = "true" if cfg["platforms"]["instagram"].get("share_to_feed", True) else "false"
-    c = _check(
-        requests.post(f"{GRAPH}/{ig}/media", data={"media_type": "REELS", "upload_type": "resumable", "caption": caption, "share_to_feed": share, "access_token": token}, timeout=60),
-        "Instagram container",
-    )
-    cid = c["id"]
+IG_UPLOAD_TRIES = 3  # rupload sometimes answers 400 ProcessingFailedError and then accepts the same bytes on a resend
+IG_RETRY_WAIT = 20
+
+
+def _ig_container(ig, token, caption, share, **extra):
+    data = {"media_type": "REELS", "caption": caption, "share_to_feed": share, "access_token": token, **extra}
+    return _check(requests.post(f"{GRAPH}/{ig}/media", data=data, timeout=60), "Instagram container")["id"]
+
+
+def _ig_rupload(video, cid, token):
+    """send the file to a resumable container; True once Meta accepts it"""
     size = video.stat().st_size
-    with open(video, "rb") as f:
-        r = requests.post(
-            f"https://rupload.facebook.com/ig-api-upload/{GRAPH_VER}/{cid}",
-            headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size)},
-            data=f,
-            timeout=900,
-        )
-    _check(r, "Instagram upload")
+    err = None
+    for i in range(IG_UPLOAD_TRIES):
+        if i:
+            time.sleep(IG_RETRY_WAIT)
+        with open(video, "rb") as f:
+            r = requests.post(
+                f"https://rupload.facebook.com/ig-api-upload/{GRAPH_VER}/{cid}",
+                headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size)},
+                data=f,
+                timeout=900,
+            )
+        try:
+            _check(r, "Instagram upload")
+            return True
+        except QuotaError:
+            raise
+        except PlatformError as e:
+            err = e
+            log(f"{e} (try {i + 1}/{IG_UPLOAD_TRIES})", "WARN")
+    log(f"Instagram upload gave up: {err}", "WARN")
+    return False
+
+
+def _ig_wait(cid, token):
     for _ in range(90):  # up to ~15 min of processing
         st = _check(requests.get(f"{GRAPH}/{cid}", params={"fields": "status_code,status", "access_token": token}, timeout=60), "Instagram status")
         code = st.get("status_code")
         if code == "FINISHED":
-            break
+            return
         if code in ("ERROR", "EXPIRED"):
             raise PlatformError(f"Instagram processing failed: {st.get('status')}")
         time.sleep(10)
-    else:
-        raise PlatformError("Instagram processing took longer than 15 min")
+    raise PlatformError("Instagram processing took longer than 15 min")
+
+
+def instagram(video, meta, cfg):
+    """resumable upload of the file; if Meta keeps refusing the bytes, a new container that lets Instagram fetch the
+    video itself from its public GitHub Release URL (meta["public_url"], set by publish.py)"""
+    token, ig = meta_token(), env("IG_USER_ID", True)
+    caption = meta["metadata"]["instagram"]["caption"]
+    share = "true" if cfg["platforms"]["instagram"].get("share_to_feed", True) else "false"
+    cid = _ig_container(ig, token, caption, share, upload_type="resumable")
+    if not _ig_rupload(video, cid, token):
+        url = meta.get("public_url")
+        if not url:
+            raise PlatformError("Instagram upload failed and the video has no public URL to fall back on")
+        try:  # GitHub answers with a redirect to a signed blob URL (valid ~1 h): hand Instagram the final address
+            url = requests.head(url, allow_redirects=True, timeout=60).url
+        except requests.RequestException:
+            pass
+        log("Instagram: letting Instagram fetch the video from its public release URL")
+        cid = _ig_container(ig, token, caption, share, video_url=url)
+    _ig_wait(cid, token)
     pub = _check(requests.post(f"{GRAPH}/{ig}/media_publish", data={"creation_id": cid, "access_token": token}, timeout=120), "Instagram publish")
     link = ""
     try:

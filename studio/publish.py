@@ -8,6 +8,7 @@ a failed one is retried on the next Post run, up to 3 times. YouTube keeps a rol
 
 import datetime as dt
 import json
+import os
 import pathlib
 import sys
 import tempfile
@@ -54,6 +55,9 @@ def post_video(cfg, hist, v):
         return
     with tempfile.TemporaryDirectory() as d:
         video, meta = download(v["tag"], d)
+        repo = os.environ.get("GITHUB_REPOSITORY")  # public repo: Instagram can fetch the release file itself
+        if repo:
+            meta["public_url"] = f"https://github.com/{repo}/releases/download/{v['tag']}/final.mp4"
         posted = v.setdefault("posted", {})
         for name in todo:
             r = posted.setdefault(name, {})

@@ -469,3 +469,73 @@ def test_learnings_rank_story_types():
     perf["videos"]["4"] = rec("तेनाली", "तेनाली राम", 3000, 4)
     text = analytics.learnings(perf, now)
     assert text.index("अकबर-बीरबल") < text.index("सच्ची कहानी") and "नया" not in text
+
+
+class _Resp:
+    def __init__(self, data, code=200, url=""):
+        self._d, self.status_code, self.text, self.url = data, code, json.dumps(data), url
+
+    def json(self):
+        return self._d
+
+
+def _fake_meta(monkeypatch, tmp_path, rupload_codes):
+    """fake Graph API: rupload answers with the given status codes in turn; records containers and publishes"""
+    from studio import platforms
+    monkeypatch.setenv("META_PAGE_TOKEN", "tok")
+    monkeypatch.setenv("IG_USER_ID", "ig1")
+    monkeypatch.setattr(platforms, "IG_RETRY_WAIT", 0)
+    monkeypatch.setattr(platforms.time, "sleep", lambda s: None)
+    calls = {"containers": [], "rupload": 0, "published": []}
+    codes = list(rupload_codes)
+
+    def post(url, data=None, headers=None, timeout=None, **kw):
+        if "rupload" in url:
+            calls["rupload"] += 1
+            code = codes.pop(0)
+            if code >= 400:
+                return _Resp({"debug_info": {"retriable": False, "type": "ProcessingFailedError", "message": "Request processing failed"}}, code)
+            return _Resp({"success": True})
+        if url.endswith("/media"):
+            calls["containers"].append(dict(data))
+            return _Resp({"id": f"c{len(calls['containers'])}"})
+        if url.endswith("/media_publish"):
+            calls["published"].append(data["creation_id"])
+            return _Resp({"id": "m1"})
+        raise AssertionError(url)
+
+    def get(url, params=None, timeout=None):
+        if params and params.get("fields") == "status_code,status":
+            return _Resp({"status_code": "FINISHED"})
+        return _Resp({"permalink": "https://instagram.com/reel/x"})
+
+    monkeypatch.setattr(platforms.requests, "post", post)
+    monkeypatch.setattr(platforms.requests, "get", get)
+    monkeypatch.setattr(platforms.requests, "head", lambda url, **kw: _Resp({}, 200, url + "?signed"))
+    video = tmp_path / "final.mp4"
+    video.write_bytes(b"0" * 100)
+    meta = {"metadata": {"instagram": {"caption": "c"}}, "public_url": "https://github.com/o/r/releases/download/t/final.mp4"}
+    cfg = {"platforms": {"instagram": {"share_to_feed": True}}}
+    return platforms, video, meta, cfg, calls
+
+
+def test_instagram_resends_after_processing_failed(monkeypatch, tmp_path):
+    platforms, video, meta, cfg, calls = _fake_meta(monkeypatch, tmp_path, [400, 200])
+    res = platforms.instagram(video, meta, cfg)
+    assert res["id"] == "m1" and calls["rupload"] == 2 and len(calls["containers"]) == 1 and calls["published"] == ["c1"]
+
+
+def test_instagram_falls_back_to_public_url(monkeypatch, tmp_path):
+    platforms, video, meta, cfg, calls = _fake_meta(monkeypatch, tmp_path, [400, 400, 400])
+    res = platforms.instagram(video, meta, cfg)
+    assert res["id"] == "m1" and calls["rupload"] == 3
+    assert calls["containers"][1]["video_url"] == meta["public_url"] + "?signed" and "upload_type" not in calls["containers"][1]
+    assert calls["published"] == ["c2"]
+
+
+def test_instagram_without_public_url_reports_error(monkeypatch, tmp_path):
+    platforms, video, meta, cfg, calls = _fake_meta(monkeypatch, tmp_path, [400, 400, 400])
+    meta.pop("public_url")
+    with pytest.raises(platforms.PlatformError):
+        platforms.instagram(video, meta, cfg)
+    assert not calls["published"]
