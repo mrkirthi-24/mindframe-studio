@@ -1480,6 +1480,97 @@
         "#funnystory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-0821-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-0821-kahani",
+      "status": "held",
+      "created": "2026-12-10T12:37:50+00:00",
+      "title": "फ़ैसला: सज़ा! ⚖️ भाग 5",
+      "topic": "Birbal Files S1 part 5/5, version A (post only if most comments on part 4 said SAZA): Akbar asks why Bhima didn't ask for help; punishment is a month of work in the royal garden with Ramu, and ten carts of grain go to his village; Bhima apologises. Lesson: a mistake has a price, and a chance to improve. Viewers pick the next mystery.",
+      "hook": "ज़्यादातर लोगों ने कहा: सज़ा! अब सुनो, बादशाह ने क्या किया।",
+      "cast": [
+        "akbar",
+        "birbal",
+        "paharedar"
+      ],
+      "style": "kahani",
+      "seconds": 48.4,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "script_file": null,
+      "director": "script",
+      "calendar": "2026-12-15 20:00",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#mysterystory",
+        "#kidsstories"
+      ],
+      "series": "Birbal Files S1",
+      "vote": {
+        "on": "20261210-0837-kahani",
+        "words": [
+          "सज़ा",
+          "सजा",
+          "saza",
+          "saja",
+          "sazaa",
+          "sajaa",
+          "punish"
+        ],
+        "hours": 24
+      }
+    },
+    {
+      "id": "20261210-0824-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-0824-kahani",
+      "status": "held",
+      "created": "2026-12-10T12:38:01+00:00",
+      "title": "फ़ैसला: माफ़ी! 🤝 भाग 5",
+      "topic": "Birbal Files S1 part 5/5, version B (post only if most comments on part 4 said MAAFI): Akbar asks why Bhima didn't ask for help, forgives him and sends ten carts of grain to his village; Bhima promises never to lie or steal again, apologises to Ramu and Seth and becomes the most honest guard. Lesson: if you need something, ask, don't steal.",
+      "hook": "ज़्यादातर लोगों ने कहा: माफ़ी! अब सुनो, बादशाह ने क्या किया।",
+      "cast": [
+        "akbar",
+        "birbal",
+        "paharedar"
+      ],
+      "style": "kahani",
+      "seconds": 50.6,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "script_file": null,
+      "director": "script",
+      "calendar": "2026-12-15 20:00",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#mysterystory",
+        "#kidsstories"
+      ],
+      "series": "Birbal Files S1",
+      "vote": {
+        "on": "20261210-0837-kahani",
+        "words": [
+          "माफ़ी",
+          "माफी",
+          "माफ़",
+          "माफ",
+          "maafi",
+          "mafi",
+          "maaf",
+          "maaf",
+          "forgive"
+        ],
+        "hours": 24,
+        "tie": true
+      }
     }
   ]
 }
