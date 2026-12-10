@@ -2748,6 +2748,35 @@
         "#truestory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-1853-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1853-kahani",
+      "status": "queued",
+      "created": "2026-12-10T18:59:35+00:00",
+      "title": "पौधे भी जवाब देते हैं! 🌱",
+      "topic": "True story: scientist Jagadish Chandra Bose showed that plants respond to heat, cold, touch and light; he built the crescograph, a machine that magnified a plant's very slow growth thousands of times so it could be seen and recorded",
+      "hook": "क्या पौधे भी महसूस करते हैं? एक भारतीय वैज्ञानिक ने मशीन से दिखा दिया!",
+      "cast": [
+        "jc_bose",
+        "student"
+      ],
+      "style": "kahani",
+      "seconds": 53.6,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261227-1330-jc-bose-paudhe-bolte-hain.json",
+      "director": "script",
+      "calendar": null,
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#jcbose",
+        "#science",
+        "#truestory",
+        "#kidsstories"
+      ]
     }
   ]
 }
