@@ -2135,6 +2135,34 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-1510-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1510-kahani",
+      "status": "queued",
+      "created": "2026-12-10T15:16:18+00:00",
+      "title": "अंतरिक्ष से भारत कैसा दिखा? 🚀",
+      "topic": "True story: Squadron Leader Rakesh Sharma, an Indian Air Force pilot, became the first Indian in space on 3 April 1984 aboard Soyuz T-11 and spent about eight days on the Salyut 7 station; asked by Prime Minister Indira Gandhi how India looked from space, he answered 'Saare Jahan Se Achha'",
+      "hook": "अंतरिक्ष से भारत कैसा दिखता है? एक भारतीय ने सबसे पहले देखा!",
+      "cast": [
+        "rakesh"
+      ],
+      "style": "kahani",
+      "seconds": 58.8,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20261222-1630-rakesh-sharma-saare-jahan.json",
+      "director": "script",
+      "calendar": null,
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#rakeshsharma",
+        "#space",
+        "#truestory",
+        "#kidsstories"
+      ]
     }
   ]
 }
