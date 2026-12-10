@@ -1609,6 +1609,35 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-1243-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1243-kahani",
+      "status": "queued",
+      "created": "2026-12-10T12:48:42+00:00",
+      "title": "छह बार लौटे, सातवीं बार एवरेस्ट पर 🏔️",
+      "topic": "True story: Tenzing Norgay, a Sherpa porter, went to Everest six times (first in 1935 as a porter) without reaching the top, came very close in 1952, and on 29 May 1953 with Edmund Hillary became one of the first two people on the summit; he raised flags on his ice axe including India's and buried sweets in the snow as an offering",
+      "hook": "छह बार लौटना पड़ा... और सातवीं बार, दुनिया की सबसे ऊँची चोटी पर!",
+      "cast": [
+        "tenzing",
+        "hillary"
+      ],
+      "style": "kahani",
+      "seconds": 58.9,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261217-2100-tenzing-saatvi-baar.json",
+      "director": "script",
+      "calendar": null,
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#tenzingnorgay",
+        "#everest",
+        "#truestory",
+        "#kidsstories"
+      ]
     }
   ]
 }
