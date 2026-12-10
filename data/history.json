@@ -2421,6 +2421,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-1633-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1633-kahani",
+      "status": "queued",
+      "created": "2026-12-10T16:59:42+00:00",
+      "title": "गोलू का सीक्रेट सांता 🎄",
+      "topic": "Christmas special, original school story: the class plays Secret Santa; Golu draws the name of quiet new boy Rohan and has no money for a shop gift; he makes a paper star lamp because Rohan loves stars; at the party Rohan is happiest with the handmade gift; message: the best gift is made with love",
+      "hook": "क्रिसमस का सीक्रेट सांता! और गोलू के पास तोहफ़े के पैसे नहीं!",
+      "cast": [
+        "golu",
+        "rohan",
+        "mummy"
+      ],
+      "style": "kahani",
+      "seconds": 60.9,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20261224-1930-golu-ka-secret-santa.json",
+      "director": "script",
+      "calendar": "2026-12-24 19:30",
+      "label": "स्कूल की कहानी",
+      "hashtags": [
+        "#christmas",
+        "#secretsanta",
+        "#merrychristmas",
+        "#kidsstories"
+      ]
     }
   ]
 }
