@@ -2837,6 +2837,36 @@
         "#justice",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-1920-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1920-kahani",
+      "status": "queued",
+      "created": "2026-12-10T19:25:07+00:00",
+      "title": "पत्थर का सूप! 🍲",
+      "topic": "Folk tale (stone soup) in an Indian village: a hungry traveller finds nobody willing to share food; he boils a smooth stone in a pot of water; curious villagers come, and each adds a little (salt, vegetables, rice, spices) to make it 'tastier'; soon there is a big pot of soup everyone shares",
+      "hook": "पत्थर से सूप? एक मुसाफ़िर ने बना दिखाया!",
+      "cast": [
+        "musafir",
+        "gaonwala",
+        "dadi"
+      ],
+      "style": "kahani",
+      "seconds": 54.5,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20261228-1230-patthar-ka-soup.json",
+      "director": "script",
+      "calendar": "2026-12-28 12:30",
+      "label": "दादी की कहानियाँ",
+      "hashtags": [
+        "#stonesoup",
+        "#sharing",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
