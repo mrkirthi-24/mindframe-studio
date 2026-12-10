@@ -2867,6 +2867,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-1928-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1928-kahani",
+      "status": "queued",
+      "created": "2026-12-10T19:35:31+00:00",
+      "title": "गोलू बनाम रज़ाई! 🛌",
+      "topic": "Original home story: on cold mornings Golu cannot leave his warm quilt and is late every day; Papa teaches him a trick: count backwards from five and jump out on zero before the mind can argue; Golu makes it a game and wins the 'war'; message: the first small step is the hardest",
+      "hook": "हर सुबह एक जंग: गोलू बनाम रज़ाई! और रोज़ रज़ाई जीतती थी।",
+      "cast": [
+        "golu",
+        "papa",
+        "mummy"
+      ],
+      "style": "kahani",
+      "seconds": 59.1,
+      "voice": "gemini",
+      "judge_score": 4.0,
+      "writer": "inbox",
+      "script_file": "20261228-1630-razai-se-jung.json",
+      "director": "script",
+      "calendar": null,
+      "label": "घर की कहानी",
+      "hashtags": [
+        "#winter",
+        "#morningroutine",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
