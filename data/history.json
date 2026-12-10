@@ -2629,6 +2629,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-1813-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1813-kahani",
+      "status": "queued",
+      "created": "2026-12-10T18:20:39+00:00",
+      "title": "चार मूर्ख, कौन-कौन? 🤪",
+      "topic": "Classic Akbar-Birbal tale (retold without animals): Akbar asks Birbal to bring four fools; the first sits in a cart carrying his load on his own head so the cart won't feel heavy; the second searches for a coin under a lamp although he lost it in a dark lane, because there is light here; the third is the emperor for asking, the fourth Birbal for looking",
+      "hook": "बीरबल चार मूर्ख ढूँढने निकले, और चौथा निकला... बीरबल ख़ुद!",
+      "cast": [
+        "akbar",
+        "birbal",
+        "gadiwala"
+      ],
+      "style": "kahani",
+      "seconds": 56.4,
+      "voice": "gemini",
+      "judge_score": 4.0,
+      "writer": "inbox",
+      "script_file": "20261226-1330-birbal-chaar-moorkh.json",
+      "director": "script",
+      "calendar": null,
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
