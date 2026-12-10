@@ -2985,6 +2985,35 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-2023-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2023-kahani",
+      "status": "queued",
+      "created": "2026-12-10T20:30:45+00:00",
+      "title": "गोलू की पहली साइकिल 🚲",
+      "topic": "Original home story: Golu falls again and again learning to ride a bicycle and wants to give up; Didi holds the seat and says she won't let go; halfway down the lane she quietly lets go and Golu rides alone without knowing; message: you can do more than you think",
+      "hook": "दीदी ने साइकिल छोड़ दी, और गोलू को पता ही नहीं चला!",
+      "cast": [
+        "golu",
+        "didi"
+      ],
+      "style": "kahani",
+      "seconds": 61.4,
+      "voice": "gemini",
+      "judge_score": 2.0,
+      "writer": "inbox",
+      "script_file": "20261229-1630-golu-ki-cycle.json",
+      "director": "script",
+      "calendar": null,
+      "label": "घर की कहानी",
+      "hashtags": [
+        "#cycling",
+        "#neverquit",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
