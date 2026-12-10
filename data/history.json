@@ -2481,6 +2481,35 @@
         "#funnystory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-1727-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1727-kahani",
+      "status": "queued",
+      "created": "2026-12-10T17:33:31+00:00",
+      "title": "चाँद की रोशनी वाला खिलाड़ी 🏑",
+      "topic": "True story: Dhyan Singh joined the Indian Army at sixteen and practised hockey at night under the moon after duty, so friends called him 'Chand'; as Dhyan Chand he won Olympic gold with India in 1928, 1932 and 1936; his birthday, 29 August, is National Sports Day",
+      "hook": "रात में चाँद की रोशनी में प्रैक्टिस! इसलिए दोस्तों ने नाम रखा, चाँद!",
+      "cast": [
+        "dhyan",
+        "dhyan_big"
+      ],
+      "style": "kahani",
+      "seconds": 55.7,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261225-1000-dhyanchand-chaand-ki-roshni.json",
+      "director": "script",
+      "calendar": "2026-12-25 10:00",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#dhyanchand",
+        "#hockey",
+        "#truestory",
+        "#kidsstories"
+      ]
     }
   ]
 }
