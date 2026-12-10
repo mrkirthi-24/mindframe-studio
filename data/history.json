@@ -3131,6 +3131,36 @@
         "#truestory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-2116-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2116-kahani",
+      "status": "queued",
+      "created": "2026-12-10T21:25:04+00:00",
+      "title": "जूतों में दूसरे देश की मिट्टी! 👞",
+      "topic": "Classic Akbar-Birbal tale: in a moment of anger Akbar tells Birbal never to set foot on his land again; next day Birbal walks into court; he has filled his shoes with soil from a neighbouring kingdom, so he is standing on foreign land; Akbar laughs and the quarrel ends",
+      "hook": "अकबर का हुक्म: मेरी ज़मीन पर पैर मत रखना! और बीरबल दरबार में हाज़िर!",
+      "cast": [
+        "akbar",
+        "birbal",
+        "darbari"
+      ],
+      "style": "kahani",
+      "seconds": 56.9,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20261230-1930-birbal-doosre-desh-ki-mitti.json",
+      "director": "script",
+      "calendar": "2026-12-30 19:30",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
