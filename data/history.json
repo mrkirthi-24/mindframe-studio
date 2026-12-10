@@ -2807,6 +2807,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-1910-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1910-kahani",
+      "status": "queued",
+      "created": "2026-12-10T19:16:28+00:00",
+      "title": "कुआँ बेचा, पानी नहीं! 🪣",
+      "topic": "Classic Akbar-Birbal tale: a cunning man sells his well to a farmer, then stops him drawing water saying he sold the well, not the water; Birbal rules that if the water is his, he must take it out of the farmer's well at once or pay rent for keeping it there; the man gives up",
+      "hook": "सेठ बोला: कुआँ तुम्हारा, पर पानी मेरा! अब क्या करेगा किसान?",
+      "cast": [
+        "birbal",
+        "kuan_kisan",
+        "kuan_seth"
+      ],
+      "style": "kahani",
+      "seconds": 58.0,
+      "voice": "gemini",
+      "judge_score": 9.0,
+      "writer": "inbox",
+      "script_file": "20261227-1930-birbal-kuen-ka-paani.json",
+      "director": "script",
+      "calendar": "2026-12-27 19:30",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#justice",
+        "#kidsstories"
+      ]
     }
   ]
 }
