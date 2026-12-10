@@ -1182,7 +1182,7 @@
       "id": "20261210-0700-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0700-kahani",
-      "status": "queued",
+      "status": "dropped",
       "created": "2026-12-10T07:06:03+00:00",
       "title": "गोलू की जादुई पेंसिल ✏️",
       "topic": "Original school story: Golu believes his 'lucky pencil' gets him full marks; on the big maths test he forgets it at home, borrows an old stub, and still scores ten out of ten because the magic was his daily study",
@@ -1207,7 +1207,8 @@
         "#hindikahani"
       ],
       "slot": null,
-      "posted": {}
+      "posted": {},
+      "dropped": "duplicate of 20261210-0652-kahani (same inbox script 20261214-1630-jadui-pencil.json, made twice by overlapping Make runs); kept the judge-7 copy"
     },
     {
       "id": "20261210-0752-kahani",
