@@ -13,7 +13,7 @@
 set -euo pipefail
 
 REPO_SLUG="mrkirthi-24/mindframe-studio"
-REPO_NAME="mental_health_insta_pipeline"
+REPO_NAME="mindframe-studio"
 TASKS="festival-posters kahaani-writer kahani-daily-brief kahaani-strategy-study"
 TIMERS="com.kahaanipitara.make com.kahaanipitara.post com.kahaanipitara.compile"
 # Files that git does not carry but the tasks read or write.
@@ -76,10 +76,11 @@ need_brew_pkg() {  # need_brew_pkg <command> <formula>
 }
 
 cmd_install() {
-  local pack repo from_home
+  local pack repo from_home from_repo
   pack="$(cd "$(dirname "$0")" && pwd)"
   [ -f "$pack/FROM.txt" ] || die "run this from the unpacked mindframe-move folder (FROM.txt missing)"
   from_home="$(sed -n 's/^FROM_HOME=//p' "$pack/FROM.txt")"
+  from_repo="$(sed -n 's/^FROM_REPO=//p' "$pack/FROM.txt")"
   repo="$HOME/Desktop/$REPO_NAME"
 
   say "1/7 Tools (Homebrew, git, gh, node, Python 3.11)"
@@ -122,8 +123,10 @@ cmd_install() {
     cp -R "$pack/local-files/." "$repo/"; (cd "$pack/local-files" && find . -type f | sed 's#^\./#   #')
   fi
 
-  # Task prompts and memory name the old Mac's home folder; point them at this one.
-  fix_paths() { [ "$from_home" = "$HOME" ] || find "$1" -type f -name '*.md' -exec sed -i '' "s#$from_home/#$HOME/#g" {} +; }
+  # Task prompts and memory name the old Mac's repo and home folders; point them at this one.
+  fix_paths() {
+    find "$1" -type f -name '*.md' -exec sed -i '' -e "s#$from_repo#$repo#g" -e "s#$from_home/#$HOME/#g" {} +
+  }
 
   say "6/7 Claude task prompts -> ~/.claude/scheduled-tasks"
   mkdir -p "$HOME/.claude/scheduled-tasks"

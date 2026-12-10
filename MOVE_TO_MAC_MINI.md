@@ -47,9 +47,9 @@ bash ~/Downloads/mindframe-move/mac_mini_move.sh install
 ```
 
 It installs git, gh, node and Python 3.11, opens a GitHub login in the browser (log in as **mrkirthi-24**), clones the
-repo to `~/Desktop/mental_health_insta_pipeline`, sets up `.venv` and the engine packages, puts back the laptop-only
-files, and copies the task prompts and memory into `~/.claude`. If your Mini user name is not `apple`, it fixes the
-paths in the task prompts. **It does not switch the timers on.**
+repo to `~/Desktop/mindframe-studio`, sets up `.venv` and the engine packages, puts back the laptop-only
+files, and copies the task prompts and memory into `~/.claude`. It also points the
+paths in the task prompts at the Mini's folder. **It does not switch the timers on.**
 
 ## 4. Switch over (same day, back to back)
 
@@ -64,7 +64,7 @@ Then, in Claude on the laptop, open **Scheduled tasks** and **pause** all 4 task
 **b. Mac Mini: timers on.**
 
 ```bash
-cd ~/Desktop/mental_health_insta_pipeline && bash tools/mac_mini_move.sh timers-on
+cd ~/Desktop/mindframe-studio && bash tools/mac_mini_move.sh timers-on
 ```
 
 **c. Mac Mini: Claude tasks.** Copying the prompts doesn't register their schedules, so open Claude Code on the Mini in
@@ -79,7 +79,7 @@ Then reconnect the connectors the tasks use (Gmail and Higgsfield for the festiv
 **d. Mac Mini: check.**
 
 ```bash
-cd ~/Desktop/mental_health_insta_pipeline && bash tools/mac_mini_move.sh check
+cd ~/Desktop/mindframe-studio && bash tools/mac_mini_move.sh check
 ```
 
 Every line should say `ok`. To test the chain right away, run one Make:
