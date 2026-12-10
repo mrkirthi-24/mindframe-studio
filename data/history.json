@@ -85,7 +85,7 @@
       "id": "20261209-0555-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0555-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-09T06:41:46+00:00",
       "title": "बीरबल की खिचड़ी 🍲",
       "topic": "Akbar-Birbal: the man who stood in cold water all night is denied his reward because of a far-away lamp; Birbal's khichdi hung far above the fire",
@@ -126,6 +126,12 @@
           "at": "2026-12-10T07:00:00+00:00",
           "uploaded": "2026-12-09T18:32:31+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18105893219074322",
+          "url": "https://www.instagram.com/reel/DgwlCImvlk9/",
+          "at": "2026-12-10T07:07:29+00:00"
         }
       }
     },
