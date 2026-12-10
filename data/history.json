@@ -3073,6 +3073,35 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-2100-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2100-kahani",
+      "status": "queued",
+      "created": "2026-12-10T21:05:49+00:00",
+      "title": "आरुणि बना मेड़! 🌧️",
+      "topic": "Story from the Mahabharata: in a storm, sage Dhaumya sends his pupil Aruni to save the ashram field; the embankment has broken and mud keeps washing away, so Aruni lies down in the gap himself and holds the water back through the night; at dawn the guru finds him and blesses him, naming him Uddalaka",
+      "hook": "पानी रुक नहीं रहा था, तो नन्हा आरुणि ख़ुद मेड़ बन गया!",
+      "cast": [
+        "aruni",
+        "dhaumya"
+      ],
+      "style": "kahani",
+      "seconds": 59.2,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261230-1230-aruni-bana-med.json",
+      "director": "script",
+      "calendar": "2026-12-30 12:30",
+      "label": "दादी की कहानियाँ",
+      "hashtags": [
+        "#aruni",
+        "#mahabharat",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
