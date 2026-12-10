@@ -2927,6 +2927,34 @@
         "#riddle",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-2006-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2006-kahani",
+      "status": "queued",
+      "created": "2026-12-10T20:11:10+00:00",
+      "title": "दरार वाला घड़ा 🏺",
+      "topic": "Folk tale (the cracked pot): a water carrier has two pots, one cracked, which arrives half empty every day and feels ashamed; the carrier shows it the flowers blooming only along its side of the path, because he had sown seeds there knowing the crack would water them; message: our flaws can be useful too",
+      "hook": "एक घड़ा अपनी दरार से शर्मिंदा था। फिर उसने देखा, रास्ते में फूल!",
+      "cast": [
+        "paniwala"
+      ],
+      "style": "kahani",
+      "seconds": 52.7,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261228-2100-toota-ghada.json",
+      "director": "script",
+      "calendar": null,
+      "label": "दादी की कहानियाँ",
+      "hashtags": [
+        "#crackedpot",
+        "#selflove",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
