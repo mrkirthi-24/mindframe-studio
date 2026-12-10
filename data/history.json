@@ -1307,7 +1307,7 @@
       "id": "20261210-0806-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0806-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T12:12:41+00:00",
       "title": "शाही हार किसने चुराया? 💎 भाग 1",
       "topic": "Birbal Files S1 part 1/5 (interactive mystery): Akbar's royal necklace vanishes overnight from the treasury that guard Bhima watches; Bhima says only two people came: gardener Ramu and merchant Dhaniram; Birbal spots mud footprints. Viewers guess the thief.",
@@ -1332,13 +1332,25 @@
         "#mysterystory",
         "#kidsstories"
       ],
-      "series": "Birbal Files S1"
+      "series": "Birbal Files S1",
+      "slot": "2026-12-10 20:00",
+      "posted": {
+        "youtube": {},
+        "facebook": {
+          "tries": 1,
+          "id": "1181924837613865",
+          "url": "https://www.facebook.com/reel/1181924837613865",
+          "at": "2026-12-10T14:30:00+00:00",
+          "uploaded": "2026-12-10T12:14:03+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-0830-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0830-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T12:12:49+00:00",
       "title": "मिट्टी के निशान किसके? 👣 भाग 2",
       "topic": "Birbal Files S1 part 2/5: the mud footprints lead to the royal garden; gardener Ramu works barefoot but the prints are much bigger than Ramu's feet, so Ramu is cleared; then Birbal sees merchant Dhaniram wearing a shiny necklace. Viewers vote: is Seth the thief?",
@@ -1363,7 +1375,19 @@
         "#mysterystory",
         "#kidsstories"
       ],
-      "series": "Birbal Files S1"
+      "series": "Birbal Files S1",
+      "slot": "2026-12-11 20:00",
+      "posted": {
+        "youtube": {},
+        "facebook": {
+          "tries": 1,
+          "id": "1631295571548511",
+          "url": "https://www.facebook.com/reel/1631295571548511",
+          "at": "2026-12-11T14:30:00+00:00",
+          "uploaded": "2026-12-10T12:14:13+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-0834-kahani",
