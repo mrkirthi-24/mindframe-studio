@@ -1,0 +1,490 @@
+{
+  "slug": "naye-saal-ka-chhota-vaada",
+  "tag": "घर की कहानी",
+  "title": "नए साल का एक छोटा वादा 🎆",
+  "topic": "New Year special, original home story: on New Year's Eve the family each make a promise; Golu lists huge ones (read a hundred books, become cricket captain, wake at five); Dadaji asks how many of last year's he kept, then suggests one small promise he can keep every day: read one page before bed; Golu chooses it; message: small promises kept beat big ones forgotten",
+  "question": "नए साल पर तुम अपने आप से कौन सा छोटा वादा करोगे? कमेंट में लिखो! 🎆",
+  "caption": "नए साल की रात गोलू ने बड़े-बड़े वादों की लिस्ट बनाई। फिर दादाजी ने बताया, असली जादू एक छोटे वादे में है। नया साल मुबारक! 🎆",
+  "hashtags": [
+    "#newyear",
+    "#happynewyear",
+    "#newyearresolution",
+    "#kidsstories",
+    "#hindikahani"
+  ],
+  "cast": [
+    {
+      "id": "golu",
+      "name": "Golu",
+      "gender": "male",
+      "role": "schoolboy, about 9",
+      "voice": {
+        "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "kid": true,
+        "body": "round",
+        "height": 1.0,
+        "hairStyle": "curly",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#7aa6e0",
+        "outfit": "shirt",
+        "bottom": "#3d405b",
+        "accent": "#f4c430"
+      }
+    },
+    {
+      "id": "dadaji",
+      "name": "Dadaji",
+      "gender": "male",
+      "role": "grandfather",
+      "voice": {
+        "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_psi"
+      },
+      "look": {
+        "beard": false,
+        "mustache": true,
+        "glasses": true,
+        "hairStyle": "receding",
+        "hair": "#d9d9d9",
+        "skin": "#c68b62",
+        "top": "#f4f1ea",
+        "outfit": "kurti",
+        "bottom": "#f4f1ea",
+        "accent": "#8e5bb5",
+        "body": "round",
+        "height": 1.0
+      }
+    },
+    {
+      "id": "papa",
+      "name": "Papa",
+      "gender": "male",
+      "role": "father",
+      "voice": {
+        "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_psi"
+      },
+      "look": {
+        "hairStyle": "receding",
+        "hair": "#5a5a5a",
+        "skin": "#c68b62",
+        "top": "#a8dadc",
+        "outfit": "shirt",
+        "bottom": "#3d405b",
+        "accent": "#457b9d",
+        "mustache": true,
+        "body": "average",
+        "height": 1.04,
+        "glasses": false,
+        "beard": false
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "नए साल पर सौ वादे, या सिर्फ़ एक छोटा-सा? गोलू ने क्या चुना?"
+    },
+    {
+      "speaker": "narrator",
+      "text": "इकत्तीस दिसंबर की रात, पूरा परिवार नए साल का इंतज़ार कर रहा था।"
+    },
+    {
+      "speaker": "papa",
+      "text": "चलो, सब अपना-अपना नए साल का वादा बताओ!"
+    },
+    {
+      "speaker": "golu",
+      "text": "मैं सौ किताबें पढ़ूँगा, क्रिकेट कैप्टन बनूँगा, और रोज़ पाँच बजे उठूँगा!"
+    },
+    {
+      "speaker": "dadaji",
+      "text": "बहुत बढ़िया! पर पिछले साल के वादों में से कितने पूरे हुए?"
+    },
+    {
+      "speaker": "narrator",
+      "text": "गोलू सोच में पड़ गया। पिछले साल के वादे, फ़रवरी तक भूल गए थे!"
+    },
+    {
+      "speaker": "dadaji",
+      "text": "एक छोटा वादा करो, जो रोज़ निभा सको। जैसे, सोने से पहले एक पन्ना पढ़ना।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "एक पन्ना रोज़, यानी साल भर में तीन सौ पैंसठ पन्ने! कई पूरी किताबें!"
+    },
+    {
+      "speaker": "golu",
+      "text": "पक्का दादाजी! मेरा वादा: रोज़ एक पन्ना!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "तभी घड़ी में बारह बजे, और आसमान में आतिशबाज़ी! नया साल मुबारक!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: छोटा वादा, जो रोज़ निभे, सबसे बड़ा जादू करता है।"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "living_room",
+      "time": "night",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.45,
+          "pose": "stand",
+          "expression": "hopeful",
+          "facing": "front",
+          "hold": "book"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "नए साल का वादा 🎆"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "living_room",
+      "time": "night",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.25,
+          "pose": "sit",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "dadaji",
+          "x": 0.5,
+          "pose": "sit",
+          "expression": "happy",
+          "facing": "front"
+        },
+        {
+          "id": "papa",
+          "x": 0.75,
+          "pose": "sit",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "pan_right",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "diya",
+          "x": 0.9
+        }
+      ],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "living_room",
+      "time": "night",
+      "cast": [
+        {
+          "id": "papa",
+          "x": 0.5,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "अपना वादा बताओ!",
+      "focus": "papa"
+    },
+    {
+      "line": 3,
+      "place": "living_room",
+      "time": "night",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.45,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front",
+          "hold": "book"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "list",
+        "items": [
+          "100 किताबें",
+          "कैप्टन बनना",
+          "5 बजे उठना"
+        ]
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "सौ किताबें!",
+      "focus": "golu"
+    },
+    {
+      "line": 4,
+      "place": "living_room",
+      "time": "night",
+      "cast": [
+        {
+          "id": "dadaji",
+          "x": 0.6,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "left"
+        },
+        {
+          "id": "golu",
+          "x": 0.32,
+          "pose": "stand",
+          "expression": "surprised",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut",
+      "bubble": "कितने पूरे हुए?",
+      "focus": "dadaji"
+    },
+    {
+      "line": 5,
+      "place": "living_room",
+      "time": "night",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.5,
+          "pose": "head_in_hands",
+          "expression": "anxious",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "thought_cloud"
+      ],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 6,
+      "place": "living_room",
+      "time": "night",
+      "cast": [
+        {
+          "id": "dadaji",
+          "x": 0.55,
+          "pose": "talk",
+          "expression": "calm",
+          "facing": "left"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "hopeful",
+      "cut": "cut",
+      "bubble": "बस एक पन्ना रोज़!",
+      "focus": "dadaji"
+    },
+    {
+      "line": 7,
+      "place": "living_room",
+      "time": "night",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.45,
+          "pose": "stand",
+          "expression": "surprised",
+          "facing": "front",
+          "hold": "book"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "stat",
+        "text": "1 पन्ना रोज़",
+        "items": [
+          "= 365 पन्ने!"
+        ]
+      },
+      "props": [
+        {
+          "id": "books",
+          "x": 0.8
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 8,
+      "place": "living_room",
+      "time": "night",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.45,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front",
+          "hold": "book"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "रोज़ एक पन्ना!",
+      "focus": "golu"
+    },
+    {
+      "line": 9,
+      "place": "rooftop",
+      "time": "night",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.2,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "dadaji",
+          "x": 0.5,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        },
+        {
+          "id": "papa",
+          "x": 0.8,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "नया साल मुबारक! 🎆"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "sparkles",
+        "light_rays"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 10,
+      "place": "rooftop",
+      "time": "night",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.5,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "छोटा वादा, बड़ा जादू"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story",
+  "calendar": "2026-12-31 19:30"
+}

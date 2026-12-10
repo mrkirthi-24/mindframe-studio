@@ -89,32 +89,6 @@
         "body": "average",
         "height": 1.0
       }
-    },
-    {
-      "id": "gaonwala",
-      "name": "Villager",
-      "gender": "male",
-      "role": "villager who laughs",
-      "voice": {
-        "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
-        "edge": "hi-IN-MadhurNeural",
-        "kokoro": "hm_omega"
-      },
-      "look": {
-        "hairStyle": "short",
-        "hair": "#1f1a24",
-        "skin": "#a66e4a",
-        "top": "#e9c46a",
-        "pattern": "stripes",
-        "outfit": "shirt",
-        "bottom": "#6c584c",
-        "accent": "#e76f51",
-        "mustache": true,
-        "body": "round",
-        "height": 1.0,
-        "glasses": false,
-        "beard": false
-      }
     }
   ],
   "lines": [
@@ -249,17 +223,10 @@
       "cast": [
         {
           "id": "sandeshvahak",
-          "x": 0.45,
+          "x": 0.5,
           "pose": "talk",
           "expression": "happy",
-          "facing": "right"
-        },
-        {
-          "id": "gaonwala",
-          "x": 0.75,
-          "pose": "stand",
-          "expression": "surprised",
-          "facing": "left"
+          "facing": "front"
         }
       ],
       "shot": "medium",
@@ -308,10 +275,10 @@
       "time": "day",
       "cast": [
         {
-          "id": "gaonwala",
-          "x": 0.4,
-          "pose": "head_in_hands",
-          "expression": "anxious",
+          "id": "tenali",
+          "x": 0.45,
+          "pose": "stand",
+          "expression": "calm",
           "facing": "right"
         }
       ],
@@ -341,17 +308,10 @@
       "cast": [
         {
           "id": "tenali",
-          "x": 0.4,
+          "x": 0.45,
           "pose": "talk",
           "expression": "happy",
-          "facing": "right"
-        },
-        {
-          "id": "gaonwala",
-          "x": 0.72,
-          "pose": "stand",
-          "expression": "hopeful",
-          "facing": "left"
+          "facing": "front"
         }
       ],
       "shot": "medium",

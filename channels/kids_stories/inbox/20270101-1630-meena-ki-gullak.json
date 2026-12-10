@@ -1,0 +1,481 @@
+{
+  "slug": "meena-ki-gullak",
+  "tag": "घर की कहानी",
+  "title": "मीना की गुल्लक 🐷",
+  "topic": "Original home story: Meena wants to buy Dadi a warm shawl for her birthday; she drops one coin a day into her piggy bank, skipping toffees; by Dadi's birthday the small coins add up to enough; Dadi wears the shawl every winter day; message: small savings add up",
+  "question": "अगर तुम्हारी गुल्लक भर जाए, तो तुम किसके लिए क्या लोगे? कमेंट में बताओ!",
+  "caption": "मीना ने टॉफ़ी छोड़ी और रोज़ गुल्लक में एक सिक्का डाला। दादी के जन्मदिन पर जब गुल्लक खुली, तो सबकी आँखें भर आईं।",
+  "hashtags": [
+    "#saving",
+    "#piggybank",
+    "#kidsstories",
+    "#hindikahani",
+    "#familystory"
+  ],
+  "cast": [
+    {
+      "id": "meena",
+      "name": "Meena",
+      "gender": "female",
+      "role": "girl, about nine, saving for Dadi's gift",
+      "voice": {
+        "parler": "Sunita, a young girl, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-SwaraNeural",
+        "kokoro": "hf_beta"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "kid": true,
+        "hairStyle": "long",
+        "hair": "#1f1a24",
+        "skin": "#a66e4a",
+        "top": "#9b8ce0",
+        "outfit": "kurti",
+        "bottom": "#4d5b8a",
+        "accent": "#ffb347",
+        "body": "slim",
+        "height": 1.0
+      }
+    },
+    {
+      "id": "dadi",
+      "name": "Dadi",
+      "gender": "female",
+      "role": "grandmother",
+      "voice": {
+        "parler": "Rani, a woman in her sixties, speaks in a natural Indian accent with a moderate pitch, a calm pace and a warm, caring tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-SwaraNeural",
+        "kokoro": "hf_beta"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": true,
+        "hairStyle": "bun",
+        "hair": "#d9d9d9",
+        "skin": "#b07850",
+        "top": "#8fc28a",
+        "outfit": "saree",
+        "bottom": "#8fc28a",
+        "accent": "#e9c46a",
+        "bindi": true,
+        "body": "round",
+        "height": 0.96
+      }
+    },
+    {
+      "id": "papa",
+      "name": "Papa",
+      "gender": "male",
+      "role": "father",
+      "voice": {
+        "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_psi"
+      },
+      "look": {
+        "hairStyle": "receding",
+        "hair": "#5a5a5a",
+        "skin": "#c68b62",
+        "top": "#a8dadc",
+        "outfit": "shirt",
+        "bottom": "#3d405b",
+        "accent": "#457b9d",
+        "mustache": true,
+        "body": "average",
+        "height": 1.04,
+        "glasses": false,
+        "beard": false
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "रोज़ बस एक सिक्का। पर उस गुल्लक से दादी की सबसे प्यारी चीज़ निकली!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "सर्दी में दादी की पुरानी शॉल फट चुकी थी। दादी फिर भी कुछ नहीं कहतीं।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "मीना ने ठान लिया: दादी के जन्मदिन पर, नई गरम शॉल!"
+    },
+    {
+      "speaker": "papa",
+      "text": "मीना, ये रहे तुम्हारी टॉफ़ी के पैसे।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "मीना ने टॉफ़ी नहीं ली। सिक्का सीधा गुल्लक में। टन!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "रोज़ एक सिक्का। हफ़्ते, फिर महीने। गुल्लक भारी होती गई।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "जन्मदिन आया। मीना ने गुल्लक तोड़ी, सिक्के गिने, और शॉल ख़रीदी।"
+    },
+    {
+      "speaker": "meena",
+      "text": "दादी, जन्मदिन मुबारक! ये मेरी गुल्लक से।"
+    },
+    {
+      "speaker": "dadi",
+      "text": "मेरी मीना! ये शॉल नहीं, तेरा प्यार है। हर दिन ओढ़ूँगी।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "उस सर्दी, दादी हर दिन वही शॉल ओढ़े, मुस्कुराती घूमतीं।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: छोटी-छोटी बचत, मिलकर बड़ा तोहफ़ा बन जाती है।"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "living_room",
+      "time": "day",
+      "cast": [
+        {
+          "id": "meena",
+          "x": 0.45,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "front",
+          "hold": "pot"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "एक सिक्का रोज़!"
+      },
+      "props": [
+        {
+          "id": "coin",
+          "x": 0.7
+        }
+      ],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "living_room",
+      "time": "evening",
+      "cast": [
+        {
+          "id": "dadi",
+          "x": 0.5,
+          "pose": "hug_self",
+          "expression": "tired",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "snow"
+      ],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "bedroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "meena",
+          "x": 0.45,
+          "pose": "stand",
+          "expression": "hopeful",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "दादी के लिए शॉल"
+      },
+      "props": [],
+      "fx": [
+        "thought_cloud"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    },
+    {
+      "line": 3,
+      "place": "living_room",
+      "time": "day",
+      "cast": [
+        {
+          "id": "papa",
+          "x": 0.62,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "left",
+          "hold": "coin"
+        },
+        {
+          "id": "meena",
+          "x": 0.32,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut",
+      "bubble": "टॉफ़ी के पैसे!",
+      "focus": "papa"
+    },
+    {
+      "line": 4,
+      "place": "bedroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "meena",
+          "x": 0.45,
+          "pose": "work",
+          "expression": "happy",
+          "facing": "front",
+          "hold": "pot"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "टन!"
+      },
+      "props": [
+        {
+          "id": "coin",
+          "x": 0.6
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 5,
+      "place": "bedroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "meena",
+          "x": 0.45,
+          "pose": "work",
+          "expression": "happy",
+          "facing": "front",
+          "hold": "pot"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "list",
+        "items": [
+          "एक दिन: एक सिक्का",
+          "एक महीना: तीस सिक्के"
+        ]
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 6,
+      "place": "city_street",
+      "time": "day",
+      "cast": [
+        {
+          "id": "meena",
+          "x": 0.4,
+          "pose": "walk",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "papa",
+          "x": 0.68,
+          "pose": "walk",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "pan_right",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "coin",
+          "x": 0.2
+        }
+      ],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 7,
+      "place": "living_room",
+      "time": "day",
+      "cast": [
+        {
+          "id": "meena",
+          "x": 0.38,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "dadi",
+          "x": 0.66,
+          "pose": "stand",
+          "expression": "surprised",
+          "facing": "left"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "जन्मदिन मुबारक!",
+      "focus": "meena"
+    },
+    {
+      "line": 8,
+      "place": "living_room",
+      "time": "day",
+      "cast": [
+        {
+          "id": "dadi",
+          "x": 0.58,
+          "pose": "hug",
+          "expression": "happy",
+          "facing": "left"
+        },
+        {
+          "id": "meena",
+          "x": 0.42,
+          "pose": "hug",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "heart_glow"
+      ],
+      "mood": "hopeful",
+      "cut": "cut",
+      "bubble": "हर दिन ओढ़ूँगी!",
+      "focus": "dadi"
+    },
+    {
+      "line": 9,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "dadi",
+          "x": 0.5,
+          "pose": "walk",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "snow",
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 10,
+      "place": "living_room",
+      "time": "day",
+      "cast": [
+        {
+          "id": "meena",
+          "x": 0.4,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        },
+        {
+          "id": "dadi",
+          "x": 0.62,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "छोटी बचत, बड़ा तोहफ़ा"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story"
+}

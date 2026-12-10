@@ -89,32 +89,6 @@
         "body": "average",
         "height": 1.0
       }
-    },
-    {
-      "id": "darbari",
-      "name": "Darbari",
-      "gender": "male",
-      "role": "courtier",
-      "voice": {
-        "parler": "Divjot, a man in his fifties, speaks in a natural Indian accent with a slightly low pitch, a lively pace and a loud, comic tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
-        "edge": "hi-IN-MadhurNeural",
-        "kokoro": "hm_omega"
-      },
-      "look": {
-        "hairStyle": "short",
-        "hair": "#2b2b2b",
-        "skin": "#c68b62",
-        "top": "#e76f51",
-        "outfit": "kurti",
-        "bottom": "#f4f1ea",
-        "accent": "#f4c430",
-        "hat": "turban",
-        "mustache": true,
-        "body": "round",
-        "height": 0.98,
-        "glasses": false,
-        "beard": false
-      }
     }
   ],
   "lines": [
@@ -263,21 +237,14 @@
       "cast": [
         {
           "id": "birbal",
-          "x": 0.2,
+          "x": 0.3,
           "pose": "point",
           "expression": "calm",
           "facing": "right"
         },
         {
           "id": "naukar",
-          "x": 0.52,
-          "pose": "stand",
-          "expression": "neutral",
-          "facing": "left"
-        },
-        {
-          "id": "darbari",
-          "x": 0.78,
+          "x": 0.68,
           "pose": "stand",
           "expression": "neutral",
           "facing": "left"

@@ -14,32 +14,6 @@
   ],
   "cast": [
     {
-      "id": "akbar",
-      "name": "Akbar",
-      "gender": "male",
-      "role": "emperor",
-      "voice": {
-        "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
-        "edge": "hi-IN-MadhurNeural",
-        "kokoro": "hm_psi"
-      },
-      "look": {
-        "hairStyle": "short",
-        "hair": "#2b2b2b",
-        "skin": "#c68b62",
-        "top": "#7b2cbf",
-        "outfit": "shirt",
-        "bottom": "#f4f1ea",
-        "accent": "#e9c46a",
-        "hat": "crown",
-        "beard": true,
-        "mustache": true,
-        "body": "round",
-        "height": 1.04,
-        "glasses": false
-      }
-    },
-    {
       "id": "birbal",
       "name": "Birbal",
       "gender": "male",
@@ -450,7 +424,7 @@
       "time": "day",
       "cast": [
         {
-          "id": "akbar",
+          "id": "garib",
           "x": 0.66,
           "pose": "cheer",
           "expression": "happy",

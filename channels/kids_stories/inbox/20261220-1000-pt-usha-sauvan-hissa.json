@@ -90,32 +90,6 @@
         "body": "average",
         "height": 1.0
       }
-    },
-    {
-      "id": "chhatra",
-      "name": "Student",
-      "gender": "female",
-      "role": "a schoolgirl",
-      "voice": {
-        "parler": "Sunita, a young girl, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
-        "edge": "hi-IN-SwaraNeural",
-        "kokoro": "hf_beta"
-      },
-      "look": {
-        "beard": false,
-        "mustache": false,
-        "glasses": false,
-        "kid": true,
-        "body": "slim",
-        "height": 1.0,
-        "hairStyle": "long",
-        "hair": "#1f1a24",
-        "skin": "#c68b62",
-        "top": "#ffd166",
-        "outfit": "kurti",
-        "bottom": "#3d405b",
-        "accent": "#e63946"
-      }
     }
   ],
   "lines": [
@@ -405,15 +379,8 @@
       "cast": [
         {
           "id": "usha",
-          "x": 0.35,
+          "x": 0.45,
           "pose": "point",
-          "expression": "happy",
-          "facing": "right"
-        },
-        {
-          "id": "chhatra",
-          "x": 0.68,
-          "pose": "walk",
           "expression": "happy",
           "facing": "right"
         }

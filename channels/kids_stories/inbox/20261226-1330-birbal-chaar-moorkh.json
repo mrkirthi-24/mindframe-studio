@@ -90,31 +90,6 @@
         "body": "slim",
         "height": 1.0
       }
-    },
-    {
-      "id": "dhoondhne_wala",
-      "name": "Dhoondhne Wala",
-      "gender": "male",
-      "role": "man searching for a lost coin under a lamp",
-      "voice": {
-        "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
-        "edge": "hi-IN-MadhurNeural",
-        "kokoro": "hm_omega"
-      },
-      "look": {
-        "beard": false,
-        "mustache": true,
-        "glasses": false,
-        "hairStyle": "short",
-        "hair": "#1f1a24",
-        "skin": "#c68b62",
-        "top": "#f2d16b",
-        "outfit": "kurti",
-        "bottom": "#3d405b",
-        "accent": "#ffb347",
-        "body": "average",
-        "height": 1.0
-      }
     }
   ],
   "lines": [
@@ -139,8 +114,8 @@
       "text": "दूसरा मिला रात को: लैंप के नीचे ज़मीन पर कुछ ढूँढता हुआ।"
     },
     {
-      "speaker": "dhoondhne_wala",
-      "text": "सिक्का तो उस अँधेरी गली में गिरा था। पर रोशनी तो यहाँ है!"
+      "speaker": "narrator",
+      "text": "वो बोला: सिक्का तो अँधेरी गली में गिरा था, पर रोशनी तो यहाँ है!"
     },
     {
       "speaker": "narrator",
@@ -285,10 +260,10 @@
       "time": "night",
       "cast": [
         {
-          "id": "dhoondhne_wala",
+          "id": "birbal",
           "x": 0.45,
-          "pose": "work",
-          "expression": "anxious",
+          "pose": "stand",
+          "expression": "surprised",
           "facing": "front"
         }
       ],
@@ -309,9 +284,9 @@
       "time": "night",
       "cast": [
         {
-          "id": "dhoondhne_wala",
+          "id": "birbal",
           "x": 0.5,
-          "pose": "point",
+          "pose": "cheer",
           "expression": "happy",
           "facing": "front"
         }
@@ -324,9 +299,7 @@
       "props": [],
       "fx": [],
       "mood": "upbeat",
-      "cut": "cut",
-      "bubble": "रोशनी तो यहाँ है!",
-      "focus": "dhoondhne_wala"
+      "cut": "cut"
     },
     {
       "line": 6,
@@ -335,21 +308,14 @@
       "cast": [
         {
           "id": "gadiwala",
-          "x": 0.25,
+          "x": 0.3,
           "pose": "stand",
           "expression": "happy",
           "facing": "right"
         },
         {
           "id": "birbal",
-          "x": 0.5,
-          "pose": "stand",
-          "expression": "happy",
-          "facing": "front"
-        },
-        {
-          "id": "dhoondhne_wala",
-          "x": 0.75,
+          "x": 0.7,
           "pose": "stand",
           "expression": "happy",
           "facing": "left"

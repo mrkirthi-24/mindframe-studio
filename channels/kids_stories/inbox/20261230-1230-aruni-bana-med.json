@@ -1,0 +1,443 @@
+{
+  "slug": "aruni-bana-med",
+  "tag": "दादी की कहानियाँ",
+  "title": "आरुणि बना मेड़! 🌧️",
+  "topic": "Story from the Mahabharata: in a storm, sage Dhaumya sends his pupil Aruni to save the ashram field; the embankment has broken and mud keeps washing away, so Aruni lies down in the gap himself and holds the water back through the night; at dawn the guru finds him and blesses him, naming him Uddalaka",
+  "question": "तुमने अपने टीचर का दिया कौन सा काम सबसे मेहनत से किया? कमेंट में बताओ!",
+  "caption": "तूफ़ानी रात, खेत की मेड़ टूटी, और नन्हा आरुणि ख़ुद मेड़ बन गया! महाभारत की एक प्यारी कहानी।",
+  "hashtags": [
+    "#aruni",
+    "#mahabharat",
+    "#kidsstories",
+    "#hindikahani",
+    "#dadikikahani"
+  ],
+  "cast": [
+    {
+      "id": "aruni",
+      "name": "Aruni",
+      "gender": "male",
+      "role": "devoted young pupil Aruni",
+      "voice": {
+        "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "kid": true,
+        "hairStyle": "short",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#ffb347",
+        "outfit": "kurti",
+        "bottom": "#3d405b",
+        "accent": "#f2d16b",
+        "body": "slim",
+        "height": 1.0
+      }
+    },
+    {
+      "id": "dhaumya",
+      "name": "Guru Dhaumya",
+      "gender": "male",
+      "role": "sage Ayoda Dhaumya, Aruni's teacher",
+      "voice": {
+        "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_psi"
+      },
+      "look": {
+        "beard": true,
+        "mustache": true,
+        "glasses": false,
+        "hairStyle": "bald",
+        "hair": "#7a7a85",
+        "skin": "#c68b62",
+        "top": "#f6f6f6",
+        "outfit": "kurti",
+        "bottom": "#f6f6f6",
+        "accent": "#f2d16b",
+        "body": "slim",
+        "height": 1.0
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "पानी रुक नहीं रहा था, तो नन्हा आरुणि ख़ुद मेड़ बन गया!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "बहुत पहले, ऋषि धौम्य के आश्रम में आरुणि नाम का एक शिष्य रहता था।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "एक रात ज़ोर की बारिश हुई। आश्रम के खेत की मेड़ टूटने लगी।"
+    },
+    {
+      "speaker": "dhaumya",
+      "text": "आरुणि, जाओ! खेत का पानी बहने से रोको।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "आरुणि ने मिट्टी डाली, पत्थर लगाए। पर पानी सब बहा ले जाता।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "तब आरुणि ख़ुद टूटी मेड़ में लेट गया, और पानी रोक लिया!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "सुबह आरुणि नहीं लौटा, तो गुरुजी उसे ढूँढते हुए खेत पहुँचे।"
+    },
+    {
+      "speaker": "dhaumya",
+      "text": "आरुणि! बेटा, कहाँ हो?"
+    },
+    {
+      "speaker": "narrator",
+      "text": "देखा, आरुणि ठंड में भीगा, मेड़ बनकर लेटा था। पानी पूरी रात रुका रहा।"
+    },
+    {
+      "speaker": "dhaumya",
+      "text": "तुम्हारी लगन सबसे बड़ी है। आज से तुम उद्दालक कहलाओगे!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: जो काम मिले, उसे पूरे दिल से करो।"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "village",
+      "time": "night",
+      "cast": [
+        {
+          "id": "aruni",
+          "x": 0.5,
+          "pose": "lie",
+          "expression": "tired",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "आरुणि बना मेड़!"
+      },
+      "props": [],
+      "fx": [
+        "rain"
+      ],
+      "mood": "tense",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "dhaumya",
+          "x": 0.62,
+          "pose": "sit",
+          "expression": "calm",
+          "facing": "left"
+        },
+        {
+          "id": "aruni",
+          "x": 0.32,
+          "pose": "sit",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "pan_right",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "ऋषि धौम्य का आश्रम"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "village",
+      "time": "night",
+      "cast": [
+        {
+          "id": "dhaumya",
+          "x": 0.5,
+          "pose": "stand",
+          "expression": "anxious",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "rain",
+        "storm_cloud"
+      ],
+      "mood": "tense",
+      "cut": "cut"
+    },
+    {
+      "line": 3,
+      "place": "village",
+      "time": "night",
+      "cast": [
+        {
+          "id": "dhaumya",
+          "x": 0.6,
+          "pose": "talk",
+          "expression": "anxious",
+          "facing": "left"
+        },
+        {
+          "id": "aruni",
+          "x": 0.3,
+          "pose": "stand",
+          "expression": "hopeful",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "rain"
+      ],
+      "mood": "tense",
+      "cut": "cut",
+      "bubble": "पानी रोको!",
+      "focus": "dhaumya"
+    },
+    {
+      "line": 4,
+      "place": "village",
+      "time": "night",
+      "cast": [
+        {
+          "id": "aruni",
+          "x": 0.5,
+          "pose": "work",
+          "expression": "tired",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "list",
+        "items": [
+          "मिट्टी: बह गई",
+          "पत्थर: बह गए"
+        ]
+      },
+      "props": [
+        {
+          "id": "rocks",
+          "x": 0.75
+        }
+      ],
+      "fx": [
+        "rain"
+      ],
+      "mood": "tense",
+      "cut": "cut"
+    },
+    {
+      "line": 5,
+      "place": "village",
+      "time": "night",
+      "cast": [
+        {
+          "id": "aruni",
+          "x": 0.5,
+          "pose": "lie",
+          "expression": "tired",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "push_in",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "ख़ुद बन गया मेड़!"
+      },
+      "props": [],
+      "fx": [
+        "rain"
+      ],
+      "mood": "tense",
+      "cut": "cut"
+    },
+    {
+      "line": 6,
+      "place": "village",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "dhaumya",
+          "x": 0.45,
+          "pose": "walk",
+          "expression": "anxious",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "pan_right",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 7,
+      "place": "village",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "dhaumya",
+          "x": 0.5,
+          "pose": "talk",
+          "expression": "anxious",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "tense",
+      "cut": "cut",
+      "bubble": "आरुणि, कहाँ हो?",
+      "focus": "dhaumya"
+    },
+    {
+      "line": 8,
+      "place": "village",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "aruni",
+          "x": 0.55,
+          "pose": "lie",
+          "expression": "tired",
+          "facing": "front"
+        },
+        {
+          "id": "dhaumya",
+          "x": 0.25,
+          "pose": "stand",
+          "expression": "surprised",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "hopeful",
+      "cut": "cut"
+    },
+    {
+      "line": 9,
+      "place": "village",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "dhaumya",
+          "x": 0.55,
+          "pose": "hug",
+          "expression": "happy",
+          "facing": "left"
+        },
+        {
+          "id": "aruni",
+          "x": 0.4,
+          "pose": "hug",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "light_rays",
+        "heart_glow"
+      ],
+      "mood": "hopeful",
+      "cut": "cut",
+      "bubble": "तुम उद्दालक हो!",
+      "focus": "dhaumya"
+    },
+    {
+      "line": 10,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "aruni",
+          "x": 0.4,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        },
+        {
+          "id": "dhaumya",
+          "x": 0.62,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "पूरे दिल से"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story",
+  "calendar": "2026-12-30 12:30"
+}

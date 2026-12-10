@@ -65,33 +65,6 @@
       }
     },
     {
-      "id": "tenali_patni",
-      "name": "Tenali's wife",
-      "gender": "female",
-      "role": "Tenali Raman's wife",
-      "voice": {
-        "parler": "Sunita, a young woman, speaks in a natural Indian accent with a moderate pitch, a lively pace and a cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
-        "edge": "hi-IN-SwaraNeural",
-        "kokoro": "hf_beta"
-      },
-      "look": {
-        "beard": false,
-        "mustache": false,
-        "glasses": false,
-        "hairStyle": "bun",
-        "hair": "#1f1a24",
-        "skin": "#c68b62",
-        "top": "#8fc28a",
-        "outfit": "saree",
-        "bottom": "#8fc28a",
-        "accent": "#ffb347",
-        "bindi": true,
-        "earrings": true,
-        "body": "average",
-        "height": 0.98
-      }
-    },
-    {
       "id": "tenali_beta",
       "name": "Tenali's son",
       "gender": "male",
@@ -128,8 +101,8 @@
       "text": "राजा के बाग़ में ख़ास बैंगन उगते थे, तोड़ना मना था।"
     },
     {
-      "speaker": "tenali_patni",
-      "text": "सुनो जी, बस एक बार वो बैंगन खाने का मन है!"
+      "speaker": "narrator",
+      "text": "तेनाली की पत्नी का बड़ा मन था, बस एक बार वो बैंगन खाने का।"
     },
     {
       "speaker": "narrator",
@@ -241,18 +214,11 @@
       "time": "evening",
       "cast": [
         {
-          "id": "tenali_patni",
-          "x": 0.62,
-          "pose": "talk",
-          "expression": "hopeful",
-          "facing": "left"
-        },
-        {
           "id": "tenali",
-          "x": 0.3,
+          "x": 0.45,
           "pose": "stand",
           "expression": "anxious",
-          "facing": "right"
+          "facing": "front"
         }
       ],
       "shot": "medium",
@@ -263,9 +229,7 @@
       "props": [],
       "fx": [],
       "mood": "calm",
-      "cut": "cut",
-      "bubble": "बस एक बार!",
-      "focus": "tenali_patni"
+      "cut": "cut"
     },
     {
       "line": 3,
@@ -506,7 +470,7 @@
           "facing": "front"
         },
         {
-          "id": "tenali_patni",
+          "id": "tenali_beta",
           "x": 0.64,
           "pose": "cheer",
           "expression": "happy",

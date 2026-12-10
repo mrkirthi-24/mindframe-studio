@@ -1,0 +1,479 @@
+{
+  "slug": "naya-dost-nayi-bhasha",
+  "tag": "स्कूल की कहानी",
+  "title": "वणक्कम, नया दोस्त! 👋",
+  "topic": "Original school story: Karthik joins Golu's class from Tamil Nadu and speaks little Hindi, so he sits alone; Golu teaches him Hindi words and Karthik teaches Golu Tamil ones (vanakkam = hello, nandri = thank you); they become best friends; message: a new language is a new friend",
+  "question": "तुम कौन-कौन सी भाषा में 'नमस्ते' कह सकते हो? कमेंट में लिखो!",
+  "caption": "क्लास में आया नया दोस्त कार्तिक, जिसे हिंदी कम आती थी। गोलू ने उसे हिंदी सिखाई, और बदले में सीखा, वणक्कम!",
+  "hashtags": [
+    "#friendship",
+    "#tamil",
+    "#kidsstories",
+    "#hindikahani",
+    "#schoolstory"
+  ],
+  "cast": [
+    {
+      "id": "golu",
+      "name": "Golu",
+      "gender": "male",
+      "role": "schoolboy, about 9",
+      "voice": {
+        "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "kid": true,
+        "body": "round",
+        "height": 1.0,
+        "hairStyle": "curly",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#7aa6e0",
+        "outfit": "shirt",
+        "bottom": "#3d405b",
+        "accent": "#f4c430"
+      }
+    },
+    {
+      "id": "karthik",
+      "name": "Karthik",
+      "gender": "male",
+      "role": "new classmate from Tamil Nadu",
+      "voice": {
+        "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "kid": true,
+        "hairStyle": "short",
+        "hair": "#1f1a24",
+        "skin": "#8a5a3c",
+        "top": "#f2d16b",
+        "outfit": "tee",
+        "bottom": "#3d405b",
+        "accent": "#f2d16b",
+        "body": "slim",
+        "height": 1.0
+      }
+    },
+    {
+      "id": "madam",
+      "name": "Madam",
+      "gender": "female",
+      "role": "class teacher",
+      "voice": {
+        "parler": "Sunita, a young woman, speaks in a natural Indian accent with a moderate pitch, a lively pace and a cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-SwaraNeural",
+        "kokoro": "hf_beta"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "hairStyle": "bun",
+        "hair": "#1f1a24",
+        "skin": "#d9a066",
+        "top": "#9b8ce0",
+        "outfit": "kurti",
+        "bottom": "#3d405b",
+        "accent": "#f4c430",
+        "earrings": true,
+        "body": "slim",
+        "height": 1.0
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "गोलू ने बोला नमस्ते, नया दोस्त बोला वणक्कम! फिर क्या हुआ?"
+    },
+    {
+      "speaker": "madam",
+      "text": "बच्चो, ये है कार्तिक। तमिलनाडु से आया है।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "कार्तिक को हिंदी कम आती थी। लंच में वो अकेला बैठा रहता।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "गोलू से रहा नहीं गया। वो अपना टिफ़िन लेकर उसके पास जा बैठा।"
+    },
+    {
+      "speaker": "golu",
+      "text": "तुम मुझे तमिल सिखाओ, मैं तुम्हें हिंदी! पक्का?"
+    },
+    {
+      "speaker": "karthik",
+      "text": "पक्का! तमिल में हैलो को कहते हैं, वणक्कम!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "और धन्यवाद को? नन्द्री! गोलू ने झट से याद कर लिया।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "बदले में कार्तिक ने सीखा: दोस्त, मज़ा, और गोलू का पसंदीदा शब्द, समोसा!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "कुछ हफ़्तों में दोनों आधी हिंदी, आधी तमिल में बातें करने लगे!"
+    },
+    {
+      "speaker": "karthik",
+      "text": "नन्द्री, गोलू! तुम मेरे सबसे अच्छे दोस्त हो।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: हर नई भाषा, एक नया दोस्त लेकर आती है।"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.35,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "karthik",
+          "x": 0.65,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "वणक्कम, दोस्त!"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "madam",
+          "x": 0.62,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "left"
+        },
+        {
+          "id": "karthik",
+          "x": 0.32,
+          "pose": "stand",
+          "expression": "anxious",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut",
+      "bubble": "ये है कार्तिक!",
+      "focus": "madam"
+    },
+    {
+      "line": 2,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "karthik",
+          "x": 0.5,
+          "pose": "sit",
+          "expression": "sad",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "sad",
+      "cut": "cut"
+    },
+    {
+      "line": 3,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.38,
+          "pose": "sit",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "karthik",
+          "x": 0.62,
+          "pose": "sit",
+          "expression": "surprised",
+          "facing": "left"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "hopeful",
+      "cut": "cut"
+    },
+    {
+      "line": 4,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.4,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "karthik",
+          "x": 0.66,
+          "pose": "sit",
+          "expression": "hopeful",
+          "facing": "left"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "सौदा पक्का?",
+      "focus": "golu"
+    },
+    {
+      "line": 5,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "karthik",
+          "x": 0.55,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "stat",
+        "text": "हैलो",
+        "items": [
+          "वणक्कम"
+        ]
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "वणक्कम!",
+      "focus": "karthik"
+    },
+    {
+      "line": 6,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.45,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "stat",
+        "text": "धन्यवाद",
+        "items": [
+          "नन्द्री"
+        ]
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 7,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "karthik",
+          "x": 0.45,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "list",
+        "items": [
+          "दोस्त",
+          "मज़ा",
+          "समोसा!"
+        ]
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 8,
+      "place": "park",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.38,
+          "pose": "walk",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "karthik",
+          "x": 0.62,
+          "pose": "walk",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "pan_right",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 9,
+      "place": "park",
+      "time": "day",
+      "cast": [
+        {
+          "id": "karthik",
+          "x": 0.58,
+          "pose": "hug",
+          "expression": "happy",
+          "facing": "left"
+        },
+        {
+          "id": "golu",
+          "x": 0.42,
+          "pose": "hug",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "heart_glow"
+      ],
+      "mood": "hopeful",
+      "cut": "cut",
+      "bubble": "नन्द्री, दोस्त!",
+      "focus": "karthik"
+    },
+    {
+      "line": 10,
+      "place": "park",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.4,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        },
+        {
+          "id": "karthik",
+          "x": 0.62,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "नई भाषा, नया दोस्त"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story"
+}

@@ -1,0 +1,418 @@
+{
+  "slug": "bachendri-pal-everest",
+  "tag": "सच्ची कहानी",
+  "title": "एवरेस्ट पर पहली भारतीय महिला 🏔️",
+  "topic": "True story: Bachendri Pal grew up in a village in the Garhwal hills of Uttarakhand and climbed her first peak at about twelve on a school outing; on 23 May 1984 she became the first Indian woman to reach the top of Mount Everest; earlier on that expedition a snowslide hit her camp at night but she kept going; she then trained many young climbers",
+  "question": "तुम कौन सा पहाड़ या ऊँची जगह देखना चाहते हो? कमेंट में बताओ!",
+  "caption": "गाँव की एक लड़की जिसने बारह साल की उम्र में पहली चोटी चढ़ी, और फिर एवरेस्ट पर तिरंगा पहुँचाया। (स्रोत: Britannica, Tata Steel Adventure Foundation)",
+  "hashtags": [
+    "#bachendripal",
+    "#everest",
+    "#truestory",
+    "#kidsstories",
+    "#hindikahani"
+  ],
+  "cast": [
+    {
+      "id": "bachendri_kid",
+      "name": "Bachendri",
+      "gender": "female",
+      "role": "young Bachendri Pal, about twelve",
+      "voice": {
+        "parler": "Sunita, a young girl, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-SwaraNeural",
+        "kokoro": "hf_beta"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "kid": true,
+        "hairStyle": "bob",
+        "hair": "#1f1a24",
+        "skin": "#a66e4a",
+        "top": "#d1495b",
+        "outfit": "kurti",
+        "bottom": "#4d5b8a",
+        "accent": "#ffb347",
+        "body": "slim",
+        "height": 1.0
+      }
+    },
+    {
+      "id": "bachendri",
+      "name": "Bachendri Pal",
+      "gender": "female",
+      "role": "mountaineer Bachendri Pal in climbing gear",
+      "voice": {
+        "parler": "Sunita, a young woman, speaks in a natural Indian accent with a moderate pitch, a lively pace and a cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-SwaraNeural",
+        "kokoro": "hf_beta"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "hairStyle": "bob",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#e07a2e",
+        "outfit": "tee",
+        "bottom": "#3d405b",
+        "accent": "#ffb347",
+        "bindi": false,
+        "earrings": false,
+        "body": "average",
+        "height": 0.98
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "दुनिया की सबसे ऊँची चोटी पर, पहली भारतीय महिला! उनका नाम था बछेंद्री पाल।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "उत्तराखंड के पहाड़ों में एक छोटा-सा गाँव। वहीं बड़ी हुई बछेंद्री।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "क़रीब बारह साल की उम्र में, स्कूल की सैर पर उसने अपनी पहली चोटी चढ़ी।"
+    },
+    {
+      "speaker": "bachendri_kid",
+      "text": "एक दिन मैं सबसे ऊँची चोटी पर जाऊँगी!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "बड़ी होकर उन्होंने पहाड़ चढ़ने की ट्रेनिंग ली। रोज़ कड़ी मेहनत।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "उन्नीस सौ चौरासी में वो एवरेस्ट की टीम में चुनी गईं।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "रास्ते में एक रात बर्फ़ खिसकी, और कैंप पर गिरी। पर बछेंद्री ने हिम्मत नहीं छोड़ी।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "तेईस मई, उन्नीस सौ चौरासी। बछेंद्री पाल एवरेस्ट की चोटी पर पहुँचीं!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "फिर उन्होंने सैकड़ों नौजवानों को पहाड़ चढ़ना सिखाया।"
+    },
+    {
+      "speaker": "bachendri",
+      "text": "चोटी कितनी भी ऊँची हो, एक-एक क़दम से ही चढ़ी जाती है।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: गाँव छोटा हो सकता है, सपना नहीं।"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "mountain",
+      "time": "day",
+      "cast": [
+        {
+          "id": "bachendri",
+          "x": 0.45,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "एवरेस्ट की चोटी पर!"
+      },
+      "props": [],
+      "fx": [
+        "snow"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "bachendri_kid",
+          "x": 0.45,
+          "pose": "walk",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "pan_right",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "गढ़वाल, उत्तराखंड"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "mountain",
+      "time": "day",
+      "cast": [
+        {
+          "id": "bachendri_kid",
+          "x": 0.45,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "stat",
+        "text": "पहली चोटी",
+        "items": [
+          "12 साल की उम्र"
+        ]
+      },
+      "props": [],
+      "fx": [
+        "light_rays"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    },
+    {
+      "line": 3,
+      "place": "mountain",
+      "time": "day",
+      "cast": [
+        {
+          "id": "bachendri_kid",
+          "x": 0.5,
+          "pose": "point",
+          "expression": "hopeful",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut",
+      "bubble": "सबसे ऊँची चोटी!",
+      "focus": "bachendri_kid"
+    },
+    {
+      "line": 4,
+      "place": "mountain",
+      "time": "day",
+      "cast": [
+        {
+          "id": "bachendri",
+          "x": 0.45,
+          "pose": "walk",
+          "expression": "tired",
+          "facing": "right",
+          "hold": "rope"
+        }
+      ],
+      "shot": "medium",
+      "move": "pan_right",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "snow"
+      ],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 5,
+      "place": "mountain",
+      "time": "day",
+      "cast": [
+        {
+          "id": "bachendri",
+          "x": 0.45,
+          "pose": "stand",
+          "expression": "hopeful",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "एवरेस्ट टीम में!"
+      },
+      "props": [],
+      "fx": [
+        "snow"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    },
+    {
+      "line": 6,
+      "place": "mountain",
+      "time": "night",
+      "cast": [
+        {
+          "id": "bachendri",
+          "x": 0.5,
+          "pose": "stand",
+          "expression": "anxious",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "हिम्मत नहीं छोड़ी"
+      },
+      "props": [],
+      "fx": [
+        "snow",
+        "storm_cloud"
+      ],
+      "mood": "tense",
+      "cut": "cut"
+    },
+    {
+      "line": 7,
+      "place": "mountain",
+      "time": "day",
+      "cast": [
+        {
+          "id": "bachendri",
+          "x": 0.5,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "stat",
+        "text": "एवरेस्ट पर",
+        "items": [
+          "23 मई 1984"
+        ]
+      },
+      "props": [],
+      "fx": [
+        "sparkles",
+        "light_rays"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 8,
+      "place": "mountain",
+      "time": "day",
+      "cast": [
+        {
+          "id": "bachendri",
+          "x": 0.35,
+          "pose": "point",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "bachendri_kid",
+          "x": 0.65,
+          "pose": "walk",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "सैकड़ों को सिखाया"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "hopeful",
+      "cut": "cut"
+    },
+    {
+      "line": 9,
+      "place": "mountain",
+      "time": "day",
+      "cast": [
+        {
+          "id": "bachendri",
+          "x": 0.5,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "hopeful",
+      "cut": "cut",
+      "bubble": "एक-एक क़दम!",
+      "focus": "bachendri"
+    },
+    {
+      "line": 10,
+      "place": "mountain",
+      "time": "day",
+      "cast": [
+        {
+          "id": "bachendri",
+          "x": 0.5,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "सपना बड़ा रखो"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story"
+}

@@ -1,0 +1,497 @@
+{
+  "slug": "daud-me-ruka-golu",
+  "tag": "स्कूल की कहानी",
+  "title": "दौड़ में रुका गोलू 🏁",
+  "topic": "Original school story: on sports day Golu is leading the race when his friend Lal trips and falls behind him; Golu stops, helps him up, and they finish last, together; the whole school claps louder for them than for the winner; message: being kind matters more than coming first",
+  "question": "तुम गोलू की जगह होते, तो क्या करते? कमेंट में बताओ!",
+  "caption": "गोलू दौड़ में सबसे आगे था। तभी पीछे उसका दोस्त गिर पड़ा। गोलू ने जो किया, उस पर पूरा स्कूल खड़े होकर तालियाँ बजाने लगा।",
+  "hashtags": [
+    "#sportsday",
+    "#kindness",
+    "#kidsstories",
+    "#hindikahani",
+    "#schoolstory"
+  ],
+  "cast": [
+    {
+      "id": "golu",
+      "name": "Golu",
+      "gender": "male",
+      "role": "schoolboy, about 9",
+      "voice": {
+        "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "kid": true,
+        "body": "round",
+        "height": 1.0,
+        "hairStyle": "curly",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#7aa6e0",
+        "outfit": "shirt",
+        "bottom": "#3d405b",
+        "accent": "#f4c430"
+      }
+    },
+    {
+      "id": "lal",
+      "name": "Lal Bahadur",
+      "gender": "male",
+      "role": "Golu's friend",
+      "voice": {
+        "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "kid": true,
+        "hairStyle": "short",
+        "hair": "#1f1a24",
+        "skin": "#b07850",
+        "top": "#f4f1ea",
+        "outfit": "kurti",
+        "bottom": "#f4f1ea",
+        "accent": "#2a9d8f",
+        "body": "slim",
+        "height": 1.0,
+        "glasses": false,
+        "beard": false,
+        "mustache": false
+      }
+    },
+    {
+      "id": "coach",
+      "name": "Coach",
+      "gender": "male",
+      "role": "school sports teacher",
+      "voice": {
+        "parler": "Divjot, a man in his fifties, speaks in a natural Indian accent with a slightly low pitch, a lively pace and a loud, comic tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "hairStyle": "receding",
+        "hair": "#5a5a5a",
+        "skin": "#c68b62",
+        "top": "#2a9d8f",
+        "outfit": "tee",
+        "bottom": "#3d405b",
+        "accent": "#f1faee",
+        "mustache": true,
+        "body": "round",
+        "height": 1.02,
+        "glasses": false,
+        "beard": false
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "गोलू जीत सकता था। पर वो बीच दौड़ में रुक गया!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "स्कूल का स्पोर्ट्स डे। सौ मीटर की दौड़, और गोलू पूरी तैयारी में!"
+    },
+    {
+      "speaker": "coach",
+      "text": "तैयार! एक... दो... तीन!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "गोलू तीर की तरह भागा। सबसे आगे!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "तभी पीछे से आवाज़ आई। उसका दोस्त लाल गिर पड़ा था।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "जीत सामने थी। पर गोलू मुड़ा, और वापस दौड़ा।"
+    },
+    {
+      "speaker": "golu",
+      "text": "लाल, उठो! चलो, साथ चलते हैं।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "दोनों कंधे से कंधा मिलाकर, धीरे-धीरे फ़िनिश लाइन तक पहुँचे। सबसे आख़िर में।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "पर पूरे स्कूल ने खड़े होकर, सबसे ज़ोर की तालियाँ उन्हीं के लिए बजाईं!"
+    },
+    {
+      "speaker": "coach",
+      "text": "आज के असली विजेता, गोलू और लाल!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: पहले आना अच्छा है, पर साथ आना उससे भी अच्छा।"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "cricket_ground",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.5,
+          "pose": "stand",
+          "expression": "anxious",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "गोलू रुका क्यों?"
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "speed_lines"
+      ],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "cricket_ground",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.35,
+          "pose": "stand",
+          "expression": "hopeful",
+          "facing": "right"
+        },
+        {
+          "id": "lal",
+          "x": 0.62,
+          "pose": "stand",
+          "expression": "hopeful",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "stat",
+        "text": "स्पोर्ट्स डे",
+        "items": [
+          "100 मीटर"
+        ]
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "cricket_ground",
+      "time": "day",
+      "cast": [
+        {
+          "id": "coach",
+          "x": 0.5,
+          "pose": "point",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "tense",
+      "cut": "cut",
+      "bubble": "एक, दो, तीन!",
+      "focus": "coach"
+    },
+    {
+      "line": 3,
+      "place": "cricket_ground",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.62,
+          "pose": "walk",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "lal",
+          "x": 0.35,
+          "pose": "walk",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "pan_right",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "speed_lines"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 4,
+      "place": "cricket_ground",
+      "time": "day",
+      "cast": [
+        {
+          "id": "lal",
+          "x": 0.4,
+          "pose": "sit",
+          "expression": "sad",
+          "facing": "front"
+        },
+        {
+          "id": "golu",
+          "x": 0.72,
+          "pose": "stand",
+          "expression": "surprised",
+          "facing": "left"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "dust"
+      ],
+      "mood": "tense",
+      "cut": "cut"
+    },
+    {
+      "line": 5,
+      "place": "cricket_ground",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.55,
+          "pose": "walk",
+          "expression": "hopeful",
+          "facing": "left"
+        }
+      ],
+      "shot": "close",
+      "move": "push_in",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "गोलू वापस मुड़ा!"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "hopeful",
+      "cut": "cut"
+    },
+    {
+      "line": 6,
+      "place": "cricket_ground",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.45,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "left"
+        },
+        {
+          "id": "lal",
+          "x": 0.62,
+          "pose": "sit",
+          "expression": "sad",
+          "facing": "left"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "hopeful",
+      "cut": "cut",
+      "bubble": "साथ चलते हैं!",
+      "focus": "golu"
+    },
+    {
+      "line": 7,
+      "place": "cricket_ground",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.42,
+          "pose": "hug",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "lal",
+          "x": 0.58,
+          "pose": "hug",
+          "expression": "tired",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "pan_right",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "chalk_line",
+          "x": 0.8
+        }
+      ],
+      "fx": [],
+      "mood": "hopeful",
+      "cut": "cut"
+    },
+    {
+      "line": 8,
+      "place": "cricket_ground",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.4,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        },
+        {
+          "id": "lal",
+          "x": 0.6,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 9,
+      "place": "cricket_ground",
+      "time": "day",
+      "cast": [
+        {
+          "id": "coach",
+          "x": 0.5,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "trophy",
+          "x": 0.75
+        }
+      ],
+      "fx": [
+        "heart_glow"
+      ],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "असली विजेता!",
+      "focus": "coach"
+    },
+    {
+      "line": 10,
+      "place": "cricket_ground",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.4,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        },
+        {
+          "id": "lal",
+          "x": 0.62,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "साथ आना, सबसे अच्छा"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story"
+}
