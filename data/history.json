@@ -3191,6 +3191,35 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-2137-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2137-kahani",
+      "status": "queued",
+      "created": "2026-12-10T21:42:28+00:00",
+      "title": "उड़न सिख की दौड़ 🏃",
+      "topic": "True story, running only: Milkha Singh trained hard in the Indian Army; in 1958 he won gold in the 440 yards at the Commonwealth Games, the first individual athletics gold for independent India there; at the 1960 Rome Olympics he came fourth in the 400 m, just behind the medals; he came to be known everywhere as the 'Flying Sikh'",
+      "hook": "इतना तेज़ दौड़ते कि लोग कहते, ये दौड़ते नहीं, उड़ते हैं!",
+      "cast": [
+        "milkha",
+        "coach"
+      ],
+      "style": "kahani",
+      "seconds": 55.3,
+      "voice": "gemini",
+      "judge_score": 4.0,
+      "writer": "inbox",
+      "script_file": "20261231-1230-milkha-udan-sikh.json",
+      "director": "script",
+      "calendar": "2026-12-31 12:30",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#milkhasingh",
+        "#flyingsikh",
+        "#truestory",
+        "#kidsstories"
+      ]
     }
   ]
 }
