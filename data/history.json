@@ -2106,6 +2106,35 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-1502-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1502-kahani",
+      "status": "queued",
+      "created": "2026-12-10T15:07:57+00:00",
+      "title": "ख़ाली गमले वाली बच्ची 🪴",
+      "topic": "Folk tale (The Empty Pot), retold in an Indian kingdom: an old king with no heir gives every child a seed; whoever grows the most beautiful plant in six months will be the next ruler; honest Bindu's seed never sprouts and she brings an empty pot; the king had boiled every seed, so only she told the truth",
+      "hook": "सबके गमलों में सुंदर फूल... और एक बच्ची का गमला ख़ाली!",
+      "cast": [
+        "budha_raja",
+        "bindu"
+      ],
+      "style": "kahani",
+      "seconds": 59.9,
+      "voice": "gemini",
+      "judge_score": 4.0,
+      "writer": "inbox",
+      "script_file": "20261221-2100-khali-gamla.json",
+      "director": "script",
+      "calendar": null,
+      "label": "दादी की कहानियाँ",
+      "hashtags": [
+        "#emptypot",
+        "#honesty",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
