@@ -1177,6 +1177,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-0800-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-0800-kahani",
+      "status": "queued",
+      "created": "2026-12-10T08:05:30+00:00",
+      "title": "सड़क की बत्ती में पढ़ने वाला लड़का 💡",
+      "topic": "Ishwar Chandra Vidyasagar: born in Birsingha village, went to Calcutta at nine to study; the family could not afford a lamp so he studied under a street light; the Sanskrit College gave him the title Vidyasagar (ocean of knowledge); he later set up a girls' school",
+      "hook": "घर में लैंप नहीं... तो ये बच्चा सड़क की बत्ती के नीचे पढ़ता था!",
+      "cast": [
+        "ishwar",
+        "vidyasagar",
+        "chhatra"
+      ],
+      "style": "kahani",
+      "seconds": 49.2,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261215-1630-sadak-ki-batti.json",
+      "director": "script",
+      "calendar": null,
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#vidyasagar",
+        "#truestory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
