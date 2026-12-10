@@ -3043,6 +3043,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-2050-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2050-kahani",
+      "status": "queued",
+      "created": "2026-12-10T20:57:36+00:00",
+      "title": "बुढ़िया का एक सिक्का 🪙",
+      "topic": "Folk tale: a king collects gifts to build a well for a drought-hit village; rich merchants give big bags of gold loudly; a poor old woman gives one coin, all she has; the king says hers is the biggest gift, because she gave everything she had",
+      "hook": "सोने की थैलियों के बीच, एक बुढ़िया का एक सिक्का सबसे बड़ा निकला!",
+      "cast": [
+        "budha_raja",
+        "budhiya",
+        "seth"
+      ],
+      "style": "kahani",
+      "seconds": 60.5,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20261229-2100-budhiya-ka-ek-sikka.json",
+      "director": "script",
+      "calendar": null,
+      "label": "दादी की कहानियाँ",
+      "hashtags": [
+        "#kindness",
+        "#moralstory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
