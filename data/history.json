@@ -1638,6 +1638,36 @@
         "#truestory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-1254-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1254-kahani",
+      "status": "queued",
+      "created": "2026-12-10T12:59:44+00:00",
+      "title": "तेनाली राम और धरती का स्वर्ग 🌳",
+      "topic": "Tenali Raman classic: King Krishnadevaraya asks Tenali to find heaven; Tenali asks for two months and gold coins; courtiers say he is wasting the money; Tenali brings the king to dry land he turned green with trees, gardens and fields: this is heaven on earth",
+      "hook": "राजा ने हुक्म दिया: तेनाली, जाओ... स्वर्ग ढूँढकर लाओ!",
+      "cast": [
+        "tenali",
+        "raja",
+        "darbari"
+      ],
+      "style": "kahani",
+      "seconds": 62.5,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261218-1630-tenali-dharti-ka-swarg.json",
+      "director": "script",
+      "calendar": null,
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#tenaliraman",
+        "#tenaliram",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
