@@ -3102,6 +3102,35 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-2108-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2108-kahani",
+      "status": "queued",
+      "created": "2026-12-10T21:14:05+00:00",
+      "title": "साइकिल पर रॉकेट! 🚀",
+      "topic": "True story: India's first rocket launch on 21 November 1963 from Thumba, a fishing village near Thiruvananthapuram, Kerala; led by Vikram Sarabhai, with young engineers including A. P. J. Abdul Kalam; rocket parts were carried on bicycles and a bullock cart, and a local church served as the office",
+      "hook": "भारत का पहला रॉकेट, साइकिल पर बैठकर लॉन्च पैड पहुँचा!",
+      "cast": [
+        "sarabhai",
+        "kalam"
+      ],
+      "style": "kahani",
+      "seconds": 59.5,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20261230-1630-thumba-cycle-par-rocket.json",
+      "director": "script",
+      "calendar": null,
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#isro",
+        "#thumba",
+        "#truestory",
+        "#kidsstories"
+      ]
     }
   ]
 }
