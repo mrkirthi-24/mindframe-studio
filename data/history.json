@@ -1698,6 +1698,36 @@
         "#moralstory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-1313-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1313-kahani",
+      "status": "queued",
+      "created": "2026-12-10T13:20:00+00:00",
+      "title": "तेनाली राम और घमंडी पंडित 📜",
+      "topic": "Classic Tenali Raman tale: a proud scholar challenges Krishnadevaraya's court to debate; Tenali brings a silk-wrapped 'book' called Tilakashtha Mahisha Bandhana; the scholar, who has never heard of it, flees overnight; it was dry sesame stalks and a buffalo rope",
+      "hook": "एक ऐसी किताब, जिसका नाम सुनकर बड़ा पंडित भाग गया!",
+      "cast": [
+        "tenali",
+        "raja",
+        "ghamandi_pandit"
+      ],
+      "style": "kahani",
+      "seconds": 61.7,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20261218-2100-tenali-pandit-ka-ghamand.json",
+      "director": "script",
+      "calendar": null,
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#tenaliraman",
+        "#tenaliram",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
