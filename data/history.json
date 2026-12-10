@@ -2955,6 +2955,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-2014-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2014-kahani",
+      "status": "queued",
+      "created": "2026-12-10T20:20:39+00:00",
+      "title": "जासूस चिंटू और ग़ायब चाबी 🔑",
+      "topic": "Original home mystery (Jasoos Chintu series): Papa's scooter key goes missing; Chintu retraces Papa's steps: he came home with milk packets, the key was in the same hand, then he put the milk in the fridge; the key is found in the fridge next to the milk",
+      "hook": "पापा की चाबी ग़ायब! और मिली ऐसी जगह, जो कोई सोच न सके!",
+      "cast": [
+        "chintu",
+        "papa",
+        "mummy"
+      ],
+      "style": "kahani",
+      "seconds": 57.3,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20261229-1230-chintu-gum-hui-chabi.json",
+      "director": "script",
+      "calendar": "2026-12-29 12:30",
+      "label": "घर की कहानी",
+      "hashtags": [
+        "#jasooschintu",
+        "#mysterystory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
