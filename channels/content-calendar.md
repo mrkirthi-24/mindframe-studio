@@ -3,7 +3,9 @@
 Home: artifact (https://claude.ai/artifact/Th9TBqif4LzLde7rSiS3ew, slug d828907b-3e3e-476c-a40e-10d38f3e6738)
 
 Platforms for every row: YouTube Shorts + Instagram Reels + Facebook Reels, same time (IST). Path for every row: Video (studio render), no Canva.
-Rules and reasons: [GROWTH_PLAYBOOK.md](GROWTH_PLAYBOOK.md). SEQUEL slots are filled 2 days ahead with a copy of the week's best-performing shape. From Jan 13 a third daily slot (16:30) starts.
+Rules and reasons: [GROWTH_PLAYBOOK.md](GROWTH_PLAYBOOK.md). SEQUEL slots are filled 2 days ahead with a copy of the week's best-performing shape. The page posts 4 a day (channels/kids_stories/channel.yaml); rows below are the planned ones, the other slots take the next inbox script.
+
+**Festival specials (owner, 2026-12-10):** every festival in `/Users/apple/Documents/Festival Posters/festivals.json` gets a special video posted the DAY BEFORE the festival, in that day's 19:30 slot (script carries `"calendar": "<eve> 19:30"`); a row already in that slot moves to 21:00 on weekdays. Next ones: Christmas → Dec 24, New Year → Dec 31, Lohri (Jan 13, date estimated) → Jan 12, Makar Sankranti & Pongal (Jan 14) → Jan 13, Republic Day (Jan 26) → Jan 25.
 
 Published since last run: 0 (accounts being set up; first slot Dec 9 19:30)  
 Scheduled: 0 (posting tokens not set up)  
@@ -42,21 +44,23 @@ Gap starting: Jan 13 2027
 | 2026-12-23 | Wed | 12:30 | Kids | NEW original: नानी की रेलगाड़ी | घर की कहानी | make by Dec 22 |
 | 2026-12-23 | Wed | 19:30 | Kids | NEW बीरबल फ़ाइल्स (production picks a classic) | बीरबल फ़ाइल्स | make by Dec 22 |
 | 2026-12-24 | Thu | 12:30 | Kids | NEW बूढ़ों की बुद्धि (folk tale: the king who sent the old away) | दादी की कहानियाँ | make by Dec 23 |
-| 2026-12-24 | Thu | 19:30 | Kids | NEW मूर्खों की सूची | बीरबल फ़ाइल्स | make by Dec 23 |
+| 2026-12-24 | Thu | 19:30 | Kids | 🎄 FESTIVAL SPECIAL (Christmas eve): NEW original: गोलू का सीक्रेट सांता (handmade gift) | स्कूल की कहानी | make by Dec 23 |
+| 2026-12-24 | Thu | 21:00 | Kids | NEW मूर्खों की सूची (moved for the Christmas special) | बीरबल फ़ाइल्स | make by Dec 23 |
 | 2026-12-25 | Fri | 10:00 | Kids | NEW ध्यानचंद: चाँद की रोशनी में प्रैक्टिस | सच्चे हीरो | make by Dec 24 |
-| 2026-12-25 | Fri | 19:30 | Kids | NEW तेनाली राम और बिल्ली | तेनाली | make by Dec 24 |
+| 2026-12-25 | Fri | 19:30 | Kids | NEW तेनाली राम और रसगुल्ले की जड़ (was: बिल्ली; the engine draws no animals) | तेनाली | make by Dec 24 |
 | 2026-12-26 | Sat | 10:00 | Kids | NEW ईमानदार व्यापारी (Jataka, human tale) | दादी की कहानियाँ | make by Dec 25 |
-| 2026-12-26 | Sat | 19:30 | Kids | NEW रेत और चीनी | बीरबल फ़ाइल्स | make by Dec 25 |
+| 2026-12-26 | Sat | 19:30 | Kids | NEW ख़ुशबू की क़ीमत (was: रेत और चीनी; its ants can't be drawn) | बीरबल फ़ाइल्स | make by Dec 25 |
 | 2026-12-27 | Sun | 10:00 | Kids | NEW विश्वनाथन आनंद: माँ से सीखा शतरंज | सच्चे हीरो | make by Dec 26 |
 | 2026-12-27 | Sun | 19:30 | Kids | NEW कुएँ का पानी किसका? | बीरबल फ़ाइल्स | make by Dec 26 |
-| 2026-12-28 | Mon | 12:30 | Kids | NEW हवाई महल (Panchatantra human tale: the dreaming Brahmin) | दादी की कहानियाँ | make by Dec 27 |
+| 2026-12-28 | Mon | 12:30 | Kids | NEW पत्थर का सूप (was: हवाई महल, same shape as शेख़चिल्ली के सपने) | दादी की कहानियाँ | make by Dec 27 |
 | 2026-12-28 | Mon | 19:30 | Kids | NEW आसमान में कितने तारे? | बीरबल फ़ाइल्स | make by Dec 27 |
 | 2026-12-29 | Tue | 12:30 | Kids | SEQUEL slot: copy the week's top video's shape | sequel | make by Dec 28 |
 | 2026-12-29 | Tue | 19:30 | Kids | NEW शेख़चिल्ली #2 | शेख़चिल्ली | make by Dec 28 |
-| 2026-12-30 | Wed | 12:30 | Kids | NEW एकलव्य की लगन | दादी की कहानियाँ | make by Dec 29 |
+| 2026-12-30 | Wed | 12:30 | Kids | NEW आरुणि बना मेड़ (was: एकलव्य; its thumb ending breaks NICHE.md) | दादी की कहानियाँ | make by Dec 29 |
 | 2026-12-30 | Wed | 19:30 | Kids | SEQUEL slot: best Birbal shape | sequel | make by Dec 29 |
 | 2026-12-31 | Thu | 12:30 | Kids | NEW मिल्खा सिंह की दौड़ (gentle, running only) | सच्चे हीरो | make by Dec 30 |
-| 2026-12-31 | Thu | 19:30 | Kids | NEW तेनाली राम और घोड़ा | तेनाली | make by Dec 30 |
+| 2026-12-31 | Thu | 19:30 | Kids | 🎆 FESTIVAL SPECIAL (New Year eve): NEW original: नए साल का एक छोटा वादा | घर की कहानी | make by Dec 30 |
+| 2026-12-31 | Thu | 21:00 | Kids | NEW तेनाली राम की चित्रकारी (was: तेनाली राम और घोड़ा at 19:30; no horses in the engine) | तेनाली | make by Dec 30 |
 | 2027-01-01 | Fri | 10:00 | Kids | NEW original: टिफ़िन वाला दोस्त (sharing) | स्कूल की कहानी | make by Dec 31 |
 | 2027-01-01 | Fri | 19:30 | Kids | NEW बीरबल फ़ाइल्स (production picks a classic) | बीरबल फ़ाइल्स | make by Dec 31 |
 | 2027-01-02 | Sat | 10:00 | Kids | NEW चतुर किसान और लालची साहूकार (folk tale) | दादी की कहानियाँ | make by Jan 01 |
@@ -77,7 +81,10 @@ Gap starting: Jan 13 2027
 | 2027-01-09 | Sat | 19:30 | Kids | NEW बीरबल फ़ाइल्स | बीरबल फ़ाइल्स | make by Jan 08 |
 | 2027-01-10 | Sun | 10:00 | Kids | NEW original: गुल्लक और नई साइकिल (saving) | घर की कहानी | make by Jan 09 |
 | 2027-01-10 | Sun | 19:30 | Kids | NEW शेख़चिल्ली #3 | शेख़चिल्ली | make by Jan 09 |
-| 2027-01-11 | Mon | 12:30 | Kids | NEW original: सबसे ऊँची पतंग (Lohri/Sankranti eve) | गाँव की कहानी | make by Jan 10 |
+| 2027-01-11 | Mon | 12:30 | Kids | NEW original (writer picks; the kite story moved to the Jan 13 Sankranti special) | गाँव की कहानी | make by Jan 10 |
 | 2027-01-11 | Mon | 19:30 | Kids | NEW बीरबल फ़ाइल्स | बीरबल फ़ाइल्स | make by Jan 10 |
 | 2027-01-12 | Tue | 12:30 | Kids | NEW विवेकानंद का बचपन (National Youth Day) | सच्चे हीरो | make by Jan 11 |
-| 2027-01-12 | Tue | 19:30 | Kids | NEW बीरबल फ़ाइल्स | बीरबल फ़ाइल्स | make by Jan 11 |
+| 2027-01-12 | Tue | 19:30 | Kids | 🔥 FESTIVAL SPECIAL (Lohri eve; Lohri date estimated): NEW original Lohri story (bonfire, til-gur, rewdi) | गाँव की कहानी | make by Jan 11 |
+| 2027-01-12 | Tue | 21:00 | Kids | NEW बीरबल फ़ाइल्स (moved for the Lohri special) | बीरबल फ़ाइल्स | make by Jan 11 |
+| 2027-01-13 | Wed | 19:30 | Kids | 🪁 FESTIVAL SPECIAL (Makar Sankranti & Pongal eve): NEW original: सबसे ऊँची पतंग | गाँव की कहानी | make by Jan 12 |
+| 2027-01-25 | Mon | 19:30 | Kids | 🇮🇳 FESTIVAL SPECIAL (Republic Day eve): a true hero of the Constitution, told for kids | सच्चे हीरो | make by Jan 24 |

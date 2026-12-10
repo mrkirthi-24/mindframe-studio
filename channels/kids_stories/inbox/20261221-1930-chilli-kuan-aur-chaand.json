@@ -1,0 +1,423 @@
+{
+  "slug": "chilli-kuan-aur-chaand",
+  "tag": "मज़ेदार कहानी",
+  "title": "शेख़चिल्ली और कुएँ का चाँद 🌙",
+  "topic": "Classic Sheikh Chilli tale: fetching water at night he sees the moon's reflection in a well, thinks the moon fell in, ties a hook to a rope, hooks a stone, pulls until he falls on his back, sees the moon in the sky and is proud he 'saved' it",
+  "question": "क्या तुमने कभी पानी में चाँद की परछाईं देखी है? कमेंट में बताओ!",
+  "caption": "रात को कुएँ में झाँका तो शेख़चिल्ली को लगा, चाँद गिर गया! फिर शुरू हुआ चाँद बचाने का मज़ेदार मिशन।",
+  "hashtags": [
+    "#shekhchilli",
+    "#funnystory",
+    "#kidsstories",
+    "#hindikahani",
+    "#moon"
+  ],
+  "cast": [
+    {
+      "id": "chilli",
+      "name": "Sheikh Chilli",
+      "gender": "male",
+      "role": "dreamy young man",
+      "voice": {
+        "parler": "Nikhil, a young man, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, dreamy tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "hairStyle": "spiky",
+        "hair": "#1f1a24",
+        "skin": "#b07850",
+        "top": "#e9c46a",
+        "outfit": "kurti",
+        "bottom": "#f4f1ea",
+        "accent": "#e76f51",
+        "body": "slim",
+        "height": 1.0,
+        "glasses": false,
+        "beard": false,
+        "mustache": false
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "शेख़चिल्ली ने एक रात चाँद को कुएँ से बाहर निकाला!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "रात को शेख़चिल्ली पानी भरने कुएँ पर गए। झाँककर देखा, तो चौंक गए।"
+    },
+    {
+      "speaker": "chilli",
+      "text": "हाय! चाँद कुएँ में गिर गया! अब रात को रोशनी कौन देगा?"
+    },
+    {
+      "speaker": "narrator",
+      "text": "भागकर रस्सी लाए, उसमें एक काँटा बाँधा, और कुएँ में डाल दिया।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "काँटा अंदर एक पत्थर में फँस गया। शेख़चिल्ली को लगा, चाँद पकड़ में आ गया!"
+    },
+    {
+      "speaker": "chilli",
+      "text": "हिम्मत रखो चाँद मियाँ, मैं तुम्हें बचाता हूँ!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "उन्होंने पूरी ताक़त से खींचा... खींचा... और धड़ाम! रस्सी छूटी, वो पीठ के बल गिरे।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "आँखें खोलीं, तो सामने आसमान में चमकता चाँद!"
+    },
+    {
+      "speaker": "chilli",
+      "text": "वाह! मेहनत तो हुई, पर चाँद अपनी जगह पहुँच गया!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "बेचारे शेख़चिल्ली को कौन बताए, कुएँ में तो चाँद की परछाईं थी!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: पहले ध्यान से देखो, फिर दौड़ो।"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "village",
+      "time": "night",
+      "cast": [
+        {
+          "id": "chilli",
+          "x": 0.45,
+          "pose": "work",
+          "expression": "surprised",
+          "facing": "right",
+          "hold": "rope"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "चाँद कुएँ में?!"
+      },
+      "props": [
+        {
+          "id": "bucket",
+          "x": 0.74
+        },
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "village",
+      "time": "night",
+      "cast": [
+        {
+          "id": "chilli",
+          "x": 0.4,
+          "pose": "walk",
+          "expression": "calm",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "pan_right",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "bucket",
+          "x": 0.72
+        },
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "village",
+      "time": "night",
+      "cast": [
+        {
+          "id": "chilli",
+          "x": 0.45,
+          "pose": "point",
+          "expression": "surprised",
+          "facing": "right"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "bucket",
+          "x": 0.76
+        }
+      ],
+      "fx": [],
+      "mood": "tense",
+      "cut": "cut",
+      "bubble": "चाँद कुएँ में!",
+      "focus": "chilli"
+    },
+    {
+      "line": 3,
+      "place": "village",
+      "time": "night",
+      "cast": [
+        {
+          "id": "chilli",
+          "x": 0.5,
+          "pose": "walk",
+          "expression": "anxious",
+          "facing": "right",
+          "hold": "rope"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "speed_lines"
+      ],
+      "mood": "tense",
+      "cut": "cut"
+    },
+    {
+      "line": 4,
+      "place": "village",
+      "time": "night",
+      "cast": [
+        {
+          "id": "chilli",
+          "x": 0.45,
+          "pose": "work",
+          "expression": "hopeful",
+          "facing": "right",
+          "hold": "rope"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "काँटा फँस गया!"
+      },
+      "props": [
+        {
+          "id": "bucket",
+          "x": 0.74
+        }
+      ],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 5,
+      "place": "village",
+      "time": "night",
+      "cast": [
+        {
+          "id": "chilli",
+          "x": 0.45,
+          "pose": "talk",
+          "expression": "hopeful",
+          "facing": "right",
+          "hold": "rope"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "बचाता हूँ!",
+      "focus": "chilli"
+    },
+    {
+      "line": 6,
+      "place": "village",
+      "time": "night",
+      "cast": [
+        {
+          "id": "chilli",
+          "x": 0.45,
+          "pose": "work",
+          "expression": "tired",
+          "facing": "right",
+          "hold": "rope"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "speed_lines",
+        "dust"
+      ],
+      "mood": "tense",
+      "cut": "cut"
+    },
+    {
+      "line": 7,
+      "place": "village",
+      "time": "night",
+      "cast": [
+        {
+          "id": "chilli",
+          "x": 0.5,
+          "pose": "lie",
+          "expression": "surprised",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "drift",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 8,
+      "place": "village",
+      "time": "night",
+      "cast": [
+        {
+          "id": "chilli",
+          "x": 0.5,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.6
+        }
+      ],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "चाँद बच गया!",
+      "focus": "chilli"
+    },
+    {
+      "line": 9,
+      "place": "village",
+      "time": "night",
+      "cast": [
+        {
+          "id": "chilli",
+          "x": 0.4,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "बस परछाईं थी!"
+      },
+      "props": [
+        {
+          "id": "bucket",
+          "x": 0.72
+        },
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 10,
+      "place": "village",
+      "time": "night",
+      "cast": [
+        {
+          "id": "chilli",
+          "x": 0.5,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "पहले देखो, फिर दौड़ो"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story",
+  "calendar": "2026-12-21 19:30"
+}

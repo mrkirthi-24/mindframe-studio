@@ -1,0 +1,571 @@
+{
+  "slug": "tenali-baingan",
+  "tag": "मज़ेदार कहानी",
+  "title": "तेनाली राम और नकली बारिश 🍆",
+  "topic": "Classic Tenali Raman tale of the royal brinjals: Tenali picks two for his wife, pours water on his sleeping son and says it rained, so the boy's account sounds like a dream; told with the honest ending: Tenali tells the king the truth and the king, amused, sends a basket of brinjals",
+  "question": "अगर तुम तेनाली होते, तो क्या करते? कमेंट में बताओ!",
+  "caption": "राजा के बाग़ के ख़ास बैंगन, एक नकली बारिश, और आख़िर में सच। तेनाली राम की मज़ेदार कहानी।",
+  "hashtags": [
+    "#tenaliraman",
+    "#tenaliram",
+    "#kidsstories",
+    "#hindikahani",
+    "#moralstory"
+  ],
+  "cast": [
+    {
+      "id": "tenali",
+      "name": "Tenali",
+      "gender": "male",
+      "role": "Tenali Raman",
+      "voice": {
+        "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "hairStyle": "bald",
+        "hair": "#1f1a24",
+        "skin": "#a66e4a",
+        "top": "#f4d35e",
+        "outfit": "kurti",
+        "bottom": "#f4f1ea",
+        "accent": "#d62828",
+        "mustache": true,
+        "body": "average",
+        "height": 1.0,
+        "glasses": false,
+        "beard": false
+      }
+    },
+    {
+      "id": "raja",
+      "name": "Raja",
+      "gender": "male",
+      "role": "King Krishnadevaraya",
+      "voice": {
+        "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_psi"
+      },
+      "look": {
+        "beard": false,
+        "mustache": true,
+        "glasses": false,
+        "hairStyle": "short",
+        "hair": "#1f1a24",
+        "skin": "#a66e4a",
+        "top": "#f77f00",
+        "outfit": "shirt",
+        "bottom": "#f4f1ea",
+        "accent": "#e9c46a",
+        "hat": "crown",
+        "body": "round",
+        "height": 1.04
+      }
+    },
+    {
+      "id": "tenali_patni",
+      "name": "Tenali's wife",
+      "gender": "female",
+      "role": "Tenali Raman's wife",
+      "voice": {
+        "parler": "Sunita, a young woman, speaks in a natural Indian accent with a moderate pitch, a lively pace and a cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-SwaraNeural",
+        "kokoro": "hf_beta"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "hairStyle": "bun",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#8fc28a",
+        "outfit": "saree",
+        "bottom": "#8fc28a",
+        "accent": "#ffb347",
+        "bindi": true,
+        "earrings": true,
+        "body": "average",
+        "height": 0.98
+      }
+    },
+    {
+      "id": "tenali_beta",
+      "name": "Tenali's son",
+      "gender": "male",
+      "role": "Tenali Raman's young son",
+      "voice": {
+        "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "kid": true,
+        "hairStyle": "short",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#f2d16b",
+        "outfit": "tee",
+        "bottom": "#3d405b",
+        "accent": "#f2d16b",
+        "body": "slim",
+        "height": 1.0
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "राजा के बाग़ के बैंगन, और एक रात की नकली बारिश!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "राजा के बाग़ में ख़ास बैंगन उगते थे, तोड़ना मना था।"
+    },
+    {
+      "speaker": "tenali_patni",
+      "text": "सुनो जी, बस एक बार वो बैंगन खाने का मन है!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "तेनाली चुपके से दो बैंगन तोड़ लाए।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "बेटा छत पर सो रहा था। कहीं वो सुबह सबको बता न दे!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "तेनाली ने बेटे पर पानी डाला, और बोले, बारिश आ गई!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "अगले दिन चोरी पकड़ी गई। राजा ने तेनाली के बेटे से पूछा।"
+    },
+    {
+      "speaker": "tenali_beta",
+      "text": "हाँ महाराज, बैंगन खाए थे, उसी रात, जब ज़ोर की बारिश हुई!"
+    },
+    {
+      "speaker": "raja",
+      "text": "बारिश? कल तो एक बूँद भी नहीं गिरी!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "पर तेनाली ने सिर झुकाकर सच बता दिया।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "राजा मुस्कुराए, और बैंगनों की एक टोकरी तेनाली के घर भिजवा दी।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: चतुराई अच्छी है, पर सच बोलना उससे भी अच्छा।"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "palace",
+      "time": "night",
+      "cast": [
+        {
+          "id": "tenali",
+          "x": 0.45,
+          "pose": "walk",
+          "expression": "anxious",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "नकली बारिश!"
+      },
+      "props": [
+        {
+          "id": "plants",
+          "x": 0.2
+        },
+        {
+          "id": "plants",
+          "x": 0.8
+        }
+      ],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "raja",
+          "x": 0.5,
+          "pose": "point",
+          "expression": "calm",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pan_right",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "राजा का ख़ास बाग़"
+      },
+      "props": [
+        {
+          "id": "plants",
+          "x": 0.25
+        },
+        {
+          "id": "plants",
+          "x": 0.75
+        }
+      ],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "village",
+      "time": "evening",
+      "cast": [
+        {
+          "id": "tenali_patni",
+          "x": 0.62,
+          "pose": "talk",
+          "expression": "hopeful",
+          "facing": "left"
+        },
+        {
+          "id": "tenali",
+          "x": 0.3,
+          "pose": "stand",
+          "expression": "anxious",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut",
+      "bubble": "बस एक बार!",
+      "focus": "tenali_patni"
+    },
+    {
+      "line": 3,
+      "place": "palace",
+      "time": "night",
+      "cast": [
+        {
+          "id": "tenali",
+          "x": 0.5,
+          "pose": "work",
+          "expression": "anxious",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "plants",
+          "x": 0.28
+        },
+        {
+          "id": "plants",
+          "x": 0.72
+        }
+      ],
+      "fx": [],
+      "mood": "tense",
+      "cut": "cut"
+    },
+    {
+      "line": 4,
+      "place": "rooftop",
+      "time": "night",
+      "cast": [
+        {
+          "id": "tenali_beta",
+          "x": 0.5,
+          "pose": "lie",
+          "expression": "calm",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pan_left",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 5,
+      "place": "rooftop",
+      "time": "night",
+      "cast": [
+        {
+          "id": "tenali",
+          "x": 0.35,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "right",
+          "hold": "pot"
+        },
+        {
+          "id": "tenali_beta",
+          "x": 0.66,
+          "pose": "stand",
+          "expression": "surprised",
+          "facing": "left"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "बारिश आ गई!"
+      },
+      "props": [
+        {
+          "id": "bucket",
+          "x": 0.85
+        }
+      ],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 6,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "raja",
+          "x": 0.62,
+          "pose": "point",
+          "expression": "angry",
+          "facing": "left"
+        },
+        {
+          "id": "tenali_beta",
+          "x": 0.3,
+          "pose": "stand",
+          "expression": "anxious",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "बैंगन किसने तोड़े?"
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "tense",
+      "cut": "cut"
+    },
+    {
+      "line": 7,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "tenali_beta",
+          "x": 0.38,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "raja",
+          "x": 0.7,
+          "pose": "stand",
+          "expression": "surprised",
+          "facing": "left"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "उस रात बारिश हुई!",
+      "focus": "tenali_beta"
+    },
+    {
+      "line": 8,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "raja",
+          "x": 0.55,
+          "pose": "talk",
+          "expression": "surprised",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "एक बूँद भी नहीं!",
+      "focus": "raja"
+    },
+    {
+      "line": 9,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "tenali",
+          "x": 0.42,
+          "pose": "stand",
+          "expression": "sad",
+          "facing": "right"
+        },
+        {
+          "id": "raja",
+          "x": 0.72,
+          "pose": "stand",
+          "expression": "calm",
+          "facing": "left"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "सच बता दिया"
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 10,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "tenali",
+          "x": 0.36,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        },
+        {
+          "id": "tenali_patni",
+          "x": 0.64,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "plants",
+          "x": 0.85
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 11,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "tenali",
+          "x": 0.4,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        },
+        {
+          "id": "tenali_beta",
+          "x": 0.62,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "सच, चतुराई से बड़ा"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story",
+  "calendar": "2026-12-19 19:30"
+}
