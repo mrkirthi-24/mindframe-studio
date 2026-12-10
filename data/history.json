@@ -2569,6 +2569,36 @@
         "#familystory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-1753-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1753-kahani",
+      "status": "queued",
+      "created": "2026-12-10T18:01:15+00:00",
+      "title": "रसगुल्ले की जड़ कहाँ है? 🍬",
+      "topic": "Classic Tenali Raman tale: a guest from a faraway land asks King Krishnadevaraya's court for 'the root of rasgulla'; everyone is puzzled; Tenali brings a piece of sugarcane, since rasgulla gets its sweetness from sugar and sugar comes from sugarcane",
+      "hook": "मेहमान ने माँगी, रसगुल्ले की जड़! भला रसगुल्ले की भी जड़ होती है?",
+      "cast": [
+        "raja",
+        "tenali",
+        "mehman"
+      ],
+      "style": "kahani",
+      "seconds": 57.3,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261225-1930-tenali-rasgulle-ki-jad.json",
+      "director": "script",
+      "calendar": "2026-12-25 19:30",
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#tenaliraman",
+        "#tenaliram",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
