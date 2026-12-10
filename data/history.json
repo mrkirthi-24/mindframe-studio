@@ -3487,6 +3487,36 @@
         "#truestory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-2310-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2310-kahani",
+      "status": "queued",
+      "created": "2026-12-10T23:16:01+00:00",
+      "title": "दौड़ में रुका गोलू 🏁",
+      "topic": "Original school story: on sports day Golu is leading the race when his friend Lal trips and falls behind him; Golu stops, helps him up, and they finish last, together; the whole school claps louder for them than for the winner; message: being kind matters more than coming first",
+      "hook": "गोलू जीत सकता था। पर वो बीच दौड़ में रुक गया!",
+      "cast": [
+        "golu",
+        "lal",
+        "coach"
+      ],
+      "style": "kahani",
+      "seconds": 56.7,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20270102-1630-daud-me-ruka-golu.json",
+      "director": "script",
+      "calendar": null,
+      "label": "स्कूल की कहानी",
+      "hashtags": [
+        "#sportsday",
+        "#kindness",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
