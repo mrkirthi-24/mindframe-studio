@@ -2659,6 +2659,35 @@
         "#funnystory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-1823-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1823-kahani",
+      "status": "queued",
+      "created": "2026-12-10T18:29:08+00:00",
+      "title": "तारे टिमटिमाते क्यों हैं? ✨",
+      "topic": "Original home story with a science answer: on the roof at night Golu asks why stars blink; Didi explains starlight travels very far and passes through layers of moving air that bend it a little this way and that, so it seems to flicker; planets shine steadier because they are much closer and look like tiny discs",
+      "hook": "तारे आँख मार रहे हैं! क्या सच में?",
+      "cast": [
+        "golu",
+        "didi"
+      ],
+      "style": "kahani",
+      "seconds": 62.9,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261226-1630-taare-timtimate-kyun.json",
+      "director": "script",
+      "calendar": null,
+      "label": "घर की कहानी",
+      "hashtags": [
+        "#stars",
+        "#whyquestions",
+        "#science",
+        "#kidsstories"
+      ]
     }
   ]
 }
