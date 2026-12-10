@@ -860,7 +860,7 @@
       "id": "20261209-1909-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-1909-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-09T19:18:27+00:00",
       "title": "खेत में छुपा ख़ज़ाना 💰",
       "topic": "Folk fable: an old farmer tells his two lazy sons a treasure is hidden in the field; they dig it all, he sows it, the harvest is the treasure",
@@ -902,6 +902,12 @@
           "at": "2026-12-10T15:30:00+00:00",
           "uploaded": "2026-12-09T19:18:57+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18508944808099325",
+          "url": "https://www.instagram.com/reel/DgxfTu_R1w2/",
+          "at": "2026-12-10T15:36:25+00:00"
         }
       }
     },
