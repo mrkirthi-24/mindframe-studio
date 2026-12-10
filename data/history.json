@@ -2332,6 +2332,35 @@
         "#detective",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-1606-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1606-kahani",
+      "status": "queued",
+      "created": "2026-12-10T16:12:15+00:00",
+      "title": "आम का पेड़, किसके लिए? 🥭",
+      "topic": "Folk tale: a young king sees a very old man planting a mango sapling and asks why, since he will not live to eat its fruit; the old man says he eats mangoes from trees his grandfather planted, and plants this one for the children who come after; the pleased king gives him coins, and the old man laughs that his tree has already given fruit",
+      "hook": "जिस पेड़ के आम बाबा नहीं खा पाएँगे, वो क्यों लगा रहे थे?",
+      "cast": [
+        "yuva_raja",
+        "kisan_dada"
+      ],
+      "style": "kahani",
+      "seconds": 56.2,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261223-2100-budhe-ka-aam-ka-ped.json",
+      "director": "script",
+      "calendar": null,
+      "label": "दादी की कहानियाँ",
+      "hashtags": [
+        "#planttrees",
+        "#moralstory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
