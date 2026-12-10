@@ -1315,7 +1315,7 @@
       "id": "20261210-0806-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0806-kahani",
-      "status": "scheduled",
+      "status": "posting",
       "created": "2026-12-10T12:12:41+00:00",
       "title": "शाही हार किसने चुराया? 💎 भाग 1",
       "topic": "Birbal Files S1 part 1/5 (interactive mystery): Akbar's royal necklace vanishes overnight from the treasury that guard Bhima watches; Bhima says only two people came: gardener Ramu and merchant Dhaniram; Birbal spots mud footprints. Viewers guess the thief.",
@@ -1351,6 +1351,12 @@
           "at": "2026-12-10T14:30:00+00:00",
           "uploaded": "2026-12-10T12:14:03+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18002527212029106",
+          "url": "https://www.instagram.com/reel/DgxYM02v28s/",
+          "at": "2026-12-10T14:34:04+00:00"
         }
       }
     },
@@ -1401,7 +1407,7 @@
       "id": "20261210-0834-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0834-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T12:12:57+00:00",
       "title": "सेठ का हार असली या नक़ली? 😮 भाग 3",
       "topic": "Birbal Files S1 part 3/5: Seth's necklace is glass (comic); the treasury lock wasn't broken, it was opened with the key; guard Bhima proudly says the key never leaves his waist; Birbal says tonight his magic camel will name the thief. Viewers name the thief.",
@@ -1427,8 +1433,18 @@
         "#kidsstories"
       ],
       "series": "Birbal Files S1",
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-12 20:00",
+      "posted": {
+        "youtube": {},
+        "facebook": {
+          "tries": 1,
+          "id": "1077364252044666",
+          "url": "https://www.facebook.com/reel/1077364252044666",
+          "at": "2026-12-12T14:30:00+00:00",
+          "uploaded": "2026-12-10T14:34:18+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-0837-kahani",
