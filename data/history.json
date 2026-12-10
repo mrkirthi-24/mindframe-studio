@@ -1301,7 +1301,9 @@
         "#birbal",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-0806-kahani",
@@ -1418,7 +1420,9 @@
         "#mysterystory",
         "#kidsstories"
       ],
-      "series": "Birbal Files S1"
+      "series": "Birbal Files S1",
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-0837-kahani",
@@ -1449,7 +1453,9 @@
         "#mysterystory",
         "#kidsstories"
       ],
-      "series": "Birbal Files S1"
+      "series": "Birbal Files S1",
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1226-kahani",
@@ -1479,7 +1485,9 @@
         "#birbal",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-0821-kahani",
@@ -1571,6 +1579,36 @@
         "hours": 24,
         "tie": true
       }
+    },
+    {
+      "id": "20261210-1235-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1235-kahani",
+      "status": "queued",
+      "created": "2026-12-10T12:40:45+00:00",
+      "title": "जासूस चिंटू और ग़ायब लड्डू 🕵️",
+      "topic": "Original home story: ten laddoos become seven overnight; Mummy suspects Chintu, who turns detective and follows a trail of laddoo crumbs to Dadaji hiding behind his newspaper with crumbs on his moustache; Dadaji owns up laughing: the truth always leaves a trail",
+      "hook": "डिब्बे में थे दस लड्डू... सुबह बचे सिर्फ़ सात! चोर कौन?",
+      "cast": [
+        "chintu",
+        "mummy",
+        "dadaji"
+      ],
+      "style": "kahani",
+      "seconds": 66.1,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261217-1630-gayab-laddoo.json",
+      "director": "script",
+      "calendar": null,
+      "label": "घर की कहानी",
+      "hashtags": [
+        "#jasooschintu",
+        "#funnystory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
