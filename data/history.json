@@ -1758,6 +1758,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-1334-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1334-kahani",
+      "status": "queued",
+      "created": "2026-12-10T13:40:40+00:00",
+      "title": "रोज़ 56 किलोमीटर, एक सपने के लिए 🏸",
+      "topic": "True story: P. V. Sindhu of Hyderabad took up badminton at eight, travelled about 56 km a day to reach Pullela Gopichand's coaching camp and was never late; she won silver at the 2016 Rio Olympics (first Indian woman with an Olympic silver), became world champion in 2019 and won bronze at Tokyo 2020",
+      "hook": "रोज़ छप्पन किलोमीटर का सफ़र... सिर्फ़ एक खेल सीखने के लिए!",
+      "cast": [
+        "sindhu_kid",
+        "sindhu",
+        "gopichand"
+      ],
+      "style": "kahani",
+      "seconds": 60.0,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261219-1330-sindhu-chhappan-km.json",
+      "director": "script",
+      "calendar": null,
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#pvsindhu",
+        "#badminton",
+        "#truestory",
+        "#kidsstories"
+      ]
     }
   ]
 }
