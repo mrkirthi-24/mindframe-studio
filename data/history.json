@@ -2242,6 +2242,36 @@
       ],
       "slot": null,
       "posted": {}
+    },
+    {
+      "id": "20261210-1536-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1536-kahani",
+      "status": "queued",
+      "created": "2026-12-10T15:42:22+00:00",
+      "title": "नानी की रेलगाड़ी 🚂",
+      "topic": "Original home story: in the winter holidays at Nani's house, Golu is glued to the phone; Nani starts a game of railgadi, she is the engine and the children hold shoulders; at every 'station' she tells a memory from her own childhood; Golu forgets the phone",
+      "hook": "नानी बनीं रेल का इंजन! और गोलू का फ़ोन? वो तो भूल ही गया!",
+      "cast": [
+        "golu",
+        "didi",
+        "nani"
+      ],
+      "style": "kahani",
+      "seconds": 61.4,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261223-1230-nani-ki-railgadi.json",
+      "director": "script",
+      "calendar": "2026-12-23 12:30",
+      "label": "घर की कहानी",
+      "hashtags": [
+        "#nani",
+        "#wintervacation",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
