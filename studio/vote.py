@@ -176,6 +176,14 @@ def main(argv):
             print("comment counts: not shown", _safe(e, token))
         for k, rows in read_comments(v).items():
             print(f"{vid} {k}: {f'{len(rows)} comments read' if isinstance(rows, list) else f'cannot read comments: {rows}'} (the platform reports {said.get(k, '?')})")
+        if ig:  # raw rows, before the page's own comments are left out (counts only)
+            try:
+                own = _own_ig(token)
+                rows = _pages(f"{platforms.GRAPH}/{ig}/comments", {"fields": "id,timestamp,username,hidden", "limit": 50, "access_token": token})
+                print(f"{vid} instagram raw: {len(rows)} rows, {sum(r.get('username') == own for r in rows)} by the page itself, "
+                      f"{sum(bool(r.get('hidden')) for r in rows)} hidden, own username known: {bool(own)}")
+            except Exception as e:
+                print(f"{vid} instagram raw: {_safe(e, token)}")
         if vid in groups:
             counts, read = tally(v, groups[vid], dt.datetime.now(dt.UTC))
             print(f"{vid} vote so far: " + ", ".join(f"{c['title'][:40]} {counts[c['id']]}" for c in groups[vid]))
