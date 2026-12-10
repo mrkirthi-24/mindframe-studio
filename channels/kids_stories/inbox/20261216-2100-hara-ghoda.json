@@ -1,0 +1,520 @@
+{
+ "slug": "hara-ghoda",
+ "tag": "अकबर-बीरबल",
+ "title": "हरे रंग का घोड़ा 🐎",
+ "topic": "Akbar-Birbal classic: Akbar demands a green horse in seven days; Birbal returns saying the owner will hand it over only if Akbar comes himself on a day that is none of the seven days of the week; Akbar laughs: an impossible demand gets a clever answer, not an angry one",
+ "question": "हफ़्ते में कितने दिन होते हैं? सबके नाम कमेंट में लिखो!",
+ "caption": "बादशाह को चाहिए था हरे रंग का घोड़ा! बीरबल ने ऐसी शर्त रखी कि बादशाह भी हँस पड़े।",
+ "hashtags": [
+  "#akbarbirbal",
+  "#birbal",
+  "#funnystory",
+  "#kidsstories",
+  "#hindikahani"
+ ],
+ "cast": [
+  {
+   "id": "akbar",
+   "name": "Akbar",
+   "gender": "male",
+   "role": "emperor",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#7b2cbf",
+    "outfit": "shirt",
+    "bottom": "#f4f1ea",
+    "accent": "#e9c46a",
+    "hat": "crown",
+    "beard": true,
+    "mustache": true,
+    "body": "round",
+    "height": 1.04,
+    "glasses": false
+   }
+  },
+  {
+   "id": "birbal",
+   "name": "Birbal",
+   "gender": "male",
+   "role": "wise minister",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#2a9d8f",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f77f00",
+    "hat": "turban",
+    "mustache": true,
+    "body": "average",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false
+   }
+  },
+  {
+   "id": "darbari",
+   "name": "Darbari",
+   "gender": "male",
+   "role": "courtier",
+   "voice": {
+    "parler": "Divjot, a man in his fifties, speaks in a natural Indian accent with a slightly low pitch, a lively pace and a loud, comic tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#e76f51",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f4c430",
+    "hat": "turban",
+    "mustache": true,
+    "body": "round",
+    "height": 0.98,
+    "glasses": false,
+    "beard": false
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "बादशाह अकबर को चाहिए था... हरे रंग का घोड़ा! अब बीरबल क्या करेंगे?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "हरे-भरे बाग़ में घूमकर, बादशाह अकबर को एक अजीब शौक़ चढ़ा।"
+  },
+  {
+   "speaker": "akbar",
+   "text": "बीरबल! मुझे एक हरा घोड़ा चाहिए। सात दिन में लेकर आओ!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "दरबारी हँसने लगे। हरा घोड़ा तो दुनिया में होता ही नहीं!"
+  },
+  {
+   "speaker": "darbari",
+   "text": "अब तो बीरबल गए काम से!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बीरबल सात दिन गली-गली घूमे। आठवें दिन, मुस्कुराते हुए दरबार पहुँचे।"
+  },
+  {
+   "speaker": "birbal",
+   "text": "हुज़ूर, हरा घोड़ा मिल गया! पर उसके मालिक की दो शर्तें हैं।"
+  },
+  {
+   "speaker": "akbar",
+   "text": "शर्तें? जल्दी बताओ, कौन सी?"
+  },
+  {
+   "speaker": "birbal",
+   "text": "पहली, घोड़ा लेने आप ख़ुद आएँगे। दूसरी, वो दिन हफ़्ते का कोई भी दिन ना हो!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "ना सोमवार, ना इतवार... बादशाह सोचते रहे, फिर हँस पड़े।"
+  },
+  {
+   "speaker": "akbar",
+   "text": "वाह बीरबल! ना वो दिन आएगा, ना हरा घोड़ा!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "तो याद रखना: नामुमकिन सवाल का जवाब, ग़ुस्सा नहीं, अक़्ल देती है!"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.68,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "left"
+    },
+    {
+     "id": "birbal",
+     "x": 0.28,
+     "pose": "head_in_hands",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "हरा घोड़ा?!"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "mystery",
+   "cut": "cut"
+  },
+  {
+   "line": 1,
+   "place": "park",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.5,
+     "pose": "walk",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_right",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "plants",
+     "x": 0.2
+    },
+    {
+     "id": "plants",
+     "x": 0.8
+    }
+   ],
+   "fx": [
+    "petals"
+   ],
+   "mood": "calm",
+   "cut": "fade"
+  },
+  {
+   "line": 2,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.7,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "left"
+    },
+    {
+     "id": "birbal",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "stat",
+    "text": "बीरबल के पास",
+    "items": [
+     "सात दिन"
+    ]
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "fade",
+   "focus": "akbar",
+   "bubble": "मुझे हरा घोड़ा चाहिए!"
+  },
+  {
+   "line": 3,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "darbari",
+     "x": 0.3,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.6
+    }
+   ],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 4,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "darbari",
+     "x": 0.35,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "close",
+   "move": "static",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "darbari",
+   "bubble": "बीरबल गए काम से!"
+  },
+  {
+   "line": 5,
+   "place": "city_street",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.4,
+     "pose": "walk",
+     "expression": "calm",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_right",
+   "overlay": {
+    "kind": "stat",
+    "text": "ढूँढते रहे",
+    "items": [
+     "सात दिन"
+    ]
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "mystery",
+   "cut": "fade"
+  },
+  {
+   "line": 6,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.3,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "akbar",
+     "x": 0.7,
+     "pose": "sit",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "fade",
+   "focus": "birbal",
+   "bubble": "हरा घोड़ा मिल गया!"
+  },
+  {
+   "line": 7,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.65,
+     "pose": "talk",
+     "expression": "hopeful",
+     "facing": "left"
+    },
+    {
+     "id": "birbal",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "akbar",
+   "bubble": "कौन सी शर्तें?"
+  },
+  {
+   "line": 8,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.32,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "list",
+    "items": [
+     "घोड़ा लेने ख़ुद आइए",
+     "हफ़्ते का कोई दिन नहीं"
+    ]
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "हफ़्ते का कोई दिन नहीं!"
+  },
+  {
+   "line": 9,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.5,
+     "pose": "head_in_hands",
+     "expression": "surprised",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "tense",
+   "cut": "cut"
+  },
+  {
+   "line": 10,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.68,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "left"
+    },
+    {
+     "id": "birbal",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "akbar",
+   "bubble": "वाह बीरबल!"
+  },
+  {
+   "line": 11,
+   "place": "palace",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.3,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "akbar",
+     "x": 0.7,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "ग़ुस्सा नहीं, अक़्ल!"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "hopeful",
+   "cut": "cut"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}
