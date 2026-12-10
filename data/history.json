@@ -1788,6 +1788,35 @@
         "#truestory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-1344-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1344-kahani",
+      "status": "queued",
+      "created": "2026-12-10T13:50:28+00:00",
+      "title": "चाँद हमारे साथ-साथ क्यों चलता है? 🌙",
+      "topic": "Original home story with a science answer: on a night car ride Golu thinks the moon is following them; Didi explains the moon is about four lakh km away, so near things (trees, poles) rush past but the moon hardly seems to move",
+      "hook": "गोलू चिल्लाया, दीदी! चाँद हमारा पीछा कर रहा है!",
+      "cast": [
+        "golu",
+        "didi"
+      ],
+      "style": "kahani",
+      "seconds": 57.2,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261219-1630-chand-saath-kyun.json",
+      "director": "script",
+      "calendar": null,
+      "label": "घर की कहानी",
+      "hashtags": [
+        "#moon",
+        "#whyquestions",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
