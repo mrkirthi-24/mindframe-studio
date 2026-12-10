@@ -2510,6 +2510,35 @@
         "#truestory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-1736-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1736-kahani",
+      "status": "queued",
+      "created": "2026-12-10T17:42:22+00:00",
+      "title": "धरती घूमती है! 🌍",
+      "topic": "True story: about 1,500 years ago (born 476 CE) Aryabhata wrote the Aryabhatiya at the age of twenty-three; he said the Earth spins on its own axis, which makes day and night, and that the stars only seem to move, like trees seem to move backwards to someone in a moving boat (his own example); India's first satellite, launched on 19 April 1975, was named Aryabhata",
+      "hook": "पंद्रह सौ साल पहले एक भारतीय ने कहा: धरती घूमती है!",
+      "cast": [
+        "aryabhata",
+        "student"
+      ],
+      "style": "kahani",
+      "seconds": 57.5,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261225-1330-aryabhata-ghoomti-dharti.json",
+      "director": "script",
+      "calendar": null,
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#aryabhata",
+        "#science",
+        "#truestory",
+        "#kidsstories"
+      ]
     }
   ]
 }
