@@ -3309,6 +3309,36 @@
         "#funnystory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-2210-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2210-kahani",
+      "status": "queued",
+      "created": "2026-12-10T22:16:08+00:00",
+      "title": "टिफ़िन वाला दोस्त 🍱",
+      "topic": "Original school story: Golu notices classmate Raju never brings a tiffin and always says he is not hungry; without making a fuss, Golu asks Mummy to pack a little extra and shares it as if it is too much for him; Raju later shares a guava from his village; message: share quietly, without making anyone feel small",
+      "hook": "राजू रोज़ कहता, मुझे भूख नहीं है। पर गोलू ने सच समझ लिया।",
+      "cast": [
+        "golu",
+        "raju_kid",
+        "mummy"
+      ],
+      "style": "kahani",
+      "seconds": 58.3,
+      "voice": "gemini",
+      "judge_score": 4.0,
+      "writer": "inbox",
+      "script_file": "20270101-1000-tiffin-wala-dost.json",
+      "director": "script",
+      "calendar": "2027-01-01 10:00",
+      "label": "स्कूल की कहानी",
+      "hashtags": [
+        "#sharing",
+        "#kindness",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
