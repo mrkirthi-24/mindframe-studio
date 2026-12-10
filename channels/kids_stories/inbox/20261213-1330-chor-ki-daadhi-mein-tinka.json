@@ -1,0 +1,494 @@
+{
+ "slug": "chor-ki-daadhi-mein-tinka",
+ "tag": "अकबर-बीरबल",
+ "title": "चोर की दाढ़ी में तिनका 👑",
+ "topic": "Akbar-Birbal: Akbar's ring goes missing in court; Birbal announces the thief has a straw in his beard; one courtier's hand flies to his beard and gives him away",
+ "question": "बीरबल ने चोर को कैसे पहचाना? कमेंट में बताओ!",
+ "caption": "बादशाह की अंगूठी ग़ायब! बीरबल ने बिना ढूँढे, बस एक बात कहकर चोर पकड़ लिया। 'चोर की दाढ़ी में तिनका' वाली मज़ेदार कहानी।",
+ "hashtags": [
+  "#akbarbirbal",
+  "#birbal",
+  "#funnystory",
+  "#kidsstories",
+  "#hindikahani"
+ ],
+ "cast": [
+  {
+   "id": "akbar",
+   "name": "Akbar",
+   "gender": "male",
+   "role": "emperor",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#7b2cbf",
+    "outfit": "shirt",
+    "bottom": "#f4f1ea",
+    "accent": "#e9c46a",
+    "hat": "crown",
+    "beard": true,
+    "mustache": true,
+    "body": "round",
+    "height": 1.04,
+    "glasses": false
+   }
+  },
+  {
+   "id": "birbal",
+   "name": "Birbal",
+   "gender": "male",
+   "role": "witty minister",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#2a9d8f",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f77f00",
+    "hat": "turban",
+    "mustache": true,
+    "body": "average",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false
+   }
+  },
+  {
+   "id": "daadhiwala",
+   "name": "Darbari",
+   "gender": "male",
+   "role": "bearded courtier (the ring thief, comic)",
+   "voice": {
+    "parler": "Divjot, a man in his fifties, speaks in a natural Indian accent with a slightly low pitch, a lively pace and a loud, comic tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#e76f51",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f4c430",
+    "hat": "turban",
+    "beard": true,
+    "mustache": true,
+    "body": "round",
+    "height": 0.98,
+    "glasses": false
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "बादशाह की अंगूठी चोरी हो गई... और बीरबल ने बिना ढूँढे चोर पकड़ लिया!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "एक सुबह, बादशाह अकबर की हीरे वाली अंगूठी ग़ायब हो गई।"
+  },
+  {
+   "speaker": "akbar",
+   "text": "मेरी अंगूठी यहीं थी! ज़रूर किसी ने उठाई है!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "सारे दरबारी एक-दूसरे को देखने लगे। चोर कौन?"
+  },
+  {
+   "speaker": "birbal",
+   "text": "जहाँपनाह, चिंता मत कीजिए। चोर इसी दरबार में खड़ा है।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "फिर बीरबल ज़ोर से बोले..."
+  },
+  {
+   "speaker": "birbal",
+   "text": "सुनो सब! चोर की दाढ़ी में एक तिनका फँसा है!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बस! एक दाढ़ी वाले दरबारी का हाथ, झट से अपनी दाढ़ी पर चला गया।"
+  },
+  {
+   "speaker": "birbal",
+   "text": "हुज़ूर, अंगूठी इन्हीं के पास है!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "और सच में, अंगूठी उसी की जेब से निकली। तिनका तो था ही नहीं!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "ग़लती करने वाले का मन, ख़ुद उसे पकड़वा देता है। इसीलिए कहते हैं, चोर की दाढ़ी में तिनका!"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.28,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "daadhiwala",
+     "x": 0.72,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "बिना ढूँढे चोर पकड़ा!"
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.5
+    }
+   ],
+   "fx": [
+    "speed_lines"
+   ],
+   "mood": "mystery",
+   "cut": "cut"
+  },
+  {
+   "line": 1,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.55,
+     "pose": "point",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "mystery",
+   "cut": "cut"
+  },
+  {
+   "line": 2,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.68,
+     "pose": "talk",
+     "expression": "angry",
+     "facing": "left"
+    },
+    {
+     "id": "daadhiwala",
+     "x": 0.28,
+     "pose": "stand",
+     "expression": "neutral",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "akbar",
+   "bubble": "मेरी अंगूठी कहाँ है?!"
+  },
+  {
+   "line": 3,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "daadhiwala",
+     "x": 0.25,
+     "pose": "stand",
+     "expression": "anxious",
+     "facing": "right"
+    },
+    {
+     "id": "birbal",
+     "x": 0.75,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_right",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "चोर कौन?"
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.5
+    }
+   ],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut"
+  },
+  {
+   "line": 4,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.3,
+     "pose": "talk",
+     "expression": "calm",
+     "facing": "right"
+    },
+    {
+     "id": "akbar",
+     "x": 0.72,
+     "pose": "sit",
+     "expression": "neutral",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "चोर यहीं खड़ा है!"
+  },
+  {
+   "line": 5,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.4,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.75
+    }
+   ],
+   "fx": [
+    "speed_lines"
+   ],
+   "mood": "tense",
+   "cut": "cut"
+  },
+  {
+   "line": 6,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.32,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "daadhiwala",
+     "x": 0.72,
+     "pose": "stand",
+     "expression": "anxious",
+     "facing": "left"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "दाढ़ी में तिनका!"
+  },
+  {
+   "line": 7,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "daadhiwala",
+     "x": 0.5,
+     "pose": "head_in_hands",
+     "expression": "surprised",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "हाथ गया दाढ़ी पर!"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 8,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.3,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "daadhiwala",
+     "x": 0.72,
+     "pose": "stand",
+     "expression": "sad",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "अंगूठी इन्हीं के पास!"
+  },
+  {
+   "line": 9,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "akbar",
+     "x": 0.7,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 10,
+   "place": "palace",
+   "time": "evening",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.32,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "akbar",
+     "x": 0.7,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "चोर की दाढ़ी में तिनका"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "hopeful",
+   "cut": "cut"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}
