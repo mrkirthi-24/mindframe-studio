@@ -1905,6 +1905,36 @@
         "#truestory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-1411-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1411-kahani",
+      "status": "queued",
+      "created": "2026-12-10T14:17:24+00:00",
+      "title": "एक लकड़ी टूटी, गट्ठर नहीं! 🪵",
+      "topic": "Folk tale (the bundle of sticks): an old farmer's two sons quarrel all day; he asks them to break a tied bundle of sticks, which neither can; untied, each stick snaps easily; the sons learn to stay together",
+      "hook": "एक लकड़ी टूट गई... पर लकड़ियों का गट्ठर कोई नहीं तोड़ पाया!",
+      "cast": [
+        "kisan_dada",
+        "bada_bhai",
+        "chhota_bhai"
+      ],
+      "style": "kahani",
+      "seconds": 54.8,
+      "voice": "gemini",
+      "judge_score": 4.0,
+      "writer": "inbox",
+      "script_file": "20261220-1330-lakdi-ka-gattha.json",
+      "director": "script",
+      "calendar": null,
+      "label": "दादी की कहानियाँ",
+      "hashtags": [
+        "#unity",
+        "#moralstory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
