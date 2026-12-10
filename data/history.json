@@ -2048,6 +2048,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-1445-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1445-kahani",
+      "status": "queued",
+      "created": "2026-12-10T14:51:05+00:00",
+      "title": "तीन गुड़िया, एक पहेली 🪆",
+      "topic": "Classic Akbar-Birbal riddle: a merchant from a faraway land brings three identical dolls and asks which is best; Birbal passes a thin wire into each doll's ear: it comes out of the other ear (hears and forgets), out of the mouth (hears and tells everyone), or stays inside (listens and keeps secrets): the third is best",
+      "hook": "तीन बिल्कुल एक जैसी गुड़िया... पर सबसे अच्छी कौन?",
+      "cast": [
+        "akbar",
+        "birbal",
+        "vyapari"
+      ],
+      "style": "kahani",
+      "seconds": 59.6,
+      "voice": "gemini",
+      "judge_score": 4.0,
+      "writer": "inbox",
+      "script_file": "20261221-1630-birbal-teen-gudiya.json",
+      "director": "script",
+      "calendar": null,
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#riddle",
+        "#kidsstories"
+      ]
     }
   ]
 }
