@@ -1450,6 +1450,36 @@
         "#kidsstories"
       ],
       "series": "Birbal Files S1"
+    },
+    {
+      "id": "20261210-1226-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1226-kahani",
+      "status": "queued",
+      "created": "2026-12-10T12:31:29+00:00",
+      "title": "हरे रंग का घोड़ा 🐎",
+      "topic": "Akbar-Birbal classic: Akbar demands a green horse in seven days; Birbal returns saying the owner will hand it over only if Akbar comes himself on a day that is none of the seven days of the week; Akbar laughs: an impossible demand gets a clever answer, not an angry one",
+      "hook": "बादशाह अकबर को चाहिए था... हरे रंग का घोड़ा! अब बीरबल क्या करेंगे?",
+      "cast": [
+        "akbar",
+        "birbal",
+        "darbari"
+      ],
+      "style": "kahani",
+      "seconds": 64.4,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261216-2100-hara-ghoda.json",
+      "director": "script",
+      "calendar": null,
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
