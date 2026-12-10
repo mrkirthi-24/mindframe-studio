@@ -2193,6 +2193,35 @@
         "#detective",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-1528-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1528-kahani",
+      "status": "queued",
+      "created": "2026-12-10T15:33:57+00:00",
+      "title": "सर्दी में मुँह से धुआँ क्यों निकलता है? 🌫️",
+      "topic": "Original home story with a science answer: on a cold morning Golu pretends to be a steam engine because his breath looks like smoke; Dadaji explains our breath is warm and carries invisible water vapour, which the cold air turns into tiny water drops, a little cloud; it is not smoke",
+      "hook": "गोलू के मुँह से धुआँ! क्या गोलू सच में इंजन बन गया?",
+      "cast": [
+        "golu",
+        "dadaji"
+      ],
+      "style": "kahani",
+      "seconds": 57.9,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261222-2100-saans-se-dhuaan.json",
+      "director": "script",
+      "calendar": null,
+      "label": "घर की कहानी",
+      "hashtags": [
+        "#winter",
+        "#whyquestions",
+        "#science",
+        "#kidsstories"
+      ]
     }
   ]
 }
