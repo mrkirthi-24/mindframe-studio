@@ -2718,6 +2718,36 @@
         "#funnystory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-1840-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1840-kahani",
+      "status": "queued",
+      "created": "2026-12-10T18:47:54+00:00",
+      "title": "बिजली जैसी चाल! ♟️",
+      "topic": "True story: Viswanathan Anand learned chess from his mother at about six; he played so fast he was called the 'Lightning Kid'; in 1988 he became India's first Grandmaster; he went on to be world chess champion five times (2000, 2007, 2008, 2010, 2012)",
+      "hook": "इतनी तेज़ चालें कि लोग उसे कहने लगे, बिजली वाला बच्चा!",
+      "cast": [
+        "anand_kid",
+        "anand_maa",
+        "anand"
+      ],
+      "style": "kahani",
+      "seconds": 51.1,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261227-1000-anand-bijli-wala-bachcha.json",
+      "director": "script",
+      "calendar": "2026-12-27 10:00",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#viswanathananand",
+        "#chess",
+        "#truestory",
+        "#kidsstories"
+      ]
     }
   ]
 }
