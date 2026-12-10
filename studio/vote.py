@@ -197,8 +197,11 @@ def main(argv):
             except Exception as e:
                 print(f"{vid} instagram raw: {_safe(e, token)}")
         if vid in groups:
-            counts, read = tally(v, groups[vid], dt.datetime.now(dt.UTC))
-            print(f"{vid} vote so far: " + ", ".join(f"{c['title'][:40]} {counts[c['id']]}" for c in groups[vid]))
+            try:
+                counts, read = tally(v, groups[vid], dt.datetime.now(dt.UTC))
+                print(f"{vid} vote so far: " + ", ".join(f"{c['title'][:40]} {counts[c['id']]}" for c in groups[vid]))
+            except VoteError as e:
+                print(f"{vid} vote so far: {e}")
 
 
 if __name__ == "__main__":
