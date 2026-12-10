@@ -25,12 +25,16 @@ def tz(cfg):
 
 def times_for(cfg, day):
     """the slot times for one date: schedule.times, or schedule.times_weekend on Sat/Sun and on schedule.holidays
-    (ISO dates). schedule.start (ISO date) skips every day before it."""
+    (ISO dates), plus that date's schedule.extra_slots ("2026-12-10 20:00": a one-off slot, e.g. a series posted
+    alongside the daily videos; give each one its video with tools/queue_videos.py --calendar, or the oldest queued
+    video takes it). schedule.start (ISO date) skips every day before it."""
     sc = cfg["schedule"]
     if sc.get("start") and day < dt.date.fromisoformat(str(sc["start"])):
         return []
     off = day.weekday() >= 5 or day.isoformat() in {str(h) for h in sc.get("holidays") or []}
-    return (sc.get("times_weekend") or sc["times"]) if off else sc["times"]
+    base = (sc.get("times_weekend") or sc["times"]) if off else sc["times"]
+    extra = [str(k)[11:16] for k in sc.get("extra_slots") or [] if str(k)[:10] == day.isoformat()]
+    return sorted({*base, *extra}) if extra else base
 
 
 def slots_between(cfg, a, b):

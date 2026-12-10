@@ -49,6 +49,11 @@ def validate(cfg):
             dt.date.fromisoformat(str(d))
         except ValueError:
             raise ConfigError(f"schedule.holidays/start: {d!r} is not a date like 2026-12-25") from None
+    for k in s.get("extra_slots") or []:
+        try:
+            dt.datetime.strptime(str(k), "%Y-%m-%d %H:%M")
+        except ValueError:
+            raise ConfigError(f'schedule.extra_slots: {k!r} is not a slot like "2026-12-10 20:00"') from None
     _need(1 <= int(s.get("make_ahead", 2)) <= 6, "schedule.make_ahead must be 1-6")
     r = cfg.get("render") or {}
     _need(1 <= int(r.get("max_chunks", 16)) <= 40, "render.max_chunks must be 1-40")

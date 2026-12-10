@@ -447,8 +447,9 @@ def test_post_sends_a_video_in_its_own_slot():
     assert publish.pick([q[1]], "manual 2026-12-01 09:00")["id"] == "maths"
 
 
-def test_schedule_ahead_then_instagram_at_the_slot(monkeypatch):
+def test_schedule_ahead_then_instagram_at_the_slot(monkeypatch, tmp_path):
     from studio import platforms, publish
+    monkeypatch.setattr(common, "DATA", tmp_path)  # not the bot's live YouTube pause (data/yt_state.json)
     cfg = {"schedule": {"timezone": "Asia/Kolkata", "times": ["12:30", "19:30"], "ahead_days": 1.5},
            "platforms": {"youtube": {}, "instagram": {}, "facebook": {}}}
     z = schedule.tz(cfg)
@@ -480,6 +481,27 @@ def test_schedule_ahead_then_instagram_at_the_slot(monkeypatch):
     assert calls == [("instagram", None)] and a["status"] == "published"
     hist["videos"].append({"id": "d", "status": "queued", "tag": "t", "title": "d"})
     assert schedule.need_make({"channel": {"niche": "kids_stories"}, "schedule": {"make_ahead": 3}}, hist, has_llm=True) is False  # 1 scheduled + 2 queued
+
+
+def test_series_gets_a_one_off_slot_and_stays_out_of_compilations(monkeypatch, cfg):
+    import copy
+
+    from studio import compilation, config_check
+    c = {"schedule": {"timezone": "Asia/Kolkata", "times": ["12:30", "19:30"], "ahead_days": 1.5, "extra_slots": ["2026-12-21 20:00"]}}
+    assert schedule.times_for(c, dt.date(2026, 12, 21)) == ["12:30", "19:30", "20:00"]
+    assert schedule.times_for(c, dt.date(2026, 12, 22)) == ["12:30", "19:30"]  # that date only
+    now = dt.datetime(2026, 12, 21, 12, 10, tzinfo=schedule.tz(c))
+    hist = {"videos": [{"id": "a", "status": "queued"}, {"id": "s", "status": "queued", "calendar": "2026-12-21 20:00", "series": "S1"}]}
+    got = schedule.ahead_slots(c, hist, now)
+    assert [(schedule.slot_key(s), v["id"]) for s, v in got] == [("2026-12-21 19:30", "a"), ("2026-12-21 20:00", "s")]
+    yt = {"youtube": {"id": "y"}}
+    hist = {"videos": [{"id": "a", "status": "published", "posted": yt}, {"id": "s", "status": "published", "posted": yt, "series": "S1"}]}
+    assert [v["id"] for v in compilation.candidates(hist)] == ["a"]  # a cliffhanger part never lands in a mix
+    bad = copy.deepcopy(cfg)
+    bad["schedule"]["extra_slots"] = ["2026-12-21"]  # no time
+    with pytest.raises(config_check.ConfigError):
+        config_check.validate(bad)
+    config_check.validate(common.load_config("kids_stories"))
 
 
 def test_make_fills_empty_slots_from_the_inbox(monkeypatch, tmp_path):
@@ -689,8 +711,9 @@ def test_youtube_cap_resets_at_midnight_pacific():
     assert publish.yt_uploads_today(hist, after) == 0
 
 
-def test_schedule_ahead_spends_youtube_cap_on_nearest_slot_first(monkeypatch):
+def test_schedule_ahead_spends_youtube_cap_on_nearest_slot_first(monkeypatch, tmp_path):
     from studio import platforms, publish
+    monkeypatch.setattr(common, "DATA", tmp_path)  # not the bot's live YouTube pause (data/yt_state.json)
     cfg = {"schedule": {"timezone": "Asia/Kolkata", "times": ["12:30", "16:30", "19:30", "21:00"], "ahead_days": 2},
            "platforms": {"youtube": {"max_uploads_per_day": 1}, "facebook": {}}}
     z = schedule.tz(cfg)

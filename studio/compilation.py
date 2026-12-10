@@ -28,11 +28,12 @@ def settings(cfg):
 
 
 def candidates(hist):
-    """published Shorts with a YouTube upload that are in no compilation yet, oldest first"""
+    """published Shorts with a YouTube upload that are in no compilation yet, oldest first. Parts of a serial story
+    (history "series", tools/queue_videos.py --series) stay out: a cliffhanger in a mix of stories has no ending."""
     used = {p for v in hist["videos"] if v.get("kind") == "compilation" for p in v.get("parts", [])}
     out = []
     for v in hist["videos"]:
-        if v.get("kind") == "compilation" or v["id"] in used or v.get("status") != "published":
+        if v.get("kind") == "compilation" or v["id"] in used or v.get("status") != "published" or v.get("series"):
             continue
         if ((v.get("posted") or {}).get("youtube") or {}).get("id"):
             out.append(v)
