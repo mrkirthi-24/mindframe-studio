@@ -53,8 +53,9 @@ schedule:
   # One-off slots on top of the daily times (studio/schedule.py times_for). Birbal Files S1, a 5-part comment-vote
   # mystery (drafts/birbal-files-s1/), one part a day at 20:00 on every platform (owner 2026-12-10: YouTube too,
   # comments off there is fine). 20:00 because the Mac post timer runs at 20:05 every day (Instagram posts when Post
-  # runs). Part 5 (5a or 5b) gets its slot after the Part 4 vote.
-  extra_slots: ["2026-12-10 20:00", "2026-12-11 20:00", "2026-12-12 20:00", "2026-12-13 20:00"]
+  # runs). Dec 15: Part 5, whichever ending wins the Part 4 comment vote (studio/vote.py counts it Dec 14 20:00;
+  # owner approved queueing the winner without asking). An extra slot is kept for its own video only.
+  extra_slots: ["2026-12-10 20:00", "2026-12-11 20:00", "2026-12-12 20:00", "2026-12-13 20:00", "2026-12-15 20:00"]
 
 # Weekly long-form compilation (studio/compilation.py, workflow compile.yml): published Shorts joined into one 16:9
 # video with chapters, scheduled on YouTube + Facebook. Long-form earns YouTube watch hours (Shorts never do) and pays

@@ -2,7 +2,7 @@
 
 **Status (2026-12-10): Parts 1-4 scheduled with the owner's approval**, one a day at 20:00 IST, Dec 10-13, on
 YouTube, Instagram and Facebook, alongside the four daily videos (`channel.yaml` `schedule.extra_slots`; queued with
-`tools/queue_videos.py --series "Birbal Files S1"`). Part 5 is not queued: it waits for the Part 4 vote. Make only
+`tools/queue_videos.py --series "Birbal Files S1"`). Part 5: both endings held for Dec 15 20:00; the Part 4 vote picks one automatically. Make only
 reads `../../inbox/*.json`, so files in this folder are never made into videos by the bot. Owner rule (2026-12-10):
 nothing is posted without the owner's approval.
 
@@ -42,9 +42,11 @@ feet.
   votes come from Instagram + Facebook comments.
 - **One part a day at 20:00 IST**, Parts 1-4 on Dec 10-13. 20:00 because the Mac post timer runs Post at 20:05
   (Instagram has no API scheduling; YouTube and Facebook are scheduled ahead to the minute).
-- **Part 4 vote:** count सज़ा vs माफ़ी comments on Instagram + Facebook together, 24 hours after posting. Tie: माफ़ी.
-  Then queue 5a or 5b: add its slot to `schedule.extra_slots` and run `tools/queue_videos.py --series "Birbal Files S1"
-  --calendar "<slot>" out/<5a or 5b render>`.
+- **Part 4 vote (automatic, owner approved 2026-12-10):** both endings are queued as "held" for 2026-12-15 20:00.
+  On Dec 14 at 20:00 (24 h after Part 4) Post counts सज़ा vs माफ़ी comments on Instagram + Facebook (one vote per
+  person, a comment naming both counts for neither), queues the winner and drops the other (`studio/vote.py`).
+  Tie or no votes: माफ़ी. If the comments cannot all be read, nothing is guessed (each ending says "most of you said
+  ..."): both stay held and the owner picks. Live tally any time: Actions > Vote tally > Run.
 - Series parts never go into the weekly compilation (`studio/compilation.py`): a cliffhanger in a mix has no ending.
 - Pin Part 1 on the Instagram profile (owner action), so new viewers start at the beginning.
 
