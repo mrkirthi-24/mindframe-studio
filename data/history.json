@@ -1015,6 +1015,36 @@
         "#funnystory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-0633-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-0633-kahani",
+      "status": "queued",
+      "created": "2026-12-10T06:38:06+00:00",
+      "title": "चोर की दाढ़ी में तिनका 👑",
+      "topic": "Akbar-Birbal: Akbar's ring goes missing in court; Birbal announces the thief has a straw in his beard; one courtier's hand flies to his beard and gives him away",
+      "hook": "बादशाह की अंगूठी चोरी हो गई... और बीरबल ने बिना ढूँढे चोर पकड़ लिया!",
+      "cast": [
+        "akbar",
+        "birbal",
+        "daadhiwala"
+      ],
+      "style": "kahani",
+      "seconds": 55.1,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261213-1330-chor-ki-daadhi-mein-tinka.json",
+      "director": "script",
+      "calendar": null,
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
