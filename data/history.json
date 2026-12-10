@@ -3429,6 +3429,35 @@
         "#moralstory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-2254-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2254-kahani",
+      "status": "queued",
+      "created": "2026-12-10T22:59:18+00:00",
+      "title": "ऊपर का या नीचे का? 🌽",
+      "topic": "Folk tale: a greedy moneylender claims half of a poor farmer's crop and gets to choose; he chooses the top half, so the farmer grows potatoes and he gets only leaves; next season he chooses the bottom, so the farmer grows wheat and he gets only stalks and roots; then he picks top and bottom, so the farmer grows maize and keeps the cobs in the middle",
+      "hook": "साहूकार ने ऊपर का हिस्सा माँगा, तो किसान ने आलू उगा दिए!",
+      "cast": [
+        "ramu",
+        "sahukar"
+      ],
+      "style": "kahani",
+      "seconds": 58.3,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20270102-1000-chatur-kisan-lalchi-sahukar.json",
+      "director": "script",
+      "calendar": "2027-01-02 10:00",
+      "label": "दादी की कहानियाँ",
+      "hashtags": [
+        "#cleverfarmer",
+        "#folktale",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
