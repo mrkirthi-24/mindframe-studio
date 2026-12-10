@@ -956,6 +956,35 @@
           "scheduled": true
         }
       }
+    },
+    {
+      "id": "20261210-0616-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-0616-kahani",
+      "status": "queued",
+      "created": "2026-12-10T06:22:36+00:00",
+      "title": "रेत पर उगा जंगल 🌱",
+      "topic": "Jadav Payeng, the Forest Man of India: from 1979, aged 16, he planted bamboo and trees on a bare Brahmaputra sandbar in Assam; today the Molai forest is about 1,360 acres; Padma Shri 2015",
+      "hook": "एक लड़का रेत पर पौधे लगाता रहा... और वहाँ पूरा जंगल उग आया!",
+      "cast": [
+        "jadav_kid",
+        "jadav"
+      ],
+      "style": "kahani",
+      "seconds": 56.3,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20261212-1330-ret-par-jungle.json",
+      "director": "script",
+      "calendar": null,
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#jadavpayeng",
+        "#forestman",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
