@@ -3249,6 +3249,36 @@
         "#science",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-2153-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2153-kahani",
+      "status": "queued",
+      "created": "2026-12-10T21:58:49+00:00",
+      "title": "नए साल का एक छोटा वादा 🎆",
+      "topic": "New Year special, original home story: on New Year's Eve the family each make a promise; Golu lists huge ones (read a hundred books, become cricket captain, wake at five); Dadaji asks how many of last year's he kept, then suggests one small promise he can keep every day: read one page before bed; Golu chooses it; message: small promises kept beat big ones forgotten",
+      "hook": "नए साल पर सौ वादे, या सिर्फ़ एक छोटा-सा? गोलू ने क्या चुना?",
+      "cast": [
+        "golu",
+        "dadaji",
+        "papa"
+      ],
+      "style": "kahani",
+      "seconds": 63.0,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20261231-1930-naye-saal-ka-chhota-vaada.json",
+      "director": "script",
+      "calendar": "2026-12-31 19:30",
+      "label": "घर की कहानी",
+      "hashtags": [
+        "#newyear",
+        "#happynewyear",
+        "#newyearresolution",
+        "#kidsstories"
+      ]
     }
   ]
 }
