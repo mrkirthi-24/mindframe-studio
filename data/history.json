@@ -1668,6 +1668,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-1302-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1302-kahani",
+      "status": "queued",
+      "created": "2026-12-10T13:10:43+00:00",
+      "title": "सबसे अच्छा फूल कौन सा? 🌼",
+      "topic": "Akbar-Birbal classic: Akbar asks which is the best flower; courtiers say rose, lotus, jasmine; Birbal says the cotton flower because cotton becomes the cloth that protects everyone from king to poor; being useful to all beats being pretty",
+      "hook": "गुलाब, कमल, चमेली... पर बीरबल ने चुना सबसे सादा फूल!",
+      "cast": [
+        "akbar",
+        "birbal",
+        "darbari"
+      ],
+      "style": "kahani",
+      "seconds": 62.6,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261218-2100-kapas-ka-phool.json",
+      "director": "script",
+      "calendar": null,
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#moralstory",
+        "#kidsstories"
+      ]
     }
   ]
 }
