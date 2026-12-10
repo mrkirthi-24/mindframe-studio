@@ -2302,6 +2302,36 @@
         "#funnystory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-1557-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1557-kahani",
+      "status": "queued",
+      "created": "2026-12-10T16:02:48+00:00",
+      "title": "सिक्कों ने बताया सच! 🪙",
+      "topic": "Classic Akbar-Birbal tale (told with an oil seller and a fruit seller): both claim the same bag of coins; Birbal puts the coins in a bowl of water overnight; a film of oil floats up, so the coins belong to the oil seller, who handles them with oily hands",
+      "hook": "दो आदमी, एक थैली सिक्के। और सच बताया, एक कटोरे पानी ने!",
+      "cast": [
+        "birbal",
+        "teli",
+        "phalwala"
+      ],
+      "style": "kahani",
+      "seconds": 56.1,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261223-1930-birbal-tel-wale-sikke.json",
+      "director": "script",
+      "calendar": "2026-12-23 19:30",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#detective",
+        "#kidsstories"
+      ]
     }
   ]
 }
