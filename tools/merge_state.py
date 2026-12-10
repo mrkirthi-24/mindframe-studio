@@ -1,12 +1,13 @@
 """git merge driver for data/*.json (Make and Post can save state at the same moment): merges instead of conflicting.
-history.json: union of videos by id; per video the furthest status wins and per-platform results are combined.
+history.json: union of videos by id; per video the furthest status wins (held < queued < scheduled < posting <
+published < dropped) and per-platform results are combined.
 freellm_usage.json: per month, the larger counters win. Anything else: keep ours.
 Registered by tools/save_state.sh; .gitattributes maps data/*.json to it."""
 
 import json
 import sys
 
-RANK = {"queued": 0, "posting": 1, "published": 2, "dropped": 3}
+RANK = {"held": -1, "queued": 0, "scheduled": 1, "posting": 2, "published": 3, "dropped": 4}
 
 
 def merge_history(a, b):

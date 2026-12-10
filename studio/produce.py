@@ -157,17 +157,18 @@ def assemble(cfg, args):
     return final
 
 
-def queue(cfg, vid, tag, meta, script=None, calendar=None, series=None):
+def queue(cfg, vid, tag, meta, script=None, calendar=None, series=None, vote=None):
     """add a released video to data/history.json as queued (Post picks the oldest queued one per slot). The script's
     tag label and hashtags ride along so studio/analytics.py can compare series. series names a story told in parts
-    (cliffhangers): such parts stay out of the weekly compilation (studio/compilation.py)."""
+    (cliffhangers): such parts stay out of the weekly compilation (studio/compilation.py). vote (studio/vote.py)
+    holds the video back (status "held") until it wins a comment vote."""
     script = script or {}
     h = common.load_history()
     h["videos"].append({
         "id": vid,
         "channel": cfg["channel"].get("niche", ""),
         "tag": tag,
-        "status": "queued",
+        "status": "held" if vote else "queued",
         "created": dt.datetime.now(dt.UTC).isoformat(timespec="seconds"),
         "title": meta["title"],
         "topic": meta["topic"],
@@ -184,6 +185,7 @@ def queue(cfg, vid, tag, meta, script=None, calendar=None, series=None):
         "label": script.get("tag", ""),
         "hashtags": list(script.get("hashtags") or [])[:4],
         **({"series": series} if series else {}),
+        **({"vote": vote} if vote else {}),
     })
     common.save_history(h)
 

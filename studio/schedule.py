@@ -5,7 +5,8 @@
                                       Never without a script source: an inbox script, or free models (HAS_LLM=true).
   python -m studio.schedule due    -> due=true when a slot time has passed (<= GRACE ago) and nothing was posted for it,
                                       when a scheduled video's slot has come (its Instagram post), or when a free slot
-                                      in the next schedule.ahead_days can be given a video (scheduled now, published later)
+                                      in the next schedule.ahead_days can be given a video (scheduled now, published later),
+                                      or when a comment vote's counting time has come (studio/vote.py)
 A video is tied to its slot (v["slot"]) the moment it is picked, so a retried Post never posts twice."""
 
 import datetime as dt
@@ -26,8 +27,8 @@ def tz(cfg):
 def times_for(cfg, day):
     """the slot times for one date: schedule.times, or schedule.times_weekend on Sat/Sun and on schedule.holidays
     (ISO dates), plus that date's schedule.extra_slots ("2026-12-10 20:00": a one-off slot, e.g. a series posted
-    alongside the daily videos; give each one its video with tools/queue_videos.py --calendar, or the oldest queued
-    video takes it). schedule.start (ISO date) skips every day before it."""
+    alongside the daily videos). An extra slot is kept for the video planned for it (tools/queue_videos.py
+    --calendar): no other video takes it and Make never fills it. schedule.start (ISO date) skips every day before it."""
     sc = cfg["schedule"]
     if sc.get("start") and day < dt.date.fromisoformat(str(sc["start"])):
         return []
@@ -62,12 +63,20 @@ def slot_time(cfg, key):
     return dt.datetime.strptime(key, "%Y-%m-%d %H:%M").replace(tzinfo=tz(cfg))
 
 
-def pick(queued, slot):
+def reserved(cfg):
+    """schedule.extra_slots keys: one-off slots kept for the video planned for them (history "calendar")"""
+    return {str(k) for k in cfg["schedule"].get("extra_slots") or []}
+
+
+def pick(queued, slot, keep=()):
     """the video planned for this slot (history "calendar" = slot key), else the oldest queued video that is not
-    planned for a later slot (a date-tied video such as a birthday story waits for its day)"""
+    planned for a later slot (a date-tied video such as a birthday story waits for its day). A slot in keep
+    (reserved()) only ever gets its planned video."""
     for v in queued:
         if v.get("calendar") == slot:
             return v
+    if slot in keep:
+        return None
     for v in queued:
         if not v.get("calendar") or slot.startswith("manual") or v["calendar"] <= slot:
             return v
@@ -82,12 +91,13 @@ def ahead_slots(cfg, hist, now=None):
     now = now or dt.datetime.now(dt.UTC)
     taken = {v.get("slot") for v in hist["videos"]}
     queued = [v for v in hist["videos"] if v.get("status") == "queued"]
+    keep = reserved(cfg)
     out = []
     for s in slots_between(cfg, now + LEAD, now + dt.timedelta(days=days)):
         k = slot_key(s)
         if k in taken:
             continue
-        v = pick(queued, k)
+        v = pick(queued, k, keep)
         if v:
             queued.remove(v)
             out.append((s, v))
@@ -103,8 +113,31 @@ def arrived(cfg, hist, now=None):
 def due_slot(cfg, hist, now=None):
     now = now or dt.datetime.now(dt.UTC)
     taken = {v.get("slot") for v in hist["videos"]}
-    past = [s for s in slots_between(cfg, now - GRACE, now) if slot_key(s) not in taken]
+    keep = reserved(cfg)
+    planned = {v.get("calendar") for v in hist["videos"] if v.get("status") == "queued"}
+    past = [s for s in slots_between(cfg, now - GRACE, now)
+            if slot_key(s) not in taken and (slot_key(s) not in keep or slot_key(s) in planned)]
     return past[-1] if past else None
+
+
+def votes_due(cfg, hist, now=None):
+    """comment votes whose counting time has come (studio/vote.py): [(asking video, its held choices, close time)].
+    A vote closes vote["hours"] after the asking video's slot, once that video is out."""
+    now = now or dt.datetime.now(dt.UTC)
+    by_id = {v["id"]: v for v in hist["videos"]}
+    groups = {}
+    for v in hist["videos"]:
+        if v.get("status") == "held" and v.get("vote"):
+            groups.setdefault(v["vote"]["on"], []).append(v)
+    out = []
+    for on, cands in groups.items():
+        a = by_id.get(on)
+        if not a or not a.get("slot") or a.get("status") not in ("posting", "published"):
+            continue
+        closes = slot_time(cfg, a["slot"].removeprefix("manual ")) + dt.timedelta(hours=float(cands[0]["vote"].get("hours", 24)))
+        if now >= closes:
+            out.append((a, cands, closes))
+    return out
 
 
 def inbox_scripts(cfg, hist):
@@ -122,15 +155,16 @@ def empty_slots(cfg, hist, now=None):
     now = now or dt.datetime.now(dt.UTC)
     taken = {v.get("slot") for v in hist["videos"]}
     queued = [v for v in hist["videos"] if v.get("status") == "queued"]
+    keep = reserved(cfg)
     out = []
     for s in slots_between(cfg, now, now + dt.timedelta(days=days)):
         k = slot_key(s)
         if k in taken:
             continue
-        v = pick(queued, k)
+        v = pick(queued, k, keep)
         if v:
             queued.remove(v)
-        else:
+        elif k not in keep:  # a kept slot waits for its own video (a vote's winner), never a new one
             out.append(s)
     return out
 
@@ -166,5 +200,5 @@ if __name__ == "__main__":
         _out(make=str(need_make(cfg, hist, has_llm=os.environ.get("HAS_LLM") == "true")).lower())
     else:
         s = due_slot(cfg, hist)
-        due = s is not None or bool(arrived(cfg, hist)) or bool(ahead_slots(cfg, hist))
+        due = s is not None or bool(arrived(cfg, hist)) or bool(ahead_slots(cfg, hist)) or bool(votes_due(cfg, hist))
         _out(due=str(due).lower(), slot=slot_key(s) if s else "")

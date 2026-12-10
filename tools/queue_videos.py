@@ -7,6 +7,9 @@
     python tools/queue_videos.py --channel kids_stories --series "Birbal Files S1" \
         --calendar "2026-12-10 20:00,2026-12-11 20:00" out/A out/B   # a story in parts: each in its own slot (a time
                                                                       # off the daily ones: schedule.extra_slots)
+    python tools/queue_videos.py --channel kids_stories --series "Birbal Files S1" --calendar "2026-12-15 20:00" \
+        --vote-on <id of the video that asks> --vote-words "सज़ा,saza" out/A   # held until it wins a comment vote
+                                                                              # (studio/vote.py); one call per choice
 
 For each folder: final.mp4, meta.json, script.json and plan.json must exist, the voice must be one of --voices
 (default gemini, the owner's pick), and QC must pass. The captions are rebuilt with the channel's current rules, the
@@ -46,11 +49,23 @@ def main(argv):
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--calendar", default="", help="comma list of calendar slot keys ('2026-12-22 10:00'), one per folder, in order; empty entries = none")
     ap.add_argument("--series", default="", help="these videos are parts of one story (cliffhangers): kept out of the weekly compilation")
+    ap.add_argument("--vote-on", default="", help="hold this video for a comment vote on that posted video id (studio/vote.py); needs --calendar")
+    ap.add_argument("--vote-words", default="", help="with --vote-on: comma list of words that vote for this video")
+    ap.add_argument("--vote-tie", action="store_true", help="with --vote-on: this video wins a tie, and a vote whose comments cannot be read")
+    ap.add_argument("--vote-hours", type=float, default=24, help="with --vote-on: count comments this long after the asking video's slot")
     a = ap.parse_args(argv)
     cfg = common.load_config(a.channel)
     voices = set(a.voices.split(","))
     h = common.load_history()
     known = {v["id"] for v in h["videos"]}
+    vote = None
+    if a.vote_on:
+        words = [w.strip() for w in a.vote_words.split(",") if w.strip()]
+        if a.vote_on not in known:
+            sys.exit(f"--vote-on: {a.vote_on} is not in data/history.json")
+        if not words or len(a.folders) != 1 or not a.calendar.strip():
+            sys.exit("--vote-on: one folder per call, with --vote-words and --calendar (the slot the winner posts in)")
+        vote = {"on": a.vote_on, "words": words, "hours": a.vote_hours, **({"tie": True} if a.vote_tie else {})}
     jobs, bad = [], 0
     for f in a.folders:
         work = pathlib.Path(f).resolve()
@@ -77,8 +92,8 @@ def main(argv):
     for (work, meta, script), key in zip(jobs, keys):
         (work / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
         tag = produce.release(work.name, work, meta)
-        produce.queue(cfg, work.name, tag, meta, script, calendar=key.strip() or None, series=a.series.strip() or None)
-        print(f"queued {tag}")
+        produce.queue(cfg, work.name, tag, meta, script, calendar=key.strip() or None, series=a.series.strip() or None, vote=vote)
+        print(f"{'held for the vote' if vote else 'queued'} {tag}")
 
 
 if __name__ == "__main__":

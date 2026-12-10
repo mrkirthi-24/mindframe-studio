@@ -7,6 +7,8 @@ Scheduling ahead (schedule.ahead_days > 0): every free slot in that window gets 
 platforms that can hold a post until a set time (YouTube publishAt, Facebook scheduled reel: platforms.SCHEDULES).
 The video is then "scheduled"; when its slot comes, Post sends the rest (Instagram has no API scheduling).
 
+Comment votes (studio/vote.py): when a vote's counting time has come, its winning video is queued for its slot first.
+
   python -m studio.publish            # post only when a slot is due (the timer)
   python -m studio.publish --now      # post the oldest queued video right now (the button)
 """
@@ -19,7 +21,7 @@ import sys
 import tempfile
 from zoneinfo import ZoneInfo
 
-from . import common, platforms, schedule
+from . import common, platforms, schedule, vote
 from .common import log
 
 MAX_TRIES = 3
@@ -161,6 +163,10 @@ def main(argv):
         log(f"slot {v['slot']} has come: posting {v['id']} on the rest")
         post_video(cfg, hist, v)
         common.save_history(hist)
+    try:  # a comment vote whose time has come queues its winner, which schedule_ahead then gives its slot
+        vote.close_due(cfg, hist)
+    except Exception as e:  # a vote never blocks posting
+        log(f"vote: {e}", "ERROR")
     if "--now" not in argv:
         schedule_ahead(cfg, hist, dt.datetime.now(dt.UTC))
     queued = [v for v in hist["videos"] if v.get("status") == "queued"]
@@ -177,7 +183,7 @@ def main(argv):
             common.save_history(hist)
             return
         slot = schedule.slot_key(s)
-    v = pick(queued, slot)
+    v = pick(queued, slot, schedule.reserved(cfg))
     if v is None:
         log(f"slot {slot}: every queued video is planned for a later slot")
         common.save_history(hist)

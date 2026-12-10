@@ -1,0 +1,38 @@
+name: Vote tally
+
+# Reads only: how each open comment vote stands (studio/vote.py), or whether the bot can read the comments of the
+# videos given. Post closes a vote by itself when its time comes; this only shows the count. The log shows counts and
+# permission names, never who commented or what they wrote.
+on:
+  workflow_dispatch:
+    inputs:
+      videos:
+        description: "Video ids, space-separated (empty = every open vote)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+env:
+  CHANNEL: ${{ vars.CHANNEL }}
+
+jobs:
+  tally:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: pip install -q requests pyyaml
+      - name: Tally
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          VIDEOS: ${{ inputs.videos }}
+        run: python -m studio.vote $VIDEOS

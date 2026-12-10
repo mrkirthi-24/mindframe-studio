@@ -118,6 +118,9 @@ def test_merge_state():
     m = ms.merge_history(a, b)
     assert [v["id"] for v in m["videos"]] == ["1", "2"]
     assert m["videos"][0]["status"] == "posting" and set(m["videos"][0]["posted"]) == {"youtube", "instagram"}
+    a = {"videos": [{"id": "1", "status": "queued"}, {"id": "2", "status": "held"}]}  # e.g. a Make run saved meanwhile
+    b = {"videos": [{"id": "1", "status": "scheduled", "slot": "s"}, {"id": "2", "status": "queued"}]}  # Post's result
+    assert [v["status"] for v in ms.merge_history(a, b)["videos"]] == ["scheduled", "queued"]
 
 
 def test_metadata_and_writer_shape(cfg, scripts):
@@ -502,6 +505,56 @@ def test_series_gets_a_one_off_slot_and_stays_out_of_compilations(monkeypatch, c
     with pytest.raises(config_check.ConfigError):
         config_check.validate(bad)
     config_check.validate(common.load_config("kids_stories"))
+
+
+def test_comment_vote_queues_the_winner_in_its_kept_slot(monkeypatch):
+    from studio import platforms, vote
+    c = {"schedule": {"timezone": "Asia/Kolkata", "times": ["12:30", "19:30"], "ahead_days": 2, "make_days": 2,
+                      "extra_slots": ["2026-12-15 20:00"]}}
+    z = schedule.tz(c)
+    ask = {"id": "p4", "status": "published", "slot": "2026-12-13 20:00", "posted": {"instagram": {"id": "ig4"}, "facebook": {"id": "fb4"}}}
+    saza = {"id": "5a", "status": "held", "title": "saza", "calendar": "2026-12-15 20:00", "vote": {"on": "p4", "words": ["सज़ा", "saza"], "hours": 24}}
+    maafi = {"id": "5b", "status": "held", "title": "maafi", "calendar": "2026-12-15 20:00", "vote": {"on": "p4", "words": ["माफ़ी", "maafi", "maaf"], "hours": 24, "tie": True}}
+    hist = {"videos": [ask, saza, maafi, {"id": "r", "status": "queued", "title": "r"}]}
+    before = dt.datetime(2026, 12, 14, 18, 0, tzinfo=z)
+    assert "2026-12-15 20:00" not in [schedule.slot_key(s) for s, v in schedule.ahead_slots(c, hist, before)]  # kept for the winner
+    assert "2026-12-15 20:00" not in [schedule.slot_key(s) for s in schedule.empty_slots(c, hist, before)]  # Make leaves it alone
+    assert schedule.votes_due(c, hist, before) == []
+    closes = dt.datetime(2026, 12, 14, 20, 0, tzinfo=z)  # 24 h after Part 4's slot (14:30 UTC)
+    assert [(a["id"], [x["id"] for x in xs]) for a, xs, _ in schedule.votes_due(c, hist, closes)] == [("p4", ["5a", "5b"])]
+    monkeypatch.setenv("META_PAGE_TOKEN", "SECRET123")
+    monkeypatch.setenv("FB_PAGE_ID", "PAGE")
+    monkeypatch.setattr(vote, "_own_ig", lambda token: "kahaani.pitara")
+    ig = [{"id": "1", "username": "a", "timestamp": "2026-12-14T03:30:00+0000", "text": "सजा दो!"},
+          {"id": "2", "username": "b", "timestamp": "2026-12-14T04:00:00+0000", "text": "Maafi 🙏"},
+          {"id": "3", "username": "a", "timestamp": "2026-12-14T05:00:00+0000", "text": "nahi, maaf kar do"},  # a changed their mind
+          {"id": "4", "username": "a", "timestamp": "2026-12-14T06:00:00+0000", "text": "wah!"},  # no choice: a still votes maaf
+          {"id": "5", "username": "kahaani.pitara", "timestamp": "2026-12-14T06:00:00+0000", "text": "सज़ा?"},  # the page itself
+          {"id": "6", "username": "f", "timestamp": "2026-12-14T15:00:00+0000", "text": "सज़ा"}]  # after the vote closed
+    fb = [{"id": "7", "from": {"id": "c"}, "created_time": "2026-12-14T07:00:00+0000", "message": "सज़ा"},
+          {"id": "8", "from": {"id": "d"}, "created_time": "2026-12-14T07:00:00+0000", "message": "सज़ा या माफ़ी?"},  # both: none
+          {"id": "9", "created_time": "2026-12-14T08:00:00+0000", "message": "SAZA"},  # writer hidden: counts once
+          {"id": "10", "from": {"id": "g"}, "created_time": "2026-12-14T09:00:00+0000", "message": "saza dena chahiye"},
+          {"id": "11", "from": {"id": "PAGE"}, "created_time": "2026-12-14T09:00:00+0000", "message": "माफ़ी"}]
+    monkeypatch.setattr(vote, "_pages", lambda url, params: ig if "/ig4/" in url else fb)
+    monkeypatch.setattr(common, "save_history", lambda h: None)
+    assert vote.close_due(c, hist, closes) == [saza]
+    assert saza["vote"]["result"]["counts"] == {"5a": 3, "5b": 2} and saza["vote"]["result"]["read"] == {"instagram": 4, "facebook": 4}  # not the page's own or late ones
+    assert (saza["status"], maafi["status"]) == ("queued", "dropped")
+    assert ("2026-12-15 20:00", "5a") in [(schedule.slot_key(s), v["id"]) for s, v in schedule.ahead_slots(c, hist, closes)]
+    # comments that cannot be read: try again on every run, until 3 h before the slot, then the tie choice wins
+    for x in (saza, maafi):
+        x["status"] = "held"
+        x["vote"].pop("result")
+
+    def fail(url, params):
+        raise platforms.PlatformError("comments failed (400): (#10) needs permission ...&access_token=SECRET123")
+    monkeypatch.setattr(vote, "_pages", fail)
+    assert vote.close_due(c, hist, closes) == [] and saza["status"] == maafi["status"] == "held"
+    assert vote.close_due(c, hist, dt.datetime(2026, 12, 15, 17, 30, tzinfo=z)) == [maafi]
+    assert (saza["status"], maafi["status"]) == ("dropped", "queued")
+    assert "SECRET123" not in json.dumps(hist)
+    assert vote.choice("सज़ा", [saza, maafi]) is saza and vote.choice("सजा‍ नहीं, माफ़ी", [saza, maafi]) is None
 
 
 def test_make_fills_empty_slots_from_the_inbox(monkeypatch, tmp_path):
