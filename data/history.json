@@ -1537,7 +1537,9 @@
           "punish"
         ],
         "hours": 24
-      }
+      },
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-0824-kahani",
@@ -1584,7 +1586,9 @@
         ],
         "hours": 24,
         "tie": true
-      }
+      },
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1235-kahani",
@@ -1614,7 +1618,9 @@
         "#funnystory",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1243-kahani",
@@ -1643,7 +1649,9 @@
         "#everest",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1254-kahani",
@@ -1673,7 +1681,9 @@
         "#tenaliram",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1302-kahani",
@@ -1703,7 +1713,9 @@
         "#birbal",
         "#moralstory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1313-kahani",
@@ -1733,7 +1745,9 @@
         "#tenaliram",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1322-kahani",
@@ -1763,7 +1777,9 @@
         "#moralstory",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1334-kahani",
@@ -1793,7 +1809,9 @@
         "#badminton",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1344-kahani",
@@ -1822,7 +1840,9 @@
         "#whyquestions",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1353-kahani",
@@ -1852,6 +1872,38 @@
         "#tenaliram",
         "#kidsstories",
         "#hindikahani"
+      ],
+      "slot": null,
+      "posted": {}
+    },
+    {
+      "id": "20261210-1402-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1402-kahani",
+      "status": "queued",
+      "created": "2026-12-10T14:08:20+00:00",
+      "title": "एक सेकंड का सौवाँ हिस्सा! 🏃‍♀️",
+      "topic": "True story: P. T. Usha of Payyoli, Kerala, coached by O. M. Nambiar and called the 'Payyoli Express', finished fourth in the 400 m hurdles at the 1984 Los Angeles Olympics, missing bronze by one hundredth of a second; two years later she won four golds and a silver at the 1986 Asian Games; she now trains girls at the Usha School of Athletics",
+      "hook": "एक सेकंड का सौवाँ हिस्सा! बस इतने से ओलंपिक मेडल छूट गया।",
+      "cast": [
+        "usha_kid",
+        "usha",
+        "nambiar"
+      ],
+      "style": "kahani",
+      "seconds": 55.9,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261220-1000-pt-usha-sauvan-hissa.json",
+      "director": "script",
+      "calendar": "2026-12-20 10:00",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#ptusha",
+        "#payyoliexpress",
+        "#truestory",
+        "#kidsstories"
       ]
     }
   ]
