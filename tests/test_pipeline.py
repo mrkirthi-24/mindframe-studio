@@ -525,6 +525,7 @@ def test_comment_vote_queues_the_winner_in_its_kept_slot(monkeypatch):
     monkeypatch.setenv("META_PAGE_TOKEN", "SECRET123")
     monkeypatch.setenv("FB_PAGE_ID", "PAGE")
     monkeypatch.setattr(vote, "_own_ig", lambda token: "kahaani.pitara")
+    monkeypatch.setattr(vote, "_ig_count", lambda media, token: 6)
     ig = [{"id": "1", "username": "a", "timestamp": "2026-12-14T03:30:00+0000", "text": "सजा दो!"},
           {"id": "2", "username": "b", "timestamp": "2026-12-14T04:00:00+0000", "text": "Maafi 🙏"},
           {"id": "3", "username": "a", "timestamp": "2026-12-14T05:00:00+0000", "text": "nahi, maaf kar do"},  # a changed their mind
@@ -542,7 +543,7 @@ def test_comment_vote_queues_the_winner_in_its_kept_slot(monkeypatch):
     assert saza["vote"]["result"]["counts"] == {"5a": 3, "5b": 2} and saza["vote"]["result"]["read"] == {"instagram": 4, "facebook": 4}  # not the page's own or late ones
     assert (saza["status"], maafi["status"]) == ("queued", "dropped")
     assert ("2026-12-15 20:00", "5a") in [(schedule.slot_key(s), v["id"]) for s, v in schedule.ahead_slots(c, hist, closes)]
-    # comments that cannot be read: try again on every run, until 3 h before the slot, then the tie choice wins
+    # comments that cannot be read: nothing is guessed (each part says "most of you said ..."), the choices stay held
     for x in (saza, maafi):
         x["status"] = "held"
         x["vote"].pop("result")
@@ -551,8 +552,13 @@ def test_comment_vote_queues_the_winner_in_its_kept_slot(monkeypatch):
         raise platforms.PlatformError("comments failed (400): (#10) needs permission ...&access_token=SECRET123")
     monkeypatch.setattr(vote, "_pages", fail)
     assert vote.close_due(c, hist, closes) == [] and saza["status"] == maafi["status"] == "held"
-    assert vote.close_due(c, hist, dt.datetime(2026, 12, 15, 17, 30, tzinfo=z)) == [maafi]
-    assert (saza["status"], maafi["status"]) == ("dropped", "queued")
+    assert vote.close_due(c, hist, dt.datetime(2026, 12, 15, 19, 0, tzinfo=z)) == [] and saza["status"] == maafi["status"] == "held"
+    monkeypatch.setattr(vote, "_pages", lambda url, params: ig if "/ig4/" in url else fb)
+    monkeypatch.setattr(vote, "_ig_count", lambda media, token: 40)  # Instagram hides most comments from the app
+    assert vote.close_due(c, hist, closes) == [] and saza["status"] == "held"  # Facebook alone would be a guess
+    monkeypatch.setattr(vote, "_ig_count", lambda media, token: 0)
+    monkeypatch.setattr(vote, "_pages", lambda url, params: [])  # nobody voted: the tie choice
+    assert vote.close_due(c, hist, closes) == [maafi] and (saza["status"], maafi["status"]) == ("dropped", "queued")
     assert "SECRET123" not in json.dumps(hist)
     assert vote.choice("सज़ा", [saza, maafi]) is saza and vote.choice("सजा‍ नहीं, माफ़ी", [saza, maafi]) is None
 

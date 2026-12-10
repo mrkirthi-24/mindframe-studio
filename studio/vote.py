@@ -6,8 +6,9 @@ Every possible next part is made ahead and added as "held" (tools/queue_videos.p
 vote["hours"] after the asking video's slot, Post (studio/publish.py) reads that video's Instagram and Facebook comments
 up to that moment and counts one vote per person (their latest comment that names a choice) for the choice whose words
 it uses; a comment naming two choices counts for none. The winner is queued for its slot, the others are dropped.
-A tie (no votes at all included) goes to the choice marked "tie". If no comments can be read, Post tries again on every
-run until GIVE_UP before the slot, then takes the "tie" choice and says so in the log.
+A tie (no votes at all included) goes to the choice marked "tie". If the comments cannot be read (an error, or
+Instagram returns far fewer than it says it has), nothing is guessed: each part opens with "most of you said ...", so
+the choices stay held, Post tries again on every run until the slot, and the log says the owner must choose.
 Only counts reach the logs and data/history.json (both public): never who commented or what they wrote.
 
     python -m studio.vote                  # the tally so far for every open vote (reads only)
@@ -24,7 +25,6 @@ import requests
 from . import common, platforms, schedule
 from .common import log
 
-GIVE_UP = dt.timedelta(hours=3)  # this close to the winner's slot, a vote that still cannot be read goes to "tie"
 
 
 class VoteError(Exception):
@@ -68,6 +68,14 @@ def _own_ig(token):
         return ""
 
 
+def _ig_count(media, token):
+    """how many comments Instagram says a post has (basic permission)"""
+    try:
+        return requests.get(f"{platforms.GRAPH}/{media}", params={"fields": "comments_count", "access_token": token}, timeout=60).json().get("comments_count") or 0
+    except Exception:
+        return 0
+
+
 def _when(s):
     """Graph API time ("2026-12-14T10:00:00+0000") -> aware datetime"""
     return dt.datetime.strptime(s, "%Y-%m-%dT%H:%M:%S%z")
@@ -84,6 +92,9 @@ def read_comments(v, until=None):
         try:
             own = _own_ig(token)
             rows = _pages(f"{platforms.GRAPH}/{ig}/comments", {"fields": "id,text,timestamp,username", "limit": 50, "access_token": token})
+            said = _ig_count(ig, token)
+            if said >= 4 and len(rows) < said / 2:  # the app is not shown other people's comments: a count would be wrong
+                raise VoteError(f"Instagram says {said} comments but returned {len(rows)}")
             out["instagram"] = [(("ig", r.get("username") or r["id"]), _when(r["timestamp"]), r.get("text", ""))
                                 for r in rows if not own or r.get("username") != own]
         except Exception as e:
@@ -107,8 +118,9 @@ def tally(asking, cands, until):
     got = read_comments(asking, until)
     if not got:
         raise VoteError(f"{asking['id']} has no Instagram or Facebook post to read")
-    if all(isinstance(rows, str) for rows in got.values()):
-        raise VoteError("cannot read the comments: " + "; ".join(f"{k}: {e}" for k, e in got.items()))
+    bad = {k: e for k, e in got.items() if isinstance(e, str)}
+    if bad:  # half the votes would be a guess too
+        raise VoteError("cannot read the comments: " + "; ".join(f"{k}: {e}" for k, e in bad.items()))
     votes = {}
     for who, _, text in sorted((c for rows in got.values() if isinstance(rows, list) for c in rows), key=lambda c: c[1]):
         c = choice(text, cands)
@@ -127,14 +139,14 @@ def close_due(cfg, hist, now=None):
     for asking, cands, closes in schedule.votes_due(cfg, hist, now):
         slots = [schedule.slot_time(cfg, c["calendar"]) for c in cands if c.get("calendar")]
         slot = min(slots) if slots else closes + dt.timedelta(days=1)
+        if now >= slot:
+            continue  # too late for its slot: the owner decides (tools/queue_videos.py)
         try:
             counts, read = tally(asking, cands, closes)
         except Exception as e:
-            if now < slot - GIVE_UP:
-                log(f"vote on {asking['id']}: {e} (trying again on the next run)", "WARN")
-                continue
-            counts, read = {c["id"]: 0 for c in cands}, {"error": str(e)[:200]}
-            log(f"vote on {asking['id']}: {e}; its slot is near, so the tie choice wins", "WARN")
+            log(f"vote on {asking['id']}: {e}. Nothing is guessed; trying again next run. If this lasts, the owner must "
+                f"pick the part (it is held for {min(c.get('calendar') or '' for c in cands)})", "ERROR")
+            continue
         win = max(cands, key=lambda c: (counts[c["id"]], bool(c["vote"].get("tie"))))
         for c in cands:
             c["vote"]["result"] = {"counts": counts, "read": read, "closed": now.isoformat(timespec="seconds"), "won": c is win}
