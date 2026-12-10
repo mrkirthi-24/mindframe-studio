@@ -1728,6 +1728,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-1322-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1322-kahani",
+      "status": "queued",
+      "created": "2026-12-10T13:30:34+00:00",
+      "title": "जादुई मटका 🏺",
+      "topic": "Folk tale (the magic pot): poor farmer Ramu digs up a pot that doubles whatever goes in, and shares the doubled seeds with the village; the greedy zamindar grabs it, leans in too far and falls in, and two identical zamindars come out quarrelling over the haveli; tired, they return the pot to Ramu: greed doubles trouble, not coins",
+      "hook": "एक मटका... जिसमें एक सिक्का डालो, तो निकलें दो सिक्के!",
+      "cast": [
+        "ramu",
+        "seth",
+        "seth2"
+      ],
+      "style": "kahani",
+      "seconds": 63.3,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20261219-1000-jadui-matka.json",
+      "director": "script",
+      "calendar": "2026-12-19 10:00",
+      "label": "दादी की कहानियाँ",
+      "hashtags": [
+        "#jaduimatka",
+        "#moralstory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
