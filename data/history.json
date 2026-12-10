@@ -2361,6 +2361,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-1615-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1615-kahani",
+      "status": "queued",
+      "created": "2026-12-10T16:20:16+00:00",
+      "title": "राख की रस्सी! 🪢",
+      "topic": "Folk tale retold gently: a young king says old people are of no use and sends the elders away to live in the hills; Mohan keeps his father hidden at home; a neighbouring king demands a rope made of ash; the old father's idea: soak a rope in salt water, dry it and burn it carefully on a plate so the ash keeps the rope's shape; the king brings the elders back",
+      "hook": "राख से बनी रस्सी? पूरा राज्य हार गया, पर एक बूढ़े बाबा जीत गए!",
+      "cast": [
+        "ghamandi_raja",
+        "yuvak",
+        "buddhe_pita"
+      ],
+      "style": "kahani",
+      "seconds": 58.5,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261224-1230-budhon-ki-buddhi.json",
+      "director": "script",
+      "calendar": "2026-12-24 12:30",
+      "label": "दादी की कहानियाँ",
+      "hashtags": [
+        "#grandparents",
+        "#moralstory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
