@@ -1920,7 +1920,9 @@
         "#payyoliexpress",
         "#truestory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1411-kahani",
@@ -1950,7 +1952,9 @@
         "#moralstory",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1420-kahani",
@@ -1980,7 +1984,9 @@
         "#mysterystory",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-1427-kahani",
@@ -2010,6 +2016,37 @@
         "#birbal",
         "#funnystory",
         "#kidsstories"
+      ],
+      "slot": null,
+      "posted": {}
+    },
+    {
+      "id": "20261210-1436-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1436-kahani",
+      "status": "queued",
+      "created": "2026-12-10T14:41:58+00:00",
+      "title": "पेड़ की छाया बिकाऊ है! 🌳",
+      "topic": "Indian folk tale (selling the shade of a tree): a greedy seth charges people to sit in his tree's shade; clever young Raju buys the shade for 500 rupees, then follows it into the seth's courtyard and house as it lengthens, until the seth gives up and makes the shade free for everyone",
+      "hook": "किसी ने कभी पेड़ की छाया बेची है? एक लालची सेठ ने बेची!",
+      "cast": [
+        "seth",
+        "raju"
+      ],
+      "style": "kahani",
+      "seconds": 55.3,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261221-1230-ped-ki-chhaya.json",
+      "director": "script",
+      "calendar": "2026-12-21 12:30",
+      "label": "दादी की कहानियाँ",
+      "hashtags": [
+        "#pedkichhaya",
+        "#moralstory",
+        "#kidsstories",
+        "#hindikahani"
       ]
     }
   ]
