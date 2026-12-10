@@ -3369,6 +3369,36 @@
         "#riddle",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-2228-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2228-kahani",
+      "status": "queued",
+      "created": "2026-12-10T22:34:04+00:00",
+      "title": "मीना की गुल्लक 🐷",
+      "topic": "Original home story: Meena wants to buy Dadi a warm shawl for her birthday; she drops one coin a day into her piggy bank, skipping toffees; by Dadi's birthday the small coins add up to enough; Dadi wears the shawl every winter day; message: small savings add up",
+      "hook": "रोज़ बस एक सिक्का। पर उस गुल्लक से दादी की सबसे प्यारी चीज़ निकली!",
+      "cast": [
+        "meena",
+        "dadi",
+        "papa"
+      ],
+      "style": "kahani",
+      "seconds": 62.7,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20270101-1630-meena-ki-gullak.json",
+      "director": "script",
+      "calendar": null,
+      "label": "घर की कहानी",
+      "hashtags": [
+        "#saving",
+        "#piggybank",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
