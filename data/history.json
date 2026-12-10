@@ -2599,6 +2599,36 @@
         "#funnystory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-1804-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1804-kahani",
+      "status": "queued",
+      "created": "2026-12-10T18:09:53+00:00",
+      "title": "पुराना कटोरा, सोने का! 🥣",
+      "topic": "Jataka tale (Serivavanija): a poor grandmother owns an old blackened bowl that is really gold; a greedy merchant scratches it, sees gold, lies that it is worthless and plans to come back to take it cheap; an honest merchant tells her the truth and gives all his goods for it; the greedy one returns too late and regrets it",
+      "hook": "एक पुराना काला कटोरा, जो असल में सोने का था!",
+      "cast": [
+        "amma",
+        "lalchi_vyapari",
+        "imandar_vyapari"
+      ],
+      "style": "kahani",
+      "seconds": 59.9,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20261226-1000-imandar-vyapari.json",
+      "director": "script",
+      "calendar": "2026-12-26 10:00",
+      "label": "दादी की कहानियाँ",
+      "hashtags": [
+        "#jatakakatha",
+        "#honesty",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
