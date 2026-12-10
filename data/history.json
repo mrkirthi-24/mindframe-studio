@@ -2078,6 +2078,34 @@
         "#riddle",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-1454-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1454-kahani",
+      "status": "queued",
+      "created": "2026-12-10T14:59:14+00:00",
+      "title": "शेख़चिल्ली और कुएँ का चाँद 🌙",
+      "topic": "Classic Sheikh Chilli tale: fetching water at night he sees the moon's reflection in a well, thinks the moon fell in, ties a hook to a rope, hooks a stone, pulls until he falls on his back, sees the moon in the sky and is proud he 'saved' it",
+      "hook": "शेख़चिल्ली ने एक रात चाँद को कुएँ से बाहर निकाला!",
+      "cast": [
+        "chilli"
+      ],
+      "style": "kahani",
+      "seconds": 61.2,
+      "voice": "gemini",
+      "judge_score": 8.0,
+      "writer": "inbox",
+      "script_file": "20261221-1930-chilli-kuan-aur-chaand.json",
+      "director": "script",
+      "calendar": "2026-12-21 19:30",
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#shekhchilli",
+        "#funnystory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
