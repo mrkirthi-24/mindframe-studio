@@ -469,7 +469,7 @@ def test_schedule_ahead_then_instagram_at_the_slot(monkeypatch):
     assert a["status"] == b["status"] == "scheduled" and c["status"] == "queued"
     assert sorted(n for n, at in calls) == ["facebook", "facebook", "youtube", "youtube"]  # no Instagram yet
     assert {at for n, at in calls} == {dt.datetime(2026, 12, 21, 19, 30, tzinfo=z), dt.datetime(2026, 12, 22, 12, 30, tzinfo=z)}
-    assert a["posted"]["youtube"]["at"].startswith("2026-12-21T14:00") and publish.yt_uploads_last_day(hist, dt.datetime.now(dt.UTC)) == 2  # counted by upload time
+    assert a["posted"]["youtube"]["at"].startswith("2026-12-21T14:00") and publish.yt_uploads_today(hist, dt.datetime.now(dt.UTC)) == 2  # counted by upload time
     assert not schedule.ahead_slots(cfg, hist, now)  # nothing new to schedule
     assert schedule.arrived(cfg, hist, now) == []
     later = dt.datetime(2026, 12, 21, 19, 31, tzinfo=z)
@@ -677,3 +677,34 @@ def test_check_script_catches_unknown_names():
     shots[0]["place"], shots[1]["cast"][0]["pose"] = "moon_base", "fly"
     assert cs.vocab(shots) == ["shot 0: unknown place 'moon_base'", f"shot 1: {shots[1]['cast'][0]['id']} unknown pose 'fly'"]
     assert cs.known("work", cs.compiler.POSES) and cs.known("darbar", cs.compiler.PLACES)
+
+
+def test_youtube_cap_resets_at_midnight_pacific():
+    from studio import publish
+    up = lambda t: {"posted": {"youtube": {"id": "x", "uploaded": t}}}
+    hist = {"videos": [up("2026-12-09T14:50:05+00:00")] + [up("2026-12-09T18:32:22+00:00")] * 5}  # 6 on Dec 9 PT
+    before = dt.datetime(2026, 12, 10, 7, 59, tzinfo=dt.UTC)  # 13:29 IST, still Dec 9 in California
+    after = dt.datetime(2026, 12, 10, 8, 1, tzinfo=dt.UTC)  # 13:31 IST, quota day Dec 10
+    assert publish.yt_uploads_today(hist, before) == 6
+    assert publish.yt_uploads_today(hist, after) == 0
+
+
+def test_schedule_ahead_spends_youtube_cap_on_nearest_slot_first(monkeypatch):
+    from studio import platforms, publish
+    cfg = {"schedule": {"timezone": "Asia/Kolkata", "times": ["12:30", "16:30", "19:30", "21:00"], "ahead_days": 2},
+           "platforms": {"youtube": {"max_uploads_per_day": 1}, "facebook": {}}}
+    z = schedule.tz(cfg)
+    now = dt.datetime(2026, 12, 21, 13, 35, tzinfo=z)
+    later = {"id": "late", "status": "scheduled", "slot": "2026-12-22 21:00", "tag": "t", "title": "late"}
+    soon = {"id": "soon", "status": "scheduled", "slot": "2026-12-21 16:30", "tag": "t", "title": "soon"}
+    hist = {"videos": [later, soon]}  # history order puts the later slot first
+    calls = []
+    for n in ("youtube", "facebook"):
+        monkeypatch.setitem(platforms.READY, n, lambda: True)
+        monkeypatch.setitem(platforms.UPLOAD, n, lambda video, meta, cfg, publish_at=None, n=n: calls.append(n) or {"id": n, "url": n})
+    monkeypatch.setitem(platforms.READY, "instagram", lambda: False)
+    monkeypatch.setattr(publish, "download", lambda tag, d: (None, {"seconds": 50, "metadata": {}}))
+    monkeypatch.setattr(common, "save_history", lambda h: None)
+    monkeypatch.setattr(schedule, "ahead_slots", lambda cfg, hist, now: [])
+    publish.schedule_ahead(cfg, hist, now)
+    assert soon["posted"]["youtube"].get("id") and not later["posted"].get("youtube", {}).get("id")

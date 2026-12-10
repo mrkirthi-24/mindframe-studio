@@ -85,5 +85,5 @@ data/                       bot memory (history, model usage). The bot commits t
 - The speaker of a line is always on screen. Only that speaker's mouth moves, in time with their words.
 - Info cards force a wide shot, so a card never covers a face. Breathing guides need at least 4 seconds.
 - A beat longer than 8 seconds is split so the picture never sits still. Fades and wipes are used only when the place changes.
-- A posted platform is never retried, so nothing posts twice. A failed platform is retried up to 3 times. YouTube has a rolling 24-hour cap.
+- A posted platform is never retried, so nothing posts twice. A failed platform is retried up to 3 times. YouTube has a daily upload cap (6), counted per Pacific-time day like Google's API quota (resets 13:30 IST).
 - QC checks duration, size, audio, loudness (about -14 LUFS) and black frames before anything is queued.

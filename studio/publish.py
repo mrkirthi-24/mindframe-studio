@@ -1,6 +1,7 @@
 """POST: takes the due slot's video (oldest queued GitHub Release), uploads it to every enabled platform whose secrets
 exist, and records each result. A platform that already succeeded for a video is never retried (no double posts);
-a failed one is retried on the next Post run, up to 3 times. YouTube keeps a rolling 24 h cap.
+a failed one is retried on the next Post run, up to 3 times. YouTube keeps a daily upload cap, counted the way Google
+counts the API quota: per Pacific-time day (it resets at midnight PT = 13:30 IST, 12:30 IST in summer).
 
 Scheduling ahead (schedule.ahead_days > 0): every free slot in that window gets its video now, which goes to the
 platforms that can hold a post until a set time (YouTube publishAt, Facebook scheduled reel: platforms.SCHEDULES).
@@ -16,6 +17,7 @@ import os
 import pathlib
 import sys
 import tempfile
+from zoneinfo import ZoneInfo
 
 from . import common, platforms, schedule
 from .common import log
@@ -23,12 +25,20 @@ from .common import log
 MAX_TRIES = 3
 
 
-def yt_uploads_last_day(hist, now):
-    n = 0
+PT = ZoneInfo("America/Los_Angeles")  # the YouTube Data API quota resets at midnight Pacific time
+
+
+def quota_day_start(now):
+    return now.astimezone(PT).replace(hour=0, minute=0, second=0, microsecond=0)
+
+
+def yt_uploads_today(hist, now):
+    """YouTube uploads in the current quota day (Pacific time)"""
+    start, n = quota_day_start(now), 0
     for v in hist["videos"]:
         r = (v.get("posted") or {}).get("youtube") or {}
         up = r.get("uploaded") or r.get("at")  # "at" of a scheduled upload is its future publish time
-        if r.get("id") and up and now - dt.datetime.fromisoformat(up) < dt.timedelta(hours=24):
+        if r.get("id") and up and start <= dt.datetime.fromisoformat(up) <= now:
             n += 1
     return n
 
@@ -80,8 +90,8 @@ def post_video(cfg, hist, v, publish_at=None):
                 if state.get("pause_until") and now < dt.datetime.fromisoformat(state["pause_until"]):
                     log(f"YouTube paused until {state['pause_until']} (limit hit)", "WARN")
                     continue
-                if yt_uploads_last_day(hist, now) >= int(cfg["platforms"]["youtube"].get("max_uploads_per_day", 6)):
-                    log("YouTube: rolling 24 h cap reached, later", "WARN")
+                if yt_uploads_today(hist, now) >= int(cfg["platforms"]["youtube"].get("max_uploads_per_day", 6)):
+                    log("YouTube: today's upload cap reached (resets at midnight Pacific time), later", "WARN")
                     continue
             r["tries"] = int(r.get("tries", 0)) + 1
             try:
@@ -100,7 +110,7 @@ def post_video(cfg, hist, v, publish_at=None):
                 r["error"] = str(e)
                 log(str(e), "WARN")
                 if name == "youtube":
-                    common.write_json(common.DATA / "yt_state.json", {"pause_until": (now + dt.timedelta(hours=24)).isoformat(timespec="seconds"), "reason": str(e)})
+                    common.write_json(common.DATA / "yt_state.json", {"pause_until": (quota_day_start(now) + dt.timedelta(days=1, minutes=5)).astimezone(dt.UTC).isoformat(timespec="seconds"), "reason": str(e)})
             except Exception as e:  # one platform failing never blocks the others
                 if publish_at:  # could not schedule: this platform posts the normal way when the slot comes
                     r["tries"] -= 1
@@ -119,16 +129,16 @@ pick = schedule.pick
 
 def schedule_ahead(cfg, hist, now):
     """tie every free slot in the next schedule.ahead_days to a video, then schedule each scheduled video still in the
-    future on the platforms that can hold it (a YouTube upload the 24 h cap put off is tried again here)"""
+    future on the platforms that can hold it, nearest slot first, so the YouTube cap is spent on the soonest videos
+    (an upload the cap put off is tried again here)"""
     for s, v in schedule.ahead_slots(cfg, hist, now):
         v["status"], v["slot"] = "scheduled", schedule.slot_key(s)
         log(f"slot {v['slot']}: {v['id']} ({v['title']})")
     common.save_history(hist)
-    for v in hist["videos"]:
-        if v.get("status") == "scheduled":
-            at = schedule.slot_time(cfg, v["slot"])
-            if at - now >= schedule.LEAD:
-                post_video(cfg, hist, v, publish_at=at)
+    for v in sorted((v for v in hist["videos"] if v.get("status") == "scheduled"), key=lambda v: v["slot"]):
+        at = schedule.slot_time(cfg, v["slot"])
+        if at - now >= schedule.LEAD:
+            post_video(cfg, hist, v, publish_at=at)
 
 
 def main(argv):
