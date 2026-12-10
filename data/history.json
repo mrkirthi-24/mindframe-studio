@@ -3161,6 +3161,36 @@
         "#funnystory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-2128-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2128-kahani",
+      "status": "queued",
+      "created": "2026-12-10T21:34:19+00:00",
+      "title": "वणक्कम, नया दोस्त! 👋",
+      "topic": "Original school story: Karthik joins Golu's class from Tamil Nadu and speaks little Hindi, so he sits alone; Golu teaches him Hindi words and Karthik teaches Golu Tamil ones (vanakkam = hello, nandri = thank you); they become best friends; message: a new language is a new friend",
+      "hook": "गोलू ने बोला नमस्ते, नया दोस्त बोला वणक्कम! फिर क्या हुआ?",
+      "cast": [
+        "golu",
+        "karthik",
+        "madam"
+      ],
+      "style": "kahani",
+      "seconds": 58.8,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20261230-2100-naya-dost-nayi-bhasha.json",
+      "director": "script",
+      "calendar": null,
+      "label": "स्कूल की कहानी",
+      "hashtags": [
+        "#friendship",
+        "#tamil",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
