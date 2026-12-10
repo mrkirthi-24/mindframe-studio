@@ -984,7 +984,9 @@
         "#forestman",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-0625-kahani",
@@ -1014,7 +1016,9 @@
         "#birbal",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-0633-kahani",
@@ -1044,7 +1048,9 @@
         "#birbal",
         "#funnystory",
         "#kidsstories"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-0641-kahani",
@@ -1074,7 +1080,9 @@
         "#truestory",
         "#kidsstories",
         "#hindikahani"
-      ]
+      ],
+      "slot": null,
+      "posted": {}
     },
     {
       "id": "20261210-0652-kahani",
@@ -1093,6 +1101,35 @@
       "seconds": 57.9,
       "voice": "gemini",
       "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261214-1630-jadui-pencil.json",
+      "director": "script",
+      "calendar": null,
+      "label": "स्कूल की कहानी",
+      "hashtags": [
+        "#schoolstory",
+        "#motivation",
+        "#kidsstories",
+        "#hindikahani"
+      ]
+    },
+    {
+      "id": "20261210-0700-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-0700-kahani",
+      "status": "queued",
+      "created": "2026-12-10T07:06:03+00:00",
+      "title": "गोलू की जादुई पेंसिल ✏️",
+      "topic": "Original school story: Golu believes his 'lucky pencil' gets him full marks; on the big maths test he forgets it at home, borrows an old stub, and still scores ten out of ten because the magic was his daily study",
+      "hook": "गोलू के पास एक जादुई पेंसिल थी... उससे लिखो, तो हर जवाब सही!",
+      "cast": [
+        "golu",
+        "didi"
+      ],
+      "style": "kahani",
+      "seconds": 58.4,
+      "voice": "gemini",
+      "judge_score": 6.0,
       "writer": "inbox",
       "script_file": "20261214-1630-jadui-pencil.json",
       "director": "script",
