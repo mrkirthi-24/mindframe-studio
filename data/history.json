@@ -3014,6 +3014,35 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-2034-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2034-kahani",
+      "status": "queued",
+      "created": "2026-12-10T20:39:55+00:00",
+      "title": "शेख़चिल्ली और डाल की आरी 🪚",
+      "topic": "Classic Sheikh Chilli tale: Chilli sits on a branch and saws it on the tree side; a traveller warns he will fall; the branch drops and Chilli lands softly on a haystack; he decides the traveller must know the future and runs after him to ask about his own fortune",
+      "hook": "शेख़चिल्ली उसी डाल को काट रहे थे, जिस पर ख़ुद बैठे थे!",
+      "cast": [
+        "chilli",
+        "rahgir"
+      ],
+      "style": "kahani",
+      "seconds": 56.8,
+      "voice": "gemini",
+      "judge_score": 4.0,
+      "writer": "inbox",
+      "script_file": "20261229-1930-chilli-daal-pe-aari.json",
+      "director": "script",
+      "calendar": "2026-12-29 19:30",
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#shekhchilli",
+        "#funnystory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
