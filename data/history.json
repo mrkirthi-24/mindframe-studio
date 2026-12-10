@@ -1045,6 +1045,36 @@
         "#funnystory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-0641-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-0641-kahani",
+      "status": "queued",
+      "created": "2026-12-10T06:45:39+00:00",
+      "title": "टीचर का इशारा, पर मोहन ने नकल नहीं की ✏️",
+      "topic": "Gandhi's school days in Rajkot (his autobiography): an inspector dictates five English words, Mohan misspells 'kettle', the teacher hints he should copy from a neighbour's slate, Mohan does not; he alone gets a word wrong; reveal: the boy was Mahatma Gandhi",
+      "hook": "टीचर ख़ुद इशारा कर रहे थे: नकल कर लो! पर मोहन ने नहीं की।",
+      "cast": [
+        "mohan",
+        "guruji",
+        "inspector"
+      ],
+      "style": "kahani",
+      "seconds": 54.9,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261213-1630-kettle-ki-spelling.json",
+      "director": "script",
+      "calendar": null,
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#gandhi",
+        "#truestory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
