@@ -3220,6 +3220,35 @@
         "#truestory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-2145-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2145-kahani",
+      "status": "queued",
+      "created": "2026-12-10T21:50:09+00:00",
+      "title": "प्याज़ रुलाता क्यों है? 🧅",
+      "topic": "Original home story with a science answer: Golu sees Mummy crying while cutting onions and thinks she is sad; she explains that cutting an onion breaks its tiny cells and lets out a gas that stings the eyes, so the eyes make tears to wash it away; tips: a chilled onion and a sharp knife (grown-ups only) mean fewer tears",
+      "hook": "मम्मी रो रही थीं! पर वो उदास नहीं थीं। तो फिर?",
+      "cast": [
+        "golu",
+        "mummy"
+      ],
+      "style": "kahani",
+      "seconds": 56.9,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261231-1630-pyaaz-rulata-kyun.json",
+      "director": "script",
+      "calendar": null,
+      "label": "घर की कहानी",
+      "hashtags": [
+        "#onion",
+        "#whyquestions",
+        "#science",
+        "#kidsstories"
+      ]
     }
   ]
 }
