@@ -3399,6 +3399,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-2246-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2246-kahani",
+      "status": "queued",
+      "created": "2026-12-10T22:51:29+00:00",
+      "title": "दूध का हौज़, पानी से भरा! 🥛",
+      "topic": "Classic Akbar-Birbal tale: to test the people, Akbar has an empty tank built and orders every household to pour in one pot of milk at night; each person thinks one pot of water among so much milk will never be noticed; in the morning the tank is full of water; Birbal explains that everyone thought the same thing",
+      "hook": "दूध का हौज़ सुबह पानी से भरा मिला! पर कैसे?",
+      "cast": [
+        "akbar",
+        "birbal",
+        "gaonwala"
+      ],
+      "style": "kahani",
+      "seconds": 61.6,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20270101-1930-birbal-doodh-ka-hauz.json",
+      "director": "script",
+      "calendar": "2027-01-01 19:30",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#moralstory",
+        "#kidsstories"
+      ]
     }
   ]
 }
