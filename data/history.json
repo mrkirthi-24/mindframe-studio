@@ -1075,6 +1075,35 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-0652-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-0652-kahani",
+      "status": "queued",
+      "created": "2026-12-10T06:57:09+00:00",
+      "title": "गोलू की जादुई पेंसिल ✏️",
+      "topic": "Original school story: Golu believes his 'lucky pencil' gets him full marks; on the big maths test he forgets it at home, borrows an old stub, and still scores ten out of ten because the magic was his daily study",
+      "hook": "गोलू के पास एक जादुई पेंसिल थी... उससे लिखो, तो हर जवाब सही!",
+      "cast": [
+        "golu",
+        "didi"
+      ],
+      "style": "kahani",
+      "seconds": 57.9,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261214-1630-jadui-pencil.json",
+      "director": "script",
+      "calendar": null,
+      "label": "स्कूल की कहानी",
+      "hashtags": [
+        "#schoolstory",
+        "#motivation",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
