@@ -1147,6 +1147,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-0752-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-0752-kahani",
+      "status": "queued",
+      "created": "2026-12-10T07:57:34+00:00",
+      "title": "तेनाली राम और सपनों का महल 🏰",
+      "topic": "Tenali Raman: King Krishnadevaraya dreams of a palace of colourful stones and offers one lakh gold coins to whoever builds it; Tenali brings an old man who says the king took his lakh coins in a dream; the king laughs and sees that a dream palace cannot be built",
+      "hook": "राजा ने सपने में एक महल देखा... और बोले, ये महल बनाकर दिखाओ!",
+      "cast": [
+        "tenali",
+        "raja",
+        "baba"
+      ],
+      "style": "kahani",
+      "seconds": 56.6,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261214-2100-sapnon-ka-mahal.json",
+      "director": "script",
+      "calendar": null,
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#tenaliraman",
+        "#tenaliram",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
