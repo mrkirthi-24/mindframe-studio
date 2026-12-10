@@ -2897,6 +2897,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-1938-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1938-kahani",
+      "status": "queued",
+      "created": "2026-12-10T19:43:46+00:00",
+      "title": "आसमान में कितने तारे? ⭐",
+      "topic": "Classic Akbar-Birbal riddle (retold with sand instead of the usual sheep): Akbar asks how many stars are in the sky; Birbal brings a sack of fine sand and says there are exactly as many stars as grains in the sack, and anyone who doubts it is welcome to count both",
+      "hook": "आसमान में कितने तारे हैं? बीरबल ने गिनकर बता दिया!",
+      "cast": [
+        "akbar",
+        "birbal",
+        "darbari"
+      ],
+      "style": "kahani",
+      "seconds": 56.4,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20261228-1930-birbal-kitne-taare.json",
+      "director": "script",
+      "calendar": "2026-12-28 19:30",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#riddle",
+        "#kidsstories"
+      ]
     }
   ]
 }
