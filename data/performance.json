@@ -1,14 +1,270 @@
 {
-  "updated": "2026-12-09T06:45:45+00:00",
+  "updated": "2026-12-10T16:37:10+00:00",
   "totals": {
-    "youtube": 0,
-    "instagram": 0,
-    "facebook": 0,
-    "all": 0
+    "youtube": 6,
+    "instagram": 645,
+    "facebook": 16,
+    "all": 667
   },
   "notes": [
-    "Instagram/Facebook: META_PAGE_TOKEN missing, skipped",
-    "YouTube: secrets missing, skipped"
+    "Instagram insights need a permission the token lacks: Unsupported get request. Object with ID '18425412199156626' does not exist, cannot be loaded due to missing permissions, or does not support. Re-run tools/meta_tokens.py."
   ],
-  "videos": {}
+  "videos": {
+    "20261209-0552-kahani": {
+      "title": "एक आदमी, एक हथौड़ा, बाईस साल ⛰️",
+      "topic": "Dashrath Manjhi, the Mountain Man of Gehlaur: 22 years with hammer and chisel cut a path through a hill; 55 km became 15 km",
+      "hook": "एक आदमी, एक हथौड़ा, और बाईस साल।",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#dashrathmanjhi",
+        "#mountainman",
+        "#kidsstories",
+        "#hindikahani"
+      ],
+      "calendar": "2026-12-09 19:30",
+      "seconds": 59.1,
+      "posted_at": "2026-12-09T14:50:05+00:00",
+      "urls": {
+        "youtube": "https://youtu.be/yu_hg5sY6-I",
+        "instagram": "https://www.instagram.com/reel/Dgu10hiSmJ6/",
+        "facebook": "https://www.facebook.com/reel/1696336838851447"
+      },
+      "platforms": {
+        "youtube": {
+          "views": 5,
+          "likes": 1,
+          "privacy": "public"
+        },
+        "instagram": {
+          "views": 164,
+          "reach": 148,
+          "shares": 0,
+          "saved": 0,
+          "likes": 5,
+          "comments": 2,
+          "avg_seconds": 9.2
+        },
+        "facebook": {
+          "views": 3,
+          "avg_seconds": 0.0
+        }
+      },
+      "score": 160.1,
+      "views": 172,
+      "daily": {
+        "2026-12-10": 172
+      }
+    },
+    "20261209-0555-kahani": {
+      "title": "बीरबल की खिचड़ी 🍲",
+      "topic": "Akbar-Birbal: the man who stood in cold water all night is denied his reward because of a far-away lamp; Birbal's khichdi hung far above the fire",
+      "hook": "सर्दी की रात, ठंडे तालाब में खड़ा एक ग़रीब आदमी... सिर्फ़ इनाम के लिए।",
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#kidsstories",
+        "#hindikahani"
+      ],
+      "calendar": "2026-12-10 12:30",
+      "seconds": 57.7,
+      "posted_at": "2026-12-10T07:00:00+00:00",
+      "urls": {
+        "youtube": "https://youtu.be/UKVweuEmvY8",
+        "facebook": "https://www.facebook.com/reel/1131310286377235",
+        "instagram": "https://www.instagram.com/reel/DgwlCImvlk9/"
+      },
+      "platforms": {
+        "youtube": {
+          "views": 1,
+          "likes": 0,
+          "privacy": "public"
+        },
+        "instagram": {
+          "views": 130,
+          "reach": 123,
+          "shares": 0,
+          "saved": 0,
+          "likes": 3,
+          "comments": 2,
+          "avg_seconds": 13.3
+        },
+        "facebook": {
+          "views": 2,
+          "avg_seconds": 0.0
+        }
+      },
+      "score": 133.0,
+      "views": 133,
+      "daily": {
+        "2026-12-10": 133
+      }
+    },
+    "20261209-0546-kahani": {
+      "title": "सचिन के तेरह सिक्के 🏏",
+      "topic": "Sachin Tendulkar: coach Achrekar's one-rupee coin on the stumps; Sachin won 13 coins",
+      "hook": "एक रुपये का सिक्का... और एक बच्चा, जो उसके लिए दिन भर आउट नहीं हुआ।",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#sachintendulkar",
+        "#cricket",
+        "#kidsstories",
+        "#hindikahani"
+      ],
+      "calendar": "2026-12-10 19:30",
+      "seconds": 56.4,
+      "posted_at": "2026-12-10T14:00:00+00:00",
+      "urls": {
+        "youtube": "https://youtu.be/E-jnlJVcALo",
+        "facebook": "https://www.facebook.com/reel/2412781589525871",
+        "instagram": "https://www.instagram.com/reel/DgxU_Z2hxSN/"
+      },
+      "platforms": {
+        "youtube": {
+          "views": 0,
+          "likes": 0,
+          "privacy": "public"
+        },
+        "instagram": {
+          "views": 104,
+          "reach": 98,
+          "shares": 0,
+          "saved": 0,
+          "likes": 2,
+          "comments": 2,
+          "avg_seconds": 9.6
+        },
+        "facebook": {
+          "views": 2,
+          "avg_seconds": 0.0
+        }
+      },
+      "score": 106.0,
+      "views": 106,
+      "daily": {
+        "2026-12-10": 106
+      }
+    },
+    "20261209-1900-kahani": {
+      "title": "तेनाली राम और मटके वाला चेहरा 🏺",
+      "topic": "Tenali Raman: the angry king says 'never show me your face'; next day Tenali comes to court with a pot over his head",
+      "hook": "राजा के दरबार में एक आदमी आया... सिर पर मटका पहनकर!",
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#tenaliraman",
+        "#tenaliram",
+        "#kidsstories",
+        "#hindikahani"
+      ],
+      "calendar": null,
+      "seconds": 59.1,
+      "posted_at": "2026-12-10T11:00:00+00:00",
+      "urls": {
+        "youtube": "https://youtu.be/0yHDJnyymxA",
+        "facebook": "https://www.facebook.com/reel/1652675532409210",
+        "instagram": "https://www.instagram.com/reel/DgxAXIeuQ9Z/"
+      },
+      "platforms": {
+        "youtube": {
+          "views": 0,
+          "likes": 0,
+          "privacy": "public"
+        },
+        "instagram": {
+          "views": 132,
+          "reach": 118,
+          "shares": 0,
+          "saved": 0,
+          "likes": 3,
+          "comments": 2,
+          "avg_seconds": 13.0
+        },
+        "facebook": {
+          "views": 2,
+          "avg_seconds": 0.0
+        }
+      },
+      "score": 134.0,
+      "views": 134,
+      "daily": {
+        "2026-12-10": 134
+      }
+    },
+    "20261209-1909-kahani": {
+      "title": "खेत में छुपा ख़ज़ाना 💰",
+      "topic": "Folk fable: an old farmer tells his two lazy sons a treasure is hidden in the field; they dig it all, he sows it, the harvest is the treasure",
+      "hook": "खेत में छुपा था सोने का ख़ज़ाना... और दो भाई उसे ढूँढ रहे थे!",
+      "label": "दादी की कहानियाँ",
+      "hashtags": [
+        "#moralstory",
+        "#hardwork",
+        "#kidsstories",
+        "#hindikahani"
+      ],
+      "calendar": null,
+      "seconds": 58.3,
+      "posted_at": "2026-12-10T15:30:00+00:00",
+      "urls": {
+        "youtube": "https://youtu.be/4tvZTbLoumI",
+        "facebook": "https://www.facebook.com/reel/2250981312495297",
+        "instagram": "https://www.instagram.com/reel/DgxflvvtQ31/"
+      },
+      "platforms": {
+        "youtube": {
+          "views": 0,
+          "likes": 0,
+          "privacy": "public"
+        },
+        "instagram": {},
+        "facebook": {
+          "views": 4,
+          "avg_seconds": 0.0
+        }
+      },
+      "score": 4.0,
+      "views": 4,
+      "daily": {
+        "2026-12-10": 4
+      }
+    },
+    "20261210-0806-kahani": {
+      "title": "शाही हार किसने चुराया? 💎 भाग 1",
+      "topic": "Birbal Files S1 part 1/5 (interactive mystery): Akbar's royal necklace vanishes overnight from the treasury that guard Bhima watches; Bhima says only two people came: gardener Ramu and merchant Dhaniram; Birbal spots mud footprints. Viewers guess the thief.",
+      "hook": "बादशाह अकबर का सबसे क़ीमती हार... रातों-रात ग़ायब हो गया!",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#mysterystory",
+        "#kidsstories"
+      ],
+      "calendar": "2026-12-10 20:00",
+      "seconds": 49.3,
+      "posted_at": "2026-12-10T14:30:00+00:00",
+      "urls": {
+        "facebook": "https://www.facebook.com/reel/1181924837613865",
+        "instagram": "https://www.instagram.com/reel/DgxYM02v28s/"
+      },
+      "platforms": {
+        "instagram": {
+          "views": 115,
+          "reach": 108,
+          "shares": 0,
+          "saved": 0,
+          "likes": 2,
+          "comments": 3,
+          "avg_seconds": 8.8
+        },
+        "facebook": {
+          "views": 3,
+          "avg_seconds": 0.0
+        }
+      },
+      "score": 118.0,
+      "views": 118,
+      "daily": {
+        "2026-12-10": 118
+      }
+    }
+  }
 }
