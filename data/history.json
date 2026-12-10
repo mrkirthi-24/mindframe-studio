@@ -2688,6 +2688,36 @@
         "#science",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-1833-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1833-kahani",
+      "status": "queued",
+      "created": "2026-12-10T18:37:38+00:00",
+      "title": "ख़ुशबू की क़ीमत! 🍯",
+      "topic": "Classic Akbar-Birbal tale: a greedy halwai demands that a poor man pay for smelling his sweets; in court Birbal jingles a bag of coins near the halwai's ear and declares that the sound of coins pays for the smell of sweets",
+      "hook": "मिठाई की ख़ुशबू सूँघने के भी पैसे? बीरबल ने चुकाए, पर कैसे?",
+      "cast": [
+        "birbal",
+        "halwai",
+        "garib"
+      ],
+      "style": "kahani",
+      "seconds": 55.3,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20261226-1930-birbal-khushboo-ki-keemat.json",
+      "director": "script",
+      "calendar": "2026-12-26 19:30",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
