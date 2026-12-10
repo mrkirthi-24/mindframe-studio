@@ -3458,6 +3458,35 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-2302-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2302-kahani",
+      "status": "queued",
+      "created": "2026-12-10T23:07:37+00:00",
+      "title": "एवरेस्ट पर पहली भारतीय महिला 🏔️",
+      "topic": "True story: Bachendri Pal grew up in a village in the Garhwal hills of Uttarakhand and climbed her first peak at about twelve on a school outing; on 23 May 1984 she became the first Indian woman to reach the top of Mount Everest; earlier on that expedition a snowslide hit her camp at night but she kept going; she then trained many young climbers",
+      "hook": "दुनिया की सबसे ऊँची चोटी पर, पहली भारतीय महिला! उनका नाम था बछेंद्री पाल।",
+      "cast": [
+        "bachendri_kid",
+        "bachendri"
+      ],
+      "style": "kahani",
+      "seconds": 59.8,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20270102-1330-bachendri-pal-everest.json",
+      "director": "script",
+      "calendar": null,
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#bachendripal",
+        "#everest",
+        "#truestory",
+        "#kidsstories"
+      ]
     }
   ]
 }
