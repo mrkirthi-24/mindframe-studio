@@ -1965,6 +1965,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-1427-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1427-kahani",
+      "status": "queued",
+      "created": "2026-12-10T14:33:12+00:00",
+      "title": "आधा इनाम पहरेदार का! 🪣",
+      "topic": "Classic Akbar-Birbal origin tale, told gently: a greedy palace guard makes young Birbal promise half of any reward; Birbal asks Akbar for a hundred buckets of cold water (instead of the classic lashes) and asks that half go to the guard; Akbar understands, the guard gets fifty buckets and Birbal gold coins and a place at court",
+      "hook": "इनाम में सौ बाल्टी ठंडा पानी? और आधा पहरेदार के नाम!",
+      "cast": [
+        "birbal",
+        "akbar",
+        "pahredar"
+      ],
+      "style": "kahani",
+      "seconds": 58.7,
+      "voice": "gemini",
+      "judge_score": 4.0,
+      "writer": "inbox",
+      "script_file": "20261220-1930-birbal-aadha-inaam.json",
+      "director": "script",
+      "calendar": "2026-12-20 19:30",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
