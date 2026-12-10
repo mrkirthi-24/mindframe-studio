@@ -1935,6 +1935,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-1420-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1420-kahani",
+      "status": "queued",
+      "created": "2026-12-10T14:25:08+00:00",
+      "title": "जासूस चिंटू और ग़ायब चप्पल 🕵️",
+      "topic": "Original home mystery (Jasoos Chintu series): Dadaji's slippers vanish every morning and are back by evening; clues: small muddy footprints on the stairs and Dadi's rooftop plants watered every morning; Chintu finds little Pinky wearing Dadaji's big slippers to water the plants because Dadaji's knees hurt",
+      "hook": "हर सुबह दादाजी की चप्पल ग़ायब! और हर शाम, अपनी जगह वापस!",
+      "cast": [
+        "chintu",
+        "dadaji",
+        "pinky"
+      ],
+      "style": "kahani",
+      "seconds": 57.4,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261220-1630-chintu-gayab-chappal.json",
+      "director": "script",
+      "calendar": null,
+      "label": "घर की कहानी",
+      "hashtags": [
+        "#jasooschintu",
+        "#mysterystory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
