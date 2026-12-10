@@ -1,0 +1,512 @@
+{
+  "slug": "birbal-tel-wale-sikke",
+  "tag": "अकबर-बीरबल",
+  "title": "सिक्कों ने बताया सच! 🪙",
+  "topic": "Classic Akbar-Birbal tale (told with an oil seller and a fruit seller): both claim the same bag of coins; Birbal puts the coins in a bowl of water overnight; a film of oil floats up, so the coins belong to the oil seller, who handles them with oily hands",
+  "question": "तुम बीरबल होते, तो सच कैसे पता करते? कमेंट में बताओ!",
+  "caption": "तेल वाला और फल वाला, दोनों कहते थे: ये सिक्के मेरे हैं! बीरबल ने एक कटोरे पानी से सच ढूँढ निकाला।",
+  "hashtags": [
+    "#akbarbirbal",
+    "#birbal",
+    "#detective",
+    "#kidsstories",
+    "#hindikahani"
+  ],
+  "cast": [
+    {
+      "id": "akbar",
+      "name": "Akbar",
+      "gender": "male",
+      "role": "emperor",
+      "voice": {
+        "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_psi"
+      },
+      "look": {
+        "hairStyle": "short",
+        "hair": "#2b2b2b",
+        "skin": "#c68b62",
+        "top": "#7b2cbf",
+        "outfit": "shirt",
+        "bottom": "#f4f1ea",
+        "accent": "#e9c46a",
+        "hat": "crown",
+        "beard": true,
+        "mustache": true,
+        "body": "round",
+        "height": 1.04,
+        "glasses": false
+      }
+    },
+    {
+      "id": "birbal",
+      "name": "Birbal",
+      "gender": "male",
+      "role": "wise minister",
+      "voice": {
+        "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "hairStyle": "short",
+        "hair": "#1f1a24",
+        "skin": "#b07850",
+        "top": "#2a9d8f",
+        "outfit": "kurti",
+        "bottom": "#f4f1ea",
+        "accent": "#f77f00",
+        "hat": "turban",
+        "mustache": true,
+        "body": "average",
+        "height": 1.0,
+        "glasses": false,
+        "beard": false
+      }
+    },
+    {
+      "id": "teli",
+      "name": "Teli",
+      "gender": "male",
+      "role": "oil seller",
+      "voice": {
+        "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": true,
+        "glasses": false,
+        "hairStyle": "short",
+        "hair": "#1f1a24",
+        "skin": "#a66e4a",
+        "top": "#f2d16b",
+        "outfit": "kurti",
+        "bottom": "#344e41",
+        "accent": "#ffb347",
+        "body": "slim",
+        "height": 1.0
+      }
+    },
+    {
+      "id": "phalwala",
+      "name": "Phalwala",
+      "gender": "male",
+      "role": "fruit seller",
+      "voice": {
+        "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": true,
+        "glasses": false,
+        "hat": "turban",
+        "hairStyle": "short",
+        "hair": "#3b2a4a",
+        "skin": "#e0ac84",
+        "top": "#8fc28a",
+        "outfit": "kurti",
+        "bottom": "#5c4b51",
+        "accent": "#d1495b",
+        "body": "round",
+        "height": 1.0
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "दो आदमी, एक थैली सिक्के। और सच बताया, एक कटोरे पानी ने!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "अकबर के दरबार में एक तेल वाला और एक फल वाला लड़ते हुए पहुँचे।"
+    },
+    {
+      "speaker": "teli",
+      "text": "जहाँपनाह, ये सिक्कों की थैली मेरी है!"
+    },
+    {
+      "speaker": "phalwala",
+      "text": "झूठ! ये मेरी है, सुबह से मेरे पास थी!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "कोई गवाह नहीं, कोई निशान नहीं। अकबर ने बीरबल की ओर देखा।"
+    },
+    {
+      "speaker": "birbal",
+      "text": "एक कटोरा पानी लाओ। सिक्के ख़ुद सच बताएँगे!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "बीरबल ने सारे सिक्के पानी में डाल दिए, और रात भर रहने दिए।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "सुबह पानी के ऊपर तेल की चमकती परत तैर रही थी!"
+    },
+    {
+      "speaker": "birbal",
+      "text": "तेल वाले के हाथ हमेशा तेल से भीगे रहते हैं। सिक्के उसी के हैं!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "फल वाले ने सिर झुकाकर माफ़ी माँगी। तेल वाले को उसकी थैली मिल गई।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: सच छोटे-छोटे निशान छोड़ता है, बस ध्यान से देखना होता है।"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "teli",
+          "x": 0.3,
+          "pose": "point",
+          "expression": "angry",
+          "facing": "right"
+        },
+        {
+          "id": "phalwala",
+          "x": 0.7,
+          "pose": "point",
+          "expression": "angry",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "सिक्के किसके?"
+      },
+      "props": [
+        {
+          "id": "coin",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "teli",
+          "x": 0.3,
+          "pose": "talk",
+          "expression": "angry",
+          "facing": "right"
+        },
+        {
+          "id": "phalwala",
+          "x": 0.7,
+          "pose": "talk",
+          "expression": "angry",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "tense",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "teli",
+          "x": 0.4,
+          "pose": "talk",
+          "expression": "angry",
+          "facing": "right",
+          "hold": "coin"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "tense",
+      "cut": "cut",
+      "bubble": "थैली मेरी है!",
+      "focus": "teli"
+    },
+    {
+      "line": 3,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "phalwala",
+          "x": 0.6,
+          "pose": "talk",
+          "expression": "angry",
+          "facing": "left"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "tense",
+      "cut": "cut",
+      "bubble": "नहीं, मेरी है!",
+      "focus": "phalwala"
+    },
+    {
+      "line": 4,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "akbar",
+          "x": 0.62,
+          "pose": "sit",
+          "expression": "anxious",
+          "facing": "left"
+        },
+        {
+          "id": "birbal",
+          "x": 0.3,
+          "pose": "stand",
+          "expression": "calm",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 5,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "birbal",
+          "x": 0.45,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "bucket",
+          "x": 0.75
+        }
+      ],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut",
+      "bubble": "सिक्के सच बताएँगे!",
+      "focus": "birbal"
+    },
+    {
+      "line": 6,
+      "place": "palace",
+      "time": "night",
+      "cast": [
+        {
+          "id": "birbal",
+          "x": 0.45,
+          "pose": "work",
+          "expression": "calm",
+          "facing": "front",
+          "hold": "coin"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "सिक्के पानी में"
+      },
+      "props": [
+        {
+          "id": "bucket",
+          "x": 0.7
+        }
+      ],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 7,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "birbal",
+          "x": 0.45,
+          "pose": "point",
+          "expression": "surprised",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "push_in",
+      "overlay": {
+        "kind": "stat",
+        "text": "पानी पर",
+        "items": [
+          "तेल की परत"
+        ]
+      },
+      "props": [
+        {
+          "id": "bucket",
+          "x": 0.7
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 8,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "birbal",
+          "x": 0.35,
+          "pose": "point",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "teli",
+          "x": 0.7,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "सिक्के तेल वाले के!",
+      "focus": "birbal"
+    },
+    {
+      "line": 9,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "phalwala",
+          "x": 0.66,
+          "pose": "stand",
+          "expression": "sad",
+          "facing": "left"
+        },
+        {
+          "id": "teli",
+          "x": 0.32,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "right",
+          "hold": "coin"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 10,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "birbal",
+          "x": 0.5,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "ध्यान से देखो"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story",
+  "calendar": "2026-12-23 19:30"
+}

@@ -1,0 +1,399 @@
+{
+  "slug": "rakesh-sharma-saare-jahan",
+  "tag": "सच्ची कहानी",
+  "title": "अंतरिक्ष से भारत कैसा दिखा? 🚀",
+  "topic": "True story: Squadron Leader Rakesh Sharma, an Indian Air Force pilot, became the first Indian in space on 3 April 1984 aboard Soyuz T-11 and spent about eight days on the Salyut 7 station; asked by Prime Minister Indira Gandhi how India looked from space, he answered 'Saare Jahan Se Achha'",
+  "question": "अगर तुम अंतरिक्ष में जाओ, तो सबसे पहले क्या देखना चाहोगे? कमेंट में बताओ!",
+  "caption": "पहले भारतीय अंतरिक्ष यात्री राकेश शर्मा से पूछा गया, अंतरिक्ष से भारत कैसा दिखता है? उनका जवाब आज भी हर भारतीय को याद है। (स्रोत: ISRO, Britannica)",
+  "hashtags": [
+    "#rakeshsharma",
+    "#space",
+    "#truestory",
+    "#kidsstories",
+    "#hindikahani"
+  ],
+  "cast": [
+    {
+      "id": "rakesh",
+      "name": "Rakesh Sharma",
+      "gender": "male",
+      "role": "astronaut Rakesh Sharma",
+      "voice": {
+        "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": true,
+        "glasses": false,
+        "hairStyle": "short",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#f28c28",
+        "outfit": "shirt",
+        "bottom": "#f28c28",
+        "accent": "#ffb347",
+        "body": "average",
+        "height": 1.0
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "अंतरिक्ष से भारत कैसा दिखता है? एक भारतीय ने सबसे पहले देखा!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "राकेश शर्मा भारतीय वायुसेना में पायलट थे। बादलों से ऊपर उड़ना उनका काम था।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "फिर उन्हें एक बहुत बड़ा मौक़ा मिला: अंतरिक्ष में जाने का!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "उसके लिए सालों तक कड़ी ट्रेनिंग। नई भाषा, नई मशीनें, और बहुत सारी मेहनत।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "तीन अप्रैल, उन्नीस सौ चौरासी। रॉकेट ने आग उगली, और उड़ चला आसमान की ओर!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "राकेश शर्मा बने अंतरिक्ष में जाने वाले पहले भारतीय! क़रीब आठ दिन वहाँ रहे।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "वहीं से प्रधानमंत्री इंदिरा गांधी ने उनसे बात की और पूछा, ऊपर से भारत कैसा दिखता है?"
+    },
+    {
+      "speaker": "rakesh",
+      "text": "सारे जहाँ से अच्छा!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ये तीन शब्द सुनकर, पूरे देश का दिल ख़ुशी से भर गया।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: कितनी भी ऊँचाई पर पहुँचो, अपने घर से प्यार मत भूलना।"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "launch_pad",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "rakesh",
+          "x": 0.3,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "अंतरिक्ष से भारत!"
+      },
+      "props": [
+        {
+          "id": "rocket",
+          "x": 0.7
+        }
+      ],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "city_street",
+      "time": "day",
+      "cast": [
+        {
+          "id": "rakesh",
+          "x": 0.45,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pan_right",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "वायुसेना के पायलट"
+      },
+      "props": [
+        {
+          "id": "airplane",
+          "x": 0.75
+        }
+      ],
+      "fx": [],
+      "mood": "hopeful",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "launch_pad",
+      "time": "day",
+      "cast": [
+        {
+          "id": "rakesh",
+          "x": 0.4,
+          "pose": "cheer",
+          "expression": "surprised",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "rocket",
+          "x": 0.72
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 3,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "rakesh",
+          "x": 0.45,
+          "pose": "work",
+          "expression": "tired",
+          "facing": "front",
+          "hold": "book"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "list",
+        "items": [
+          "नई भाषा",
+          "नई मशीनें",
+          "रोज़ मेहनत"
+        ]
+      },
+      "props": [
+        {
+          "id": "books",
+          "x": 0.78
+        }
+      ],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 4,
+      "place": "launch_pad",
+      "time": "day",
+      "cast": [
+        {
+          "id": "rakesh",
+          "x": 0.25,
+          "pose": "stand",
+          "expression": "anxious",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "stat",
+        "text": "अंतरिक्ष की उड़ान",
+        "items": [
+          "3 अप्रैल 1984"
+        ]
+      },
+      "props": [
+        {
+          "id": "rocket",
+          "x": 0.62
+        }
+      ],
+      "fx": [
+        "speed_lines",
+        "light_rays"
+      ],
+      "mood": "tense",
+      "cut": "cut"
+    },
+    {
+      "line": 5,
+      "place": "rooftop",
+      "time": "night",
+      "cast": [
+        {
+          "id": "rakesh",
+          "x": 0.5,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "पहले भारतीय अंतरिक्ष यात्री"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 6,
+      "place": "rooftop",
+      "time": "night",
+      "cast": [
+        {
+          "id": "rakesh",
+          "x": 0.5,
+          "pose": "phone",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "भारत कैसा दिखता है?"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 7,
+      "place": "rooftop",
+      "time": "night",
+      "cast": [
+        {
+          "id": "rakesh",
+          "x": 0.5,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "push_in",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "heart_glow"
+      ],
+      "mood": "hopeful",
+      "cut": "cut",
+      "bubble": "सारे जहाँ से अच्छा!",
+      "focus": "rakesh"
+    },
+    {
+      "line": 8,
+      "place": "city_street",
+      "time": "day",
+      "cast": [
+        {
+          "id": "rakesh",
+          "x": 0.5,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 9,
+      "place": "rooftop",
+      "time": "night",
+      "cast": [
+        {
+          "id": "rakesh",
+          "x": 0.5,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "घर से प्यार"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story"
+}

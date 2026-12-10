@@ -1,0 +1,422 @@
+{
+  "slug": "dhyanchand-chaand-ki-roshni",
+  "tag": "सच्ची कहानी",
+  "title": "चाँद की रोशनी वाला खिलाड़ी 🏑",
+  "topic": "True story: Dhyan Singh joined the Indian Army at sixteen and practised hockey at night under the moon after duty, so friends called him 'Chand'; as Dhyan Chand he won Olympic gold with India in 1928, 1932 and 1936; his birthday, 29 August, is National Sports Day",
+  "question": "तुम्हारा पसंदीदा खेल कौन सा है? कमेंट में बताओ!",
+  "caption": "दिन में ड्यूटी, रात में चाँद की रोशनी में प्रैक्टिस। ऐसे बने ध्यान सिंह, हॉकी के जादूगर ध्यानचंद। (स्रोत: Olympics.com, भारत सरकार)",
+  "hashtags": [
+    "#dhyanchand",
+    "#hockey",
+    "#truestory",
+    "#kidsstories",
+    "#hindikahani"
+  ],
+  "cast": [
+    {
+      "id": "dhyan",
+      "name": "Dhyan Singh",
+      "gender": "male",
+      "role": "young soldier Dhyan Singh, later Major Dhyan Chand",
+      "voice": {
+        "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": true,
+        "glasses": false,
+        "hairStyle": "short",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#6b8e4e",
+        "outfit": "shirt",
+        "bottom": "#6b8e4e",
+        "accent": "#ffb347",
+        "body": "average",
+        "height": 1.0
+      }
+    },
+    {
+      "id": "dhyan_big",
+      "name": "Dhyan Chand",
+      "gender": "male",
+      "role": "hockey player Dhyan Chand in India colours",
+      "voice": {
+        "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "hairStyle": "short",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#f6f6f6",
+        "outfit": "tee",
+        "bottom": "#3d405b",
+        "accent": "#ffb347",
+        "body": "average",
+        "height": 1.0
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "रात में चाँद की रोशनी में प्रैक्टिस! इसलिए दोस्तों ने नाम रखा, चाँद!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ध्यान सिंह सोलह साल की उम्र में सेना में भर्ती हुए।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "दिन भर ड्यूटी। पर उन्हें हॉकी से प्यार था।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "तो वो रात को, चाँद निकलने का इंतज़ार करते, और उसकी रोशनी में अकेले प्रैक्टिस करते।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "दोस्तों ने हँसकर कहा, ये तो चाँद है! और वो बन गए, ध्यानचंद।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "गेंद उनकी स्टिक से ऐसे चिपकी रहती, जैसे कोई जादू हो!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "फिर ओलंपिक! भारत ने हॉकी में सोने का मेडल जीता, एक बार नहीं, तीन बार!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "पूरी दुनिया ने उन्हें कहा, हॉकी का जादूगर।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "आज उनका जन्मदिन, उनतीस अगस्त, पूरे भारत में राष्ट्रीय खेल दिवस के रूप में मनाया जाता है।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: सपना सच्चा हो, तो अँधेरे में भी रोशनी मिल जाती है।"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "cricket_ground",
+      "time": "night",
+      "cast": [
+        {
+          "id": "dhyan",
+          "x": 0.45,
+          "pose": "walk",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "चाँद की रोशनी में!"
+      },
+      "props": [
+        {
+          "id": "ball",
+          "x": 0.62
+        },
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "cricket_ground",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "dhyan",
+          "x": 0.45,
+          "pose": "stand",
+          "expression": "hopeful",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pan_right",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "ध्यान सिंह, सेना में"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "hopeful",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "cricket_ground",
+      "time": "day",
+      "cast": [
+        {
+          "id": "dhyan",
+          "x": 0.45,
+          "pose": "work",
+          "expression": "tired",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 3,
+      "place": "cricket_ground",
+      "time": "night",
+      "cast": [
+        {
+          "id": "dhyan",
+          "x": 0.5,
+          "pose": "walk",
+          "expression": "hopeful",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "ball",
+          "x": 0.7
+        },
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "speed_lines"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    },
+    {
+      "line": 4,
+      "place": "cricket_ground",
+      "time": "night",
+      "cast": [
+        {
+          "id": "dhyan",
+          "x": 0.5,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "ध्यान सिंह → ध्यानचंद"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 5,
+      "place": "cricket_ground",
+      "time": "day",
+      "cast": [
+        {
+          "id": "dhyan_big",
+          "x": 0.45,
+          "pose": "walk",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "हॉकी के जादूगर"
+      },
+      "props": [
+        {
+          "id": "ball",
+          "x": 0.55
+        }
+      ],
+      "fx": [
+        "speed_lines",
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 6,
+      "place": "cricket_ground",
+      "time": "day",
+      "cast": [
+        {
+          "id": "dhyan_big",
+          "x": 0.45,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "list",
+        "items": [
+          "1928: सोना",
+          "1932: सोना",
+          "1936: सोना"
+        ]
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        },
+        {
+          "id": "trophy",
+          "x": 0.78
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 7,
+      "place": "cricket_ground",
+      "time": "day",
+      "cast": [
+        {
+          "id": "dhyan_big",
+          "x": 0.5,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 8,
+      "place": "cricket_ground",
+      "time": "day",
+      "cast": [
+        {
+          "id": "dhyan_big",
+          "x": 0.5,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "stat",
+        "text": "राष्ट्रीय खेल दिवस",
+        "items": [
+          "29 अगस्त"
+        ]
+      },
+      "props": [
+        {
+          "id": "trophy",
+          "x": 0.78
+        }
+      ],
+      "fx": [],
+      "mood": "hopeful",
+      "cut": "cut"
+    },
+    {
+      "line": 9,
+      "place": "cricket_ground",
+      "time": "night",
+      "cast": [
+        {
+          "id": "dhyan",
+          "x": 0.5,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "अँधेरे में भी रोशनी"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story",
+  "calendar": "2026-12-25 10:00"
+}

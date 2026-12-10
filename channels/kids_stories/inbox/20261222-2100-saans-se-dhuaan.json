@@ -1,0 +1,435 @@
+{
+  "slug": "saans-se-dhuaan",
+  "tag": "घर की कहानी",
+  "title": "सर्दी में मुँह से धुआँ क्यों निकलता है? 🌫️",
+  "topic": "Original home story with a science answer: on a cold morning Golu pretends to be a steam engine because his breath looks like smoke; Dadaji explains our breath is warm and carries invisible water vapour, which the cold air turns into tiny water drops, a little cloud; it is not smoke",
+  "question": "ठंड में तुम्हें सबसे अच्छी चीज़ क्या लगती है? कमेंट में बताओ!",
+  "caption": "सर्दी की सुबह गोलू के मुँह से 'धुआँ' निकला, तो वो रेल का इंजन बन गया! दादाजी ने बताया, ये धुआँ नहीं, छोटा-सा बादल है।",
+  "hashtags": [
+    "#winter",
+    "#whyquestions",
+    "#science",
+    "#kidsstories",
+    "#hindikahani"
+  ],
+  "cast": [
+    {
+      "id": "golu",
+      "name": "Golu",
+      "gender": "male",
+      "role": "schoolboy, about 9",
+      "voice": {
+        "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "kid": true,
+        "body": "round",
+        "height": 1.0,
+        "hairStyle": "curly",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#7aa6e0",
+        "outfit": "shirt",
+        "bottom": "#3d405b",
+        "accent": "#f4c430"
+      }
+    },
+    {
+      "id": "dadaji",
+      "name": "Dadaji",
+      "gender": "male",
+      "role": "grandfather",
+      "voice": {
+        "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_psi"
+      },
+      "look": {
+        "beard": false,
+        "mustache": true,
+        "glasses": true,
+        "hairStyle": "receding",
+        "hair": "#d9d9d9",
+        "skin": "#c68b62",
+        "top": "#f4f1ea",
+        "outfit": "kurti",
+        "bottom": "#f4f1ea",
+        "accent": "#8e5bb5",
+        "body": "round",
+        "height": 1.0
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "गोलू के मुँह से धुआँ! क्या गोलू सच में इंजन बन गया?"
+    },
+    {
+      "speaker": "narrator",
+      "text": "सर्दी की सुबह, गोलू दादाजी के साथ पार्क में टहलने निकला।"
+    },
+    {
+      "speaker": "golu",
+      "text": "दादाजी देखो! छुक-छुक! मैं रेल का इंजन हूँ!"
+    },
+    {
+      "speaker": "golu",
+      "text": "पर गर्मी में तो ये धुआँ नहीं निकलता। ऐसा क्यों?"
+    },
+    {
+      "speaker": "dadaji",
+      "text": "बेटा, ये धुआँ नहीं है। ये तो एक छोटा-सा बादल है!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "हमारी साँस गरम होती है, और उसमें पानी की भाप होती है, जो दिखती नहीं।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ठंडी हवा से मिलते ही वो भाप पानी की नन्ही-नन्ही बूँदें बन जाती है।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "और लाखों नन्ही बूँदें मिलकर बनाती हैं, एक सफ़ेद बादल!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "गर्मी में हवा गरम होती है, इसलिए भाप भाप ही रहती है, दिखती नहीं।"
+    },
+    {
+      "speaker": "golu",
+      "text": "मतलब मैं इंजन नहीं, बादल बनाने वाली मशीन हूँ!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: जो चीज़ अजीब लगे, उसके पीछे एक मज़ेदार वजह होती है।"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "park",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.45,
+          "pose": "walk",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "मुँह से धुआँ?!"
+      },
+      "props": [],
+      "fx": [
+        "thought_cloud"
+      ],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "park",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.36,
+          "pose": "walk",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "dadaji",
+          "x": 0.64,
+          "pose": "walk",
+          "expression": "calm",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "pan_right",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "park",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.45,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "thought_cloud"
+      ],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "छुक-छुक!",
+      "focus": "golu"
+    },
+    {
+      "line": 3,
+      "place": "park",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.38,
+          "pose": "talk",
+          "expression": "surprised",
+          "facing": "right"
+        },
+        {
+          "id": "dadaji",
+          "x": 0.68,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut",
+      "bubble": "ऐसा क्यों?",
+      "focus": "golu"
+    },
+    {
+      "line": 4,
+      "place": "park",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "dadaji",
+          "x": 0.6,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "left"
+        },
+        {
+          "id": "golu",
+          "x": 0.3,
+          "pose": "stand",
+          "expression": "surprised",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut",
+      "bubble": "छोटा-सा बादल!",
+      "focus": "dadaji"
+    },
+    {
+      "line": 5,
+      "place": "park",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "dadaji",
+          "x": 0.5,
+          "pose": "point",
+          "expression": "calm",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "list",
+        "items": [
+          "साँस: गरम",
+          "उसमें: पानी की भाप"
+        ]
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 6,
+      "place": "park",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.5,
+          "pose": "breathe",
+          "expression": "calm",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "भाप → नन्ही बूँदें"
+      },
+      "props": [],
+      "fx": [
+        "thought_cloud"
+      ],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 7,
+      "place": "park",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.5,
+          "pose": "breathe",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "बूँदें = बादल"
+      },
+      "props": [],
+      "fx": [
+        "thought_cloud",
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 8,
+      "place": "park",
+      "time": "day",
+      "cast": [
+        {
+          "id": "dadaji",
+          "x": 0.5,
+          "pose": "talk",
+          "expression": "calm",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "stat",
+        "text": "गर्मी में",
+        "items": [
+          "बादल नहीं"
+        ]
+      },
+      "props": [],
+      "fx": [
+        "light_rays"
+      ],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 9,
+      "place": "park",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.45,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "thought_cloud"
+      ],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "बादल मशीन!",
+      "focus": "golu"
+    },
+    {
+      "line": 10,
+      "place": "park",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.38,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        },
+        {
+          "id": "dadaji",
+          "x": 0.64,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "पूछो: ऐसा क्यों?"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story"
+}

@@ -1,0 +1,466 @@
+{
+  "slug": "tenali-rasgulle-ki-jad",
+  "tag": "मज़ेदार कहानी",
+  "title": "रसगुल्ले की जड़ कहाँ है? 🍬",
+  "topic": "Classic Tenali Raman tale: a guest from a faraway land asks King Krishnadevaraya's court for 'the root of rasgulla'; everyone is puzzled; Tenali brings a piece of sugarcane, since rasgulla gets its sweetness from sugar and sugar comes from sugarcane",
+  "question": "तुम्हारी पसंदीदा मिठाई कौन सी है? कमेंट में बताओ!",
+  "caption": "दूर देश के मेहमान ने राजा से माँगी रसगुल्ले की जड़! पूरा दरबार उलझ गया, पर तेनाली राम एक गन्ना लेकर हाज़िर हो गए।",
+  "hashtags": [
+    "#tenaliraman",
+    "#tenaliram",
+    "#funnystory",
+    "#kidsstories",
+    "#hindikahani"
+  ],
+  "cast": [
+    {
+      "id": "raja",
+      "name": "Raja",
+      "gender": "male",
+      "role": "King Krishnadevaraya",
+      "voice": {
+        "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_psi"
+      },
+      "look": {
+        "beard": false,
+        "mustache": true,
+        "glasses": false,
+        "hairStyle": "short",
+        "hair": "#1f1a24",
+        "skin": "#a66e4a",
+        "top": "#f77f00",
+        "outfit": "shirt",
+        "bottom": "#f4f1ea",
+        "accent": "#e9c46a",
+        "hat": "crown",
+        "body": "round",
+        "height": 1.04
+      }
+    },
+    {
+      "id": "tenali",
+      "name": "Tenali",
+      "gender": "male",
+      "role": "Tenali Raman",
+      "voice": {
+        "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "hairStyle": "bald",
+        "hair": "#1f1a24",
+        "skin": "#a66e4a",
+        "top": "#f4d35e",
+        "outfit": "kurti",
+        "bottom": "#f4f1ea",
+        "accent": "#d62828",
+        "mustache": true,
+        "body": "average",
+        "height": 1.0,
+        "glasses": false,
+        "beard": false
+      }
+    },
+    {
+      "id": "mehman",
+      "name": "Mehman",
+      "gender": "male",
+      "role": "visiting guest from a faraway land",
+      "voice": {
+        "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": true,
+        "glasses": false,
+        "hat": "turban",
+        "hairStyle": "short",
+        "hair": "#3b2a4a",
+        "skin": "#e0ac84",
+        "top": "#9b8ce0",
+        "outfit": "kurti",
+        "bottom": "#5c4b51",
+        "accent": "#2a9d8f",
+        "body": "round",
+        "height": 1.0
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "मेहमान ने माँगी, रसगुल्ले की जड़! भला रसगुल्ले की भी जड़ होती है?"
+    },
+    {
+      "speaker": "narrator",
+      "text": "राजा कृष्णदेवराय के महल में दूर देश से एक मेहमान आए।"
+    },
+    {
+      "speaker": "mehman",
+      "text": "महाराज, मुझे रसगुल्ले की जड़ चाहिए!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "दरबारी एक-दूसरे का मुँह देखने लगे। जड़ तो पेड़-पौधों की होती है!"
+    },
+    {
+      "speaker": "raja",
+      "text": "तेनाली, अब तुम ही कुछ करो!"
+    },
+    {
+      "speaker": "tenali",
+      "text": "महाराज, शाम तक रसगुल्ले की जड़ हाज़िर होगी!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "शाम को तेनाली कपड़े में लिपटी एक लंबी-सी चीज़ लेकर आए।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "कपड़ा हटाया, तो निकला, गन्ने का एक टुकड़ा!"
+    },
+    {
+      "speaker": "tenali",
+      "text": "रसगुल्ले की मिठास चीनी से आती है, और चीनी बनती है गन्ने से। यही उसकी जड़ है!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "मेहमान हँस पड़े, और राजा ने तेनाली को एक हाँडी रसगुल्ले इनाम में दिए!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: हर चीज़ कहीं न कहीं से आती है। उसकी जड़ तक सोचो!"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "mehman",
+          "x": 0.62,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "left"
+        },
+        {
+          "id": "raja",
+          "x": 0.3,
+          "pose": "sit",
+          "expression": "surprised",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "रसगुल्ले की जड़?!"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "mehman",
+          "x": 0.55,
+          "pose": "walk",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "pan_left",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "mehman",
+          "x": 0.55,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut",
+      "bubble": "रसगुल्ले की जड़!",
+      "focus": "mehman"
+    },
+    {
+      "line": 3,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "raja",
+          "x": 0.5,
+          "pose": "head_in_hands",
+          "expression": "anxious",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "जड़? रसगुल्ले की?"
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "tense",
+      "cut": "cut"
+    },
+    {
+      "line": 4,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "raja",
+          "x": 0.62,
+          "pose": "talk",
+          "expression": "anxious",
+          "facing": "left"
+        },
+        {
+          "id": "tenali",
+          "x": 0.3,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "tense",
+      "cut": "cut",
+      "bubble": "तुम ही कुछ करो!",
+      "focus": "raja"
+    },
+    {
+      "line": 5,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "tenali",
+          "x": 0.45,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "शाम तक हाज़िर!",
+      "focus": "tenali"
+    },
+    {
+      "line": 6,
+      "place": "palace",
+      "time": "evening",
+      "cast": [
+        {
+          "id": "tenali",
+          "x": 0.4,
+          "pose": "walk",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "push_in",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 7,
+      "place": "palace",
+      "time": "evening",
+      "cast": [
+        {
+          "id": "tenali",
+          "x": 0.45,
+          "pose": "point",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "गन्ना!"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 8,
+      "place": "palace",
+      "time": "evening",
+      "cast": [
+        {
+          "id": "tenali",
+          "x": 0.38,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "mehman",
+          "x": 0.7,
+          "pose": "stand",
+          "expression": "surprised",
+          "facing": "left"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "list",
+        "items": [
+          "गन्ना",
+          "चीनी",
+          "रसगुल्ला"
+        ]
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "यही है जड़!",
+      "focus": "tenali"
+    },
+    {
+      "line": 9,
+      "place": "palace",
+      "time": "evening",
+      "cast": [
+        {
+          "id": "raja",
+          "x": 0.66,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "left"
+        },
+        {
+          "id": "tenali",
+          "x": 0.32,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "right",
+          "hold": "pot"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 10,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "tenali",
+          "x": 0.5,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "जड़ तक सोचो"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story",
+  "calendar": "2026-12-25 19:30"
+}

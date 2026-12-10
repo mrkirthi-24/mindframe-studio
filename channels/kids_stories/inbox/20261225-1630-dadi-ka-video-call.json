@@ -1,0 +1,404 @@
+{
+  "slug": "dadi-ka-video-call",
+  "tag": "घर की कहानी",
+  "title": "दादी का पहला वीडियो कॉल 📱",
+  "topic": "Original home story: Golu teaches village-dwelling Dadi to video call; at first only her ear, then the ceiling, then the fan show on screen; Golu stays patient and explains slowly; finally Dadi's face appears and she teaches Golu her laddoo recipe over the call; message: teach elders with the same patience they taught us",
+  "question": "तुमने अपने दादा-दादी को फ़ोन पर क्या सिखाया है? कमेंट में बताओ!",
+  "caption": "दादी का पहला वीडियो कॉल: पहले कान दिखा, फिर छत, फिर पंखा! गोलू ने हार नहीं मानी, और फिर दादी ने उसे कुछ ऐसा सिखाया जो कोई ऐप नहीं सिखाता।",
+  "hashtags": [
+    "#dadi",
+    "#videocall",
+    "#familystory",
+    "#kidsstories",
+    "#hindikahani"
+  ],
+  "cast": [
+    {
+      "id": "golu",
+      "name": "Golu",
+      "gender": "male",
+      "role": "schoolboy, about 9",
+      "voice": {
+        "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "kid": true,
+        "body": "round",
+        "height": 1.0,
+        "hairStyle": "curly",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#7aa6e0",
+        "outfit": "shirt",
+        "bottom": "#3d405b",
+        "accent": "#f4c430"
+      }
+    },
+    {
+      "id": "dadi",
+      "name": "Dadi",
+      "gender": "female",
+      "role": "grandmother",
+      "voice": {
+        "parler": "Rani, a woman in her sixties, speaks in a natural Indian accent with a moderate pitch, a calm pace and a warm, caring tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-SwaraNeural",
+        "kokoro": "hf_beta"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": true,
+        "hairStyle": "bun",
+        "hair": "#d9d9d9",
+        "skin": "#b07850",
+        "top": "#8fc28a",
+        "outfit": "saree",
+        "bottom": "#8fc28a",
+        "accent": "#e9c46a",
+        "bindi": true,
+        "body": "round",
+        "height": 0.96
+      }
+    },
+    {
+      "id": "mummy",
+      "name": "Mummy",
+      "gender": "female",
+      "role": "mother",
+      "voice": {
+        "parler": "Sunita, a young woman, speaks in a natural Indian accent with a moderate pitch, a lively pace and a cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-SwaraNeural",
+        "kokoro": "hf_beta"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "hairStyle": "bun",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#5fb3b3",
+        "outfit": "saree",
+        "bottom": "#5fb3b3",
+        "accent": "#ffb347",
+        "bindi": true,
+        "earrings": true,
+        "body": "average",
+        "height": 0.98
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "दादी का वीडियो कॉल! पर स्क्रीन पर दादी नहीं, दादी का कान!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "गोलू शहर में, दादी गाँव में। गोलू ने दादी को फ़ोन चलाना सिखाया था।"
+    },
+    {
+      "speaker": "dadi",
+      "text": "हैलो? गोलू? मुझे दिख रहे हो, तुम्हें मैं दिख रही हूँ?"
+    },
+    {
+      "speaker": "narrator",
+      "text": "पहले दादी का कान दिखा। फिर छत! फिर घूमता हुआ पंखा!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "गोलू को हँसी आई, पर उसने दादी पर नहीं हँसा।"
+    },
+    {
+      "speaker": "golu",
+      "text": "दादी, फ़ोन थोड़ा सामने करो। हाँ, बस ऐसे ही!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "और आख़िरकार स्क्रीन पर आया, दादी का मुस्कुराता चेहरा!"
+    },
+    {
+      "speaker": "dadi",
+      "text": "शाबाश मेरे मास्टर जी! अब मैं तुम्हें कुछ सिखाऊँ? मेरे वाले लड्डू!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "फ़ोन पर दादी बोलती गईं, और गोलू ने मम्मी के साथ पहली बार लड्डू बनाए।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: बड़ों को वैसे ही प्यार से सिखाओ, जैसे उन्होंने तुम्हें चलना सिखाया था।"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "living_room",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.45,
+          "pose": "phone",
+          "expression": "surprised",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "हैलो, दादी का कान!"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "dadi",
+          "x": 0.45,
+          "pose": "phone",
+          "expression": "anxious",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pan_right",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "दादी: गाँव, गोलू: शहर"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "dadi",
+          "x": 0.5,
+          "pose": "phone",
+          "expression": "surprised",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "दिख रही हूँ?",
+      "focus": "dadi"
+    },
+    {
+      "line": 3,
+      "place": "living_room",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.45,
+          "pose": "phone",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "list",
+        "items": [
+          "कान",
+          "छत",
+          "पंखा!"
+        ]
+      },
+      "props": [],
+      "fx": [
+        "speed_lines"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 4,
+      "place": "living_room",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.45,
+          "pose": "breathe",
+          "expression": "calm",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 5,
+      "place": "living_room",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.45,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "hopeful",
+      "cut": "cut",
+      "bubble": "बस ऐसे ही!",
+      "focus": "golu"
+    },
+    {
+      "line": 6,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "dadi",
+          "x": 0.5,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "push_in",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "दादी दिख गईं!"
+      },
+      "props": [],
+      "fx": [
+        "sparkles",
+        "heart_glow"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 7,
+      "place": "kitchen",
+      "time": "day",
+      "cast": [
+        {
+          "id": "dadi",
+          "x": 0.5,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "लड्डू सिखाऊँ?",
+      "focus": "dadi"
+    },
+    {
+      "line": 8,
+      "place": "kitchen",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.4,
+          "pose": "work",
+          "expression": "happy",
+          "facing": "front"
+        },
+        {
+          "id": "mummy",
+          "x": 0.66,
+          "pose": "work",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 9,
+      "place": "kitchen",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.45,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "प्यार से सिखाओ"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story"
+}
