@@ -2777,6 +2777,36 @@
         "#truestory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-1902-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1902-kahani",
+      "status": "queued",
+      "created": "2026-12-10T19:07:44+00:00",
+      "title": "जासूस चिंटू और टूटा गमला 🪴",
+      "topic": "Original home mystery (Jasoos Chintu series): Mummy's favourite money-plant pot is found cracked; everyone suspects a cricket ball; Chintu notices there is no ball, the cracks start from inside and roots are pushing out of the bottom hole; the plant had grown so big its roots cracked the pot; it gets a bigger pot",
+      "hook": "गमला किसने तोड़ा? जवाब सुनकर सब हैरान रह गए!",
+      "cast": [
+        "chintu",
+        "mummy",
+        "papa"
+      ],
+      "style": "kahani",
+      "seconds": 54.9,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20261227-1630-chintu-toota-gamla.json",
+      "director": "script",
+      "calendar": null,
+      "label": "घर की कहानी",
+      "hashtags": [
+        "#jasooschintu",
+        "#mysterystory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
