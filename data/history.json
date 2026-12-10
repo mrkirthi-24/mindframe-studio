@@ -3517,6 +3517,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-2319-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2319-kahani",
+      "status": "queued",
+      "created": "2026-12-10T23:24:48+00:00",
+      "title": "सबसे सुंदर बच्चा कौन? 💛",
+      "topic": "Classic Akbar-Birbal tale, told gently: Akbar asks a palace maid to bring the most beautiful child in the city; she returns with her own little son, messy hair and muddy clothes; courtiers giggle; Birbal explains that to every mother her own child is the most beautiful in the world, and Akbar agrees",
+      "hook": "शहर का सबसे सुंदर बच्चा कौन? जवाब सुनकर पूरा दरबार चुप हो गया।",
+      "cast": [
+        "birbal",
+        "daasi",
+        "chhotu"
+      ],
+      "style": "kahani",
+      "seconds": 62.2,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20270102-1930-birbal-sabse-sundar-bachcha.json",
+      "director": "script",
+      "calendar": "2027-01-02 19:30",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#mother",
+        "#kidsstories"
+      ]
     }
   ]
 }
