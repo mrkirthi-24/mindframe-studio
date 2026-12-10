@@ -2451,6 +2451,36 @@
         "#merrychristmas",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-1717-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1717-kahani",
+      "status": "queued",
+      "created": "2026-12-10T17:21:44+00:00",
+      "title": "मूर्खों की सूची में बादशाह! 📜",
+      "topic": "Classic Akbar-Birbal tale: Akbar asks Birbal for a list of the biggest fools; Birbal writes Akbar's own name first, because Akbar paid a stranger trader in advance to bring goods from a faraway land; if the trader comes back, Birbal will cut Akbar's name and write the trader's instead",
+      "hook": "मूर्खों की सूची में पहला नाम... ख़ुद बादशाह अकबर का!",
+      "cast": [
+        "akbar",
+        "birbal",
+        "vyapari"
+      ],
+      "style": "kahani",
+      "seconds": 58.5,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261224-2100-birbal-moorkhon-ki-suchi.json",
+      "director": "script",
+      "calendar": "2026-12-24 21:00",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
