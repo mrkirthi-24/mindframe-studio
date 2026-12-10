@@ -1302,6 +1302,130 @@
         "#funnystory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-0806-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-0806-kahani",
+      "status": "queued",
+      "created": "2026-12-10T12:12:41+00:00",
+      "title": "शाही हार किसने चुराया? 💎 भाग 1",
+      "topic": "Birbal Files S1 part 1/5 (interactive mystery): Akbar's royal necklace vanishes overnight from the treasury that guard Bhima watches; Bhima says only two people came: gardener Ramu and merchant Dhaniram; Birbal spots mud footprints. Viewers guess the thief.",
+      "hook": "बादशाह अकबर का सबसे क़ीमती हार... रातों-रात ग़ायब हो गया!",
+      "cast": [
+        "akbar",
+        "birbal",
+        "paharedar"
+      ],
+      "style": "kahani",
+      "seconds": 49.3,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "script_file": null,
+      "director": "script",
+      "calendar": "2026-12-10 20:00",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#mysterystory",
+        "#kidsstories"
+      ],
+      "series": "Birbal Files S1"
+    },
+    {
+      "id": "20261210-0830-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-0830-kahani",
+      "status": "queued",
+      "created": "2026-12-10T12:12:49+00:00",
+      "title": "मिट्टी के निशान किसके? 👣 भाग 2",
+      "topic": "Birbal Files S1 part 2/5: the mud footprints lead to the royal garden; gardener Ramu works barefoot but the prints are much bigger than Ramu's feet, so Ramu is cleared; then Birbal sees merchant Dhaniram wearing a shiny necklace. Viewers vote: is Seth the thief?",
+      "hook": "शाही हार ग़ायब... और ज़मीन पर मिट्टी के निशान! बीरबल चल पड़े उनके पीछे।",
+      "cast": [
+        "birbal",
+        "mali",
+        "seth"
+      ],
+      "style": "kahani",
+      "seconds": 49.2,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "script_file": null,
+      "director": "script",
+      "calendar": "2026-12-11 20:00",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#mysterystory",
+        "#kidsstories"
+      ],
+      "series": "Birbal Files S1"
+    },
+    {
+      "id": "20261210-0834-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-0834-kahani",
+      "status": "queued",
+      "created": "2026-12-10T12:12:57+00:00",
+      "title": "सेठ का हार असली या नक़ली? 😮 भाग 3",
+      "topic": "Birbal Files S1 part 3/5: Seth's necklace is glass (comic); the treasury lock wasn't broken, it was opened with the key; guard Bhima proudly says the key never leaves his waist; Birbal says tonight his magic camel will name the thief. Viewers name the thief.",
+      "hook": "सेठ के गले में चमचमाता हार... क्या यही है शाही हार?",
+      "cast": [
+        "birbal",
+        "seth",
+        "paharedar"
+      ],
+      "style": "kahani",
+      "seconds": 47.6,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "script_file": null,
+      "director": "script",
+      "calendar": "2026-12-12 20:00",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#mysterystory",
+        "#kidsstories"
+      ],
+      "series": "Birbal Files S1"
+    },
+    {
+      "id": "20261210-0837-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-0837-kahani",
+      "status": "queued",
+      "created": "2026-12-10T12:13:04+00:00",
+      "title": "बीरबल का जादुई ऊँट 🐪 भाग 4",
+      "topic": "Birbal Files S1 part 4/5: at midnight everyone must touch the magic camel's tail in a dark room; the camel never speaks; Birbal had put perfume on the tail and only guard Bhima's hands don't smell; the necklace is in his boot. Bhima says his village crop failed. Viewers vote: punish or forgive?",
+      "hook": "आधी रात... एक अँधेरा कमरा।",
+      "cast": [
+        "birbal",
+        "akbar",
+        "paharedar"
+      ],
+      "style": "kahani",
+      "seconds": 56.8,
+      "voice": "gemini",
+      "judge_score": null,
+      "writer": "file",
+      "script_file": null,
+      "director": "script",
+      "calendar": "2026-12-13 20:00",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#mysterystory",
+        "#kidsstories"
+      ],
+      "series": "Birbal Files S1"
     }
   ]
 }
