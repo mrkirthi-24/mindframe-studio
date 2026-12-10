@@ -1,0 +1,433 @@
+{
+  "slug": "jc-bose-paudhe-bolte-hain",
+  "tag": "सच्ची कहानी",
+  "title": "पौधे भी जवाब देते हैं! 🌱",
+  "topic": "True story: scientist Jagadish Chandra Bose showed that plants respond to heat, cold, touch and light; he built the crescograph, a machine that magnified a plant's very slow growth thousands of times so it could be seen and recorded",
+  "question": "तुम्हारे घर में कौन सा पौधा है? कमेंट में उसका नाम लिखो!",
+  "caption": "पौधे बोलते नहीं, पर जवाब देते हैं! जगदीश चंद्र बोस ने एक मशीन बनाकर दिखाया कि पौधे गर्मी, ठंड और छूने पर कैसे बदलते हैं। (स्रोत: Britannica, Bose Institute)",
+  "hashtags": [
+    "#jcbose",
+    "#science",
+    "#truestory",
+    "#kidsstories",
+    "#hindikahani"
+  ],
+  "cast": [
+    {
+      "id": "jc_bose",
+      "name": "Jagadish Chandra Bose",
+      "gender": "male",
+      "role": "scientist Jagadish Chandra Bose",
+      "voice": {
+        "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_psi"
+      },
+      "look": {
+        "beard": false,
+        "mustache": true,
+        "glasses": false,
+        "hairStyle": "receding",
+        "hair": "#7a7a85",
+        "skin": "#e0ac84",
+        "top": "#3d405b",
+        "outfit": "shirt",
+        "bottom": "#4a4e69",
+        "accent": "#8bc34a",
+        "body": "slim",
+        "height": 0.97
+      }
+    },
+    {
+      "id": "student",
+      "name": "Student",
+      "gender": "male",
+      "role": "young student",
+      "voice": {
+        "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "kid": true,
+        "hairStyle": "short",
+        "hair": "#1f1a24",
+        "skin": "#b07850",
+        "top": "#f4f1ea",
+        "outfit": "shirt",
+        "bottom": "#3d405b",
+        "accent": "#e76f51",
+        "body": "slim",
+        "height": 1.0,
+        "glasses": false,
+        "beard": false,
+        "mustache": false
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "क्या पौधे भी महसूस करते हैं? एक भारतीय वैज्ञानिक ने मशीन से दिखा दिया!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ये हैं जगदीश चंद्र बोस। उन्हें पेड़-पौधों से बहुत प्यार था।"
+    },
+    {
+      "speaker": "jc_bose",
+      "text": "पौधे बोलते नहीं, पर गर्मी, ठंड और छूने पर वो बदलते ज़रूर हैं।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "पर पौधे बहुत-बहुत धीरे बढ़ते हैं। आँख से दिखे ही नहीं!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "तो बोस ने एक कमाल की मशीन बनाई: क्रेस्कोग्राफ़।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ये मशीन पौधे के बढ़ने को हज़ारों गुना बड़ा करके, काग़ज़ पर लिख देती थी।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "फिर उन्होंने पौधे को गरम किया, ठंडा किया, छुआ। हर बार रेखा बदल गई!"
+    },
+    {
+      "speaker": "student",
+      "text": "मतलब पौधे सच में जवाब देते हैं!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "दुनिया भर के वैज्ञानिक उनका ये प्रयोग देखकर हैरान रह गए।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: पौधों को पानी दो, प्यार दो। वो भी जीते-जागते हैं।"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "jc_bose",
+          "x": 0.45,
+          "pose": "point",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "पौधे भी जवाब देते हैं!"
+      },
+      "props": [
+        {
+          "id": "plants",
+          "x": 0.75
+        }
+      ],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "park",
+      "time": "day",
+      "cast": [
+        {
+          "id": "jc_bose",
+          "x": 0.45,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pan_right",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "जगदीश चंद्र बोस"
+      },
+      "props": [
+        {
+          "id": "plants",
+          "x": 0.2
+        },
+        {
+          "id": "plants",
+          "x": 0.8
+        }
+      ],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "jc_bose",
+          "x": 0.45,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "plants",
+          "x": 0.75
+        }
+      ],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut",
+      "bubble": "पौधे बदलते हैं!",
+      "focus": "jc_bose"
+    },
+    {
+      "line": 3,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "student",
+          "x": 0.45,
+          "pose": "stand",
+          "expression": "surprised",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "बहुत धीरे बढ़ते हैं"
+      },
+      "props": [
+        {
+          "id": "plants",
+          "x": 0.75
+        }
+      ],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 4,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "jc_bose",
+          "x": 0.45,
+          "pose": "work",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "push_in",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "मशीन: क्रेस्कोग्राफ़"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 5,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "jc_bose",
+          "x": 0.35,
+          "pose": "point",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "student",
+          "x": 0.68,
+          "pose": "stand",
+          "expression": "surprised",
+          "facing": "left"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "stat",
+        "text": "बढ़त दिखाई",
+        "items": [
+          "हज़ारों गुना बड़ी"
+        ]
+      },
+      "props": [
+        {
+          "id": "plants",
+          "x": 0.85
+        }
+      ],
+      "fx": [
+        "light_rays"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 6,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "jc_bose",
+          "x": 0.45,
+          "pose": "work",
+          "expression": "surprised",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "list",
+        "items": [
+          "गरम",
+          "ठंडा",
+          "छुआ"
+        ]
+      },
+      "props": [
+        {
+          "id": "plants",
+          "x": 0.75
+        }
+      ],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 7,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "student",
+          "x": 0.5,
+          "pose": "cheer",
+          "expression": "surprised",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "जवाब देते हैं!",
+      "focus": "student"
+    },
+    {
+      "line": 8,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "jc_bose",
+          "x": 0.45,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 9,
+      "place": "park",
+      "time": "day",
+      "cast": [
+        {
+          "id": "jc_bose",
+          "x": 0.4,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        },
+        {
+          "id": "student",
+          "x": 0.62,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "पौधे भी जीते हैं"
+      },
+      "props": [
+        {
+          "id": "plants",
+          "x": 0.18
+        },
+        {
+          "id": "plants",
+          "x": 0.85
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story"
+}

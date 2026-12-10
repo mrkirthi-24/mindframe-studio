@@ -1,0 +1,488 @@
+{
+  "slug": "taare-timtimate-kyun",
+  "tag": "घर की कहानी",
+  "title": "तारे टिमटिमाते क्यों हैं? ✨",
+  "topic": "Original home story with a science answer: on the roof at night Golu asks why stars blink; Didi explains starlight travels very far and passes through layers of moving air that bend it a little this way and that, so it seems to flicker; planets shine steadier because they are much closer and look like tiny discs",
+  "question": "क्या तुमने कभी आसमान में तारा और ग्रह अलग पहचाने? कमेंट में बताओ!",
+  "caption": "ट्विंकल-ट्विंकल लिटिल स्टार... पर तारे टिमटिमाते क्यों हैं? गोलू और दीदी की छत वाली रात में जवाब।",
+  "hashtags": [
+    "#stars",
+    "#whyquestions",
+    "#science",
+    "#kidsstories",
+    "#hindikahani"
+  ],
+  "cast": [
+    {
+      "id": "golu",
+      "name": "Golu",
+      "gender": "male",
+      "role": "schoolboy, about 9",
+      "voice": {
+        "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "kid": true,
+        "body": "round",
+        "height": 1.0,
+        "hairStyle": "curly",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#7aa6e0",
+        "outfit": "shirt",
+        "bottom": "#3d405b",
+        "accent": "#f4c430"
+      }
+    },
+    {
+      "id": "didi",
+      "name": "Didi",
+      "gender": "female",
+      "role": "Golu's elder sister, about 14",
+      "voice": {
+        "parler": "Sunita, a young girl, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-SwaraNeural",
+        "kokoro": "hf_beta"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "kid": true,
+        "body": "slim",
+        "height": 1.08,
+        "hairStyle": "long",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#ff8fab",
+        "outfit": "kurti",
+        "bottom": "#3d405b",
+        "accent": "#ffd166",
+        "earrings": true
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "तारे आँख मार रहे हैं! क्या सच में?"
+    },
+    {
+      "speaker": "narrator",
+      "text": "सर्दी की रात, गोलू और दीदी छत पर तारे देख रहे थे।"
+    },
+    {
+      "speaker": "golu",
+      "text": "दीदी, तारे जलते-बुझते क्यों हैं? क्या उनकी बैटरी ख़त्म हो रही है?"
+    },
+    {
+      "speaker": "didi",
+      "text": "नहीं गोलू! तारे तो लगातार चमकते हैं। गड़बड़ हमारी हवा करती है।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "तारे की रोशनी बहुत दूर से आती है, और आख़िर में धरती की हवा से गुज़रती है।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ये हवा हर पल हिलती रहती है, कहीं गरम, कहीं ठंडी।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "इसलिए रोशनी कभी इधर मुड़ती है, कभी उधर। और तारा टिमटिमाता दिखता है!"
+    },
+    {
+      "speaker": "didi",
+      "text": "और जो चमकीला बिंदु टिमटिमाता नहीं, वो अक्सर कोई ग्रह होता है!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ग्रह पास हैं, इसलिए उनकी रोशनी ज़्यादा स्थिर दिखती है।"
+    },
+    {
+      "speaker": "golu",
+      "text": "मतलब तारे आँख नहीं मार रहे, हवा उन्हें नचा रही है!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: आज रात आसमान देखो, और ढूँढो, कौन टिमटिमाता है, कौन नहीं!"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "rooftop",
+      "time": "night",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.45,
+          "pose": "point",
+          "expression": "surprised",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "तारे टिमटिमाते क्यों?"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "rooftop",
+      "time": "night",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.36,
+          "pose": "sit",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "didi",
+          "x": 0.64,
+          "pose": "sit",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "pan_right",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "rooftop",
+      "time": "night",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.4,
+          "pose": "talk",
+          "expression": "surprised",
+          "facing": "right"
+        },
+        {
+          "id": "didi",
+          "x": 0.68,
+          "pose": "sit",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "बैटरी ख़त्म?",
+      "focus": "golu"
+    },
+    {
+      "line": 3,
+      "place": "rooftop",
+      "time": "night",
+      "cast": [
+        {
+          "id": "didi",
+          "x": 0.6,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "left"
+        },
+        {
+          "id": "golu",
+          "x": 0.32,
+          "pose": "stand",
+          "expression": "surprised",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut",
+      "bubble": "गड़बड़ हवा की!",
+      "focus": "didi"
+    },
+    {
+      "line": 4,
+      "place": "rooftop",
+      "time": "night",
+      "cast": [
+        {
+          "id": "didi",
+          "x": 0.5,
+          "pose": "point",
+          "expression": "calm",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "रोशनी हवा से गुज़रती है"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "light_rays"
+      ],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 5,
+      "place": "rooftop",
+      "time": "night",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.5,
+          "pose": "stand",
+          "expression": "neutral",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "list",
+        "items": [
+          "गरम हवा",
+          "ठंडी हवा",
+          "हर पल हिलती"
+        ]
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "dust"
+      ],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 6,
+      "place": "rooftop",
+      "time": "night",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.5,
+          "pose": "point",
+          "expression": "surprised",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "रोशनी मुड़ी = टिमटिम"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 7,
+      "place": "rooftop",
+      "time": "night",
+      "cast": [
+        {
+          "id": "didi",
+          "x": 0.55,
+          "pose": "point",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut",
+      "bubble": "वो ग्रह है!",
+      "focus": "didi"
+    },
+    {
+      "line": 8,
+      "place": "rooftop",
+      "time": "night",
+      "cast": [
+        {
+          "id": "didi",
+          "x": 0.5,
+          "pose": "talk",
+          "expression": "calm",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "stat",
+        "text": "ग्रह",
+        "items": [
+          "कम टिमटिम"
+        ]
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 9,
+      "place": "rooftop",
+      "time": "night",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.45,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "हवा नचा रही है!",
+      "focus": "golu"
+    },
+    {
+      "line": 10,
+      "place": "rooftop",
+      "time": "night",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.38,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        },
+        {
+          "id": "didi",
+          "x": 0.62,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "आज रात ढूँढो!"
+      },
+      "props": [
+        {
+          "id": "stars",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story"
+}

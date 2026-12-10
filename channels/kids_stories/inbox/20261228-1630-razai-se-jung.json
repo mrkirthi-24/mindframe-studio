@@ -1,0 +1,453 @@
+{
+  "slug": "razai-se-jung",
+  "tag": "घर की कहानी",
+  "title": "गोलू बनाम रज़ाई! 🛌",
+  "topic": "Original home story: on cold mornings Golu cannot leave his warm quilt and is late every day; Papa teaches him a trick: count backwards from five and jump out on zero before the mind can argue; Golu makes it a game and wins the 'war'; message: the first small step is the hardest",
+  "question": "सर्दी में सुबह उठना तुम्हें कितना मुश्किल लगता है? कमेंट में बताओ!",
+  "caption": "सर्दी की सुबह, गोलू और रज़ाई की जंग! पापा ने सिखाई एक छोटी-सी तरकीब, पाँच से उल्टी गिनती, और गोलू जीत गया।",
+  "hashtags": [
+    "#winter",
+    "#morningroutine",
+    "#kidsstories",
+    "#hindikahani",
+    "#funnystory"
+  ],
+  "cast": [
+    {
+      "id": "golu",
+      "name": "Golu",
+      "gender": "male",
+      "role": "schoolboy, about 9",
+      "voice": {
+        "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "kid": true,
+        "body": "round",
+        "height": 1.0,
+        "hairStyle": "curly",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#7aa6e0",
+        "outfit": "shirt",
+        "bottom": "#3d405b",
+        "accent": "#f4c430"
+      }
+    },
+    {
+      "id": "papa",
+      "name": "Papa",
+      "gender": "male",
+      "role": "father",
+      "voice": {
+        "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_psi"
+      },
+      "look": {
+        "hairStyle": "receding",
+        "hair": "#5a5a5a",
+        "skin": "#c68b62",
+        "top": "#a8dadc",
+        "outfit": "shirt",
+        "bottom": "#3d405b",
+        "accent": "#457b9d",
+        "mustache": true,
+        "body": "average",
+        "height": 1.04,
+        "glasses": false,
+        "beard": false
+      }
+    },
+    {
+      "id": "mummy",
+      "name": "Mummy",
+      "gender": "female",
+      "role": "mother",
+      "voice": {
+        "parler": "Sunita, a young woman, speaks in a natural Indian accent with a moderate pitch, a lively pace and a cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-SwaraNeural",
+        "kokoro": "hf_beta"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "hairStyle": "bun",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#5fb3b3",
+        "outfit": "saree",
+        "bottom": "#5fb3b3",
+        "accent": "#ffb347",
+        "bindi": true,
+        "earrings": true,
+        "body": "average",
+        "height": 0.98
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "हर सुबह एक जंग: गोलू बनाम रज़ाई! और रोज़ रज़ाई जीतती थी।"
+    },
+    {
+      "speaker": "mummy",
+      "text": "गोलू, उठो! स्कूल की बस आने वाली है!"
+    },
+    {
+      "speaker": "golu",
+      "text": "बस पाँच मिनट और, मम्मी!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "पर पाँच मिनट, रोज़ बीस मिनट बन जाते। और गोलू रोज़ लेट!"
+    },
+    {
+      "speaker": "papa",
+      "text": "गोलू, एक तरकीब बताऊँ? रज़ाई को हराने वाली!"
+    },
+    {
+      "speaker": "papa",
+      "text": "आँख खुलते ही गिनो: पाँच, चार, तीन, दो, एक... और शून्य पर छलाँग!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "सोचने से पहले उठ जाओ, तो रज़ाई को बहस का मौक़ा ही नहीं मिलता!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "अगली सुबह... पाँच, चार, तीन, दो, एक... शून्य!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "गोलू उछलकर खड़ा! रज़ाई हैरान रह गई।"
+    },
+    {
+      "speaker": "golu",
+      "text": "आज की जंग मेरी! कल फिर मिलेंगे, रज़ाई जी!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: सबसे मुश्किल होता है पहला क़दम। उसे जल्दी उठा लो!"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "bedroom",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.5,
+          "pose": "lie",
+          "expression": "tired",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "गोलू बनाम रज़ाई!"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "bedroom",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "mummy",
+          "x": 0.7,
+          "pose": "talk",
+          "expression": "angry",
+          "facing": "left"
+        },
+        {
+          "id": "golu",
+          "x": 0.35,
+          "pose": "lie",
+          "expression": "tired",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "tense",
+      "cut": "cut",
+      "bubble": "उठो गोलू!",
+      "focus": "mummy"
+    },
+    {
+      "line": 2,
+      "place": "bedroom",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.45,
+          "pose": "lie",
+          "expression": "tired",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut",
+      "bubble": "पाँच मिनट और!",
+      "focus": "golu"
+    },
+    {
+      "line": 3,
+      "place": "bedroom",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.5,
+          "pose": "lie",
+          "expression": "tired",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "stat",
+        "text": "पाँच मिनट",
+        "items": [
+          "= बीस मिनट!"
+        ]
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 4,
+      "place": "bedroom",
+      "time": "evening",
+      "cast": [
+        {
+          "id": "papa",
+          "x": 0.65,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "left"
+        },
+        {
+          "id": "golu",
+          "x": 0.3,
+          "pose": "sit",
+          "expression": "surprised",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut",
+      "bubble": "तरकीब बताऊँ?",
+      "focus": "papa"
+    },
+    {
+      "line": 5,
+      "place": "bedroom",
+      "time": "evening",
+      "cast": [
+        {
+          "id": "papa",
+          "x": 0.55,
+          "pose": "point",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "शून्य पर छलाँग!",
+      "focus": "papa"
+    },
+    {
+      "line": 6,
+      "place": "bedroom",
+      "time": "evening",
+      "cast": [
+        {
+          "id": "papa",
+          "x": 0.5,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "सोचने से पहले उठो"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 7,
+      "place": "bedroom",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.5,
+          "pose": "lie",
+          "expression": "hopeful",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "push_in",
+      "overlay": {
+        "kind": "list",
+        "items": [
+          "5",
+          "4",
+          "3",
+          "2",
+          "1",
+          "0!"
+        ]
+      },
+      "props": [],
+      "fx": [],
+      "mood": "tense",
+      "cut": "cut"
+    },
+    {
+      "line": 8,
+      "place": "bedroom",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.5,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "गोलू जीता!"
+      },
+      "props": [],
+      "fx": [
+        "speed_lines",
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 9,
+      "place": "bedroom",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.45,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "जंग मेरी!",
+      "focus": "golu"
+    },
+    {
+      "line": 10,
+      "place": "bedroom",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.4,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        },
+        {
+          "id": "papa",
+          "x": 0.64,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "पहला क़दम, जल्दी!"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story"
+}

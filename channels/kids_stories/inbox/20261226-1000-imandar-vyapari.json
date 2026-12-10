@@ -1,0 +1,463 @@
+{
+  "slug": "imandar-vyapari",
+  "tag": "दादी की कहानियाँ",
+  "title": "पुराना कटोरा, सोने का! 🥣",
+  "topic": "Jataka tale (Serivavanija): a poor grandmother owns an old blackened bowl that is really gold; a greedy merchant scratches it, sees gold, lies that it is worthless and plans to come back to take it cheap; an honest merchant tells her the truth and gives all his goods for it; the greedy one returns too late and regrets it",
+  "question": "अगर तुम्हें कोई क़ीमती चीज़ सस्ते में मिल रही हो, तो तुम क्या करोगे? कमेंट में बताओ!",
+  "caption": "एक ग़रीब दादी का पुराना काला कटोरा असल में सोने का था। एक व्यापारी ने झूठ बोला, दूसरे ने सच। जातक कथा से एक सीख।",
+  "hashtags": [
+    "#jatakakatha",
+    "#honesty",
+    "#kidsstories",
+    "#hindikahani",
+    "#dadikikahani"
+  ],
+  "cast": [
+    {
+      "id": "amma",
+      "name": "Amma",
+      "gender": "female",
+      "role": "poor old grandmother",
+      "voice": {
+        "parler": "Rani, a woman in her forties, speaks in a natural Indian accent with a moderate pitch, a calm pace and a warm, caring tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-SwaraNeural",
+        "kokoro": "hf_alpha"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": true,
+        "hairStyle": "bun",
+        "hair": "#7a7a85",
+        "skin": "#e0ac84",
+        "top": "#c9a227",
+        "outfit": "saree",
+        "bottom": "#c9a227",
+        "accent": "#ff8fab",
+        "bindi": true,
+        "earrings": true,
+        "body": "round",
+        "height": 0.95
+      }
+    },
+    {
+      "id": "lalchi_vyapari",
+      "name": "Lalchi Vyapari",
+      "gender": "male",
+      "role": "greedy travelling merchant",
+      "voice": {
+        "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": true,
+        "glasses": false,
+        "hat": "turban",
+        "hairStyle": "short",
+        "hair": "#3b2a4a",
+        "skin": "#e0ac84",
+        "top": "#5c4b51",
+        "outfit": "kurti",
+        "bottom": "#5c4b51",
+        "accent": "#d1495b",
+        "body": "round",
+        "height": 1.0
+      }
+    },
+    {
+      "id": "imandar_vyapari",
+      "name": "Imandar Vyapari",
+      "gender": "male",
+      "role": "honest travelling merchant",
+      "voice": {
+        "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": true,
+        "glasses": false,
+        "hat": "turban",
+        "hairStyle": "short",
+        "hair": "#3b2a4a",
+        "skin": "#e0ac84",
+        "top": "#8fc28a",
+        "outfit": "kurti",
+        "bottom": "#5c4b51",
+        "accent": "#d1495b",
+        "body": "round",
+        "height": 1.0
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "एक पुराना काला कटोरा, जो असल में सोने का था!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "एक ग़रीब दादी के घर में, बरसों पुराना एक काला कटोरा पड़ा था।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "एक दिन एक लालची व्यापारी आया। उसने कटोरा खुरचकर देखा, अंदर सोना!"
+    },
+    {
+      "speaker": "lalchi_vyapari",
+      "text": "ये बेकार कटोरा? इसकी तो एक कौड़ी भी नहीं मिलेगी!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "उसने सोचा, कल आकर इसे मुफ़्त में ले जाऊँगा।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "थोड़ी देर बाद एक दूसरा व्यापारी आया। उसने भी कटोरा देखा।"
+    },
+    {
+      "speaker": "imandar_vyapari",
+      "text": "दादी, ये सोने का कटोरा है! इसकी क़ीमत मेरे सारे सामान से भी ज़्यादा है।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "उसने अपना सारा सामान और पैसे दादी को दे दिए। बस घर जाने का किराया रखा।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "अगले दिन लालची व्यापारी लौटा। पर कटोरा तो जा चुका था!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "झूठ की वजह से, उसके हाथ से सबसे बड़ा ख़ज़ाना निकल गया।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: सच्चाई का सौदा कभी घाटे का नहीं होता।"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "amma",
+          "x": 0.45,
+          "pose": "stand",
+          "expression": "calm",
+          "facing": "front",
+          "hold": "pot"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "सोने का कटोरा!"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "amma",
+          "x": 0.45,
+          "pose": "sit",
+          "expression": "calm",
+          "facing": "front",
+          "hold": "pot"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "lalchi_vyapari",
+          "x": 0.5,
+          "pose": "work",
+          "expression": "surprised",
+          "facing": "front",
+          "hold": "pot"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "अंदर सोना!"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 3,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "lalchi_vyapari",
+          "x": 0.6,
+          "pose": "talk",
+          "expression": "angry",
+          "facing": "left"
+        },
+        {
+          "id": "amma",
+          "x": 0.3,
+          "pose": "stand",
+          "expression": "sad",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "tense",
+      "cut": "cut",
+      "bubble": "बेकार कटोरा!",
+      "focus": "lalchi_vyapari"
+    },
+    {
+      "line": 4,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "lalchi_vyapari",
+          "x": 0.55,
+          "pose": "walk",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "thought_cloud"
+      ],
+      "mood": "tense",
+      "cut": "cut"
+    },
+    {
+      "line": 5,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "imandar_vyapari",
+          "x": 0.55,
+          "pose": "stand",
+          "expression": "surprised",
+          "facing": "left",
+          "hold": "pot"
+        },
+        {
+          "id": "amma",
+          "x": 0.28,
+          "pose": "stand",
+          "expression": "calm",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "push_in",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 6,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "imandar_vyapari",
+          "x": 0.6,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "left"
+        },
+        {
+          "id": "amma",
+          "x": 0.3,
+          "pose": "stand",
+          "expression": "surprised",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "ये सोने का है!",
+      "focus": "imandar_vyapari"
+    },
+    {
+      "line": 7,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "imandar_vyapari",
+          "x": 0.55,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "left",
+          "hold": "coin"
+        },
+        {
+          "id": "amma",
+          "x": 0.3,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "सब कुछ दादी को"
+      },
+      "props": [
+        {
+          "id": "chest",
+          "x": 0.8
+        }
+      ],
+      "fx": [],
+      "mood": "hopeful",
+      "cut": "cut"
+    },
+    {
+      "line": 8,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "lalchi_vyapari",
+          "x": 0.5,
+          "pose": "head_in_hands",
+          "expression": "sad",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "push_in",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "देर हो गई!"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "sad",
+      "cut": "cut"
+    },
+    {
+      "line": 9,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "lalchi_vyapari",
+          "x": 0.5,
+          "pose": "sit",
+          "expression": "sad",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 10,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "imandar_vyapari",
+          "x": 0.45,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        },
+        {
+          "id": "amma",
+          "x": 0.65,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "सच्चाई कभी घाटा नहीं"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story",
+  "calendar": "2026-12-26 10:00"
+}

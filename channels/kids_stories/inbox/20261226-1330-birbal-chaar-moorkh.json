@@ -1,0 +1,504 @@
+{
+  "slug": "birbal-chaar-moorkh",
+  "tag": "अकबर-बीरबल",
+  "title": "चार मूर्ख, कौन-कौन? 🤪",
+  "topic": "Classic Akbar-Birbal tale (retold without animals): Akbar asks Birbal to bring four fools; the first sits in a cart carrying his load on his own head so the cart won't feel heavy; the second searches for a coin under a lamp although he lost it in a dark lane, because there is light here; the third is the emperor for asking, the fourth Birbal for looking",
+  "question": "इन चार में सबसे मज़ेदार मूर्ख कौन लगा? कमेंट में बताओ!",
+  "caption": "अकबर ने कहा, चार मूर्ख लाओ! बीरबल दो लेकर आए, और बाक़ी दो का नाम सुनकर अकबर भी हँस पड़े।",
+  "hashtags": [
+    "#akbarbirbal",
+    "#birbal",
+    "#funnystory",
+    "#kidsstories",
+    "#hindikahani"
+  ],
+  "cast": [
+    {
+      "id": "akbar",
+      "name": "Akbar",
+      "gender": "male",
+      "role": "emperor",
+      "voice": {
+        "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_psi"
+      },
+      "look": {
+        "hairStyle": "short",
+        "hair": "#2b2b2b",
+        "skin": "#c68b62",
+        "top": "#7b2cbf",
+        "outfit": "shirt",
+        "bottom": "#f4f1ea",
+        "accent": "#e9c46a",
+        "hat": "crown",
+        "beard": true,
+        "mustache": true,
+        "body": "round",
+        "height": 1.04,
+        "glasses": false
+      }
+    },
+    {
+      "id": "birbal",
+      "name": "Birbal",
+      "gender": "male",
+      "role": "wise minister",
+      "voice": {
+        "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "hairStyle": "short",
+        "hair": "#1f1a24",
+        "skin": "#b07850",
+        "top": "#2a9d8f",
+        "outfit": "kurti",
+        "bottom": "#f4f1ea",
+        "accent": "#f77f00",
+        "hat": "turban",
+        "mustache": true,
+        "body": "average",
+        "height": 1.0,
+        "glasses": false,
+        "beard": false
+      }
+    },
+    {
+      "id": "gadiwala",
+      "name": "Gadiwala",
+      "gender": "male",
+      "role": "man in a cart carrying a load on his head",
+      "voice": {
+        "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": true,
+        "glasses": false,
+        "hat": "gamchha",
+        "hairStyle": "short",
+        "hair": "#1f1a24",
+        "skin": "#a66e4a",
+        "top": "#d1495b",
+        "outfit": "kurti",
+        "bottom": "#344e41",
+        "accent": "#ffb347",
+        "body": "slim",
+        "height": 1.0
+      }
+    },
+    {
+      "id": "dhoondhne_wala",
+      "name": "Dhoondhne Wala",
+      "gender": "male",
+      "role": "man searching for a lost coin under a lamp",
+      "voice": {
+        "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": true,
+        "glasses": false,
+        "hairStyle": "short",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#f2d16b",
+        "outfit": "kurti",
+        "bottom": "#3d405b",
+        "accent": "#ffb347",
+        "body": "average",
+        "height": 1.0
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "बीरबल चार मूर्ख ढूँढने निकले, और चौथा निकला... बीरबल ख़ुद!"
+    },
+    {
+      "speaker": "akbar",
+      "text": "बीरबल, एक हफ़्ते में चार मूर्ख ढूँढकर लाओ!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "पहला मिला सड़क पर: गाड़ी में बैठा, पर भारी गठरी अपने सिर पर रखे हुए!"
+    },
+    {
+      "speaker": "gadiwala",
+      "text": "गठरी गाड़ी पर रखूँ, तो गाड़ी को भारी लगेगा न!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "दूसरा मिला रात को: लैंप के नीचे ज़मीन पर कुछ ढूँढता हुआ।"
+    },
+    {
+      "speaker": "dhoondhne_wala",
+      "text": "सिक्का तो उस अँधेरी गली में गिरा था। पर रोशनी तो यहाँ है!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "बीरबल दोनों को दरबार ले आए।"
+    },
+    {
+      "speaker": "akbar",
+      "text": "ये तो दो हुए। बाक़ी दो कहाँ हैं?"
+    },
+    {
+      "speaker": "birbal",
+      "text": "तीसरे आप, जहाँपनाह, जिन्होंने मूर्ख ढूँढने का काम दिया। और चौथा मैं, जो ढूँढने निकल पड़ा!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "अकबर इतना हँसे कि गद्दी से गिरते-गिरते बचे!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: अपने ऊपर हँसना भी एक समझदारी है।"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "birbal",
+          "x": 0.4,
+          "pose": "point",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "akbar",
+          "x": 0.7,
+          "pose": "sit",
+          "expression": "surprised",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "चार मूर्ख!"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "akbar",
+          "x": 0.55,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "चार मूर्ख लाओ!",
+      "focus": "akbar"
+    },
+    {
+      "line": 2,
+      "place": "city_street",
+      "time": "day",
+      "cast": [
+        {
+          "id": "gadiwala",
+          "x": 0.5,
+          "pose": "sit",
+          "expression": "tired",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "मूर्ख नंबर 1"
+      },
+      "props": [
+        {
+          "id": "cart",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 3,
+      "place": "city_street",
+      "time": "day",
+      "cast": [
+        {
+          "id": "gadiwala",
+          "x": 0.5,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "cart",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "गाड़ी को भारी लगेगा!",
+      "focus": "gadiwala"
+    },
+    {
+      "line": 4,
+      "place": "city_street",
+      "time": "night",
+      "cast": [
+        {
+          "id": "dhoondhne_wala",
+          "x": 0.45,
+          "pose": "work",
+          "expression": "anxious",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "मूर्ख नंबर 2"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 5,
+      "place": "city_street",
+      "time": "night",
+      "cast": [
+        {
+          "id": "dhoondhne_wala",
+          "x": 0.5,
+          "pose": "point",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "रोशनी तो यहाँ है!",
+      "focus": "dhoondhne_wala"
+    },
+    {
+      "line": 6,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "gadiwala",
+          "x": 0.25,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "birbal",
+          "x": 0.5,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "front"
+        },
+        {
+          "id": "dhoondhne_wala",
+          "x": 0.75,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 7,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "akbar",
+          "x": 0.6,
+          "pose": "talk",
+          "expression": "surprised",
+          "facing": "left"
+        },
+        {
+          "id": "birbal",
+          "x": 0.3,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut",
+      "bubble": "बाक़ी दो कहाँ?",
+      "focus": "akbar"
+    },
+    {
+      "line": 8,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "birbal",
+          "x": 0.4,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "akbar",
+          "x": 0.7,
+          "pose": "stand",
+          "expression": "surprised",
+          "facing": "left"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "तीसरे आप, चौथा मैं!",
+      "focus": "birbal"
+    },
+    {
+      "line": 9,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "akbar",
+          "x": 0.6,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "left"
+        },
+        {
+          "id": "birbal",
+          "x": 0.3,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 10,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "birbal",
+          "x": 0.5,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "अपने ऊपर हँसो!"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story"
+}
