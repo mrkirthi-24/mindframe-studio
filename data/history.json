@@ -3279,6 +3279,36 @@
         "#newyearresolution",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261210-2201-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-2201-kahani",
+      "status": "queued",
+      "created": "2026-12-10T22:07:42+00:00",
+      "title": "तेनाली की अदृश्य पेंटिंग! 🖼️",
+      "topic": "Classic Tenali Raman tale: a court painter paints people from one side only and tells the king to 'imagine' the rest; Tenali then shows the king a picture with a little grass and nothing else, calls it a cow grazing, and explains the cow ate the grass and went home, so the king should imagine it too",
+      "hook": "तेनाली की पेंटिंग में गाय थी, पर दिख नहीं रही थी! क्यों?",
+      "cast": [
+        "raja",
+        "tenali",
+        "chitrakar"
+      ],
+      "style": "kahani",
+      "seconds": 57.5,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261231-2100-tenali-ki-chitrakari.json",
+      "director": "script",
+      "calendar": "2026-12-31 21:00",
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#tenaliraman",
+        "#tenaliram",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
