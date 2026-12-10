@@ -2391,6 +2391,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-1623-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1623-kahani",
+      "status": "queued",
+      "created": "2026-12-10T16:29:52+00:00",
+      "title": "टूटा शीशा, सच्चा गोलू 🏏",
+      "topic": "Original home story: Golu's cricket ball breaks strict Sharma Uncle's window; his friends run away but Golu rings the bell, says sorry and offers his piggy-bank money; Uncle, surprised, refuses the money, asks him to help put the new glass in, and joins the boys' next match as umpire",
+      "hook": "छनाक! शीशा टूटा। सब भाग गए, पर गोलू ने घंटी बजा दी!",
+      "cast": [
+        "golu",
+        "sharma_uncle",
+        "lal"
+      ],
+      "style": "kahani",
+      "seconds": 53.8,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261224-1630-toota-sheesha.json",
+      "director": "script",
+      "calendar": null,
+      "label": "घर की कहानी",
+      "hashtags": [
+        "#honesty",
+        "#cricket",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
