@@ -2272,6 +2272,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-1544-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-1544-kahani",
+      "status": "queued",
+      "created": "2026-12-10T15:52:55+00:00",
+      "title": "कुओं की शादी! 💍",
+      "topic": "Classic Tenali Raman tale: Tenali leaves the court after an argument; to find him King Krishnadevaraya announces that the capital's wells are getting married and every village must send its wells; one village replies that its wells are ready but, by custom, the city wells must first come to welcome them; the king knows only Tenali could answer like that",
+      "hook": "राजा का हुक्म: सब गाँव अपने कुएँ शादी में भेजो!",
+      "cast": [
+        "raja",
+        "tenali",
+        "sandeshvahak"
+      ],
+      "style": "kahani",
+      "seconds": 57.0,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261223-1630-tenali-kuon-ki-shaadi.json",
+      "director": "script",
+      "calendar": null,
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#tenaliraman",
+        "#tenaliram",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
