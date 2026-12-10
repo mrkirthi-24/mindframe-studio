@@ -799,7 +799,7 @@
       "id": "20261209-1900-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-1900-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-09T19:07:03+00:00",
       "title": "तेनाली राम और मटके वाला चेहरा 🏺",
       "topic": "Tenali Raman: the angry king says 'never show me your face'; next day Tenali comes to court with a pot over his head",
@@ -841,6 +841,12 @@
           "at": "2026-12-10T11:00:00+00:00",
           "uploaded": "2026-12-09T19:07:34+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18002070630106860",
+          "url": "https://www.instagram.com/reel/DgxAXIeuQ9Z/",
+          "at": "2026-12-10T11:06:17+00:00"
         }
       }
     },
@@ -1039,7 +1045,7 @@
       "id": "20261210-0625-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0625-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T06:30:41+00:00",
       "title": "अक्ल से भरा घड़ा 🎃",
       "topic": "Akbar-Birbal: a neighbouring king demands a pot full of wisdom; Birbal grows a small pumpkin inside a pot and sends it: take the wisdom out without breaking the pot",
@@ -1064,8 +1070,18 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-12 16:30",
+      "posted": {
+        "youtube": {},
+        "facebook": {
+          "tries": 1,
+          "id": "2474559170035588",
+          "url": "https://www.facebook.com/reel/2474559170035588",
+          "at": "2026-12-12T11:00:00+00:00",
+          "uploaded": "2026-12-10T11:06:27+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-0633-kahani",
