@@ -985,6 +985,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261210-0625-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261210-0625-kahani",
+      "status": "queued",
+      "created": "2026-12-10T06:30:41+00:00",
+      "title": "अक्ल से भरा घड़ा 🎃",
+      "topic": "Akbar-Birbal: a neighbouring king demands a pot full of wisdom; Birbal grows a small pumpkin inside a pot and sends it: take the wisdom out without breaking the pot",
+      "hook": "एक घड़ा, जिसमें भरी हो... अक्ल! ऐसा घड़ा भला कहाँ से आए?",
+      "cast": [
+        "akbar",
+        "birbal",
+        "darbari"
+      ],
+      "style": "kahani",
+      "seconds": 56.2,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261212-1630-akl-ka-ghada.json",
+      "director": "script",
+      "calendar": null,
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
