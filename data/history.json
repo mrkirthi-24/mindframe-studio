@@ -193,7 +193,7 @@
       "id": "20261209-0543-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0543-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-09T06:42:07+00:00",
       "title": "लकीर छोटी करो 📏",
       "topic": "Akbar draws a line and asks to make it shorter without touching it; Birbal draws a longer line beside it",
@@ -234,6 +234,12 @@
           "at": "2026-12-11T07:00:00+00:00",
           "uploaded": "2026-12-09T18:32:54+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "17916878226577979",
+          "url": "https://www.instagram.com/reel/DgzJ3XxBbVm/",
+          "at": "2026-12-11T07:07:22+00:00"
         }
       }
     },
