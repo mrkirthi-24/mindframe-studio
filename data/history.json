@@ -3766,6 +3766,36 @@
         "#festival",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261211-0558-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261211-0558-kahani",
+      "status": "queued",
+      "created": "2026-12-11T06:04:31+00:00",
+      "title": "सबसे ऊँची पतंग! 🪁",
+      "topic": "Makar Sankranti & Pongal special, original home story: flying kites on the roof with Dadaji, Golu thinks the string holds his kite back and wants to cut it; just then a neighbour's kite string snaps and the kite does not rise, it wobbles away; Dadaji explains the string holding the kite against the wind is what lets it climb, and that they use plain thread, not glass manjha, which hurts birds; Didi brings til-gud: eat til-gud, speak sweetly; kites in some places, til-gud in others, Pongal in Tamil Nadu; message: family is the string that helps us fly higher",
+      "hook": "पतंग और ऊँची जाए, इसलिए गोलू डोर काटने चला! फिर क्या हुआ?",
+      "cast": [
+        "golu",
+        "dadaji",
+        "didi"
+      ],
+      "style": "kahani",
+      "seconds": 65.8,
+      "voice": "gemini",
+      "judge_score": 5.0,
+      "writer": "inbox",
+      "script_file": "20270113-1930-sabse-oonchi-patang.json",
+      "director": "script",
+      "calendar": "2027-01-13 19:30",
+      "label": "घर की कहानी",
+      "hashtags": [
+        "#makarsankranti",
+        "#pongal",
+        "#kitefestival",
+        "#kidsstories"
+      ]
     }
   ]
 }
