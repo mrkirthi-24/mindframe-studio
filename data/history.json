@@ -938,7 +938,7 @@
       "id": "20261209-1922-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-1922-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-09T19:27:45+00:00",
       "title": "सात का पहाड़ा ✏️",
       "topic": "Original school story: Pinky always gets stuck at 7x7; Dadi says say it once every morning; weeks later she answers the hardest question in the class test",
@@ -980,6 +980,12 @@
           "at": "2026-12-11T11:00:00+00:00",
           "uploaded": "2026-12-09T19:28:18+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "17963423835015624",
+          "url": "https://www.instagram.com/reel/Dgzk65htSUv/",
+          "at": "2026-12-11T11:04:11+00:00"
         }
       }
     },
@@ -1175,7 +1181,7 @@
       "id": "20261210-0641-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0641-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T06:45:39+00:00",
       "title": "टीचर का इशारा, पर मोहन ने नकल नहीं की ✏️",
       "topic": "Gandhi's school days in Rajkot (his autobiography): an inspector dictates five English words, Mohan misspells 'kettle', the teacher hints he should copy from a neighbour's slate, Mohan does not; he alone gets a word wrong; reveal: the boy was Mahatma Gandhi",
@@ -1200,8 +1206,18 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-13 16:30",
+      "posted": {
+        "youtube": {},
+        "facebook": {
+          "tries": 1,
+          "id": "1187302560685154",
+          "url": "https://www.facebook.com/reel/1187302560685154",
+          "at": "2026-12-13T11:00:00+00:00",
+          "uploaded": "2026-12-11T11:04:22+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-0652-kahani",
