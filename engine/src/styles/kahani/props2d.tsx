@@ -382,6 +382,94 @@ function cart(c: PCtx, x: number, u: number) {
   );
 }
 
+/** one diamond kite (two-colour sail, cross spars, a tail of little bows) centred at kx, ky */
+function kiteSail(c: PCtx, kx: number, ky: number, s: number, tilt: number, a: string, b: string, k: number) {
+  const tail = Array.from({length: 4}).map((_, j) => {
+    const ty = ky + s * 1.2 + (j + 1) * s * 0.5;
+    const tx = kx + Math.sin(c.t * 4 + j * 0.9 + k) * s * 0.22 * (j + 1) * 0.5;
+    return {tx, ty};
+  });
+  return (
+    <g transform={`rotate(${tilt} ${kx} ${ky})`} stroke={c.ink} strokeWidth={c.sw * 0.7} strokeLinejoin="round">
+      <path d={`M${kx},${ky + s * 1.2} ${tail.map((p) => `L${p.tx},${p.ty}`).join(' ')}`} fill="none" strokeWidth={c.sw * 0.5} />
+      {tail.slice(0, 3).map((p, j) => (
+        <path key={j} d={`M${p.tx - s * 0.18},${p.ty - s * 0.12} L${p.tx + s * 0.18},${p.ty + s * 0.12} L${p.tx + s * 0.18},${p.ty - s * 0.12} L${p.tx - s * 0.18},${p.ty + s * 0.12} Z`} fill={j % 2 ? a : b} strokeWidth={c.sw * 0.45} />
+      ))}
+      <path d={`M${kx},${ky - s} L${kx - s * 0.8},${ky} L${kx},${ky + s * 1.2} Z`} fill={a} />
+      <path d={`M${kx},${ky - s} L${kx + s * 0.8},${ky} L${kx},${ky + s * 1.2} Z`} fill={b} />
+      <line x1={kx} y1={ky - s} x2={kx} y2={ky + s * 1.2} strokeWidth={c.sw * 0.5} />
+      <path d={`M${kx - s * 0.8},${ky} Q${kx},${ky - s * 0.35} ${kx + s * 0.8},${ky}`} fill="none" strokeWidth={c.sw * 0.5} />
+    </g>
+  );
+}
+
+/** a kite flown from the hand of the actor standing at x; 'cut' = its string is cut and it drifts away up and off;
+ * 'many' = a festival sky with more kites flying far off */
+function kite(c: PCtx, x: number, u: number, label?: string) {
+  const cut = label === 'cut';
+  const hx = x + 16 * u;
+  const hy = c.ground - 70 * u; // about a child's hand
+  const kx = x + (cut ? 30 : 55) * u + Math.sin(c.t * 1.1) * 6 * u + (cut ? c.tb * 16 * u : 0);
+  const ky = c.ground - 150 * u + Math.sin(c.t * 1.7) * 6 * u - (cut ? c.tb * 5 * u : 0);
+  const tilt = Math.sin(c.t * 1.4) * 8 + (cut ? Math.sin(c.tb * 3) * 25 + c.tb * 12 : 0);
+  const far = label === 'many'
+    ? [0, 1, 2, 3].map((k) => {
+        const fx = c.W * (0.1 + k * 0.27) + Math.sin(c.t * 0.6 + k * 2) * 12 * u;
+        const fy = c.ground - (165 + hash(k + 3) * 40) * u + Math.sin(c.t * 1.3 + k) * 8 * u;
+        const pal = [['#06d6a0', '#118ab2'], ['#ef476f', '#ffd166'], ['#8338ec', '#ff006e'], ['#fb5607', '#3a86ff']][k];
+        return <g key={k}>{kiteSail(c, fx, fy, 11 * u, Math.sin(c.t * 1.2 + k) * 10, pal[0], pal[1], k)}</g>;
+      })
+    : null;
+  return (
+    <g>
+      {far}
+      {cut ? (
+        <path d={`M${kx},${ky} q${-6 * u},${40 * u} ${4 * u},${80 * u} t${-4 * u},${50 * u}`} fill="none" stroke={c.ink} strokeWidth={c.sw * 0.45} />
+      ) : (
+        <path d={`M${hx},${hy} Q${(hx + kx) / 2 + 40 * u},${(hy + ky) / 2 + 70 * u} ${kx},${ky}`} fill="none" stroke={c.ink} strokeWidth={c.sw * 0.45} />
+      )}
+      {kiteSail(c, kx, ky, 20 * u, tilt, '#e63946', '#ffb703', 9)}
+    </g>
+  );
+}
+
+/** a big festival bonfire: a ring of stones, stacked logs, tall flickering flames, a warm glow and rising sparks */
+function bonfire(c: PCtx, x: number, u0: number) {
+  const u = u0 * 0.5; // about as tall as a child, so the cast can stand beside it
+  const g = c.ground;
+  const fl = (k: number) => 1 + 0.1 * Math.sin(c.t * (9 + k * 2.3) + k) + 0.05 * Math.sin(c.t * 23 + k * 4);
+  const flame = (h: number, w: number, k: number) => {
+    const H = h * fl(k);
+    const sw = Math.sin(c.t * 3 + k) * 4 * u;
+    return `M${x - w},${g - 14 * u} C${x - w * 1.25},${g - H * 0.45} ${x - w * 0.55},${g - H * 0.55} ${x - w * 0.5 + sw},${g - H * 0.78}
+      C${x - w * 0.3 + sw},${g - H * 0.62} ${x - w * 0.15 + sw},${g - H * 0.86} ${x + sw},${g - H}
+      C${x + w * 0.2 + sw},${g - H * 0.84} ${x + w * 0.35 + sw},${g - H * 0.62} ${x + w * 0.55 + sw},${g - H * 0.74}
+      C${x + w * 0.6},${g - H * 0.5} ${x + w * 1.25},${g - H * 0.42} ${x + w},${g - 14 * u} Z`;
+  };
+  return (
+    <g stroke={c.ink} strokeWidth={c.sw * 0.8} strokeLinejoin="round">
+      <circle cx={x} cy={g - 60 * u} r={150 * u} fill="#ffb347" opacity={(c.night ? 0.14 : 0.08) * fl(1)} stroke="none" />
+      <circle cx={x} cy={g - 55 * u} r={95 * u} fill="#ffd166" opacity={(c.night ? 0.2 : 0.1) * fl(2)} stroke="none" />
+      {sh(c, x, 70 * u)}
+      {[-62, -40, -16, 16, 40, 62].map((dx, k) => (
+        <ellipse key={k} cx={x + dx * u} cy={g - 4 * u} rx={13 * u} ry={8 * u} fill={k % 2 ? '#8d99ae' : '#adb5bd'} />
+      ))}
+      {[-24, -12, 12, 24].map((a, k) => (
+        <rect key={k} x={x - 6 * u} y={g - 62 * u} width={12 * u} height={64 * u} rx={5 * u} fill={k % 2 ? '#7f4f24' : '#9c6644'} transform={`rotate(${a} ${x} ${g})`} />
+      ))}
+      <path d={flame(150 * u, 52 * u, 0)} fill="#e85d04" />
+      <path d={flame(112 * u, 38 * u, 1)} fill="#f48c06" stroke="none" />
+      <path d={flame(72 * u, 24 * u, 2)} fill="#ffd166" stroke="none" />
+      {Array.from({length: 8}).map((_, k) => {
+        const life = (c.t * 0.7 + hash(k)) % 1;
+        const sx = x + (hash(k + 11) - 0.5) * 70 * u + Math.sin(c.t * 4 + k) * 10 * u * life;
+        const sy = g - 120 * u - life * 170 * u;
+        return <circle key={k} cx={sx} cy={sy} r={(2.6 - life * 1.4) * u} fill="#ffd166" opacity={1 - life} stroke="none" />;
+      })}
+    </g>
+  );
+}
+
 /** props in front of the set; `sky` props draw in a second pass so they cross over buildings */
 export const Props2D: React.FC<{props: Prop[]; W: number; H: number; ground: number; u: number; t: number; tb: number; dur: number; ink: string; sw: number; vertical: boolean; night: boolean}> = (p) => {
   const c: PCtx = p;
@@ -436,6 +524,10 @@ export const Props2D: React.FC<{props: Prop[]; W: number; H: number; ground: num
             return <g key={i}>{chalkLine(c, x, u, q.label === 'two')}</g>;
           case 'camel':
             return <g key={i}>{camel(c, x, u)}</g>;
+          case 'kite':
+            return <g key={i}>{kite(c, x, u, q.label)}</g>;
+          case 'bonfire':
+            return <g key={i}>{bonfire(c, x, u)}</g>;
           default:
             return null;
         }

@@ -1,0 +1,520 @@
+{
+  "slug": "sabse-oonchi-patang",
+  "tag": "घर की कहानी",
+  "title": "सबसे ऊँची पतंग! 🪁",
+  "topic": "Makar Sankranti & Pongal special, original home story: flying kites on the roof with Dadaji, Golu thinks the string holds his kite back and wants to cut it; just then a neighbour's kite string snaps and the kite does not rise, it wobbles away; Dadaji explains the string holding the kite against the wind is what lets it climb, and that they use plain thread, not glass manjha, which hurts birds; Didi brings til-gud: eat til-gud, speak sweetly; kites in some places, til-gud in others, Pongal in Tamil Nadu; message: family is the string that helps us fly higher",
+  "question": "तुमने कभी पतंग उड़ाई है? तुम्हारी पतंग किस रंग की थी? कमेंट में बताओ! 🪁",
+  "caption": "गोलू को लगा डोर उसकी पतंग को रोक रही है। फिर एक कटी पतंग ने सब समझा दिया। मकर संक्रांति और पोंगल की ढेर सारी शुभकामनाएँ! 🪁",
+  "hashtags": [
+    "#makarsankranti",
+    "#pongal",
+    "#kitefestival",
+    "#kidsstories",
+    "#hindikahani"
+  ],
+  "cast": [
+    {
+      "id": "golu",
+      "name": "Golu",
+      "gender": "male",
+      "role": "schoolboy, about 9",
+      "voice": {
+        "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "kid": true,
+        "body": "round",
+        "height": 1.0,
+        "hairStyle": "curly",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#7aa6e0",
+        "outfit": "shirt",
+        "bottom": "#3d405b",
+        "accent": "#f4c430"
+      }
+    },
+    {
+      "id": "dadaji",
+      "name": "Dadaji",
+      "gender": "male",
+      "role": "grandfather",
+      "voice": {
+        "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_psi"
+      },
+      "look": {
+        "beard": false,
+        "mustache": true,
+        "glasses": true,
+        "hairStyle": "receding",
+        "hair": "#d9d9d9",
+        "skin": "#c68b62",
+        "top": "#f4f1ea",
+        "outfit": "kurti",
+        "bottom": "#f4f1ea",
+        "accent": "#8e5bb5",
+        "body": "round",
+        "height": 1.0
+      }
+    },
+    {
+      "id": "didi",
+      "name": "Didi",
+      "gender": "female",
+      "role": "Golu's elder sister, about 14",
+      "voice": {
+        "parler": "Sunita, a young girl, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-SwaraNeural",
+        "kokoro": "hf_beta"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "kid": true,
+        "body": "slim",
+        "height": 1.08,
+        "hairStyle": "long",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#ff8fab",
+        "outfit": "kurti",
+        "bottom": "#3d405b",
+        "accent": "#ffd166",
+        "earrings": true
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "पतंग और ऊँची जाए, इसलिए गोलू डोर काटने चला! फिर क्या हुआ?"
+    },
+    {
+      "speaker": "narrator",
+      "text": "मकर संक्रांति की सुबह, गोलू और दादाजी छत पर पतंग उड़ा रहे थे।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "आसमान रंग-बिरंगी पतंगों से भरा था!"
+    },
+    {
+      "speaker": "golu",
+      "text": "दादाजी, ये डोर पतंग को रोक रही है। काट दूँ तो और ऊँची उड़ेगी!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "तभी पड़ोस की एक पतंग की डोर टूट गई। वो ऊपर नहीं, डगमगाती हुई दूर चली गई!"
+    },
+    {
+      "speaker": "dadaji",
+      "text": "देखा? डोर ही हवा के सामने पतंग को थामती है, तभी वो ऊपर चढ़ती है।"
+    },
+    {
+      "speaker": "golu",
+      "text": "मतलब डोर रोकती नहीं, उड़ाती है!"
+    },
+    {
+      "speaker": "dadaji",
+      "text": "और हम सादा धागा लेते हैं, काँच वाला माँझा नहीं। वो पक्षियों को चोट पहुँचाता है।"
+    },
+    {
+      "speaker": "didi",
+      "text": "तिल-गुड़ खाओ, मीठा-मीठा बोलो! संक्रांति की शुभकामनाएँ!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "कहीं पतंग, कहीं तिल-गुड़, और तमिलनाडु में पोंगल! एक त्योहार, कितने रंग!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: अपनों की डोर हमें रोकती नहीं, ऊँचा उड़ाती है। हैप्पी मकर संक्रांति!"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "rooftop",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.3,
+          "pose": "stand",
+          "expression": "hopeful",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "सबसे ऊँची पतंग 🪁"
+      },
+      "props": [
+        {
+          "id": "kite",
+          "x": 0.3,
+          "label": "many"
+        }
+      ],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "rooftop",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.3,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "dadaji",
+          "x": 0.72,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "pan_right",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "kite",
+          "x": 0.3,
+          "label": "many"
+        }
+      ],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "rooftop",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.3,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "kite",
+          "x": 0.3,
+          "label": "many"
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 3,
+      "place": "rooftop",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.3,
+          "pose": "talk",
+          "expression": "hopeful",
+          "facing": "right"
+        },
+        {
+          "id": "dadaji",
+          "x": 0.72,
+          "pose": "stand",
+          "expression": "surprised",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "kite",
+          "x": 0.3
+        }
+      ],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut",
+      "bubble": "डोर काट दूँ?",
+      "focus": "golu"
+    },
+    {
+      "line": 4,
+      "place": "rooftop",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.3,
+          "pose": "point",
+          "expression": "surprised",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "kite",
+          "x": 0.3,
+          "label": "cut"
+        }
+      ],
+      "fx": [
+        "thought_cloud"
+      ],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 5,
+      "place": "rooftop",
+      "time": "day",
+      "cast": [
+        {
+          "id": "dadaji",
+          "x": 0.55,
+          "pose": "talk",
+          "expression": "calm",
+          "facing": "left"
+        },
+        {
+          "id": "golu",
+          "x": 0.25,
+          "pose": "stand",
+          "expression": "surprised",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut",
+      "bubble": "डोर ही थामती है!",
+      "focus": "dadaji"
+    },
+    {
+      "line": 6,
+      "place": "rooftop",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.4,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "डोर उड़ाती है!",
+      "focus": "golu"
+    },
+    {
+      "line": 7,
+      "place": "rooftop",
+      "time": "day",
+      "cast": [
+        {
+          "id": "dadaji",
+          "x": 0.5,
+          "pose": "talk",
+          "expression": "calm",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "birds",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut",
+      "bubble": "बस सादा धागा!",
+      "focus": "dadaji"
+    },
+    {
+      "line": 8,
+      "place": "rooftop",
+      "time": "day",
+      "cast": [
+        {
+          "id": "didi",
+          "x": 0.5,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        },
+        {
+          "id": "golu",
+          "x": 0.2,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "dadaji",
+          "x": 0.8,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "तिल-गुड़ खाओ!",
+      "focus": "didi"
+    },
+    {
+      "line": 9,
+      "place": "rooftop",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.3,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "didi",
+          "x": 0.72,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "list",
+        "items": [
+          "पतंग 🪁",
+          "तिल-गुड़",
+          "पोंगल"
+        ]
+      },
+      "props": [
+        {
+          "id": "kite",
+          "x": 0.3,
+          "label": "many"
+        }
+      ],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 10,
+      "place": "rooftop",
+      "time": "day",
+      "cast": [
+        {
+          "id": "golu",
+          "x": 0.3,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "dadaji",
+          "x": 0.72,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "डोर ऊँचा उड़ाती है 🪁"
+      },
+      "props": [
+        {
+          "id": "kite",
+          "x": 0.3,
+          "label": "many"
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story",
+  "calendar": "2027-01-13 19:30"
+}

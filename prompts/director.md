@@ -20,7 +20,8 @@ Vocabulary — use ONLY these ids:
   stat (a small label in "text" over ONE big value in items[0], e.g. text "कुल मेहनत", items ["बाईस साल"])
 - props (0-4, optional): coin, stumps, bat, ball, newspapers, birds, rocket (label "launch" = it lifts off), airplane,
   hammer, rocks, pot_fire, diya, chest (label "open" = full of stones), bucket, books, trophy, crowd, plants (label "wet"
-  = watered and blooming), stars, cart, chalk_line (on the floor; label "two" draws a longer one beside it), camel (walks by), pass (mountain only: the path cut through). {"id": "...", "x": 0..1, "label": "..."}
+  = watered and blooming), stars, cart, chalk_line (on the floor; label "two" draws a longer one beside it), camel (walks by), kite (flown by the actor at that x; label "cut" = string cut, drifts away; "many" = a sky full of kites),
+  bonfire (a big festival bonfire), pass (mountain only: the path cut through). {"id": "...", "x": 0..1, "label": "..."}
 - bubble (optional, "kahani" style): a short speech bubble (<= 6 words) over the speaker on a dialogue line
 - mood: calm, hopeful, tense, sad, upbeat, mystery        cut: cut, fade, wipe (fade/wipe only when the place changes)
 

@@ -22,7 +22,7 @@ MOVES = ["static", "push_in", "pull_out", "pan_left", "pan_right", "drift"]
 FX = ["rain", "snow", "sparkles", "petals", "dust", "thought_cloud", "heart_glow", "storm_cloud", "speed_lines", "light_rays"]
 OVERLAYS = ["none", "title", "keypoint", "breath", "quote", "list", "stat"]
 PROPS = ["coin", "stumps", "bat", "ball", "newspapers", "birds", "rocket", "airplane", "hammer", "rocks", "pot_fire", "diya", "chest", "bucket", "books",
-         "trophy", "crowd", "plants", "stars", "cart", "chalk_line", "camel", "pass"]
+         "trophy", "crowd", "plants", "stars", "cart", "chalk_line", "camel", "kite", "bonfire", "pass"]
 STYLES = ["2d", "anime", "3d", "toon", "kahani"]
 HOLDS = ["bat", "hammer", "newspaper", "coin", "rope", "book", "pot", "javelin", "egg"]
 MOODS = ["calm", "hopeful", "tense", "sad", "upbeat", "mystery"]

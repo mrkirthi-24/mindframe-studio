@@ -96,6 +96,8 @@ export type PropId =
   | 'cart'
   | 'chalk_line' // label 'two': a second, longer line is drawn beside it
   | 'camel' // walks slowly to the right
+  | 'kite' // flown from the hand of the actor at this x; label 'cut' = string cut, it drifts away; 'many' = more kites in the sky
+  | 'bonfire' // a big festival bonfire (Lohri) with rising sparks
   | 'pass'; // not drawn: tells the mountain set to show the path cut clean through
 
 export type Prop = {id: PropId; x: number; s?: number; label?: string};
