@@ -368,7 +368,14 @@
       ],
       "slot": "2026-12-12 19:30",
       "posted": {
-        "youtube": {},
+        "youtube": {
+          "tries": 1,
+          "id": "u0p3aey-bi4",
+          "url": "https://youtu.be/u0p3aey-bi4",
+          "at": "2026-12-12T14:00:00+00:00",
+          "uploaded": "2026-12-11T08:05:37+00:00",
+          "scheduled": true
+        },
         "facebook": {
           "tries": 1,
           "id": "1782894759468561",
@@ -1056,8 +1063,12 @@
       "slot": "2026-12-12 13:30",
       "posted": {
         "youtube": {
-          "tries": 0,
-          "error": "YouTube: daily upload limit reached; try again in 24 h"
+          "tries": 1,
+          "id": "vED5_n_gErc",
+          "url": "https://youtu.be/vED5_n_gErc",
+          "at": "2026-12-12T08:00:00+00:00",
+          "uploaded": "2026-12-11T08:05:30+00:00",
+          "scheduled": true
         },
         "facebook": {
           "tries": 1,
@@ -1100,7 +1111,14 @@
       ],
       "slot": "2026-12-12 16:30",
       "posted": {
-        "youtube": {},
+        "youtube": {
+          "tries": 1,
+          "id": "yegYBn5rWjY",
+          "url": "https://youtu.be/yegYBn5rWjY",
+          "at": "2026-12-12T11:00:00+00:00",
+          "uploaded": "2026-12-11T08:05:33+00:00",
+          "scheduled": true
+        },
         "facebook": {
           "tries": 1,
           "id": "2474559170035588",
@@ -1115,7 +1133,7 @@
       "id": "20261210-0633-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0633-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T06:38:06+00:00",
       "title": "बिना ढूँढे बीरबल ने चोर कैसे पकड़ा? 👑",
       "topic": "Akbar-Birbal: Akbar's ring goes missing in court; Birbal announces the thief has a straw in his beard; one courtier's hand flies to his beard and gives him away",
@@ -1140,8 +1158,18 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-13 13:30",
+      "posted": {
+        "youtube": {},
+        "facebook": {
+          "tries": 1,
+          "id": "2220275685572759",
+          "url": "https://www.facebook.com/reel/2220275685572759",
+          "at": "2026-12-13T08:00:00+00:00",
+          "uploaded": "2026-12-11T08:05:58+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-0641-kahani",
@@ -1337,7 +1365,7 @@
       "id": "20261210-0806-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0806-kahani",
-      "status": "posting",
+      "status": "published",
       "created": "2026-12-10T12:12:41+00:00",
       "title": "शाही हार किसने चुराया? 💎 भाग 1",
       "topic": "Birbal Files S1 part 1/5 (interactive mystery): Akbar's royal necklace vanishes overnight from the treasury that guard Bhima watches; Bhima says only two people came: gardener Ramu and merchant Dhaniram; Birbal spots mud footprints. Viewers guess the thief.",
@@ -1365,7 +1393,12 @@
       "series": "Birbal Files S1",
       "slot": "2026-12-10 20:00",
       "posted": {
-        "youtube": {},
+        "youtube": {
+          "tries": 1,
+          "id": "yDi7MqIa-Ns",
+          "url": "https://youtu.be/yDi7MqIa-Ns",
+          "at": "2026-12-11T08:05:21+00:00"
+        },
         "facebook": {
           "tries": 1,
           "id": "1181924837613865",
@@ -1414,7 +1447,14 @@
       "series": "Birbal Files S1",
       "slot": "2026-12-11 20:00",
       "posted": {
-        "youtube": {},
+        "youtube": {
+          "tries": 1,
+          "id": "y5KaddFNsLs",
+          "url": "https://youtu.be/y5KaddFNsLs",
+          "at": "2026-12-11T14:30:00+00:00",
+          "uploaded": "2026-12-11T08:05:26+00:00",
+          "scheduled": true
+        },
         "facebook": {
           "tries": 1,
           "id": "1631295571548511",
@@ -1457,7 +1497,14 @@
       "series": "Birbal Files S1",
       "slot": "2026-12-12 20:00",
       "posted": {
-        "youtube": {},
+        "youtube": {
+          "tries": 1,
+          "id": "2JQNOpS7fU0",
+          "url": "https://youtu.be/2JQNOpS7fU0",
+          "at": "2026-12-12T14:30:00+00:00",
+          "uploaded": "2026-12-11T08:05:47+00:00",
+          "scheduled": true
+        },
         "facebook": {
           "tries": 1,
           "id": "1077364252044666",
