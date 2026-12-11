@@ -3557,6 +3557,36 @@
         "#mother",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261211-0500-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261211-0500-kahani",
+      "status": "queued",
+      "created": "2026-12-11T05:06:21+00:00",
+      "title": "थैले में दूसरी साड़ी क्यों? 📚",
+      "topic": "True story for her birthday (3 January 1831, Naigaon, Satara): Savitribai Phule could not read when she married; her husband Jyotirao taught her at home; in 1848 they opened a girls' school at Bhide Wada, Pune and she taught there; opponents threw filth at her on the way, so she carried a spare sari, changed at school and taught; by the end of 1851 they ran three girls' schools with about 150 students; she is widely regarded as India's first woman teacher",
+      "hook": "वो रोज़ स्कूल जाते हुए थैले में एक और साड़ी रखती थीं। क्यों?",
+      "cast": [
+        "savitribai",
+        "jyotirao",
+        "chhatra_ladki"
+      ],
+      "style": "kahani",
+      "seconds": 55.2,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20270103-1000-savitribai-doosri-saadi.json",
+      "director": "script",
+      "calendar": "2027-01-03 10:00",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#savitribaiphule",
+        "#firstteacher",
+        "#truestory",
+        "#kidsstories"
+      ]
     }
   ]
 }
