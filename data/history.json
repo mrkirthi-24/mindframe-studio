@@ -3647,6 +3647,36 @@
         "#moralstory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261211-0524-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261211-0524-kahani",
+      "status": "queued",
+      "created": "2026-12-11T05:29:52+00:00",
+      "title": "एक उबासी पर इतना ग़ुस्सा? 🥱",
+      "topic": "Classic Tenali Raman tale: the queen yawns while King Krishnadevaraya reads her his poem and he stops speaking to her; Tenali brings seeds that will give a golden harvest only if sown by someone who has never yawned; the king says everyone yawns, sees his mistake and makes up with the queen",
+      "hook": "...और बस एक उबासी पर, राजा रानी से रूठ गए!",
+      "cast": [
+        "tenali",
+        "raja",
+        "rani"
+      ],
+      "style": "kahani",
+      "seconds": 57.4,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20270103-1930-tenali-rani-ki-ubaasi.json",
+      "director": "script",
+      "calendar": "2027-01-03 19:30",
+      "label": "मज़ेदार कहानी",
+      "hashtags": [
+        "#tenaliraman",
+        "#tenaliram",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
