@@ -1,0 +1,443 @@
+{
+ "slug": "birbal-matribhasha",
+ "tag": "अकबर-बीरबल",
+ "title": "नींद में पकड़ी गई असली भाषा! 😴",
+ "topic": "Classic Akbar-Birbal tale (the mother tongue): a scholar who speaks every language like a native challenges the court to guess his mother tongue; nobody can; at night Birbal tickles his foot with a straw while he sleeps, he wakes up shouting in Marathi, and Birbal explains that when startled everyone speaks their own mother tongue.",
+ "question": "बच्चे से पूछिए: तुम्हारे घर में कौन-कौन सी भाषा बोली जाती है? कमेंट में बताओ!",
+ "caption": "वो हर भाषा ऐसे बोलता था, जैसे वही उसकी अपनी हो। पूरा दरबार हार गया। फिर बीरबल ने आधी रात को एक तिनका उठाया...",
+ "hashtags": [
+  "#akbarbirbal",
+  "#birbal",
+  "#funnystory",
+  "#kidsstories",
+  "#hindikahani"
+ ],
+ "cast": [
+  {
+   "id": "akbar",
+   "name": "Akbar",
+   "gender": "male",
+   "role": "emperor",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#7b2cbf",
+    "outfit": "shirt",
+    "bottom": "#f4f1ea",
+    "accent": "#e9c46a",
+    "hat": "crown",
+    "beard": true,
+    "mustache": true,
+    "body": "round",
+    "height": 1.04,
+    "glasses": false
+   }
+  },
+  {
+   "id": "birbal",
+   "name": "Birbal",
+   "gender": "male",
+   "role": "wise minister",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#2a9d8f",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f77f00",
+    "hat": "turban",
+    "mustache": true,
+    "body": "average",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false
+   }
+  },
+  {
+   "id": "pandit",
+   "name": "Pandit",
+   "gender": "male",
+   "role": "learned scholar who speaks many languages",
+   "voice": {
+    "parler": "Arjun, a man in his forties, speaks in a natural Indian accent with a moderate pitch, a quick, confident pace and a proud, dramatic tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "bald",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#f2d16b",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#d1495b",
+    "body": "average",
+    "height": 1.02,
+    "glasses": false,
+    "beard": true,
+    "mustache": true
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "हर भाषा फ़र्राटे से बोलता है... पर उसकी अपनी भाषा कौन सी? पकड़ोगे कैसे?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "अकबर के दरबार में एक पंडित आया। हर भाषा ऐसे बोले, जैसे वही उसकी अपनी हो।"
+  },
+  {
+   "speaker": "pandit",
+   "text": "कोई बताए, मेरी मातृभाषा कौन सी है? जो बताए, वही सबसे चतुर!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "दरबारियों ने अंदाज़े लगाए, सब ग़लत। सबकी नज़र बीरबल पर गई।"
+  },
+  {
+   "speaker": "birbal",
+   "text": "जहाँपनाह, बस आज की रात दीजिए। सुबह जवाब मिलेगा।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "रात को पंडित गहरी नींद में था। बीरबल ने चुपके से तिनके से उसके पैर में गुदगुदी की!"
+  },
+  {
+   "speaker": "pandit",
+   "text": "अरे देवा! कोण आहे? कोण आहे?"
+  },
+  {
+   "speaker": "birbal",
+   "text": "जहाँपनाह, इनकी मातृभाषा मराठी है! अचानक डरकर इंसान अपनी ही भाषा में बोलता है।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "पंडित ने हँसकर मान लिया, और बादशाह ख़ुश हो गए।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "हर भाषा सीखो, पर याद रखना: दिल की भाषा, माँ की भाषा ही होती है!"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "pandit",
+     "x": 0.18,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "birbal",
+     "x": 0.82,
+     "pose": "point",
+     "expression": "calm",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "असली भाषा कौन सी?"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut"
+  },
+  {
+   "line": 1,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "pandit",
+     "x": 0.5,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "front"
+    },
+    {
+     "id": "akbar",
+     "x": 0.82,
+     "pose": "sit",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut"
+  },
+  {
+   "line": 2,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "pandit",
+     "x": 0.35,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "akbar",
+     "x": 0.75,
+     "pose": "sit",
+     "expression": "neutral",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "मेरी मातृभाषा बताओ!"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "pandit",
+   "bubble": "मातृभाषा बताओ!"
+  },
+  {
+   "line": 3,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.3,
+     "pose": "head_in_hands",
+     "expression": "tired",
+     "facing": "right"
+    },
+    {
+     "id": "birbal",
+     "x": 0.72,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "tense",
+   "cut": "cut"
+  },
+  {
+   "line": 4,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.5,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "hopeful",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "बस आज की रात"
+  },
+  {
+   "line": 5,
+   "place": "bedroom",
+   "time": "night",
+   "cast": [
+    {
+     "id": "pandit",
+     "x": 0.62,
+     "pose": "lie",
+     "expression": "calm",
+     "facing": "front"
+    },
+    {
+     "id": "birbal",
+     "x": 0.14,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "तिनके से गुदगुदी!"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "fade"
+  },
+  {
+   "line": 6,
+   "place": "bedroom",
+   "time": "night",
+   "cast": [
+    {
+     "id": "pandit",
+     "x": 0.45,
+     "pose": "cheer",
+     "expression": "surprised",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "speed_lines"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "pandit",
+   "bubble": "कोण आहे?"
+  },
+  {
+   "line": 7,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.66,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "left"
+    },
+    {
+     "id": "akbar",
+     "x": 0.3,
+     "pose": "sit",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "मातृभाषा: मराठी"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "fade",
+   "focus": "birbal",
+   "bubble": "मातृभाषा मराठी!"
+  },
+  {
+   "line": 8,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "pandit",
+     "x": 0.2,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "akbar",
+     "x": 0.8,
+     "pose": "sit",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 9,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.5,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "दिल की भाषा = माँ की भाषा"
+   },
+   "props": [],
+   "fx": [
+    "heart_glow"
+   ],
+   "mood": "hopeful",
+   "cut": "cut"
+  }
+ ],
+ "calendar": "2027-01-05 19:30",
+ "hook_formula": "question",
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}

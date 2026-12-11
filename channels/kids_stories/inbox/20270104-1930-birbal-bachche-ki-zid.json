@@ -1,0 +1,488 @@
+{
+ "slug": "birbal-bachche-ki-zid",
+ "tag": "अकबर-बीरबल",
+ "title": "बादशाह अकबर एक बच्चे से क्यों हारे? 👶",
+ "topic": "Classic Akbar-Birbal tale (the child's tantrum): Birbal comes late because his child would not stop crying; Akbar says calming a child is easy; Birbal plays the child, demands a sugarcane, then wants it cut in pieces, then wants the pieces joined again, and Akbar gives up. SEQUEL slot: copies the Khichdi shape (Birbal proves a point by acting it out), the strongest Akbar-Birbal video so far.",
+ "question": "बच्चे से पूछिए: तुमने कभी सबसे मज़ेदार ज़िद कौन सी की थी? कमेंट में बताओ!",
+ "caption": "बादशाह बोले, बच्चे को चुप कराना तो बहुत आसान है! तो बीरबल ख़ुद बच्चा बन गए, और माँग लिया कटा गन्ना फिर से जोड़कर।",
+ "hashtags": [
+  "#akbarbirbal",
+  "#birbal",
+  "#funnystory",
+  "#kidsstories",
+  "#hindikahani"
+ ],
+ "cast": [
+  {
+   "id": "akbar",
+   "name": "Akbar",
+   "gender": "male",
+   "role": "emperor",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#7b2cbf",
+    "outfit": "shirt",
+    "bottom": "#f4f1ea",
+    "accent": "#e9c46a",
+    "hat": "crown",
+    "beard": true,
+    "mustache": true,
+    "body": "round",
+    "height": 1.04,
+    "glasses": false
+   }
+  },
+  {
+   "id": "birbal",
+   "name": "Birbal",
+   "gender": "male",
+   "role": "wise minister",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#2a9d8f",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f77f00",
+    "hat": "turban",
+    "mustache": true,
+    "body": "average",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "एक तरफ़ बादशाह अकबर, दूसरी तरफ़ एक रोता बच्चा... जीता कौन?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बीरबल दरबार देर से आए। बोले, बेटा रोता रहा, चुप ही नहीं हुआ।"
+  },
+  {
+   "speaker": "akbar",
+   "text": "बस इतनी सी बात? बच्चे को चुप कराना तो बहुत आसान है!"
+  },
+  {
+   "speaker": "birbal",
+   "text": "तो जहाँपनाह, आज मैं बच्चा बनता हूँ। आप मुझे चुप कराइए!"
+  },
+  {
+   "speaker": "birbal",
+   "text": "मुझे गन्ना चाहिए! अभी चाहिए!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बादशाह हँसे, और फ़ौरन एक लंबा, मीठा गन्ना मँगवा दिया।"
+  },
+  {
+   "speaker": "birbal",
+   "text": "इतना लंबा नहीं! इसके छोटे-छोटे टुकड़े करो!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "टुकड़े हो गए। अब तो चुप होगा!"
+  },
+  {
+   "speaker": "birbal",
+   "text": "नहीं! अब इसे फिर से पूरा जोड़ दो! जोड़ो ना!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बादशाह टुकड़े हाथ में लिए खड़े रह गए। कटा गन्ना भला कौन जोड़े?"
+  },
+  {
+   "speaker": "akbar",
+   "text": "हार गया, बीरबल! बच्चे को चुप कराना सच में सबसे मुश्किल काम है।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बादशाह हारे, बच्चा जीता! याद रखना: किसी के काम को छोटा मत समझो।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.2,
+     "pose": "head_in_hands",
+     "expression": "surprised",
+     "facing": "right"
+    },
+    {
+     "id": "birbal",
+     "x": 0.8,
+     "pose": "sit",
+     "expression": "sad",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "बादशाह बनाम रोता बच्चा"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut"
+  },
+  {
+   "line": 1,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.68,
+     "pose": "walk",
+     "expression": "tired",
+     "facing": "left"
+    },
+    {
+     "id": "akbar",
+     "x": 0.3,
+     "pose": "sit",
+     "expression": "neutral",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut"
+  },
+  {
+   "line": 2,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.35,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "birbal",
+     "x": 0.72,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut",
+   "focus": "akbar",
+   "bubble": "बहुत आसान है!"
+  },
+  {
+   "line": 3,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.65,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "left"
+    },
+    {
+     "id": "akbar",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "आज बीरबल बने बच्चा"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "आज मैं बच्चा!"
+  },
+  {
+   "line": 4,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.5,
+     "pose": "sit",
+     "expression": "sad",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "गन्ना चाहिए!"
+  },
+  {
+   "line": 5,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.3,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "birbal",
+     "x": 0.7,
+     "pose": "sit",
+     "expression": "hopeful",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "एक लंबा, मीठा गन्ना"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 6,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.68,
+     "pose": "point",
+     "expression": "angry",
+     "facing": "left"
+    },
+    {
+     "id": "akbar",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "टुकड़े करो!"
+  },
+  {
+   "line": 7,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "static",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut"
+  },
+  {
+   "line": 8,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.66,
+     "pose": "talk",
+     "expression": "sad",
+     "facing": "left"
+    },
+    {
+     "id": "akbar",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "कटा गन्ना फिर से जोड़ो?"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "फिर से जोड़ दो!"
+  },
+  {
+   "line": 9,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.5,
+     "pose": "head_in_hands",
+     "expression": "tired",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "tense",
+   "cut": "cut"
+  },
+  {
+   "line": 10,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.32,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "birbal",
+     "x": 0.7,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "akbar",
+   "bubble": "हार गया, बीरबल!"
+  },
+  {
+   "line": 11,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.3,
+     "pose": "sit",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "birbal",
+     "x": 0.7,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "किसी का काम छोटा नहीं"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "fade"
+  }
+ ],
+ "calendar": "2027-01-04 19:30",
+ "hook_formula": "head-to-head",
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}
