@@ -1,0 +1,441 @@
+{
+  "slug": "pehli-baar-stage-par",
+  "tag": "स्कूल की कहानी",
+  "title": "स्टेज पर पहली लाइन ही भूल गई! 🎤",
+  "topic": "Original school story about stage fear: at the annual function Pinky forgets the first line of her poem in front of the whole school; she sees Dadi in the front row, takes a long breath as Dadi taught her, asks to start again, and recites the whole poem to loud applause",
+  "question": "तुम्हें स्टेज पर क्या करना सबसे अच्छा लगता है: गाना, नाचना या कविता? कमेंट में बताओ!",
+  "caption": "पूरा स्कूल सामने बैठा था, और पिंकी कविता की पहली लाइन ही भूल गई। फिर उसने वो किया जो दादी ने सिखाया था। हर उस बच्चे के लिए, जिसे स्टेज से डर लगता है।",
+  "hashtags": [
+    "#stagefear",
+    "#schoolstory",
+    "#kidsstories",
+    "#hindikahani",
+    "#moralstory"
+  ],
+  "calendar": "2027-01-04 12:30",
+  "hook_formula": "cold-open",
+  "cast": [
+    {
+      "id": "pinky",
+      "name": "Pinky",
+      "gender": "female",
+      "role": "schoolgirl who fears the table of 7",
+      "voice": {
+        "parler": "Sunita, a young girl, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-SwaraNeural",
+        "kokoro": "hf_beta"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "kid": true,
+        "hairStyle": "long",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#ff8fab",
+        "outfit": "kurti",
+        "bottom": "#3d405b",
+        "accent": "#ffd166",
+        "body": "slim",
+        "height": 1.0
+      }
+    },
+    {
+      "id": "dadi",
+      "name": "Dadi",
+      "gender": "female",
+      "role": "grandmother",
+      "voice": {
+        "parler": "Rani, a woman in her sixties, speaks in a natural Indian accent with a moderate pitch, a calm pace and a warm, caring tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-SwaraNeural",
+        "kokoro": "hf_beta"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": true,
+        "hairStyle": "bun",
+        "hair": "#d9d9d9",
+        "skin": "#b07850",
+        "top": "#8fc28a",
+        "outfit": "saree",
+        "bottom": "#8fc28a",
+        "accent": "#e9c46a",
+        "bindi": true,
+        "body": "round",
+        "height": 0.96
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "सामने पूरा स्कूल... और पिंकी कविता की पहली लाइन ही भूल गई!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "स्कूल का सालाना जलसा था। पिंकी को पहली बार स्टेज पर कविता सुनानी थी।"
+    },
+    {
+      "speaker": "pinky",
+      "text": "दादी, मेरे तो पैर काँप रहे हैं। सब मुझ पर हँसेंगे!"
+    },
+    {
+      "speaker": "dadi",
+      "text": "डर सबको लगता है, बेटा। अटक जाओ, तो लंबी साँस लेना, और बस मुझे देखना।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "पिंकी माइक के सामने खड़ी हुई, और... दिमाग़ एकदम ख़ाली!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "हॉल में सन्नाटा। तभी सामने की कुर्सी पर उसे दादी दिखीं।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "पिंकी ने एक लंबी साँस ली।"
+    },
+    {
+      "speaker": "pinky",
+      "text": "माफ़ कीजिए, मैं भूल गई थी। क्या मैं फिर से शुरू करूँ?"
+    },
+    {
+      "speaker": "narrator",
+      "text": "इस बार पूरी कविता फ़र्राटे से निकली! हॉल तालियों से गूँज उठा।"
+    },
+    {
+      "speaker": "dadi",
+      "text": "देखा? भूलना हार नहीं है। रुक जाना हार है।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: डर लगे, अटक जाओ, तो साँस लो, और फिर से शुरू करो!"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "pinky",
+          "x": 0.5,
+          "pose": "head_in_hands",
+          "expression": "anxious",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "पहली लाइन ही भूल गई!"
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "tense",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "pinky",
+          "x": 0.45,
+          "pose": "stand",
+          "expression": "anxious",
+          "facing": "front",
+          "hold": "book"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "सालाना जलसा"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "bedroom",
+      "time": "night",
+      "cast": [
+        {
+          "id": "pinky",
+          "x": 0.27,
+          "pose": "talk",
+          "expression": "anxious",
+          "facing": "right"
+        },
+        {
+          "id": "dadi",
+          "x": 0.73,
+          "pose": "sit",
+          "expression": "calm",
+          "facing": "left"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "tense",
+      "cut": "fade",
+      "bubble": "पैर काँप रहे हैं!",
+      "focus": "pinky"
+    },
+    {
+      "line": 3,
+      "place": "bedroom",
+      "time": "night",
+      "cast": [
+        {
+          "id": "dadi",
+          "x": 0.68,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "close",
+      "move": "push_in",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "heart_glow"
+      ],
+      "mood": "hopeful",
+      "cut": "cut",
+      "bubble": "लंबी साँस लेना",
+      "focus": "dadi"
+    },
+    {
+      "line": 4,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "pinky",
+          "x": 0.5,
+          "pose": "stand",
+          "expression": "anxious",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "thought_cloud"
+      ],
+      "mood": "tense",
+      "cut": "wipe"
+    },
+    {
+      "line": 5,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "dadi",
+          "x": 0.5,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "push_in",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "heart_glow"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    },
+    {
+      "line": 6,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "pinky",
+          "x": 0.5,
+          "pose": "breathe",
+          "expression": "calm",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "static",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "एक लंबी साँस"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 7,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "pinky",
+          "x": 0.5,
+          "pose": "talk",
+          "expression": "hopeful",
+          "facing": "front"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "hopeful",
+      "cut": "cut",
+      "bubble": "फिर से शुरू करूँ?",
+      "focus": "pinky"
+    },
+    {
+      "line": 8,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "pinky",
+          "x": 0.5,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "crowd",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 9,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "dadi",
+          "x": 0.73,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "left"
+        },
+        {
+          "id": "pinky",
+          "x": 0.27,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "heart_glow"
+      ],
+      "mood": "hopeful",
+      "cut": "cut",
+      "bubble": "रुक जाना हार है",
+      "focus": "dadi"
+    },
+    {
+      "line": 10,
+      "place": "classroom",
+      "time": "day",
+      "cast": [
+        {
+          "id": "pinky",
+          "x": 0.22,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        },
+        {
+          "id": "dadi",
+          "x": 0.78,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "साँस लो, फिर शुरू करो"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story"
+}

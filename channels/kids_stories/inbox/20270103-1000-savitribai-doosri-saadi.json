@@ -1,0 +1,453 @@
+{
+  "slug": "savitribai-doosri-saadi",
+  "tag": "सच्ची कहानी",
+  "title": "थैले में दूसरी साड़ी क्यों? 📚",
+  "topic": "True story for her birthday (3 January 1831, Naigaon, Satara): Savitribai Phule could not read when she married; her husband Jyotirao taught her at home; in 1848 they opened a girls' school at Bhide Wada, Pune and she taught there; opponents threw filth at her on the way, so she carried a spare sari, changed at school and taught; by the end of 1851 they ran three girls' schools with about 150 students; she is widely regarded as India's first woman teacher",
+  "question": "तुम्हारी सबसे प्यारी टीचर कौन हैं? कमेंट में बताओ!",
+  "caption": "वो रोज़ थैले में एक और साड़ी लेकर स्कूल जाती थीं। वजह जानकर हर बच्चा अपनी टीचर को थैंक यू कहेगा। भारत की पहली महिला शिक्षिका, सावित्रीबाई फुले की सच्ची कहानी। (स्रोत: Google Arts & Culture, Wikipedia)",
+  "hashtags": [
+    "#savitribaiphule",
+    "#firstteacher",
+    "#truestory",
+    "#kidsstories",
+    "#hindikahani"
+  ],
+  "calendar": "2027-01-03 10:00",
+  "hook_formula": "question",
+  "cast": [
+    {
+      "id": "savitribai",
+      "name": "Savitribai Phule",
+      "gender": "female",
+      "role": "teacher Savitribai Phule, in a simple saree",
+      "voice": {
+        "parler": "Sunita, a young woman, speaks in a natural Indian accent with a moderate pitch, a lively pace and a cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-SwaraNeural",
+        "kokoro": "hf_beta"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "hairStyle": "bun",
+        "hair": "#1f1a24",
+        "skin": "#b07850",
+        "top": "#8e5bb5",
+        "outfit": "saree",
+        "bottom": "#8e5bb5",
+        "accent": "#e9c46a",
+        "bindi": true,
+        "earrings": false,
+        "body": "average",
+        "height": 1.0
+      }
+    },
+    {
+      "id": "jyotirao",
+      "name": "Jyotirao Phule",
+      "gender": "male",
+      "role": "her husband Jyotirao Phule, in a turban",
+      "voice": {
+        "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_psi"
+      },
+      "look": {
+        "beard": false,
+        "mustache": true,
+        "glasses": false,
+        "hairStyle": "short",
+        "hair": "#1f1a24",
+        "skin": "#b07850",
+        "top": "#f4f1ea",
+        "outfit": "kurti",
+        "bottom": "#f4f1ea",
+        "accent": "#d62828",
+        "hat": "turban",
+        "body": "average",
+        "height": 1.04
+      }
+    },
+    {
+      "id": "chhatra_ladki",
+      "name": "Chhatra",
+      "gender": "female",
+      "role": "a schoolgirl of the first girls' school",
+      "voice": {
+        "parler": "Sunita, a young girl, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-SwaraNeural",
+        "kokoro": "hf_beta"
+      },
+      "look": {
+        "beard": false,
+        "mustache": false,
+        "glasses": false,
+        "kid": true,
+        "hairStyle": "long",
+        "hair": "#1f1a24",
+        "skin": "#c68b62",
+        "top": "#f2d16b",
+        "outfit": "kurti",
+        "bottom": "#4d5b8a",
+        "accent": "#ff8fab",
+        "body": "slim",
+        "height": 1.0
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "वो रोज़ स्कूल जाते हुए थैले में एक और साड़ी रखती थीं। क्यों?"
+    },
+    {
+      "speaker": "narrator",
+      "text": "ये सच्ची कहानी है सावित्रीबाई फुले की। क़रीब एक सौ अस्सी साल पुरानी बात।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "तब लड़कियों को स्कूल नहीं भेजा जाता था।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "सावित्रीबाई को उनके पति ज्योतिराव ने घर पर पढ़ना-लिखना सिखाया।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "अठारह सौ अड़तालीस में, पुणे में दोनों ने लड़कियों का स्कूल खोला। सावित्रीबाई बनीं टीचर!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "पर कुछ लोग नाराज़ थे। रास्ते में वो उन पर गंदगी फेंक देते।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "सावित्रीबाई रुकीं नहीं। स्कूल पहुँचकर साफ़ साड़ी पहनतीं, और पढ़ाने लगतीं!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "कुछ ही सालों में तीन स्कूल हो गए, और क़रीब डेढ़ सौ लड़कियाँ पढ़ने लगीं।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "आज उन्हें भारत की पहली महिला शिक्षिका माना जाता है।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: कोई रास्ता रोके, तो रुको मत। दूसरी साड़ी साथ रखो, और चलते रहो!"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "village",
+      "time": "dawn",
+      "cast": [
+        {
+          "id": "savitribai",
+          "x": 0.42,
+          "pose": "walk",
+          "expression": "calm",
+          "facing": "right",
+          "hold": "book"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "थैले में दूसरी साड़ी?"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "savitribai",
+          "x": 0.5,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "front",
+          "hold": "book"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "सावित्रीबाई फुले"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "chhatra_ladki",
+          "x": 0.5,
+          "pose": "sit",
+          "expression": "sad",
+          "facing": "front"
+        }
+      ],
+      "shot": "wide",
+      "move": "drift",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "sad",
+      "cut": "cut"
+    },
+    {
+      "line": 3,
+      "place": "village",
+      "time": "evening",
+      "cast": [
+        {
+          "id": "jyotirao",
+          "x": 0.22,
+          "pose": "point",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "savitribai",
+          "x": 0.78,
+          "pose": "sit",
+          "expression": "hopeful",
+          "facing": "left",
+          "hold": "book"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [
+        {
+          "id": "diya",
+          "x": 0.5
+        }
+      ],
+      "fx": [],
+      "mood": "hopeful",
+      "cut": "cut"
+    },
+    {
+      "line": 4,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "savitribai",
+          "x": 0.22,
+          "pose": "point",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "chhatra_ladki",
+          "x": 0.78,
+          "pose": "sit",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "stat",
+        "text": "लड़कियों का स्कूल, पुणे",
+        "items": [
+          "1848"
+        ]
+      },
+      "props": [
+        {
+          "id": "books",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 5,
+      "place": "forest",
+      "time": "day",
+      "cast": [
+        {
+          "id": "savitribai",
+          "x": 0.45,
+          "pose": "walk",
+          "expression": "sad",
+          "facing": "right",
+          "hold": "book"
+        }
+      ],
+      "shot": "medium",
+      "move": "pan_right",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "dust"
+      ],
+      "mood": "tense",
+      "cut": "wipe"
+    },
+    {
+      "line": 6,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "savitribai",
+          "x": 0.27,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "chhatra_ladki",
+          "x": 0.73,
+          "pose": "sit",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "रुकीं नहीं!"
+      },
+      "props": [
+        {
+          "id": "books",
+          "x": 0.5
+        }
+      ],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "wipe"
+    },
+    {
+      "line": 7,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "savitribai",
+          "x": 0.22,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "chhatra_ladki",
+          "x": 0.78,
+          "pose": "cheer",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "stat",
+        "text": "तीन स्कूलों में लड़कियाँ",
+        "items": [
+          "क़रीब 150"
+        ]
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut"
+    },
+    {
+      "line": 8,
+      "place": "village",
+      "time": "day",
+      "cast": [
+        {
+          "id": "savitribai",
+          "x": 0.5,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "push_in",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "पहली महिला शिक्षिका"
+      },
+      "props": [],
+      "fx": [
+        "light_rays"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    },
+    {
+      "line": 9,
+      "place": "village",
+      "time": "evening",
+      "cast": [
+        {
+          "id": "savitribai",
+          "x": 0.22,
+          "pose": "walk",
+          "expression": "happy",
+          "facing": "right",
+          "hold": "book"
+        },
+        {
+          "id": "chhatra_ladki",
+          "x": 0.78,
+          "pose": "walk",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "रुको मत, चलते रहो"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "fade"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story"
+}

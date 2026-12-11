@@ -1,0 +1,478 @@
+{
+  "slug": "shatranj-aur-chawal",
+  "tag": "दादी की कहानियाँ",
+  "title": "एक दाना, दो दाने... भंडार ख़ाली! ♟️",
+  "topic": "Old Indian folk tale of the chessboard and the rice grains: a wise traveller beats a king at chess and asks for one grain on the first square, doubled on every next square; the king laughs, but the count explodes (10th square 512, 20th 524,288, 32nd over two billion) and the whole board would need more rice than all the world's fields",
+  "question": "एक, दो, चार, आठ... इसके बाद कौन सी गिनती आएगी? कमेंट में बताओ!",
+  "caption": "इनाम में माँगा बस चावल का एक दाना, और हर ख़ाने पर दुगना। राजा हँसा... फिर मंत्री ने गिनती शुरू की! दादी की कहानी, जिसमें गणित का जादू है।",
+  "hashtags": [
+    "#shatranj",
+    "#chessstory",
+    "#moralstory",
+    "#kidsstories",
+    "#dadikikahani"
+  ],
+  "hook_formula": "before-after",
+  "cast": [
+    {
+      "id": "shatranj_raja",
+      "name": "Raja",
+      "gender": "male",
+      "role": "a king who loves chess",
+      "voice": {
+        "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_psi"
+      },
+      "look": {
+        "beard": true,
+        "mustache": true,
+        "glasses": false,
+        "hairStyle": "short",
+        "hair": "#2b2b2b",
+        "skin": "#c68b62",
+        "top": "#d1495b",
+        "outfit": "shirt",
+        "bottom": "#f4f1ea",
+        "accent": "#e9c46a",
+        "hat": "crown",
+        "body": "round",
+        "height": 1.04
+      }
+    },
+    {
+      "id": "boodha_musafir",
+      "name": "Musafir",
+      "gender": "male",
+      "role": "wise old traveller",
+      "voice": {
+        "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": true,
+        "mustache": true,
+        "glasses": false,
+        "hairStyle": "short",
+        "hair": "#d9d9d9",
+        "skin": "#a66e4a",
+        "top": "#f4f1ea",
+        "outfit": "kurti",
+        "bottom": "#f4f1ea",
+        "accent": "#2a9d8f",
+        "hat": "gamchha",
+        "body": "slim",
+        "height": 0.98
+      }
+    },
+    {
+      "id": "ginti_mantri",
+      "name": "Mantri",
+      "gender": "male",
+      "role": "the minister who counts the grains",
+      "voice": {
+        "parler": "Divjot, a man in his fifties, speaks in a natural Indian accent with a slightly low pitch, a lively pace and a loud, comic tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+        "edge": "hi-IN-MadhurNeural",
+        "kokoro": "hm_omega"
+      },
+      "look": {
+        "beard": false,
+        "mustache": true,
+        "glasses": true,
+        "hairStyle": "short",
+        "hair": "#2b2b2b",
+        "skin": "#c68b62",
+        "top": "#5fb3b3",
+        "outfit": "kurti",
+        "bottom": "#f4f1ea",
+        "accent": "#f4c430",
+        "hat": "turban",
+        "body": "slim",
+        "height": 1.0
+      }
+    }
+  ],
+  "lines": [
+    {
+      "speaker": "narrator",
+      "text": "पहले ख़ाने पर चावल का एक दाना... और राजा का पूरा भंडार ख़ाली!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "एक राजा को शतरंज बहुत पसंद था। एक दिन एक बूढ़े मुसाफ़िर ने उसे हरा दिया।"
+    },
+    {
+      "speaker": "shatranj_raja",
+      "text": "वाह! माँगो, क्या इनाम चाहिए?"
+    },
+    {
+      "speaker": "boodha_musafir",
+      "text": "बस चावल, महाराज। पहले ख़ाने पर एक दाना, दूसरे पर दो, तीसरे पर चार। हर बार दुगना।"
+    },
+    {
+      "speaker": "shatranj_raja",
+      "text": "बस इतना-सा? अभी लो!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "मंत्री गिनने बैठा। दसवें ख़ाने पर पाँच सौ बारह दाने।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "बीसवें ख़ाने पर, पाँच लाख से भी ज़्यादा!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "आधी बिसात तक पहुँचे, तो एक ही ख़ाने पर दो अरब से ज़्यादा दाने!"
+    },
+    {
+      "speaker": "narrator",
+      "text": "राजा समझ गया। पूरी बिसात भरने में तो सारी दुनिया के खेत भी कम पड़ जाएँगे!"
+    },
+    {
+      "speaker": "shatranj_raja",
+      "text": "आप जीत गए! मैंने एक दाने को छोटा समझ लिया।"
+    },
+    {
+      "speaker": "narrator",
+      "text": "याद रखना: रोज़ थोड़ा-थोड़ा बढ़ो, तो एक दाना भी पहाड़ बन जाता है।"
+    }
+  ],
+  "shots": [
+    {
+      "line": 0,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "boodha_musafir",
+          "x": 0.22,
+          "pose": "point",
+          "expression": "happy",
+          "facing": "right"
+        },
+        {
+          "id": "shatranj_raja",
+          "x": 0.78,
+          "pose": "head_in_hands",
+          "expression": "surprised",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "push_in",
+      "overlay": {
+        "kind": "title",
+        "text": "एक दाना, भंडार ख़ाली!"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut"
+    },
+    {
+      "line": 1,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "shatranj_raja",
+          "x": 0.73,
+          "pose": "sit",
+          "expression": "surprised",
+          "facing": "left"
+        },
+        {
+          "id": "boodha_musafir",
+          "x": 0.27,
+          "pose": "sit",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 2,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "shatranj_raja",
+          "x": 0.73,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "left"
+        },
+        {
+          "id": "boodha_musafir",
+          "x": 0.27,
+          "pose": "stand",
+          "expression": "calm",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "static",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "माँगो, क्या चाहिए?",
+      "focus": "shatranj_raja"
+    },
+    {
+      "line": 3,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "boodha_musafir",
+          "x": 0.3,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "close",
+      "move": "push_in",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "mystery",
+      "cut": "cut",
+      "bubble": "एक, दो, चार... दुगना!",
+      "focus": "boodha_musafir"
+    },
+    {
+      "line": 4,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "shatranj_raja",
+          "x": 0.73,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "left"
+        },
+        {
+          "id": "ginti_mantri",
+          "x": 0.27,
+          "pose": "stand",
+          "expression": "neutral",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "बस इतना-सा?",
+      "focus": "shatranj_raja"
+    },
+    {
+      "line": 5,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "ginti_mantri",
+          "x": 0.3,
+          "pose": "work",
+          "expression": "neutral",
+          "facing": "right"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "stat",
+        "text": "दसवाँ ख़ाना",
+        "items": [
+          "512"
+        ]
+      },
+      "props": [],
+      "fx": [],
+      "mood": "calm",
+      "cut": "cut"
+    },
+    {
+      "line": 6,
+      "place": "palace",
+      "time": "day",
+      "cast": [
+        {
+          "id": "ginti_mantri",
+          "x": 0.3,
+          "pose": "work",
+          "expression": "surprised",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "push_in",
+      "overlay": {
+        "kind": "stat",
+        "text": "बीसवाँ ख़ाना",
+        "items": [
+          "5,24,288"
+        ]
+      },
+      "props": [],
+      "fx": [],
+      "mood": "tense",
+      "cut": "cut"
+    },
+    {
+      "line": 7,
+      "place": "palace",
+      "time": "evening",
+      "cast": [
+        {
+          "id": "ginti_mantri",
+          "x": 0.22,
+          "pose": "head_in_hands",
+          "expression": "anxious",
+          "facing": "right"
+        },
+        {
+          "id": "shatranj_raja",
+          "x": 0.78,
+          "pose": "stand",
+          "expression": "surprised",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "static",
+      "overlay": {
+        "kind": "stat",
+        "text": "बत्तीसवाँ ख़ाना",
+        "items": [
+          "2 अरब+"
+        ]
+      },
+      "props": [],
+      "fx": [],
+      "mood": "tense",
+      "cut": "cut"
+    },
+    {
+      "line": 8,
+      "place": "palace",
+      "time": "evening",
+      "cast": [
+        {
+          "id": "shatranj_raja",
+          "x": 0.6,
+          "pose": "head_in_hands",
+          "expression": "surprised",
+          "facing": "front"
+        }
+      ],
+      "shot": "close",
+      "move": "push_in",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "दुनिया के खेत भी कम!"
+      },
+      "props": [],
+      "fx": [
+        "thought_cloud"
+      ],
+      "mood": "tense",
+      "cut": "cut"
+    },
+    {
+      "line": 9,
+      "place": "palace",
+      "time": "evening",
+      "cast": [
+        {
+          "id": "shatranj_raja",
+          "x": 0.73,
+          "pose": "talk",
+          "expression": "happy",
+          "facing": "left"
+        },
+        {
+          "id": "boodha_musafir",
+          "x": 0.27,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "right"
+        }
+      ],
+      "shot": "medium",
+      "move": "drift",
+      "overlay": {
+        "kind": "none"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "upbeat",
+      "cut": "cut",
+      "bubble": "आप जीत गए!",
+      "focus": "shatranj_raja"
+    },
+    {
+      "line": 10,
+      "place": "palace",
+      "time": "evening",
+      "cast": [
+        {
+          "id": "boodha_musafir",
+          "x": 0.22,
+          "pose": "wave",
+          "expression": "happy",
+          "facing": "front"
+        },
+        {
+          "id": "shatranj_raja",
+          "x": 0.78,
+          "pose": "stand",
+          "expression": "happy",
+          "facing": "left"
+        }
+      ],
+      "shot": "wide",
+      "move": "pull_out",
+      "overlay": {
+        "kind": "keypoint",
+        "text": "रोज़ थोड़ा-थोड़ा बढ़ो"
+      },
+      "props": [],
+      "fx": [
+        "sparkles"
+      ],
+      "mood": "hopeful",
+      "cut": "cut"
+    }
+  ],
+  "style": "kahani",
+  "language": "hi",
+  "format": "story"
+}
