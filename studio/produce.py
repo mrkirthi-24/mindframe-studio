@@ -198,7 +198,7 @@ def main(argv):
     ap.add_argument("--style", default=None)
     ap.add_argument("--length", default=None)
     ap.add_argument("--script", default=None, help="your own script JSON (same shape as channels/*/offline_scripts.json)")
-    ap.add_argument("--voice", default="auto", choices=["auto", "gemini", "parler", "edge", "kokoro", "fake"])
+    ap.add_argument("--voice", default="auto", choices=["auto", "elevenlabs", "gemini", "parler", "edge", "kokoro", "fake"])
     ap.add_argument("--channel", default=None, help="channels/<name>/channel.yaml on top of config.yaml (or set CHANNEL)")
     ap.add_argument("--no-judge", action="store_true")
     ap.add_argument("--vid")

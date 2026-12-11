@@ -1,4 +1,5 @@
 """VOICE: one engine for the whole video, one voice per speaker, tried in this order (config.yaml voice.engine):
+  elevenlabs  ElevenLabs (owner's paid account; voice ids per speaker in voice.elevenlabs). Real word timings.
   gemini  Gemini TTS (free AI Studio tier, voice Puck), the owner's pick after an A/B listen (2026-12-09). Female
           speakers stay on edge Swara inside a Gemini video. Word times are estimated per line.
   parler  Indic Parler-TTS (ai4bharat, Apache-2.0, open weights, runs on CPU): native Indian Hindi voices, chosen by
@@ -271,6 +272,90 @@ def _gemini_all(lines, voices, cfg, rate):
     return out
 
 
+# ---------------------------------------------------------------- ElevenLabs (owner's paid account, 2026-12-11)
+
+ELEVEN_URL = "https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps?output_format=pcm_24000"
+
+
+def eleven_key():
+    """ELEVENLABS_API_KEY, else ~/.config/elevenlabs/api_key. Never logged."""
+    key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+    if not key:
+        p = os.path.expanduser("~/.config/elevenlabs/api_key")
+        key = open(p).read().strip() if os.path.exists(p) else ""
+    if not key:
+        raise VoiceError("no ElevenLabs key: set ELEVENLABS_API_KEY or ~/.config/elevenlabs/api_key")
+    return key
+
+
+def eleven_voice(entry, ecfg, speaker):
+    """a speaker's ElevenLabs voice id: its own "eleven" key, else voice.elevenlabs.voices[speaker], else the default"""
+    return entry.get("eleven") or (ecfg.get("voices") or {}).get(speaker) or ecfg.get("voice")
+
+
+def _eleven_marks(al, dur):
+    """character alignment -> word marks (word, start, end)"""
+    if not al or not al.get("characters"):
+        return None
+    marks, cur, s, e = [], "", None, 0.0
+    for ch, cs, ce in zip(al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]):
+        if ch.isspace():
+            if cur.strip():
+                marks.append((cur, s, e))
+            cur, s = "", None
+            continue
+        cur += ch
+        s = cs if s is None else s
+        e = ce
+    if cur.strip():
+        marks.append((cur, s, e))
+    return [(w, min(a, dur), min(b, dur)) for w, a, b in marks] or None
+
+
+def _eleven_line(text, voice, ecfg, key, tries=5):
+    import base64
+    import json as _json
+    import urllib.error
+    import urllib.request
+
+    body = {"text": text, "model_id": ecfg.get("model", "eleven_multilingual_v2"), "language_code": ecfg.get("language", "hi"),
+            "voice_settings": ecfg.get("settings") or {"stability": 0.45, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": True}}
+    req = urllib.request.Request(ELEVEN_URL.format(voice=voice), data=_json.dumps(body).encode(),
+                                 headers={"Content-Type": "application/json", "xi-api-key": key})
+    for attempt in range(tries):
+        try:
+            r = _json.load(urllib.request.urlopen(req, timeout=120))
+            x = np.frombuffer(base64.b64decode(r["audio_base64"]), dtype="<i2").astype(np.float32) / 32768.0
+            dur = len(x) / SR
+            marks = _eleven_marks(r.get("alignment") or r.get("normalized_alignment"), dur)
+            return x, marks or estimate_marks(tokens(text), min(0.08, dur * 0.2), max(dur - 0.25, dur * 0.6))
+        except urllib.error.HTTPError as e:
+            msg = e.read().decode(errors="replace")[:300]
+            if e.code in (429, 500, 502, 503) and attempt < tries - 1:
+                time.sleep(4 * (attempt + 1))
+                continue
+            raise VoiceError(f"ElevenLabs HTTP {e.code}: {msg}") from None
+        except (KeyError, TypeError, ValueError, OSError) as e:
+            if attempt < tries - 1:
+                time.sleep(3 * (attempt + 1))
+                continue
+            raise VoiceError(f"ElevenLabs gave no audio: {e!r}") from None
+
+
+def _eleven_all(lines, voices, cfg):
+    """every speaker on ElevenLabs; a speaker with no voice id fails the whole video over to the next engine"""
+    ecfg = cfg["voice"].get("elevenlabs") or {}
+    key, t = eleven_key(), time.time()
+    out = []
+    for ln in lines:
+        v = eleven_voice(voices[ln["speaker"]], ecfg, ln["speaker"])
+        if not v:
+            raise VoiceError(f"ElevenLabs: no voice id for speaker {ln['speaker']!r}")
+        out.append(_eleven_line(ln["text"], v, ecfg, key))
+    log(f"voice: ElevenLabs {ecfg.get('model', 'eleven_multilingual_v2')} ({len(lines)} lines) in {time.time() - t:.0f} s")
+    return out
+
+
 _kokoro = None
 
 
@@ -483,6 +568,7 @@ def synth(cfg, script, out_dir, engine="auto"):
     lang = cfg["voice"].get("kokoro_lang", "en-us")
     run = {
         "gemini": lambda: _gemini_all(lines, voices, cfg, rate),
+        "elevenlabs": lambda: _eleven_all(lines, voices, cfg),
         "parler": lambda: _parler_all(lines, voices),
         "edge": lambda: _edge_all(lines, voices, rate),
         "kokoro": lambda: [_kokoro_line(ln["text"], voices[ln["speaker"]]["kokoro"], voices[ln["speaker"]].get("lang", lang)) for ln in lines],

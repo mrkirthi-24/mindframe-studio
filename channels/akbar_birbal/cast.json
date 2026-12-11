@@ -1,0 +1,164 @@
+{
+ "cast": [
+  {
+   "id": "akbar",
+   "name": "Akbar",
+   "gender": "male",
+   "role": "emperor",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#7b2cbf",
+    "outfit": "shirt",
+    "bottom": "#f4f1ea",
+    "accent": "#e9c46a",
+    "hat": "crown",
+    "beard": true,
+    "mustache": true,
+    "body": "round",
+    "height": 1.04,
+    "glasses": false
+   },
+   "bio": "Emperor Akbar: curious, likes to test his court with odd puzzles, laughs loudly when Birbal wins."
+  },
+  {
+   "id": "birbal",
+   "name": "Birbal",
+   "gender": "male",
+   "role": "wise minister",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#2a9d8f",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f77f00",
+    "hat": "turban",
+    "mustache": true,
+    "body": "average",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false
+   },
+   "bio": "Birbal: calm, witty minister; answers with a clever trick, never with anger."
+  },
+  {
+   "id": "darbari",
+   "name": "Darbari",
+   "gender": "male",
+   "role": "courtier",
+   "voice": {
+    "parler": "Divjot, a man in his fifties, speaks in a natural Indian accent with a slightly low pitch, a lively pace and a loud, comic tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#e76f51",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f4c430",
+    "hat": "turban",
+    "mustache": true,
+    "body": "round",
+    "height": 0.98,
+    "glasses": false,
+    "beard": false
+   },
+   "bio": "A jealous, comic courtier who always tries to trap Birbal and always loses."
+  },
+  {
+   "id": "tenali",
+   "name": "Tenali",
+   "gender": "male",
+   "role": "Tenali Raman",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "bald",
+    "hair": "#1f1a24",
+    "skin": "#a66e4a",
+    "top": "#f4d35e",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#d62828",
+    "mustache": true,
+    "body": "average",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false
+   },
+   "bio": "Tenali Raman: playful poet-jester of Vijayanagara's court, outsmarts thieves and show-offs."
+  },
+  {
+   "id": "chilli",
+   "name": "Sheikh Chilli",
+   "gender": "male",
+   "role": "dreamy young man",
+   "voice": {
+    "parler": "Nikhil, a young man, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, dreamy tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "spiky",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#e9c46a",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#e76f51",
+    "body": "slim",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false,
+    "mustache": false
+   },
+   "bio": "Sheikh Chilli: a lovable daydreamer whose big dreams trip him up."
+  },
+  {
+   "id": "seth",
+   "name": "Seth",
+   "gender": "male",
+   "role": "rich merchant",
+   "voice": {
+    "parler": "Divjot, a man in his fifties, speaks in a natural Indian accent with a slightly low pitch, a lively pace and a loud, comic tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "bald",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#f4f1ea",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#d62828",
+    "hat": "turban",
+    "mustache": true,
+    "body": "round",
+    "height": 0.98,
+    "glasses": false,
+    "beard": false
+   },
+   "bio": "A greedy rich merchant, the usual villain of folk tales (comic, never scary)."
+  }
+ ]
+}

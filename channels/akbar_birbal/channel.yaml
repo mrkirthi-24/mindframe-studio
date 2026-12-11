@@ -1,0 +1,37 @@
+# Akbar-Birbal page: suspense + comedy mini-series (Birbal Files), Hindi, up to 90 s a part.
+# Owner 2026-12-11: new page; first 3 days are posted BY HAND (no bot uploads). No workflow or Mac timer names this
+# channel (they all run vars.CHANNEL = kids_stories), so nothing here is ever queued or posted automatically.
+# Render a part: CHANNEL=akbar_birbal .venv/bin/python -m studio.produce all --script channels/akbar_birbal/series/s1/<file>.json --voice elevenlabs --no-judge --test
+channel:
+  language: hi
+  name: "बीरबल फ़ाइल्स"        # working name; owner to confirm page name + handle
+  brand: ""                    # @handle shown top-right; empty until the owner picks the handle
+  tag: "बीरबल फ़ाइल्स"
+  follow_line: "अगला भाग कल! Follow करो, वरना सुराग़ छूट जाएगा 🔍"
+  help_line: ""
+  hashtags: ["#akbarbirbal", "#birbal", "#mysterystory", "#hindistory", "#kahani"]
+
+styles:
+  rotate: ["kahani"]
+
+lengths:
+  - {name: series, seconds: [70, 85], weight: 1}   # owner: under 90 s including the end card
+
+formats: ["story"]
+
+voice:
+  # Owner 2026-12-11: "can we use elevenlabs voice as i have paid account". Engine switches to elevenlabs once the key
+  # is in ~/.config/elevenlabs/api_key and the owner has picked voices from a sample. One voice per character.
+  engine: elevenlabs           # owner 2026-12-11: "i want elevenlabs voice only for this new channel"
+  elevenlabs:
+    model: "eleven_multilingual_v2"
+    language: "hi"
+    # Owner approved 2026-12-11 ("Your picks are fine") after test-videos/akbar-birbal-s1/voices/elevenlabs-audition.mp4
+    voice: "F8IvasoAdpDhOjLm5YBm"          # default = narrator
+    voices:
+      narrator: "F8IvasoAdpDhOjLm5YBm"     # Viraj - Deep, Suspenseful and Mysterious (audition NARRATOR B)
+      akbar: "qDuRKMlYmrm8trt5QyBn"        # Taksh - Calm, Serious and Smooth (AKBAR A)
+      birbal: "zT03pEAEi0VHKciJODfn"       # Raju - Clear, Natural and Warm (BIRBAL A)
+      mulla: "7b9mYhmnp0y2qSH1FnBL"        # Bunty - Funny Best Friend (MULLA A)
+      bhoot: "wbOlq3nIga8HKqcDhASI"        # Shivank - Deep, Breathy and Suspense (GHOST A)
+      bhola: "P5Y7cJhVoUoFVrXgyLyN"        # Manu - Raw, Unfiltered (BHOLA B)
