@@ -1451,7 +1451,7 @@
       "id": "20261210-0830-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0830-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-10T12:12:49+00:00",
       "title": "मिट्टी के निशान किसके? 👣 भाग 2",
       "topic": "Birbal Files S1 part 2/5: the mud footprints lead to the royal garden; gardener Ramu works barefoot but the prints are much bigger than Ramu's feet, so Ramu is cleared; then Birbal sees merchant Dhaniram wearing a shiny necklace. Viewers vote: is Seth the thief?",
@@ -1494,6 +1494,12 @@
           "at": "2026-12-11T14:30:00+00:00",
           "uploaded": "2026-12-10T12:14:13+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18455821576133130",
+          "url": "https://www.instagram.com/reel/Dgz9aqORutM/",
+          "at": "2026-12-11T14:37:48+00:00"
         }
       }
     },
@@ -1551,7 +1557,7 @@
       "id": "20261210-0837-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0837-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-10T12:13:04+00:00",
       "title": "बीरबल का जादुई ऊँट 🐪 भाग 4",
       "topic": "Birbal Files S1 part 4/5: at midnight everyone must touch the magic camel's tail in a dark room; the camel never speaks; Birbal had put perfume on the tail and only guard Bhima's hands don't smell; the necklace is in his boot. Bhima says his village crop failed. Viewers vote: punish or forgive?",
@@ -1577,8 +1583,18 @@
         "#kidsstories"
       ],
       "series": "Birbal Files S1",
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-13 20:00",
+      "posted": {
+        "youtube": {},
+        "facebook": {
+          "tries": 1,
+          "id": "1638408204268462",
+          "url": "https://www.facebook.com/reel/1638408204268462",
+          "at": "2026-12-13T14:30:00+00:00",
+          "uploaded": "2026-12-11T14:38:00+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261210-1226-kahani",
