@@ -3617,6 +3617,36 @@
         "#riddle",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261211-0517-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261211-0517-kahani",
+      "status": "queued",
+      "created": "2026-12-11T05:22:04+00:00",
+      "title": "एक दाना, दो दाने... भंडार ख़ाली! ♟️",
+      "topic": "Old Indian folk tale of the chessboard and the rice grains: a wise traveller beats a king at chess and asks for one grain on the first square, doubled on every next square; the king laughs, but the count explodes (10th square 512, 20th 524,288, 32nd over two billion) and the whole board would need more rice than all the world's fields",
+      "hook": "पहले ख़ाने पर चावल का एक दाना... और राजा का पूरा भंडार ख़ाली!",
+      "cast": [
+        "shatranj_raja",
+        "boodha_musafir",
+        "ginti_mantri"
+      ],
+      "style": "kahani",
+      "seconds": 60.1,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20270103-1630-shatranj-aur-chawal.json",
+      "director": "script",
+      "calendar": null,
+      "label": "दादी की कहानियाँ",
+      "hashtags": [
+        "#shatranj",
+        "#chessstory",
+        "#moralstory",
+        "#kidsstories"
+      ]
     }
   ]
 }
