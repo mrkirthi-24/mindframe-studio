@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-10T16:37:10+00:00",
+  "updated": "2026-12-11T17:53:02+00:00",
   "totals": {
-    "youtube": 6,
-    "instagram": 645,
+    "youtube": 21,
+    "instagram": 1373,
     "facebook": 16,
-    "all": 667
+    "all": 1410
   },
   "notes": [
     "Instagram insights need a permission the token lacks: Unsupported get request. Object with ID '18425412199156626' does not exist, cannot be loaded due to missing permissions, or does not support. Re-run tools/meta_tokens.py."
@@ -31,28 +31,29 @@
       },
       "platforms": {
         "youtube": {
-          "views": 5,
+          "views": 6,
           "likes": 1,
           "privacy": "public"
         },
         "instagram": {
-          "views": 164,
-          "reach": 148,
+          "views": 171,
+          "reach": 152,
           "shares": 0,
           "saved": 0,
-          "likes": 5,
-          "comments": 2,
-          "avg_seconds": 9.2
+          "likes": 8,
+          "comments": 6,
+          "avg_seconds": 9.1
         },
         "facebook": {
           "views": 3,
-          "avg_seconds": 0.0
+          "avg_seconds": 3.8
         }
       },
-      "score": 160.1,
-      "views": 172,
+      "score": 84.6,
+      "views": 180,
       "daily": {
-        "2026-12-10": 172
+        "2026-12-10": 172,
+        "2026-12-11": 180
       }
     },
     "20261209-0555-kahani": {
@@ -76,28 +77,29 @@
       },
       "platforms": {
         "youtube": {
-          "views": 1,
-          "likes": 0,
+          "views": 2,
+          "likes": 1,
           "privacy": "public"
         },
         "instagram": {
-          "views": 130,
-          "reach": 123,
+          "views": 138,
+          "reach": 128,
           "shares": 0,
           "saved": 0,
-          "likes": 3,
-          "comments": 2,
-          "avg_seconds": 13.3
+          "likes": 4,
+          "comments": 5,
+          "avg_seconds": 12.9
         },
         "facebook": {
           "views": 2,
-          "avg_seconds": 0.0
+          "avg_seconds": 1.1
         }
       },
-      "score": 133.0,
-      "views": 133,
+      "score": 97.7,
+      "views": 142,
       "daily": {
-        "2026-12-10": 133
+        "2026-12-10": 133,
+        "2026-12-11": 142
       }
     },
     "20261209-0546-kahani": {
@@ -122,27 +124,118 @@
       "platforms": {
         "youtube": {
           "views": 0,
-          "likes": 0,
+          "likes": 1,
           "privacy": "public"
         },
         "instagram": {
-          "views": 104,
-          "reach": 98,
+          "views": 115,
+          "reach": 107,
           "shares": 0,
           "saved": 0,
-          "likes": 2,
-          "comments": 2,
-          "avg_seconds": 9.6
+          "likes": 5,
+          "comments": 6,
+          "avg_seconds": 9.3
         },
         "facebook": {
           "views": 2,
+          "avg_seconds": 2.0
+        }
+      },
+      "score": 100.7,
+      "views": 117,
+      "daily": {
+        "2026-12-10": 106,
+        "2026-12-11": 117
+      }
+    },
+    "20261209-0543-kahani": {
+      "title": "लकीर छोटी करो 📏",
+      "topic": "Akbar draws a line and asks to make it shorter without touching it; Birbal draws a longer line beside it",
+      "hook": "एक दिन बादशाह अकबर ने दरबार के फ़र्श पर, चॉक से एक लंबी लकीर खींच दी।",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ],
+      "calendar": "2026-12-11 12:30",
+      "seconds": 46.5,
+      "posted_at": "2026-12-11T07:00:00+00:00",
+      "urls": {
+        "youtube": "https://youtu.be/pqO8HLv6A8A",
+        "facebook": "https://www.facebook.com/reel/29601915346118145",
+        "instagram": "https://www.instagram.com/reel/DgzJ3XxBbVm/"
+      },
+      "platforms": {
+        "youtube": {
+          "views": 6,
+          "likes": 1,
+          "privacy": "public"
+        },
+        "instagram": {
+          "views": 134,
+          "reach": 120,
+          "shares": 0,
+          "saved": 0,
+          "likes": 5,
+          "comments": 8,
+          "avg_seconds": 10.8
+        },
+        "facebook": {
+          "views": 0,
           "avg_seconds": 0.0
         }
       },
-      "score": 106.0,
-      "views": 106,
+      "score": 140.0,
+      "views": 140,
       "daily": {
-        "2026-12-10": 106
+        "2026-12-11": 140
+      }
+    },
+    "20261209-0549-kahani": {
+      "title": "अख़बार वाला लड़का, जो राष्ट्रपति बना 🚀",
+      "topic": "APJ Abdul Kalam: newspaper boy in Rameswaram, missed IAF pilot by one place (9th of 8 seats), built India's rockets, became President",
+      "hook": "सुबह-सुबह, रामेश्वरम की गलियों में, एक आठ साल का लड़का अख़बार बाँटता था।",
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#apjabdulkalam",
+        "#missileman",
+        "#kidsstories",
+        "#hindikahani"
+      ],
+      "calendar": "2026-12-11 19:30",
+      "seconds": 57.0,
+      "posted_at": "2026-12-11T14:00:00+00:00",
+      "urls": {
+        "youtube": "https://youtu.be/W0VoLekC3bw",
+        "facebook": "https://www.facebook.com/reel/1152970570797724",
+        "instagram": "https://www.instagram.com/reel/Dgz5yQUKwZ3/"
+      },
+      "platforms": {
+        "youtube": {
+          "views": 1,
+          "likes": 1,
+          "privacy": "public"
+        },
+        "instagram": {
+          "views": 125,
+          "reach": 102,
+          "shares": 0,
+          "saved": 0,
+          "likes": 4,
+          "comments": 8,
+          "avg_seconds": 9.9
+        },
+        "facebook": {
+          "views": 0,
+          "avg_seconds": 0.0
+        }
+      },
+      "score": 126.0,
+      "views": 126,
+      "daily": {
+        "2026-12-11": 126
       }
     },
     "20261209-1900-kahani": {
@@ -166,28 +259,29 @@
       },
       "platforms": {
         "youtube": {
-          "views": 0,
-          "likes": 0,
+          "views": 1,
+          "likes": 1,
           "privacy": "public"
         },
         "instagram": {
-          "views": 132,
-          "reach": 118,
+          "views": 138,
+          "reach": 122,
           "shares": 0,
           "saved": 0,
-          "likes": 3,
-          "comments": 2,
-          "avg_seconds": 13.0
+          "likes": 5,
+          "comments": 6,
+          "avg_seconds": 12.7
         },
         "facebook": {
           "views": 2,
-          "avg_seconds": 0.0
+          "avg_seconds": 0.8
         }
       },
-      "score": 134.0,
-      "views": 134,
+      "score": 109.6,
+      "views": 141,
       "daily": {
-        "2026-12-10": 134
+        "2026-12-10": 134,
+        "2026-12-11": 141
       }
     },
     "20261209-1909-kahani": {
@@ -212,19 +306,110 @@
       "platforms": {
         "youtube": {
           "views": 0,
-          "likes": 0,
+          "likes": 1,
           "privacy": "public"
         },
         "instagram": {},
         "facebook": {
           "views": 4,
+          "avg_seconds": 10.5
+        }
+      },
+      "score": 3.6,
+      "views": 4,
+      "daily": {
+        "2026-12-10": 4,
+        "2026-12-11": 4
+      }
+    },
+    "20261209-1922-kahani": {
+      "title": "सात का पहाड़ा ✏️",
+      "topic": "Original school story: Pinky always gets stuck at 7x7; Dadi says say it once every morning; weeks later she answers the hardest question in the class test",
+      "hook": "सात का पहाड़ा... और पिंकी हर बार 'सात सत्ते' पर अटक जाती थी!",
+      "label": "स्कूल की कहानी",
+      "hashtags": [
+        "#schoolstory",
+        "#maths",
+        "#kidsstories",
+        "#hindikahani"
+      ],
+      "calendar": null,
+      "seconds": 62.4,
+      "posted_at": "2026-12-11T11:00:00+00:00",
+      "urls": {
+        "youtube": "https://youtu.be/S7aFzK4srzI",
+        "facebook": "https://www.facebook.com/reel/1167528052802886",
+        "instagram": "https://www.instagram.com/reel/Dgzk65htSUv/"
+      },
+      "platforms": {
+        "youtube": {
+          "views": 1,
+          "likes": 1,
+          "privacy": "public"
+        },
+        "instagram": {
+          "views": 134,
+          "reach": 108,
+          "shares": 0,
+          "saved": 0,
+          "likes": 5,
+          "comments": 7,
+          "avg_seconds": 13.2
+        },
+        "facebook": {
+          "views": 0,
           "avg_seconds": 0.0
         }
       },
-      "score": 4.0,
-      "views": 4,
+      "score": 135.0,
+      "views": 135,
       "daily": {
-        "2026-12-10": 4
+        "2026-12-11": 135
+      }
+    },
+    "20261209-1929-kahani": {
+      "title": "बादशाह की मूँछ किसने खींची? 👑",
+      "topic": "Akbar-Birbal: Akbar asks what punishment fits the one who pulled his moustache; courtiers say jail, Birbal says sweets, because only his little grandson would dare",
+      "hook": "किसी ने बादशाह अकबर की मूँछ खींच दी! अब उसे क्या सज़ा मिले?",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ],
+      "calendar": null,
+      "seconds": 58.7,
+      "posted_at": "2026-12-11T15:30:00+00:00",
+      "urls": {
+        "youtube": "https://youtu.be/hXasgG2-R3s",
+        "facebook": "https://www.facebook.com/reel/1441815427940968",
+        "instagram": "https://www.instagram.com/reel/Dg0EWUQBhgQ/"
+      },
+      "platforms": {
+        "youtube": {
+          "views": 1,
+          "likes": 1,
+          "privacy": "public"
+        },
+        "instagram": {
+          "views": 154,
+          "reach": 129,
+          "shares": 0,
+          "saved": 0,
+          "likes": 6,
+          "comments": 9,
+          "avg_seconds": 14.5
+        },
+        "facebook": {
+          "views": 0,
+          "avg_seconds": 0.0
+        }
+      },
+      "score": 155.0,
+      "views": 155,
+      "daily": {
+        "2026-12-11": 155
       }
     },
     "20261210-0806-kahani": {
@@ -242,28 +427,80 @@
       "seconds": 49.3,
       "posted_at": "2026-12-10T14:30:00+00:00",
       "urls": {
+        "youtube": "https://youtu.be/yDi7MqIa-Ns",
         "facebook": "https://www.facebook.com/reel/1181924837613865",
         "instagram": "https://www.instagram.com/reel/DgxYM02v28s/"
       },
       "platforms": {
+        "youtube": {
+          "views": 2,
+          "likes": 0,
+          "privacy": "public"
+        },
         "instagram": {
-          "views": 115,
-          "reach": 108,
+          "views": 132,
+          "reach": 118,
           "shares": 0,
           "saved": 0,
-          "likes": 2,
-          "comments": 3,
-          "avg_seconds": 8.8
+          "likes": 6,
+          "comments": 11,
+          "avg_seconds": 8.7
         },
         "facebook": {
           "views": 3,
+          "avg_seconds": 1.5
+        }
+      },
+      "score": 120.1,
+      "views": 137,
+      "daily": {
+        "2026-12-10": 118,
+        "2026-12-11": 137
+      }
+    },
+    "20261210-0830-kahani": {
+      "title": "मिट्टी के निशान किसके? 👣 भाग 2",
+      "topic": "Birbal Files S1 part 2/5: the mud footprints lead to the royal garden; gardener Ramu works barefoot but the prints are much bigger than Ramu's feet, so Ramu is cleared; then Birbal sees merchant Dhaniram wearing a shiny necklace. Viewers vote: is Seth the thief?",
+      "hook": "शाही हार ग़ायब... और ज़मीन पर मिट्टी के निशान! बीरबल चल पड़े उनके पीछे।",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#mysterystory",
+        "#kidsstories"
+      ],
+      "calendar": "2026-12-11 20:00",
+      "seconds": 49.2,
+      "posted_at": "2026-12-11T14:30:00+00:00",
+      "urls": {
+        "youtube": "https://youtu.be/y5KaddFNsLs",
+        "facebook": "https://www.facebook.com/reel/1631295571548511",
+        "instagram": "https://www.instagram.com/reel/Dgz9aqORutM/"
+      },
+      "platforms": {
+        "youtube": {
+          "views": 1,
+          "likes": 0,
+          "privacy": "public"
+        },
+        "instagram": {
+          "views": 132,
+          "reach": 121,
+          "shares": 0,
+          "saved": 0,
+          "likes": 5,
+          "comments": 13,
+          "avg_seconds": 9.8
+        },
+        "facebook": {
+          "views": 0,
           "avg_seconds": 0.0
         }
       },
-      "score": 118.0,
-      "views": 118,
+      "score": 133.0,
+      "views": 133,
       "daily": {
-        "2026-12-10": 118
+        "2026-12-11": 133
       }
     }
   }
