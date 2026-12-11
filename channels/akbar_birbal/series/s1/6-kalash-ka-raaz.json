@@ -1,0 +1,572 @@
+{
+ "slug": "birbal-files-s1-6-kalash-ka-raaz",
+ "tag": "बीरबल फ़ाइल्स",
+ "title": "कलश का राज़! केस बंद 🔍 भाग 6/6",
+ "topic": "Birbal Files S1 part 6/6 (finale): Birbal says let's do the hawan now; Mulla panics about the pot. Birbal tips it over: 100 gold coins and two onions fall out. Mulla confesses he played ghost to shame Birbal and win the hawan reward. Akbar's sentence: a month peeling onions in Bhola's kitchen. Moral: whoever cheats by spreading fear gets caught.",
+ "question": "बीरबल फ़ाइल्स सीज़न 2 में कौन सा केस चाहिए? कमेंट करो!",
+ "caption": "बीरबल फ़ाइल्स, भाग 6/6 🔍 केस बंद! सौ मोहरें मिलीं... और साथ में दो प्याज़ 😂 अगला केस आप चुनो: कमेंट में बताओ सीज़न 2 में क्या चाहिए!",
+ "hashtags": [
+  "#akbarbirbal",
+  "#birbal",
+  "#mysterystory",
+  "#hindistory",
+  "#bhoot"
+ ],
+ "cast": [
+  {
+   "id": "akbar",
+   "name": "Akbar",
+   "gender": "male",
+   "role": "emperor",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#7b2cbf",
+    "outfit": "shirt",
+    "bottom": "#f4f1ea",
+    "accent": "#e9c46a",
+    "hat": "crown",
+    "beard": true,
+    "mustache": true,
+    "body": "round",
+    "height": 1.04,
+    "glasses": false
+   }
+  },
+  {
+   "id": "birbal",
+   "name": "Birbal",
+   "gender": "male",
+   "role": "witty minister, the detective",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#2a9d8f",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f77f00",
+    "hat": "turban",
+    "mustache": true,
+    "body": "average",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false
+   }
+  },
+  {
+   "id": "mulla",
+   "name": "Mulla Do Pyaza",
+   "gender": "male",
+   "role": "courtier, Birbal's jealous rival (secretly the ghost)",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#7a7a85",
+    "skin": "#c68b62",
+    "top": "#3a5a40",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f4f1ea",
+    "hat": "turban",
+    "beard": true,
+    "mustache": true,
+    "body": "slim",
+    "height": 1.1,
+    "glasses": false
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "आख़िरी भाग। सौ मोहरें... आख़िर कहाँ हैं?"
+  },
+  {
+   "speaker": "birbal",
+   "text": "जहाँपनाह, चलिए मुल्ला जी का हवन... अभी शुरू करते हैं!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "मुल्ला का चेहरा सफ़ेद पड़ गया... बिना आटे के!"
+  },
+  {
+   "speaker": "mulla",
+   "text": "न... नहीं! वो कलश मत छूना! भूत नाराज़ हो जाएगा!"
+  },
+  {
+   "speaker": "birbal",
+   "text": "भूत तो यहीं खड़ा है, मुल्ला जी!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बीरबल ने कलश उल्टा किया... और... खन! खन! खन!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "निकलीं पूरी सौ सोने की मोहरें! और साथ में... दो प्याज़!"
+  },
+  {
+   "speaker": "akbar",
+   "text": "मुल्ला दो प्याज़ा... और कलश में भी दो प्याज़! हा हा हा!"
+  },
+  {
+   "speaker": "mulla",
+   "text": "माफ़ कीजिए! बीरबल को नीचा दिखाने के लिए भूत बना। सोचा, हवन के बाद मोहरें 'मिल' जाएँगी... और इनाम मुझे!"
+  },
+  {
+   "speaker": "akbar",
+   "text": "सज़ा सुनो: एक महीना, भोला की रसोई में... प्याज़ काटोगे!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "और मुल्ला दो प्याज़ा पूरे महीने रोते रहे... प्याज़ जो काट रहे थे!"
+  },
+  {
+   "speaker": "akbar",
+   "text": "बीरबल, तुम महल कभी नहीं छोड़ोगे!"
+  },
+  {
+   "speaker": "birbal",
+   "text": "डर दिखाकर ठगने वाला... आख़िर में ख़ुद पकड़ा जाता है।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "केस बंद! अगला केस आप चुनोगे... कमेंट में बताओ!"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "बीरबल फ़ाइल्स • भाग 6"
+   },
+   "props": [
+    {
+     "id": "pot_fire",
+     "x": 0.82
+    }
+   ],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut"
+  },
+  {
+   "line": 1,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.3,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "akbar",
+     "x": 0.68,
+     "pose": "sit",
+     "expression": "neutral",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "pot_fire",
+     "x": 0.82
+    }
+   ],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "हवन अभी!"
+  },
+  {
+   "line": 2,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "mulla",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "anxious",
+     "facing": "front",
+     "hold": "pot"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "speed_lines"
+   ],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 3,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "mulla",
+     "x": 0.5,
+     "pose": "talk",
+     "expression": "anxious",
+     "facing": "front",
+     "hold": "pot"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "mulla",
+   "bubble": "कलश मत छूना!"
+  },
+  {
+   "line": 4,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.3,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "mulla",
+     "x": 0.7,
+     "pose": "stand",
+     "expression": "anxious",
+     "facing": "left",
+     "hold": "pot"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "भूत यहीं खड़ा है!"
+  },
+  {
+   "line": 5,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "pot"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "tense",
+   "cut": "cut"
+  },
+  {
+   "line": 6,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.25,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "stat",
+    "text": "मोहरें मिलीं + 2 प्याज़",
+    "items": [
+     "100"
+    ]
+   },
+   "props": [
+    {
+     "id": "chest",
+     "x": 0.5,
+     "label": "open"
+    }
+   ],
+   "fx": [
+    "sparkles",
+    "light_rays"
+   ],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 7,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.5,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "static",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "akbar",
+   "bubble": "दो प्याज़! हा हा!"
+  },
+  {
+   "line": 8,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "mulla",
+     "x": 0.5,
+     "pose": "head_in_hands",
+     "expression": "sad",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "sad",
+   "cut": "cut",
+   "focus": "mulla",
+   "bubble": "माफ़ कीजिए..."
+  },
+  {
+   "line": 9,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.32,
+     "pose": "point",
+     "expression": "angry",
+     "facing": "right"
+    },
+    {
+     "id": "mulla",
+     "x": 0.7,
+     "pose": "stand",
+     "expression": "sad",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "सज़ा: एक महीना प्याज़ काटो!"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "akbar"
+  },
+  {
+   "line": 10,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "mulla",
+     "x": 0.5,
+     "pose": "work",
+     "expression": "sad",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 11,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "akbar",
+     "x": 0.68,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "akbar",
+   "bubble": "महल कभी मत छोड़ना!"
+  },
+  {
+   "line": 12,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "quote",
+    "text": "डर दिखाकर ठगने वाला, ख़ुद पकड़ा जाता है"
+   },
+   "props": [],
+   "fx": [
+    "light_rays"
+   ],
+   "mood": "hopeful",
+   "cut": "cut",
+   "focus": "birbal"
+  },
+  {
+   "line": 13,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.3,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "birbal",
+     "x": 0.7,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "list",
+    "items": [
+     "जादुई आईना?",
+     "गायब तोता?",
+     "नक़ली राजा?"
+    ]
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}

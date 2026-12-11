@@ -1,0 +1,561 @@
+{
+ "slug": "birbal-files-s1-5-daadhi-mein-aata",
+ "tag": "बीरबल फ़ाइल्स",
+ "title": "चोर की दाढ़ी में आटा! 🧔 भाग 5/6",
+ "topic": "Birbal Files S1 part 5/6: in full court Birbal says he threw magic flour on the ghost last night and it is now in the ghost's beard. Mulla Do Pyaza instantly brushes his beard: caught (the classic 'thief's beard' trick). Mulla demands proof: his house is searched and no coins are found. Where are the 100 coins?",
+ "question": "सौ मोहरें कहाँ छुपी हैं? याद करो भाग 4... और कमेंट करो!",
+ "caption": "बीरबल फ़ाइल्स, भाग 5/6 🧔 बीरबल की सबसे पुरानी चाल... और भूत ख़ुद पकड़ा गया! पर मोहरें अब भी गायब। भाग 4 में एक सुराग़ छुपा था। पकड़ा आपने?",
+ "hashtags": [
+  "#akbarbirbal",
+  "#birbal",
+  "#mysterystory",
+  "#hindistory",
+  "#bhoot"
+ ],
+ "cast": [
+  {
+   "id": "akbar",
+   "name": "Akbar",
+   "gender": "male",
+   "role": "emperor",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#7b2cbf",
+    "outfit": "shirt",
+    "bottom": "#f4f1ea",
+    "accent": "#e9c46a",
+    "hat": "crown",
+    "beard": true,
+    "mustache": true,
+    "body": "round",
+    "height": 1.04,
+    "glasses": false
+   }
+  },
+  {
+   "id": "birbal",
+   "name": "Birbal",
+   "gender": "male",
+   "role": "witty minister, the detective",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#2a9d8f",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f77f00",
+    "hat": "turban",
+    "mustache": true,
+    "body": "average",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false
+   }
+  },
+  {
+   "id": "mulla",
+   "name": "Mulla Do Pyaza",
+   "gender": "male",
+   "role": "courtier, Birbal's jealous rival (secretly the ghost)",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#7a7a85",
+    "skin": "#c68b62",
+    "top": "#3a5a40",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f4f1ea",
+    "hat": "turban",
+    "beard": true,
+    "mustache": true,
+    "body": "slim",
+    "height": 1.1,
+    "glasses": false
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "आख़िरी सुबह। पूरा दरबार भरा था।"
+  },
+  {
+   "speaker": "birbal",
+   "text": "कल रात भूत फिर आया, और मैंने उस पर जादुई आटा फेंका।"
+  },
+  {
+   "speaker": "akbar",
+   "text": "जादुई आटा? वो क्या होता है?"
+  },
+  {
+   "speaker": "birbal",
+   "text": "ये आटा धूप में चमकता है। और वो गिरा था... भूत की दाढ़ी में!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "दरबार में सन्नाटा। और तभी..."
+  },
+  {
+   "speaker": "narrator",
+   "text": "मुल्ला दो प्याज़ा ने झट से अपनी दाढ़ी झाड़ी! और किसी ने नहीं।"
+  },
+  {
+   "speaker": "birbal",
+   "text": "मुल्ला जी, दाढ़ी में कुछ अटका है क्या?"
+  },
+  {
+   "speaker": "mulla",
+   "text": "म... मैं तो... बस... खुजली हो रही थी!"
+  },
+  {
+   "speaker": "birbal",
+   "text": "जादुई आटा कुछ नहीं होता, मुल्ला जी। पर चोर की दाढ़ी में तिनका... हमेशा होता है!"
+  },
+  {
+   "speaker": "akbar",
+   "text": "मुल्ला! तो वो सफ़ेद भूत... तुम थे?!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "लंबा कद... आधा खाया प्याज़... हवन का लालच... सारे सुराग़ एक ही तरफ़!"
+  },
+  {
+   "speaker": "mulla",
+   "text": "सबूत कहाँ है? मोहरें तो मेरे पास नहीं मिलेंगी!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "मुल्ला के घर की तलाशी हुई... और एक भी मोहर नहीं मिली!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "तो सौ मोहरें गईं कहाँ? भाग 4 में सुराग़ था... कमेंट में बताओ!"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "बीरबल फ़ाइल्स • भाग 5"
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.5
+    }
+   ],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut"
+  },
+  {
+   "line": 1,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.3,
+     "pose": "talk",
+     "expression": "calm",
+     "facing": "right"
+    },
+    {
+     "id": "akbar",
+     "x": 0.68,
+     "pose": "sit",
+     "expression": "neutral",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "जादुई आटा!"
+  },
+  {
+   "line": 2,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.5,
+     "pose": "talk",
+     "expression": "surprised",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "static",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "akbar",
+   "bubble": "जादुई आटा?"
+  },
+  {
+   "line": 3,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.5,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "भूत की दाढ़ी में आटा!"
+   },
+   "props": [],
+   "fx": [
+    "light_rays"
+   ],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "birbal"
+  },
+  {
+   "line": 4,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.5,
+     "pose": "sit",
+     "expression": "neutral",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.5
+    }
+   ],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut"
+  },
+  {
+   "line": 5,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "mulla",
+     "x": 0.5,
+     "pose": "head_in_hands",
+     "expression": "anxious",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "speed_lines"
+   ],
+   "mood": "tense",
+   "cut": "cut"
+  },
+  {
+   "line": 6,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.3,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "mulla",
+     "x": 0.7,
+     "pose": "stand",
+     "expression": "anxious",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "दाढ़ी में कुछ है?"
+  },
+  {
+   "line": 7,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "mulla",
+     "x": 0.5,
+     "pose": "talk",
+     "expression": "anxious",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "mulla",
+   "bubble": "खुजली थी!"
+  },
+  {
+   "line": 8,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.5,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "quote",
+    "text": "चोर की दाढ़ी में तिनका"
+   },
+   "props": [],
+   "fx": [
+    "light_rays"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "birbal"
+  },
+  {
+   "line": 9,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.5,
+     "pose": "point",
+     "expression": "angry",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "storm_cloud"
+   ],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "akbar",
+   "bubble": "भूत तुम थे?!"
+  },
+  {
+   "line": 10,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "mulla",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "anxious",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "list",
+    "items": [
+     "लंबा कद",
+     "आधा प्याज़",
+     "हवन का लालच"
+    ]
+   },
+   "props": [],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut"
+  },
+  {
+   "line": 11,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "right"
+    },
+    {
+     "id": "mulla",
+     "x": 0.7,
+     "pose": "point",
+     "expression": "angry",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "mulla",
+   "bubble": "सबूत कहाँ है?"
+  },
+  {
+   "line": 12,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "mulla",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "एक भी मोहर नहीं!"
+   },
+   "props": [
+    {
+     "id": "chest",
+     "x": 0.82
+    }
+   ],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut"
+  },
+  {
+   "line": 13,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "right"
+    },
+    {
+     "id": "mulla",
+     "x": 0.7,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "list",
+    "items": [
+     "रसोई में?",
+     "कलश में?",
+     "कुएँ में?"
+    ]
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}

@@ -1,0 +1,581 @@
+{
+ "slug": "birbal-files-s1-1-aadhi-raat-ka-bhoot",
+ "tag": "बीरबल फ़ाइल्स",
+ "title": "शाही ख़ज़ाने में भूत! 👻 भाग 1/6",
+ "topic": "Birbal Files S1 part 1/6: at midnight hungry Akbar sneaks to the kitchen, hears anklet bells and sees a tall white ghost at the treasury; he runs. Morning: 100 gold coins gone. Birbal jokes ghosts don't need gold and finds white powder on the floor. Viewers guess what the powder is.",
+ "question": "ये सफ़ेद चीज़ क्या है? कमेंट में अंदाज़ा लगाओ!",
+ "caption": "बीरबल फ़ाइल्स, भाग 1/6 👻 आधी रात, छन-छन की आवाज़, और शाही ख़ज़ाने के दरवाज़े पर एक सफ़ेद भूत! सौ मोहरें गायब... और ज़मीन पर एक सुराग़। आपका अंदाज़ा क्या है?",
+ "hashtags": [
+  "#akbarbirbal",
+  "#birbal",
+  "#mysterystory",
+  "#hindistory",
+  "#bhoot"
+ ],
+ "cast": [
+  {
+   "id": "akbar",
+   "name": "Akbar",
+   "gender": "male",
+   "role": "emperor",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#2b2b2b",
+    "skin": "#c68b62",
+    "top": "#7b2cbf",
+    "outfit": "shirt",
+    "bottom": "#f4f1ea",
+    "accent": "#e9c46a",
+    "hat": "crown",
+    "beard": true,
+    "mustache": true,
+    "body": "round",
+    "height": 1.04,
+    "glasses": false
+   }
+  },
+  {
+   "id": "bhoot",
+   "name": "Bhoot",
+   "gender": "male",
+   "role": "tall white ghost (a man covered in flour)",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#f4f1ea",
+    "skin": "#f6d5bd",
+    "top": "#f4f1ea",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f4f1ea",
+    "beard": true,
+    "mustache": true,
+    "body": "slim",
+    "height": 1.1,
+    "glasses": false
+   }
+  },
+  {
+   "id": "birbal",
+   "name": "Birbal",
+   "gender": "male",
+   "role": "witty minister, the detective",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#b07850",
+    "top": "#2a9d8f",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#f77f00",
+    "hat": "turban",
+    "mustache": true,
+    "body": "average",
+    "height": 1.0,
+    "glasses": false,
+    "beard": false
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "आधी रात। पूरा महल सो रहा था... सिवाय बादशाह अकबर के।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "पेट में चूहे दौड़ रहे थे। चुपके से चले रसोई की तरफ़... लड्डू खाने।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "तभी... छन... छन... छन..."
+  },
+  {
+   "speaker": "narrator",
+   "text": "ख़ज़ाने के दरवाज़े पर खड़ा था... एक लंबा, सफ़ेद भूत!"
+  },
+  {
+   "speaker": "bhoot",
+   "text": "हा हा हा! ये ख़ज़ाना अब मेरा है!"
+  },
+  {
+   "speaker": "akbar",
+   "text": "भ... भ... भूत! बचाओ!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "हिंदुस्तान के बादशाह, लड्डू छोड़कर ऐसे भागे... जैसे पीछे शेर पड़ा हो!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "सुबह ख़ज़ाने की गिनती हुई... और सौ सोने की मोहरें गायब!"
+  },
+  {
+   "speaker": "akbar",
+   "text": "बीरबल! हमने अपनी आँखों से भूत देखा है!"
+  },
+  {
+   "speaker": "birbal",
+   "text": "जहाँपनाह, भूत को सोने की मोहरें किसलिए? भूतों का बाज़ार लगता है क्या?"
+  },
+  {
+   "speaker": "akbar",
+   "text": "मज़ाक नहीं, बीरबल! तीन दिन में भूत पकड़ो!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बीरबल पहुँचे ख़ज़ाने के दरवाज़े पर। ज़मीन पर कुछ सफ़ेद-सफ़ेद बिखरा था।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बीरबल ने उँगली से उठाया... सूँघा..."
+  },
+  {
+   "speaker": "birbal",
+   "text": "अहा! ये भूत... कोई भूत नहीं है!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "तो बताओ, ये सफ़ेद चीज़ क्या थी? कमेंट में लिखो... जवाब कल!"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "palace",
+   "time": "night",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.5,
+     "pose": "walk",
+     "expression": "calm",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "बीरबल फ़ाइल्स • भाग 1"
+   },
+   "props": [
+    {
+     "id": "diya",
+     "x": 0.86
+    }
+   ],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut"
+  },
+  {
+   "line": 1,
+   "place": "palace",
+   "time": "night",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.4,
+     "pose": "walk",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 2,
+   "place": "palace",
+   "time": "night",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "anxious",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "dust"
+   ],
+   "mood": "mystery",
+   "cut": "cut"
+  },
+  {
+   "line": 3,
+   "place": "palace",
+   "time": "night",
+   "cast": [
+    {
+     "id": "bhoot",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "angry",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "diya",
+     "x": 0.86
+    }
+   ],
+   "fx": [
+    "dust"
+   ],
+   "mood": "tense",
+   "cut": "cut"
+  },
+  {
+   "line": 4,
+   "place": "palace",
+   "time": "night",
+   "cast": [
+    {
+     "id": "bhoot",
+     "x": 0.5,
+     "pose": "point",
+     "expression": "angry",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "storm_cloud"
+   ],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "bhoot",
+   "bubble": "ख़ज़ाना मेरा है!"
+  },
+  {
+   "line": 5,
+   "place": "palace",
+   "time": "night",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "static",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "speed_lines"
+   ],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "akbar",
+   "bubble": "भ... भूत!"
+  },
+  {
+   "line": 6,
+   "place": "palace",
+   "time": "night",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.3,
+     "pose": "walk",
+     "expression": "anxious",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_left",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "speed_lines"
+   ],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 7,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.25,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "stat",
+    "text": "मोहरें गायब",
+    "items": [
+     "100"
+    ]
+   },
+   "props": [
+    {
+     "id": "chest",
+     "x": 0.5,
+     "label": "open"
+    }
+   ],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut"
+  },
+  {
+   "line": 8,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "right"
+    },
+    {
+     "id": "akbar",
+     "x": 0.68,
+     "pose": "talk",
+     "expression": "anxious",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "akbar",
+   "bubble": "हमने भूत देखा!"
+  },
+  {
+   "line": 9,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.32,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "akbar",
+     "x": 0.7,
+     "pose": "stand",
+     "expression": "angry",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "भूतों का बाज़ार?"
+  },
+  {
+   "line": 10,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.5,
+     "pose": "point",
+     "expression": "angry",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "तीन दिन में भूत पकड़ो!"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut",
+   "focus": "akbar"
+  },
+  {
+   "line": 11,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.5,
+     "pose": "walk",
+     "expression": "calm",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "dust"
+   ],
+   "mood": "mystery",
+   "cut": "cut"
+  },
+  {
+   "line": 12,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "mystery",
+   "cut": "cut"
+  },
+  {
+   "line": 13,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "birbal",
+     "x": 0.5,
+     "pose": "point",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "light_rays"
+   ],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "birbal",
+   "bubble": "ये भूत नहीं है!"
+  },
+  {
+   "line": 14,
+   "place": "palace",
+   "time": "day",
+   "cast": [
+    {
+     "id": "akbar",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    },
+    {
+     "id": "birbal",
+     "x": 0.7,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "list",
+    "items": [
+     "राख?",
+     "चूना?",
+     "आटा?"
+    ]
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}
