@@ -3677,6 +3677,35 @@
         "#funnystory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261211-0532-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261211-0532-kahani",
+      "status": "queued",
+      "created": "2026-12-11T05:37:25+00:00",
+      "title": "स्टेज पर पहली लाइन ही भूल गई! 🎤",
+      "topic": "Original school story about stage fear: at the annual function Pinky forgets the first line of her poem in front of the whole school; she sees Dadi in the front row, takes a long breath as Dadi taught her, asks to start again, and recites the whole poem to loud applause",
+      "hook": "सामने पूरा स्कूल... और पिंकी कविता की पहली लाइन ही भूल गई!",
+      "cast": [
+        "pinky",
+        "dadi"
+      ],
+      "style": "kahani",
+      "seconds": 65.8,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20270104-1230-pehli-baar-stage-par.json",
+      "director": "script",
+      "calendar": "2027-01-04 12:30",
+      "label": "स्कूल की कहानी",
+      "hashtags": [
+        "#stagefear",
+        "#schoolstory",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
