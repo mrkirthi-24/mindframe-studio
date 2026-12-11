@@ -3736,6 +3736,36 @@
         "#truestory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261211-0548-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261211-0548-kahani",
+      "status": "queued",
+      "created": "2026-12-11T05:55:42+00:00",
+      "title": "गोलू की पहली लोहड़ी! 🔥",
+      "topic": "Lohri special, original home story: neighbour Simran invites Golu to her family's Lohri; he has never seen it; at the bonfire her grandfather Bauji explains Lohri celebrates the end of the coldest days and the new harvest; everyone offers til, peanuts, rewri and popcorn to the fire and sings; Golu runs too close and Bauji gently keeps him back; Simran shares rewri and they dance; Golu decides to share it with his class; message: the real warmth of a festival is sharing",
+      "hook": "आग के चारों ओर गाने, और मुट्ठी भर रेवड़ी! गोलू की पहली लोहड़ी!",
+      "cast": [
+        "golu",
+        "simran",
+        "bauji"
+      ],
+      "style": "kahani",
+      "seconds": 62.1,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20270112-1930-golu-ki-pehli-lohri.json",
+      "director": "script",
+      "calendar": "2027-01-12 19:30",
+      "label": "घर की कहानी",
+      "hashtags": [
+        "#lohri",
+        "#happylohri",
+        "#festival",
+        "#kidsstories"
+      ]
     }
   ]
 }
