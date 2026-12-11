@@ -3706,6 +3706,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261211-0540-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261211-0540-kahani",
+      "status": "queued",
+      "created": "2026-12-11T05:45:14+00:00",
+      "title": "देर तक सोती थी, कप्तान बन गई! 🏏",
+      "topic": "True story: as a child Mithali Raj loved to sleep in, so her father took her along to her brother's morning cricket coaching to build the habit of waking early; the coach noticed her talent; she was learning Bharatanatyam and gave it up for cricket; on her ODI debut for India in 1999, aged 16, she scored an unbeaten 114 against Ireland; she captained India and was the first woman to score 7,000 ODI runs",
+      "hook": "इस बच्ची को देर तक सोना पसंद था... इसी ने उसे क्रिकेटर बना दिया!",
+      "cast": [
+        "mithali_kid",
+        "mithali",
+        "mithali_papa"
+      ],
+      "style": "kahani",
+      "seconds": 55.7,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20270104-1630-mithali-neend-se-cricket.json",
+      "director": "script",
+      "calendar": null,
+      "label": "सच्ची कहानी",
+      "hashtags": [
+        "#mithaliraj",
+        "#womenscricket",
+        "#truestory",
+        "#kidsstories"
+      ]
     }
   ]
 }
