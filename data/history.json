@@ -3587,6 +3587,36 @@
         "#truestory",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "20261211-0508-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261211-0508-kahani",
+      "status": "queued",
+      "created": "2026-12-11T05:13:52+00:00",
+      "title": "12 में से 4 गए, बचा शून्य! 🌧️",
+      "topic": "Classic Akbar-Birbal riddle: Akbar asks what is left when four go from twelve; the court says eight, Birbal says nothing: take the four rainy months out of the twelve months of the year and there is no water, no crop, nothing left",
+      "hook": "बारह में से चार गए... सबने कहा आठ, सिर्फ़ बीरबल बोले शून्य!",
+      "cast": [
+        "akbar",
+        "birbal",
+        "darbari"
+      ],
+      "style": "kahani",
+      "seconds": 63.5,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20270103-1330-birbal-barah-mein-se-chaar.json",
+      "director": "script",
+      "calendar": null,
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#riddle",
+        "#kidsstories"
+      ]
     }
   ]
 }
