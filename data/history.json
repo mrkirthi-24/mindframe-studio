@@ -247,7 +247,7 @@
       "id": "20261209-0549-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0549-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-09T06:42:16+00:00",
       "title": "अख़बार वाला लड़का, जो राष्ट्रपति बना 🚀",
       "topic": "APJ Abdul Kalam: newspaper boy in Rameswaram, missed IAF pilot by one place (9th of 8 seats), built India's rockets, became President",
@@ -288,6 +288,12 @@
           "at": "2026-12-11T14:00:00+00:00",
           "uploaded": "2026-12-09T18:33:05+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18116134841576008",
+          "url": "https://www.instagram.com/reel/Dgz5yQUKwZ3/",
+          "at": "2026-12-11T14:06:36+00:00"
         }
       }
     },
@@ -431,7 +437,7 @@
       "id": "20261209-0626-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0626-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T06:42:53+00:00",
       "title": "गोल-मटोल लड़का, गोल्ड मेडल 🥇",
       "topic": "Neeraj Chopra: overweight boy from Khandra village (Panipat) started running to get fit, found the javelin at Panipat's stadium, won Olympic gold in Tokyo 2021 (87.58 m)",
@@ -455,8 +461,18 @@
         "#olympics",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-13 19:30",
+      "posted": {
+        "youtube": {},
+        "facebook": {
+          "tries": 1,
+          "id": "2246937429364886",
+          "url": "https://www.facebook.com/reel/2246937429364886",
+          "at": "2026-12-13T14:00:00+00:00",
+          "uploaded": "2026-12-11T14:06:51+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261209-0617-kahani",
