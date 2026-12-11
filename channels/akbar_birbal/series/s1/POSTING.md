@@ -22,7 +22,12 @@ Midnight: a tall white ghost with jingling anklets at the treasury, and 100 gold
 | 5 | "Magic flour is in the ghost's beard" → Mulla brushes his beard (classic चोर की दाढ़ी में तिनका); no coins at his house | (recall Part 4) | where are the coins? |
 | 6 | Pot tipped over: 100 coins + two onions. Sentence: a month peeling onions with Bhola. Moral: who cheats with fear gets caught | — | pick Season 2's case |
 
-## Posting plan (manual, 2 parts a day for 3 days)
+## Posting plan (manual launch: 2 parts a day, Sat 12 - Mon 14 Dec)
+
+After the launch the page runs one case a week, Tue-Sun at 20:00 (`../../SERIES_GUIDE.md`). Case 2 starts
+Tue 15 Dec: Part 6's vote (जादुई आईना / गायब तोता / नक़ली राजा) closes Tue ~10:00; tell Claude the winner and
+Case 2 is made that morning.
+
 
 Two a day keeps the cliffhangers fresh and finishes the case in 3 days. 13:00 = lunch scroll, 20:00 = prime time IST.
 Each time: post the Reel, pin a comment with the part's question, reply to the first 10-20 comments in the first hour.
@@ -31,7 +36,7 @@ a "Linked reel"/mention "भाग 1 पहले देखो" (already in capt
 
 ## Captions (copy-paste)
 
-### Part 1 (दिन 1, दोपहर 1:00): `1-aadhi-raat-ka-bhoot.mp4`
+### Part 1 (Sat 12 Dec, 13:00): `1-aadhi-raat-ka-bhoot.mp4`
 
 ```
 शाही ख़ज़ाने में भूत! 👻 भाग 1/6
@@ -45,7 +50,7 @@ a "Linked reel"/mention "भाग 1 पहले देखो" (already in capt
 
 Pinned comment: `ये सफ़ेद चीज़ क्या है? कमेंट में अंदाज़ा लगाओ!`
 
-### Part 2 (दिन 1, रात 8:00): `2-aate-ka-suraag.mp4`
+### Part 2 (Sat 12 Dec, 20:00): `2-aate-ka-suraag.mp4`
 
 ```
 भूत का सुराग़: आटा! 👻 भाग 2/6
@@ -59,7 +64,7 @@ Pinned comment: `ये सफ़ेद चीज़ क्या है? कम
 
 Pinned comment: `अगर भोला भूत नहीं, तो भूत कौन है? कमेंट में लिखो!`
 
-### Part 3 (दिन 2, दोपहर 1:00): `3-pyaaz-wala-bhoot.mp4`
+### Part 3 (Sun 13 Dec, 13:00): `3-pyaaz-wala-bhoot.mp4`
 
 ```
 भूत प्याज़ खाता है?! 🧅 भाग 3/6
@@ -73,7 +78,7 @@ Pinned comment: `अगर भोला भूत नहीं, तो भूत
 
 Pinned comment: `दरबार में प्याज़ का सबसे बड़ा शौक़ीन कौन? कमेंट में नाम लिखो!`
 
-### Part 4 (दिन 2, रात 8:00): `4-birbal-mahal-se-bahar.mp4`
+### Part 4 (Sun 13 Dec, 20:00): `4-birbal-mahal-se-bahar.mp4`
 
 ```
 बीरबल महल से बाहर?! 😱 भाग 4/6
@@ -87,7 +92,7 @@ Pinned comment: `दरबार में प्याज़ का सबस�
 
 Pinned comment: `क्या बीरबल की नौकरी बचेगी? कमेंट में बताओ!`
 
-### Part 5 (दिन 3, दोपहर 1:00): `5-daadhi-mein-aata.mp4`
+### Part 5 (Mon 14 Dec, 13:00): `5-daadhi-mein-aata.mp4`
 
 ```
 चोर की दाढ़ी में आटा! 🧔 भाग 5/6
@@ -101,7 +106,7 @@ Pinned comment: `क्या बीरबल की नौकरी बचे�
 
 Pinned comment: `सौ मोहरें कहाँ छुपी हैं? याद करो भाग 4... और कमेंट करो!`
 
-### Part 6 (दिन 3, रात 8:00): `6-kalash-ka-raaz.mp4`
+### Part 6 (Mon 14 Dec, 20:00): `6-kalash-ka-raaz.mp4`
 
 ```
 कलश का राज़! केस बंद 🔍 भाग 6/6
