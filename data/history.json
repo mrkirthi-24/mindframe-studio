@@ -428,7 +428,14 @@
       ],
       "slot": "2026-12-13 10:00",
       "posted": {
-        "youtube": {},
+        "youtube": {
+          "tries": 1,
+          "id": "WpCQucAf8Qo",
+          "url": "https://youtu.be/WpCQucAf8Qo",
+          "at": "2026-12-13T04:30:00+00:00",
+          "uploaded": "2026-12-12T08:06:37+00:00",
+          "scheduled": true
+        },
         "facebook": {
           "tries": 1,
           "id": "1670680745076970",
@@ -469,7 +476,14 @@
       ],
       "slot": "2026-12-13 19:30",
       "posted": {
-        "youtube": {},
+        "youtube": {
+          "tries": 1,
+          "id": "lpS1YZLGmhw",
+          "url": "https://youtu.be/lpS1YZLGmhw",
+          "at": "2026-12-13T14:00:00+00:00",
+          "uploaded": "2026-12-12T08:06:54+00:00",
+          "scheduled": true
+        },
         "facebook": {
           "tries": 1,
           "id": "2246937429364886",
@@ -1080,7 +1094,7 @@
       "id": "20261210-0616-kahani",
       "channel": "kids_stories",
       "tag": "video-20261210-0616-kahani",
-      "status": "scheduled",
+      "status": "published",
       "created": "2026-12-10T06:22:36+00:00",
       "title": "रेत पर उगा जंगल 🌱",
       "topic": "Jadav Payeng, the Forest Man of India: from 1979, aged 16, he planted bamboo and trees on a bare Brahmaputra sandbar in Assam; today the Molai forest is about 1,360 acres; Padma Shri 2015",
@@ -1121,6 +1135,12 @@
           "at": "2026-12-12T08:00:00+00:00",
           "uploaded": "2026-12-10T08:05:38+00:00",
           "scheduled": true
+        },
+        "instagram": {
+          "tries": 1,
+          "id": "18349355434256271",
+          "url": "https://www.instagram.com/reel/Dg11YCGM5i7/",
+          "at": "2026-12-12T08:06:33+00:00"
         }
       }
     },
@@ -1204,7 +1224,14 @@
       ],
       "slot": "2026-12-13 13:30",
       "posted": {
-        "youtube": {},
+        "youtube": {
+          "tries": 1,
+          "id": "gtEj1o7ArFM",
+          "url": "https://youtu.be/gtEj1o7ArFM",
+          "at": "2026-12-13T08:00:00+00:00",
+          "uploaded": "2026-12-12T08:06:48+00:00",
+          "scheduled": true
+        },
         "facebook": {
           "tries": 1,
           "id": "2220275685572759",
@@ -1246,7 +1273,14 @@
       ],
       "slot": "2026-12-13 16:30",
       "posted": {
-        "youtube": {},
+        "youtube": {
+          "tries": 1,
+          "id": "sG7SZLvhK5c",
+          "url": "https://youtu.be/sG7SZLvhK5c",
+          "at": "2026-12-13T11:00:00+00:00",
+          "uploaded": "2026-12-12T08:06:51+00:00",
+          "scheduled": true
+        },
         "facebook": {
           "tries": 1,
           "id": "1187302560685154",
@@ -1607,7 +1641,14 @@
       "series": "Birbal Files S1",
       "slot": "2026-12-13 20:00",
       "posted": {
-        "youtube": {},
+        "youtube": {
+          "tries": 1,
+          "id": "Qg8o9P4J7cw",
+          "url": "https://youtu.be/Qg8o9P4J7cw",
+          "at": "2026-12-13T14:30:00+00:00",
+          "uploaded": "2026-12-12T08:06:58+00:00",
+          "scheduled": true
+        },
         "facebook": {
           "tries": 1,
           "id": "1638408204268462",
@@ -3943,7 +3984,14 @@
         "20261209-1929-kahani"
       ],
       "posted": {
-        "youtube": {},
+        "youtube": {
+          "tries": 1,
+          "id": "c1Fxf1FA-sU",
+          "url": "https://youtu.be/c1Fxf1FA-sU",
+          "at": "2026-12-13T06:00:00+00:00",
+          "uploaded": "2026-12-12T08:06:44+00:00",
+          "scheduled": true
+        },
         "facebook": {
           "tries": 1,
           "id": "1515810680697013",
