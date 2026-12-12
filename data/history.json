@@ -378,13 +378,13 @@
         "#cricket",
         "#kidsstories"
       ],
-      "slot": "2026-12-12 19:30",
+      "slot": "2026-12-14 09:00",
       "posted": {
         "youtube": {
           "tries": 1,
           "id": "u0p3aey-bi4",
           "url": "https://youtu.be/u0p3aey-bi4",
-          "at": "2026-12-12T14:00:00+00:00",
+          "at": "2026-12-14T03:30:00+00:00",
           "uploaded": "2026-12-11T08:05:37+00:00",
           "scheduled": true
         },
@@ -392,7 +392,7 @@
           "tries": 1,
           "id": "1782894759468561",
           "url": "https://www.facebook.com/reel/1782894759468561",
-          "at": "2026-12-12T14:00:00+00:00",
+          "at": "2026-12-14T03:30:00+00:00",
           "uploaded": "2026-12-09T18:33:26+00:00",
           "scheduled": true
         }
@@ -426,13 +426,13 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": "2026-12-13 10:00",
+      "slot": "2026-12-14 19:00",
       "posted": {
         "youtube": {
           "tries": 1,
           "id": "WpCQucAf8Qo",
           "url": "https://youtu.be/WpCQucAf8Qo",
-          "at": "2026-12-13T04:30:00+00:00",
+          "at": "2026-12-14T13:30:00+00:00",
           "uploaded": "2026-12-12T08:06:37+00:00",
           "scheduled": true
         },
@@ -440,7 +440,7 @@
           "tries": 1,
           "id": "1670680745076970",
           "url": "https://www.facebook.com/reel/1670680745076970",
-          "at": "2026-12-13T04:30:00+00:00",
+          "at": "2026-12-14T13:30:00+00:00",
           "uploaded": "2026-12-11T04:35:32+00:00",
           "scheduled": true
         }
@@ -474,13 +474,13 @@
         "#olympics",
         "#kidsstories"
       ],
-      "slot": "2026-12-13 19:30",
+      "slot": "2026-12-18 19:00",
       "posted": {
         "youtube": {
           "tries": 1,
           "id": "lpS1YZLGmhw",
           "url": "https://youtu.be/lpS1YZLGmhw",
-          "at": "2026-12-13T14:00:00+00:00",
+          "at": "2026-12-18T13:30:00+00:00",
           "uploaded": "2026-12-12T08:06:54+00:00",
           "scheduled": true
         },
@@ -488,7 +488,7 @@
           "tries": 1,
           "id": "2246937429364886",
           "url": "https://www.facebook.com/reel/2246937429364886",
-          "at": "2026-12-13T14:00:00+00:00",
+          "at": "2026-12-18T13:30:00+00:00",
           "uploaded": "2026-12-11T14:06:51+00:00",
           "scheduled": true
         }
@@ -521,14 +521,14 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": "2026-12-14 12:30",
+      "slot": "2026-12-19 19:00",
       "posted": {
         "youtube": {},
         "facebook": {
           "tries": 1,
           "id": "1831229938149398",
           "url": "https://www.facebook.com/reel/1831229938149398",
-          "at": "2026-12-14T07:00:00+00:00",
+          "at": "2026-12-19T13:30:00+00:00",
           "uploaded": "2026-12-12T07:05:36+00:00",
           "scheduled": true
         }
@@ -554,7 +554,6 @@
       "judge_score": null,
       "writer": "file",
       "director": "script",
-      "calendar": "2026-12-14 19:30",
       "label": "सच्ची कहानी",
       "hashtags": [
         "#kalpanachawla",
@@ -585,7 +584,6 @@
       "judge_score": null,
       "writer": "file",
       "director": "script",
-      "calendar": "2026-12-15 12:30",
       "label": "अकबर-बीरबल",
       "hashtags": [
         "#akbarbirbal",
@@ -615,7 +613,6 @@
       "judge_score": null,
       "writer": "file",
       "director": "script",
-      "calendar": "2026-12-15 19:30",
       "label": "प्रेरक कहानी",
       "hashtags": [
         "#honesty",
@@ -646,7 +643,6 @@
       "judge_score": null,
       "writer": "file",
       "director": "script",
-      "calendar": "2026-12-16 12:30",
       "label": "अकबर-बीरबल",
       "hashtags": [
         "#akbarbirbal",
@@ -677,7 +673,6 @@
       "judge_score": null,
       "writer": "file",
       "director": "script",
-      "calendar": "2026-12-16 19:30",
       "label": "सच्ची कहानी",
       "hashtags": [
         "#lalbahadurshastri",
@@ -708,7 +703,6 @@
       "judge_score": null,
       "writer": "file",
       "director": "script",
-      "calendar": "2026-12-17 12:30",
       "label": "अकबर-बीरबल",
       "hashtags": [
         "#akbarbirbal",
@@ -738,7 +732,6 @@
       "judge_score": null,
       "writer": "file",
       "director": "script",
-      "calendar": "2026-12-17 19:30",
       "label": "अकबर-बीरबल",
       "hashtags": [
         "#akbarbirbal",
@@ -768,7 +761,6 @@
       "judge_score": null,
       "writer": "file",
       "director": "script",
-      "calendar": "2026-12-18 12:30",
       "label": "सच्ची कहानी",
       "hashtags": [
         "#cvraman",
@@ -798,7 +790,6 @@
       "judge_score": null,
       "writer": "file",
       "director": "script",
-      "calendar": "2026-12-18 19:30",
       "label": "मज़ेदार कहानी",
       "hashtags": [
         "#shekhchilli",
@@ -829,7 +820,6 @@
       "judge_score": null,
       "writer": "file",
       "director": "script",
-      "calendar": "2026-12-22 10:00",
       "label": "सच्ची कहानी",
       "hashtags": [
         "#ramanujan",
@@ -1173,13 +1163,13 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": "2026-12-12 16:30",
+      "slot": "2026-12-13 09:00",
       "posted": {
         "youtube": {
           "tries": 1,
           "id": "yegYBn5rWjY",
           "url": "https://youtu.be/yegYBn5rWjY",
-          "at": "2026-12-12T11:00:00+00:00",
+          "at": "2026-12-13T03:30:00+00:00",
           "uploaded": "2026-12-11T08:05:33+00:00",
           "scheduled": true
         },
@@ -1187,7 +1177,7 @@
           "tries": 1,
           "id": "2474559170035588",
           "url": "https://www.facebook.com/reel/2474559170035588",
-          "at": "2026-12-12T11:00:00+00:00",
+          "at": "2026-12-13T03:30:00+00:00",
           "uploaded": "2026-12-10T11:06:27+00:00",
           "scheduled": true
         }
@@ -1222,13 +1212,13 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": "2026-12-13 13:30",
+      "slot": "2026-12-16 19:00",
       "posted": {
         "youtube": {
           "tries": 1,
           "id": "gtEj1o7ArFM",
           "url": "https://youtu.be/gtEj1o7ArFM",
-          "at": "2026-12-13T08:00:00+00:00",
+          "at": "2026-12-16T13:30:00+00:00",
           "uploaded": "2026-12-12T08:06:48+00:00",
           "scheduled": true
         },
@@ -1236,7 +1226,7 @@
           "tries": 1,
           "id": "2220275685572759",
           "url": "https://www.facebook.com/reel/2220275685572759",
-          "at": "2026-12-13T08:00:00+00:00",
+          "at": "2026-12-16T13:30:00+00:00",
           "uploaded": "2026-12-11T08:05:58+00:00",
           "scheduled": true
         }
@@ -1271,13 +1261,13 @@
         "#kidsstories",
         "#hindikahani"
       ],
-      "slot": "2026-12-13 16:30",
+      "slot": "2026-12-17 19:00",
       "posted": {
         "youtube": {
           "tries": 1,
           "id": "sG7SZLvhK5c",
           "url": "https://youtu.be/sG7SZLvhK5c",
-          "at": "2026-12-13T11:00:00+00:00",
+          "at": "2026-12-17T13:30:00+00:00",
           "uploaded": "2026-12-12T08:06:51+00:00",
           "scheduled": true
         },
@@ -1285,7 +1275,7 @@
           "tries": 1,
           "id": "1187302560685154",
           "url": "https://www.facebook.com/reel/1187302560685154",
-          "at": "2026-12-13T11:00:00+00:00",
+          "at": "2026-12-17T13:30:00+00:00",
           "uploaded": "2026-12-11T11:04:22+00:00",
           "scheduled": true
         }
@@ -1589,13 +1579,13 @@
         "#kidsstories"
       ],
       "series": "Birbal Files S1",
-      "slot": "2026-12-12 20:00",
+      "slot": "2026-12-12 19:00",
       "posted": {
         "youtube": {
           "tries": 1,
           "id": "2JQNOpS7fU0",
           "url": "https://youtu.be/2JQNOpS7fU0",
-          "at": "2026-12-12T14:30:00+00:00",
+          "at": "2026-12-12T13:30:00+00:00",
           "uploaded": "2026-12-11T08:05:47+00:00",
           "scheduled": true
         },
@@ -1603,7 +1593,7 @@
           "tries": 1,
           "id": "1077364252044666",
           "url": "https://www.facebook.com/reel/1077364252044666",
-          "at": "2026-12-12T14:30:00+00:00",
+          "at": "2026-12-12T13:30:00+00:00",
           "uploaded": "2026-12-10T14:34:18+00:00",
           "scheduled": true
         }
@@ -1639,13 +1629,13 @@
         "#kidsstories"
       ],
       "series": "Birbal Files S1",
-      "slot": "2026-12-13 20:00",
+      "slot": "2026-12-13 19:00",
       "posted": {
         "youtube": {
           "tries": 1,
           "id": "Qg8o9P4J7cw",
           "url": "https://youtu.be/Qg8o9P4J7cw",
-          "at": "2026-12-13T14:30:00+00:00",
+          "at": "2026-12-13T13:30:00+00:00",
           "uploaded": "2026-12-12T08:06:58+00:00",
           "scheduled": true
         },
@@ -1653,7 +1643,7 @@
           "tries": 1,
           "id": "1638408204268462",
           "url": "https://www.facebook.com/reel/1638408204268462",
-          "at": "2026-12-13T14:30:00+00:00",
+          "at": "2026-12-13T13:30:00+00:00",
           "uploaded": "2026-12-11T14:38:00+00:00",
           "scheduled": true
         }
@@ -1712,7 +1702,7 @@
       "writer": "file",
       "script_file": null,
       "director": "script",
-      "calendar": "2026-12-15 20:00",
+      "calendar": "2026-12-15 19:00",
       "label": "अकबर-बीरबल",
       "hashtags": [
         "#akbarbirbal",
@@ -1758,7 +1748,7 @@
       "writer": "file",
       "script_file": null,
       "director": "script",
-      "calendar": "2026-12-15 20:00",
+      "calendar": "2026-12-15 19:00",
       "label": "अकबर-बीरबल",
       "hashtags": [
         "#akbarbirbal",
@@ -1966,7 +1956,6 @@
       "writer": "inbox",
       "script_file": "20261219-1000-jadui-matka.json",
       "director": "script",
-      "calendar": "2026-12-19 10:00",
       "label": "दादी की कहानियाँ",
       "hashtags": [
         "#jaduimatka",
@@ -2061,7 +2050,6 @@
       "writer": "inbox",
       "script_file": "20261219-1930-tenali-baingan.json",
       "director": "script",
-      "calendar": "2026-12-19 19:30",
       "label": "मज़ेदार कहानी",
       "hashtags": [
         "#tenaliraman",
@@ -2093,7 +2081,6 @@
       "writer": "inbox",
       "script_file": "20261220-1000-pt-usha-sauvan-hissa.json",
       "director": "script",
-      "calendar": "2026-12-20 10:00",
       "label": "सच्ची कहानी",
       "hashtags": [
         "#ptusha",
@@ -2189,7 +2176,6 @@
       "writer": "inbox",
       "script_file": "20261220-1930-birbal-aadha-inaam.json",
       "director": "script",
-      "calendar": "2026-12-20 19:30",
       "label": "अकबर-बीरबल",
       "hashtags": [
         "#akbarbirbal",
@@ -2220,7 +2206,6 @@
       "writer": "inbox",
       "script_file": "20261221-1230-ped-ki-chhaya.json",
       "director": "script",
-      "calendar": "2026-12-21 12:30",
       "label": "दादी की कहानियाँ",
       "hashtags": [
         "#pedkichhaya",
@@ -2282,7 +2267,6 @@
       "writer": "inbox",
       "script_file": "20261221-1930-chilli-kuan-aur-chaand.json",
       "director": "script",
-      "calendar": "2026-12-21 19:30",
       "label": "मज़ेदार कहानी",
       "hashtags": [
         "#shekhchilli",
@@ -2375,7 +2359,6 @@
       "writer": "inbox",
       "script_file": "20261222-1930-birbal-jadui-chhadi.json",
       "director": "script",
-      "calendar": "2026-12-22 19:30",
       "label": "अकबर-बीरबल",
       "hashtags": [
         "#akbarbirbal",
@@ -2438,7 +2421,6 @@
       "writer": "inbox",
       "script_file": "20261223-1230-nani-ki-railgadi.json",
       "director": "script",
-      "calendar": "2026-12-23 12:30",
       "label": "घर की कहानी",
       "hashtags": [
         "#nani",
@@ -2498,7 +2480,6 @@
       "writer": "inbox",
       "script_file": "20261223-1930-birbal-tel-wale-sikke.json",
       "director": "script",
-      "calendar": "2026-12-23 19:30",
       "label": "अकबर-बीरबल",
       "hashtags": [
         "#akbarbirbal",
@@ -2557,7 +2538,6 @@
       "writer": "inbox",
       "script_file": "20261224-1230-budhon-ki-buddhi.json",
       "director": "script",
-      "calendar": "2026-12-24 12:30",
       "label": "दादी की कहानियाँ",
       "hashtags": [
         "#grandparents",
@@ -2617,7 +2597,7 @@
       "writer": "inbox",
       "script_file": "20261224-1930-golu-ka-secret-santa.json",
       "director": "script",
-      "calendar": "2026-12-24 19:30",
+      "calendar": "2026-12-24 19:00",
       "label": "स्कूल की कहानी",
       "hashtags": [
         "#christmas",
@@ -2647,7 +2627,6 @@
       "writer": "inbox",
       "script_file": "20261224-2100-birbal-moorkhon-ki-suchi.json",
       "director": "script",
-      "calendar": "2026-12-24 21:00",
       "label": "अकबर-बीरबल",
       "hashtags": [
         "#akbarbirbal",
@@ -2676,7 +2655,6 @@
       "writer": "inbox",
       "script_file": "20261225-1000-dhyanchand-chaand-ki-roshni.json",
       "director": "script",
-      "calendar": "2026-12-25 10:00",
       "label": "सच्ची कहानी",
       "hashtags": [
         "#dhyanchand",
@@ -2765,7 +2743,6 @@
       "writer": "inbox",
       "script_file": "20261225-1930-tenali-rasgulle-ki-jad.json",
       "director": "script",
-      "calendar": "2026-12-25 19:30",
       "label": "मज़ेदार कहानी",
       "hashtags": [
         "#tenaliraman",
@@ -2795,7 +2772,6 @@
       "writer": "inbox",
       "script_file": "20261226-1000-imandar-vyapari.json",
       "director": "script",
-      "calendar": "2026-12-26 10:00",
       "label": "दादी की कहानियाँ",
       "hashtags": [
         "#jatakakatha",
@@ -2884,7 +2860,6 @@
       "writer": "inbox",
       "script_file": "20261226-1930-birbal-khushboo-ki-keemat.json",
       "director": "script",
-      "calendar": "2026-12-26 19:30",
       "label": "अकबर-बीरबल",
       "hashtags": [
         "#akbarbirbal",
@@ -2914,7 +2889,6 @@
       "writer": "inbox",
       "script_file": "20261227-1000-anand-bijli-wala-bachcha.json",
       "director": "script",
-      "calendar": "2026-12-27 10:00",
       "label": "सच्ची कहानी",
       "hashtags": [
         "#viswanathananand",
@@ -3003,7 +2977,6 @@
       "writer": "inbox",
       "script_file": "20261227-1930-birbal-kuen-ka-paani.json",
       "director": "script",
-      "calendar": "2026-12-27 19:30",
       "label": "अकबर-बीरबल",
       "hashtags": [
         "#akbarbirbal",
@@ -3033,7 +3006,6 @@
       "writer": "inbox",
       "script_file": "20261228-1230-patthar-ka-soup.json",
       "director": "script",
-      "calendar": "2026-12-28 12:30",
       "label": "दादी की कहानियाँ",
       "hashtags": [
         "#stonesoup",
@@ -3093,7 +3065,6 @@
       "writer": "inbox",
       "script_file": "20261228-1930-birbal-kitne-taare.json",
       "director": "script",
-      "calendar": "2026-12-28 19:30",
       "label": "अकबर-बीरबल",
       "hashtags": [
         "#akbarbirbal",
@@ -3151,7 +3122,6 @@
       "writer": "inbox",
       "script_file": "20261229-1230-chintu-gum-hui-chabi.json",
       "director": "script",
-      "calendar": "2026-12-29 12:30",
       "label": "घर की कहानी",
       "hashtags": [
         "#jasooschintu",
@@ -3209,7 +3179,6 @@
       "writer": "inbox",
       "script_file": "20261229-1930-chilli-daal-pe-aari.json",
       "director": "script",
-      "calendar": "2026-12-29 19:30",
       "label": "मज़ेदार कहानी",
       "hashtags": [
         "#shekhchilli",
@@ -3268,7 +3237,6 @@
       "writer": "inbox",
       "script_file": "20261230-1230-aruni-bana-med.json",
       "director": "script",
-      "calendar": "2026-12-30 12:30",
       "label": "दादी की कहानियाँ",
       "hashtags": [
         "#aruni",
@@ -3327,7 +3295,6 @@
       "writer": "inbox",
       "script_file": "20261230-1930-birbal-doosre-desh-ki-mitti.json",
       "director": "script",
-      "calendar": "2026-12-30 19:30",
       "label": "अकबर-बीरबल",
       "hashtags": [
         "#akbarbirbal",
@@ -3386,7 +3353,6 @@
       "writer": "inbox",
       "script_file": "20261231-1230-milkha-udan-sikh.json",
       "director": "script",
-      "calendar": "2026-12-31 12:30",
       "label": "सच्ची कहानी",
       "hashtags": [
         "#milkhasingh",
@@ -3445,7 +3411,7 @@
       "writer": "inbox",
       "script_file": "20261231-1930-naye-saal-ka-chhota-vaada.json",
       "director": "script",
-      "calendar": "2026-12-31 19:30",
+      "calendar": "2026-12-31 19:00",
       "label": "घर की कहानी",
       "hashtags": [
         "#newyear",
@@ -3475,7 +3441,6 @@
       "writer": "inbox",
       "script_file": "20261231-2100-tenali-ki-chitrakari.json",
       "director": "script",
-      "calendar": "2026-12-31 21:00",
       "label": "मज़ेदार कहानी",
       "hashtags": [
         "#tenaliraman",
@@ -3505,7 +3470,6 @@
       "writer": "inbox",
       "script_file": "20270101-1000-tiffin-wala-dost.json",
       "director": "script",
-      "calendar": "2027-01-01 10:00",
       "label": "स्कूल की कहानी",
       "hashtags": [
         "#sharing",
@@ -3595,7 +3559,6 @@
       "writer": "inbox",
       "script_file": "20270101-1930-birbal-doodh-ka-hauz.json",
       "director": "script",
-      "calendar": "2027-01-01 19:30",
       "label": "अकबर-बीरबल",
       "hashtags": [
         "#akbarbirbal",
@@ -3624,7 +3587,6 @@
       "writer": "inbox",
       "script_file": "20270102-1000-chatur-kisan-lalchi-sahukar.json",
       "director": "script",
-      "calendar": "2027-01-02 10:00",
       "label": "दादी की कहानियाँ",
       "hashtags": [
         "#cleverfarmer",
@@ -3713,7 +3675,6 @@
       "writer": "inbox",
       "script_file": "20270102-1930-birbal-sabse-sundar-bachcha.json",
       "director": "script",
-      "calendar": "2027-01-02 19:30",
       "label": "अकबर-बीरबल",
       "hashtags": [
         "#akbarbirbal",
@@ -3743,7 +3704,6 @@
       "writer": "inbox",
       "script_file": "20270103-1000-savitribai-doosri-saadi.json",
       "director": "script",
-      "calendar": "2027-01-03 10:00",
       "label": "सच्ची कहानी",
       "hashtags": [
         "#savitribaiphule",
@@ -3833,7 +3793,6 @@
       "writer": "inbox",
       "script_file": "20270103-1930-tenali-rani-ki-ubaasi.json",
       "director": "script",
-      "calendar": "2027-01-03 19:30",
       "label": "मज़ेदार कहानी",
       "hashtags": [
         "#tenaliraman",
@@ -3862,7 +3821,6 @@
       "writer": "inbox",
       "script_file": "20270104-1230-pehli-baar-stage-par.json",
       "director": "script",
-      "calendar": "2027-01-04 12:30",
       "label": "स्कूल की कहानी",
       "hashtags": [
         "#stagefear",
@@ -3922,7 +3880,7 @@
       "writer": "inbox",
       "script_file": "20270112-1930-golu-ki-pehli-lohri.json",
       "director": "script",
-      "calendar": "2027-01-12 19:30",
+      "calendar": "2027-01-12 19:00",
       "label": "घर की कहानी",
       "hashtags": [
         "#lohri",
@@ -3952,7 +3910,7 @@
       "writer": "inbox",
       "script_file": "20270113-1930-sabse-oonchi-patang.json",
       "director": "script",
-      "calendar": "2027-01-13 19:30",
+      "calendar": "2027-01-13 19:00",
       "label": "घर की कहानी",
       "hashtags": [
         "#makarsankranti",
