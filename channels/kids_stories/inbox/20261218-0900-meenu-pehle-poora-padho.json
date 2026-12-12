@@ -1,0 +1,419 @@
+{
+ "slug": "meenu-pehle-poora-padho",
+ "tag": "स्कूल की कहानी",
+ "title": "पूरी क्लास कूद रही थी, मीनू क्यों बैठी रही? 📝",
+ "topic": "Original school story (a well-known classroom parable, told without naming any real person): Madam hands out a 'test' sheet of ten tasks and says the fastest wins; the class stands, claps and crows like a rooster; quiet Meenu read the whole sheet first, and its last line says: do nothing, just write your name. Short-form v2 test slot (09:00): only-one hook, a 'your turn' pause, ~35 s.",
+ "question": "बच्चे से पूछिए: मीनू ने टेस्ट कैसे जीता? कमेंट में बताओ!",
+ "caption": "उस बच्चे को भेजिए जो सवाल पूरा पढ़ने से पहले ही जवाब लिखने लगता है 😄 पूरी क्लास ताली बजाती रही, और मीनू बस मुस्कुराती रही। क्यों?",
+ "hashtags": [
+  "#schoolstory",
+  "#moralstory",
+  "#kidsstories",
+  "#hindikahani",
+  "#hindimoralstory"
+ ],
+ "hook_formula": "only-one",
+ "calendar": "2026-12-18 09:00",
+ "cast": [
+  {
+   "id": "meenu",
+   "name": "Meenu",
+   "gender": "female",
+   "role": "quiet schoolgirl, about 9",
+   "voice": {
+    "parler": "Sunita, a young girl, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-SwaraNeural",
+    "kokoro": "hf_beta"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "kid": true,
+    "hairStyle": "bob",
+    "hair": "#1f1a24",
+    "skin": "#c68b62",
+    "top": "#f2d16b",
+    "outfit": "kurti",
+    "bottom": "#3d405b",
+    "accent": "#ff8fab",
+    "body": "slim",
+    "height": 1.0
+   }
+  },
+  {
+   "id": "madam",
+   "name": "Madam",
+   "gender": "female",
+   "role": "class teacher",
+   "voice": {
+    "parler": "Sunita, a young woman, speaks in a natural Indian accent with a moderate pitch, a lively pace and a cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-SwaraNeural",
+    "kokoro": "hf_beta"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "hairStyle": "bun",
+    "hair": "#1f1a24",
+    "skin": "#d9a066",
+    "top": "#9b8ce0",
+    "outfit": "saree",
+    "bottom": "#9b8ce0",
+    "accent": "#f4c430",
+    "earrings": true,
+    "body": "slim",
+    "height": 1.02
+   }
+  },
+  {
+   "id": "bunty",
+   "name": "Bunty",
+   "gender": "male",
+   "role": "fast, excited schoolboy, about 9",
+   "voice": {
+    "parler": "Nikhil, a young boy, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "kid": true,
+    "hairStyle": "spiky",
+    "hair": "#1f1a24",
+    "skin": "#a66e4a",
+    "top": "#7aa6e0",
+    "outfit": "shirt",
+    "bottom": "#3d405b",
+    "accent": "#f4c430",
+    "body": "round",
+    "height": 1.0
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "पूरी क्लास कूद रही थी, ताली बजा रही थी... सिर्फ़ मीनू चुपचाप बैठी थी!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "सुबह मैडम एक अजीब-सा टेस्ट लेकर आई थीं।"
+  },
+  {
+   "speaker": "madam",
+   "text": "पर्चे पर दस काम हैं। जो सबसे जल्दी करेगा, वही जीतेगा!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "पहला काम, खड़े हो जाओ। दूसरा, ताली बजाओ। तीसरा, मुर्ग़े की आवाज़ निकालो!"
+  },
+  {
+   "speaker": "bunty",
+   "text": "कुकड़ूँ-कूँ! मैडम, मैं सबसे आगे!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "रुको! मीनू कुछ कर क्यों नहीं रही? बताओ?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "मीनू ने पहले पूरा पर्चा पढ़ा था। आख़िरी लाइन में लिखा था..."
+  },
+  {
+   "speaker": "meenu",
+   "text": "कुछ मत करो, बस अपना नाम लिखो!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "इसीलिए क्लास कूद रही थी, और मीनू मुस्कुरा रही थी! सीख: पहले पूरा पढ़ो, फिर करो।"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "bunty",
+     "x": 0.2,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "meenu",
+     "x": 0.8,
+     "pose": "sit",
+     "expression": "calm",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "सिर्फ़ मीनू क्यों बैठी?"
+   },
+   "props": [],
+   "fx": [
+    "speed_lines"
+   ],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "meenu"
+  },
+  {
+   "line": 1,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "madam",
+     "x": 0.2,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "newspaper"
+    },
+    {
+     "id": "meenu",
+     "x": 0.8,
+     "pose": "sit",
+     "expression": "neutral",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut"
+  },
+  {
+   "line": 2,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "madam",
+     "x": 0.4,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "newspaper"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "stat",
+    "text": "पर्चे पर",
+    "items": [
+     "दस काम"
+    ]
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "madam",
+   "bubble": "सबसे जल्दी करो!"
+  },
+  {
+   "line": 3,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "bunty",
+     "x": 0.2,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "newspaper"
+    },
+    {
+     "id": "meenu",
+     "x": 0.8,
+     "pose": "sit",
+     "expression": "calm",
+     "facing": "left",
+     "hold": "newspaper"
+    }
+   ],
+   "shot": "medium",
+   "move": "pan_right",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.9
+    }
+   ],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 4,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "bunty",
+     "x": 0.45,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "कुकड़ूँ-कूँ!"
+   },
+   "props": [],
+   "fx": [
+    "speed_lines"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "bunty",
+   "bubble": "मैं सबसे आगे!"
+  },
+  {
+   "line": 5,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "meenu",
+     "x": 0.5,
+     "pose": "sit",
+     "expression": "calm",
+     "facing": "front",
+     "hold": "newspaper"
+    }
+   ],
+   "shot": "close",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "thought_cloud"
+   ],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "meenu"
+  },
+  {
+   "line": 6,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "meenu",
+     "x": 0.45,
+     "pose": "sit",
+     "expression": "happy",
+     "facing": "front",
+     "hold": "newspaper"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "पहले पूरा पर्चा पढ़ा"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "hopeful",
+   "cut": "cut",
+   "focus": "meenu"
+  },
+  {
+   "line": 7,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "meenu",
+     "x": 0.8,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "left",
+     "hold": "newspaper"
+    },
+    {
+     "id": "madam",
+     "x": 0.2,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "upbeat",
+   "cut": "cut",
+   "focus": "meenu",
+   "bubble": "बस नाम लिखो!"
+  },
+  {
+   "line": 8,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "bunty",
+     "x": 0.2,
+     "pose": "cheer",
+     "expression": "surprised",
+     "facing": "right"
+    },
+    {
+     "id": "meenu",
+     "x": 0.8,
+     "pose": "sit",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "पहले पढ़ो, फिर करो"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}

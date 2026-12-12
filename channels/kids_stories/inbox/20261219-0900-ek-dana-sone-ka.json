@@ -1,0 +1,390 @@
+{
+ "slug": "ek-dana-sone-ka",
+ "tag": "दादी की कहानियाँ",
+ "title": "चावल का एक दाना सोने का कैसे बन गया? ✨",
+ "topic": "Retelling of Rabindranath Tagore's poem 'Kripan' (Gitanjali 50, public domain): a poor man going door to door for rice sees the king's golden chariot and hopes for a big gift; instead the king stops and holds out his own hand; the man gives him just one small grain; at night he empties his bag and finds one grain of gold among the rice, and wishes he had given everything. Short-form v2 test slot (09:00): before-after hook, ~35 s, ends with a tell-a-friend line.",
+ "question": "बच्चे से पूछिए: तुम होते, तो राजा को कितने दाने देते? कमेंट में बताओ!",
+ "caption": "जो बच्चा अपनी टॉफ़ी किसी के साथ नहीं बाँटता, उसे आज रात ये कहानी ज़रूर सुनाइए 🍬 राजा ने हाथ फैलाया, और झोली से निकला बस एक दाना। रवींद्रनाथ टैगोर की कविता \"कृपण\" से।",
+ "hashtags": [
+  "#hindimoralstory",
+  "#tagore",
+  "#moralstory",
+  "#kidsstories",
+  "#hindikahani"
+ ],
+ "hook_formula": "before-after",
+ "calendar": "2026-12-19 09:00",
+ "cast": [
+  {
+   "id": "garib",
+   "name": "Ramdas",
+   "gender": "male",
+   "role": "poor man with a cloth bag of rice",
+   "voice": {
+    "parler": "Nikhil, a young man, in his twenties, speaks in a natural Indian accent with a moderate pitch, a steady pace and a warm, humble tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "beard": false,
+    "mustache": true,
+    "glasses": false,
+    "hairStyle": "short",
+    "hair": "#333333",
+    "skin": "#a66e4a",
+    "top": "#f4f1ea",
+    "outfit": "kurti",
+    "bottom": "#f4f1ea",
+    "accent": "#a68a64",
+    "hat": "gamchha",
+    "body": "slim",
+    "height": 0.97
+   }
+  },
+  {
+   "id": "raja",
+   "name": "Raja",
+   "gender": "male",
+   "role": "a king",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "beard": false,
+    "mustache": true,
+    "glasses": false,
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#c68b62",
+    "top": "#8e5bb5",
+    "outfit": "shirt",
+    "bottom": "#f4f1ea",
+    "accent": "#e9c46a",
+    "hat": "crown",
+    "body": "average",
+    "height": 1.04
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "राजा को दिया एक दाना चावल... और रात को मिला एक दाना सोना!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "एक ग़रीब आदमी घर-घर जाकर चावल माँगता था।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "तभी आया राजा का सुनहरा रथ। उसने सोचा, आज ख़ूब मिलेगा!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "पर राजा ने उतरकर, उल्टा उसी के आगे हाथ फैला दिया!"
+  },
+  {
+   "speaker": "raja",
+   "text": "मुझे क्या दोगे?"
+  },
+  {
+   "speaker": "narrator",
+   "text": "उसने झोली टटोली, और दिया बस एक छोटा-सा दाना।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "रात को झोली उलटी... एक दाना चमक रहा था, सोने का!"
+  },
+  {
+   "speaker": "garib",
+   "text": "काश, मैंने सारे दाने दे दिए होते!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "एक दाना दिया, एक ही सोना बना! दिल खोलकर दो। और ये कहानी दोस्त को भी सुनाना!"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "garib",
+     "x": 0.2,
+     "pose": "point",
+     "expression": "surprised",
+     "facing": "right",
+     "hold": "pot"
+    },
+    {
+     "id": "raja",
+     "x": 0.8,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "एक दाना, सोने का!"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "garib"
+  },
+  {
+   "line": 1,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "garib",
+     "x": 0.4,
+     "pose": "walk",
+     "expression": "tired",
+     "facing": "right",
+     "hold": "pot"
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_right",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut"
+  },
+  {
+   "line": 2,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "garib",
+     "x": 0.25,
+     "pose": "stand",
+     "expression": "hopeful",
+     "facing": "right",
+     "hold": "pot"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "cart",
+     "x": 0.72
+    }
+   ],
+   "fx": [
+    "light_rays"
+   ],
+   "mood": "hopeful",
+   "cut": "cut",
+   "focus": "garib"
+  },
+  {
+   "line": 3,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "raja",
+     "x": 0.8,
+     "pose": "point",
+     "expression": "calm",
+     "facing": "left"
+    },
+    {
+     "id": "garib",
+     "x": 0.2,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right",
+     "hold": "pot"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "राजा ने ही हाथ फैलाया!"
+   },
+   "props": [
+    {
+     "id": "cart",
+     "x": 0.9
+    }
+   ],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "raja"
+  },
+  {
+   "line": 4,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "raja",
+     "x": 0.5,
+     "pose": "talk",
+     "expression": "calm",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "cut",
+   "focus": "raja",
+   "bubble": "मुझे क्या दोगे?"
+  },
+  {
+   "line": 5,
+   "place": "village",
+   "time": "day",
+   "cast": [
+    {
+     "id": "garib",
+     "x": 0.2,
+     "pose": "stand",
+     "expression": "anxious",
+     "facing": "right",
+     "hold": "pot"
+    },
+    {
+     "id": "raja",
+     "x": 0.8,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "tense",
+   "cut": "cut"
+  },
+  {
+   "line": 6,
+   "place": "village",
+   "time": "night",
+   "cast": [
+    {
+     "id": "garib",
+     "x": 0.45,
+     "pose": "sit",
+     "expression": "surprised",
+     "facing": "front",
+     "hold": "pot"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "stat",
+    "text": "झोली में",
+    "items": [
+     "सोने का दाना!"
+    ]
+   },
+   "props": [],
+   "fx": [
+    "sparkles",
+    "light_rays"
+   ],
+   "mood": "mystery",
+   "cut": "fade",
+   "focus": "garib"
+  },
+  {
+   "line": 7,
+   "place": "village",
+   "time": "night",
+   "cast": [
+    {
+     "id": "garib",
+     "x": 0.5,
+     "pose": "head_in_hands",
+     "expression": "sad",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "sad",
+   "cut": "cut",
+   "focus": "garib",
+   "bubble": "काश, सारे दे देता!"
+  },
+  {
+   "line": 8,
+   "place": "village",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "garib",
+     "x": 0.2,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "right",
+     "hold": "pot"
+    },
+    {
+     "id": "raja",
+     "x": 0.8,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "दिल खोलकर दो"
+   },
+   "props": [],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "hopeful",
+   "cut": "fade"
+  }
+ ],
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}
