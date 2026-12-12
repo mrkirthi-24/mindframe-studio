@@ -7,6 +7,7 @@ is spelled the usual Hinglish way (है -> hai, नहीं -> nahi, क्�
 through unchanged; । becomes a full stop."""
 
 import re
+import unicodedata
 
 CONS = {
     "क": "k", "ख": "kh", "ग": "g", "घ": "gh", "ङ": "n", "च": "ch", "छ": "chh", "ज": "j", "झ": "jh", "ञ": "n",
@@ -33,7 +34,110 @@ WORDS = {
     "लाइक": "like", "शेयर": "share", "सब्सक्राइब": "subscribe", "वीडियो": "video", "स्कूल": "school", "टीचर": "teacher",
     "भारत": "Bharat", "अमेरिका": "America", "नासा": "NASA", "रॉकेट": "rocket", "क्लास": "class", "दिल्ली": "Delhi",
     "मुंबई": "Mumbai", "इंडिया": "India",
+    "मैन": "man", "फ़ॉरेस्ट": "forest", "फॉरेस्ट": "forest", "ऑफ़": "of", "पद्म": "Padma", "पद्मश्री": "Padma Shri",
+    "असम": "Assam",
     "एक": "ek", "दिन": "din", "रात": "raat", "आज": "aaj", "बात": "baat", "काम": "kaam", "नाम": "naam",
+}
+LOANS = {  # English words written in Devanagari: keep the English spelling (keys without nukta)
+    "स्टेशन": "station",
+    "टिकट": "ticket",
+    "चेक": "check",
+    "वर्ल्ड": "world",
+    "कप": "cup",
+    "फुटबॉल": "football",
+    "टीम": "team",
+    "गोलकीपर": "goalkeeper",
+    "क्रिकेट": "cricket",
+    "विकेटकीपर": "wicketkeeper",
+    "विकेट": "wicket",
+    "ट्रेन": "train",
+    "कलेक्टर": "collector",
+    "फाइनल": "final",
+    "कोच": "coach",
+    "सिंह": "Singh",
+    "कैप्टन": "captain",
+    "मैच": "match",
+    "डॉक्टर": "doctor",
+    "पुलिस": "police",
+    "कंप्यूटर": "computer",
+    "बॉल": "ball",
+    "बैट": "bat",
+    "फोन": "phone",
+    "टीवी": "TV",
+    "ओलंपिक": "Olympic",
+    "मेडल": "medal",
+    "गोल्ड": "gold",
+    "साइंस": "science",
+    "लैब": "lab",
+    "प्लेन": "plane",
+    "पायलट": "pilot",
+    "पेंसिल": "pencil",
+    "होमवर्क": "homework",
+    "मैडम": "madam",
+    "पार्क": "park",
+    "चॉकलेट": "chocolate",
+    "केक": "cake",
+    "बर्थडे": "birthday",
+    "गिफ्ट": "gift",
+    "मम्मी": "mummy",
+    "टिफिन": "tiffin",
+    "बैग": "bag",
+    "स्पेस": "space",
+    "रिकॉर्ड": "record",
+    "कंपनी": "company",
+    "बैंक": "bank",
+    "बिजनेस": "business",
+    "आइडिया": "idea",
+    "ऑफिस": "office",
+    "सेंचुरी": "century",
+    "प्रोफेसर": "professor",
+    "इंजीनियर": "engineer",
+    "साइकिल": "cycle",
+    "बस्ता": "basta",
+    "शॉल": "shawl",
+    "हॉकी": "hockey",
+    "बॉस": "boss",
+    "ब्रदर्स": "Brothers",
+    "सॉल्व": "solve",
+    "पेंटिंग": "painting",
+    "स्टेज": "stage",
+    "टॉफी": "toffee",
+    "स्कूटर": "scooter",
+    "ग्रैंडमास्टर": "grandmaster",
+    "कॉल": "call",
+    "स्क्रीन": "screen",
+    "कॉपी": "copy",
+    "स्पेलिंग": "spelling",
+    "हॉल": "hall",
+    "पॉपकॉर्न": "popcorn",
+    "कॉलेज": "college",
+    "स्टिक": "stick",
+    "स्लेट": "slate",
+    "बैडमिंटन": "badminton",
+    "ब्रश": "brush",
+    "असिस्टेंट": "assistant",
+    "कॉमनवेल्थ": "Commonwealth",
+    "लॉन्च": "launch",
+    "शॉट": "shot",
+    "स्टार": "star",
+    "प्लांट": "plant",
+    "फाइल्स": "Files", "फाइल": "file", "ऊँट": "oont", "ऊंट": "oont", "मिस्ट्री": "mystery", "केस": "case",
+    "सीजन": "season", "पार्ट": "part", "एपिसोड": "episode",
+    "मोबाइल": "mobile",
+    "कार": "car",
+    "रेस": "race",
+    "प्राइज": "prize",
+    "सीट": "seat",
+    "बोर्ड": "board",
+    "पेपर": "paper",
+    "टेस्ट": "test",
+    "मार्क्स": "marks",
+    "नंबर": "number",
+    "प्लीज": "please",
+    "सॉरी": "sorry",
+    "थैंक्यू": "thank you",
+    "ओके": "OK",
+    "हैलो": "hello",
 }
 DEVA = re.compile("[\u0900-\u0963\u0966-\u097f]+")  # not । ॥ (they become full stops)
 
@@ -66,12 +170,16 @@ def _units(word):
 def word(w):
     if w in WORDS:
         return WORDS[w]
+    bare = unicodedata.normalize("NFD", w).replace(NUKTA, "")
+    if bare in LOANS:
+        return LOANS[bare]
     u = _units(w)
     if not u:
         return w
     voiced = [x[1] != "" for x in u]  # has a vowel sound (inherent or written)
     keep_a = [x[1] is None for x in u]
-    if len(u) > 1 and u[-1][1] is None and u[-1][0] and not u[-1][2]:
+    conjunct_end = len(u) > 1 and u[-2][1] == "" and u[-1][0] in ("r", "y")  # पुत्र -> putra, सूर्य -> surya
+    if len(u) > 1 and u[-1][1] is None and u[-1][0] and not u[-1][2] and not conjunct_end:
         keep_a[-1], voiced[-1] = False, False
     for i in range(len(u) - 2, 0, -1):  # medial: V C(a) C V -> drop that a
         if keep_a[i] and u[i][0] and not u[i][2] and voiced[i - 1] and u[i + 1][0] and voiced[i + 1]:

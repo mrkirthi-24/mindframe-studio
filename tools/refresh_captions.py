@@ -91,7 +91,8 @@ def main(argv):
                 print(f"--- {v['id']} [{v['status']}] {meta['title']}\n{meta['metadata']['instagram']['caption']}\n")
                 continue
             backup.mkdir(parents=True, exist_ok=True)
-            (backup / f"{v['id']}-meta.json").write_text(old)
+            if not (backup / f"{v['id']}-meta.json").exists():  # keep the first (original) copy
+                (backup / f"{v['id']}-meta.json").write_text(old)
             mp.write_text(json.dumps(meta, ensure_ascii=False, indent=1))
             common.run(["gh", "release", "upload", v["tag"], str(mp), "--clobber"])
             print(f"updated {v['tag']} [{v['status']}]")
