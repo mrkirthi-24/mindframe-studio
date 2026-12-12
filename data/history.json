@@ -3903,6 +3903,40 @@
         "#kitefestival",
         "#kidsstories"
       ]
+    },
+    {
+      "id": "comp-20261213",
+      "kind": "compilation",
+      "channel": "kids_stories",
+      "tag": "video-comp-20261213",
+      "status": "scheduled",
+      "slot": "2026-12-13 11:30",
+      "created": "2026-12-12T03:30:30+00:00",
+      "title": "9 नई हिंदी कहानियाँ 📚",
+      "label": "संकलन",
+      "seconds": 515.2,
+      "parts": [
+        "20261209-0552-kahani",
+        "20261209-0555-kahani",
+        "20261209-0546-kahani",
+        "20261209-0543-kahani",
+        "20261209-0549-kahani",
+        "20261209-1900-kahani",
+        "20261209-1909-kahani",
+        "20261209-1922-kahani",
+        "20261209-1929-kahani"
+      ],
+      "posted": {
+        "youtube": {},
+        "facebook": {
+          "tries": 1,
+          "id": "1515810680697013",
+          "url": "https://www.facebook.com/1396068646934281/videos/1515810680697013",
+          "at": "2026-12-13T06:00:00+00:00",
+          "uploaded": "2026-12-12T03:34:09+00:00",
+          "scheduled": true
+        }
+      }
     }
   ]
 }
