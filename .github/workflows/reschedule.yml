@@ -47,4 +47,5 @@ jobs:
         run: python tools/reschedule.py --channel "${CHANNEL:-kids_stories}" $APPLY --test-time "$TEST_TIME" --test-from "$TEST_FROM"
       - name: Save
         if: always() && inputs.apply
-        run: bash tools/save_state.sh "bot: rescheduled to new slot times $(date -u +%F)"
+        run: |
+          bash tools/save_state.sh "bot: rescheduled to new slot times $(date -u +%F)"
