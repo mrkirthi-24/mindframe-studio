@@ -123,6 +123,7 @@ LOANS = {  # English words written in Devanagari: keep the English spelling (key
     "प्लांट": "plant",
     "फाइल्स": "Files", "फाइल": "file", "ऊँट": "oont", "ऊंट": "oont", "मिस्ट्री": "mystery", "केस": "case",
     "सीजन": "season", "पार्ट": "part", "एपिसोड": "episode",
+    "फेवरेट": "favourite", "फेवरिट": "favourite", "सुपरहीरो": "superhero", "हीरो": "hero", "गेम": "game",
     "मोबाइल": "mobile",
     "कार": "car",
     "रेस": "race",
