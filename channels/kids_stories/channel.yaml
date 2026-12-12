@@ -15,13 +15,16 @@ captions:
   max_tags: 5                  # YouTube tags
   social_max_tags: 3           # Instagram/Facebook caption hashtags: keywords now do the search work (playbook s.5)
   script_tags: 2               # the script's own first 2 hashtags, then the channel's
-  send_line: "किसी parent को भेजिए जिनके बच्चे को कहानियाँ पसंद हैं 💌"
+  hinglish: true               # owner, 2026-12-12: descriptions/captions in Hinglish (Roman letters), titles unchanged
+  transcript: true             # owner, 2026-12-12: the whole story in the description (studio/hinglish.py)
+  transcript_label: "📖 Poori kahani:"
+  send_line: "Kisi parent ko bhejiye jinke bachche ko kahaniyan pasand hain 💌"
   search_line: "{keyword} | Hindi Moral Story for Kids | Bacchon Ki Kahani"   # Roman-script phrases parents search
-  lead: "ये कहानी बच्चों को आज रात सुनाइए ✨"
-  facebook_lead: "बचपन वाली कहानी, आज फिर से ✨"
-  question_prefix: "बच्चे से पूछिए: "
+  lead: "Ye kahani bachchon ko aaj raat sunaiye ✨"
+  facebook_lead: "Bachpan wali kahani, aaj phir se ✨"
+  question_prefix: "Bachche se poochhiye: "
   youtube_suffix: "Hindi Moral Story"
-  youtube_end: "अगली कहानी देखने के लिए Subscribe करो 🎒 रोज़ नई कहानी।"   # made for kids: comments are off on YouTube
+  youtube_end: "Agli kahani dekhne ke liye Subscribe karo 🎒 Roz nayi kahani."   # made for kids: comments are off on YouTube
   youtube_about: "Hindi kahaniyan for kids | Moral stories in Hindi | Bacchon ki kahani"
   keyword_default: "Hindi Kahani"
   keywords:                    # first script hashtag found here becomes the Roman-script search phrase in the title

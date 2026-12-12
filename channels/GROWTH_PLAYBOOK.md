@@ -120,15 +120,19 @@ YouTube's "When your viewers are on YouTube" (Studio > Audience) replace them.
 
 ## 5. Captions, hashtags and comments
 
-**Caption shape (Instagram, Facebook; the pipeline builds it, `captions:` in channel.yaml):** line 1 = for whom ("ये
-कहानी बच्चों को आज रात सुनाइए"), plus the story's tease. Then the comment question through the parent, a "send it to a
-parent" line (sends per reach is Instagram's strongest signal for reaching non-followers), a line of Roman-script
-search phrases, and 3 hashtags.
+**Caption shape (Instagram, Facebook; the pipeline builds it, `captions:` in channel.yaml):** all in Hinglish (owner,
+2026-12-12; studio/hinglish.py converts the script's Hindi). Line 1 = for whom ("Ye kahani bachchon ko aaj raat
+sunaiye"), plus the story's tease. Then the comment question through the parent, a "send it to a parent" line (sends
+per reach is Instagram's strongest signal for reaching non-followers), the whole story as said in the video ("📖
+Poori kahani:", cut at a line break if Instagram's 2,200 characters run out), a line of search phrases, and 3
+hashtags. YouTube's description carries the same story. Titles stay as the writer wrote them.
 
 ```
-ये कहानी बच्चों को आज रात सुनाइए ✨ दूर के दीये से गर्मी मिलती है? तो दूर की आग से खिचड़ी भी पकेगी!
-बच्चे से पूछिए: तुम्हें बीरबल की कौन सी कहानी सबसे अच्छी लगती है?
-किसी parent को भेजिए जिनके बच्चे को कहानियाँ पसंद हैं 💌
+Ye kahani bachchon ko aaj raat sunaiye ✨ Door ke diye se garmi milti hai? To door ki aag se khichdi bhi pakegi!
+Bachche se poochhiye: Tumhe Birbal ki kaun si kahani sabse achchhi lagti hai?
+Kisi parent ko bhejiye jinke bachche ko kahaniyan pasand hain 💌
+📖 Poori kahani:
+Sardi ki raat, thande talab mein khada ek gareeb aadmi... (every line of the story)
 Akbar Birbal Ki Kahani | Hindi Moral Story for Kids | Bacchon Ki Kahani
 #akbarbirbal #birbal #hindikahani
 ```

@@ -407,14 +407,41 @@ def test_kids_captions_follow_the_playbook():
     m = metadata.build(cfg, script, {"duration": 50, "width": 1080, "height": 1920})
     assert m["youtube"]["title"] == "बीरबल की खिचड़ी 🍲 | Akbar Birbal Ki Kahani | Hindi Moral Story #shorts"
     assert "कमेंट" not in m["youtube"]["description"] and "Subscribe" in m["youtube"]["description"]  # made for kids: comments off
-    assert m["instagram"]["caption"].startswith("ये कहानी बच्चों को आज रात सुनाइए")
-    assert "बच्चे से पूछिए: तुम क्या करते?" in m["instagram"]["caption"]
-    assert m["facebook"]["description"].startswith("बचपन वाली कहानी")
+    assert m["instagram"]["caption"].startswith("Ye kahani bachchon ko aaj raat sunaiye ✨ Door ke diye se garmi?")
+    assert "Bachche se poochhiye: Tum kya karte?" in m["instagram"]["caption"]
+    assert m["facebook"]["description"].startswith("Bachpan wali kahani")
     assert len(m["youtube"]["tags"]) == 5 and m["youtube"]["tags"][:2] == ["akbarbirbal", "birbal"]
+    script["question"] = "बच्चे से पूछिए: तुम क्या करते?"  # the writer often adds the prefix itself: never twice
+    assert metadata.build(cfg, script, {"duration": 50, "width": 1080, "height": 1920})["instagram"]["caption"].count("poochhiye") == 1
     ig = m["instagram"]["caption"]
-    assert "किसी parent को भेजिए" in ig  # sends per reach
+    assert "Kisi parent ko bhejiye" in ig  # sends per reach
     assert "Akbar Birbal Ki Kahani | Hindi Moral Story for Kids" in ig  # Roman search phrases: Instagram search reads captions
     assert ig.rstrip().endswith("#akbarbirbal #birbal #hindikahani") and ig.count("#") == 3
+
+
+def test_kids_descriptions_hinglish_with_whole_story():
+    from studio import metadata
+    cfg = common.load_config("kids_stories")
+    script = {"title": "पत्थर के नीचे क्या था? 🪨", "caption": "राजा ने रास्ते में पत्थर रखा।", "question": "तुम क्या करते?",
+              "hashtags": ["#kahani"], "cast": [{"id": "raja", "name": "Raja"}, {"id": "kisan", "name": "Kisan"}],
+              "lines": [{"speaker": "narrator", "text": "राजा ने सड़क के बीच भारी पत्थर रखा।"},
+                        {"speaker": "kisan", "text": "चलो, हटा देता हूँ!"},
+                        {"speaker": "narrator", "text": "लड़की ने कहा, अब मैं नहीं डरूँगी।"}]}
+    m = metadata.build(cfg, script, {"duration": 50, "width": 1080, "height": 1920})
+    story = "📖 Poori kahani:\nRaja ne sadak ke bich bhari patthar rakha.\nKisan: Chalo, hata deta hoon!\nLadki ne kaha, ab main nahi darungi."
+    for text in (m["youtube"]["description"], m["instagram"]["caption"], m["facebook"]["description"]):
+        assert story in text and not any("\u0900" <= ch <= "\u097f" for ch in text)  # no Devanagari left
+    assert m["youtube"]["title"].startswith("पत्थर के नीचे क्या था? 🪨")  # titles unchanged
+    script["lines"] = [{"speaker": "narrator", "text": "एक बहुत लंबी कहानी की एक लाइन जो बार बार आती है।"}] * 60
+    ig = metadata.build(cfg, script, {"duration": 50, "width": 1080, "height": 1920})["instagram"]["caption"]
+    assert len(ig) <= 2150 and "\n...\n" in ig and ig.rstrip().endswith("#kahani #hindikahani #moralstories")
+
+
+def test_hinglish_words():
+    from studio.hinglish import convert
+    assert convert("कहानी, लड़की, करना, सड़क, पत्थर, बात, ज्ञान, ख़ुद, लिए") == "Kahani, ladki, karna, sadak, patthar, baat, gyaan, khud, liye"
+    assert convert("क्यों? मैंने कहा। कमेंट में बताओ!", ["Birbal"]) == "Kyun? Maine kaha. Comment mein batao!"
+    assert convert("बीरबल hello 😄 ३") == "Birbal hello 😄 3"
 
 
 def test_mental_health_captions_unchanged():
