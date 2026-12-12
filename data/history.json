@@ -3988,6 +3988,36 @@
         "#kidsstories",
         "#hindikahani"
       ]
+    },
+    {
+      "id": "20261212-1003-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261212-1003-kahani",
+      "status": "queued",
+      "created": "2026-12-12T10:09:07+00:00",
+      "title": "ख़ुशबू के भी पैसे? बीरबल ने कैसे चुकाए! 🪙",
+      "topic": "Classic Akbar-Birbal tale (the price of a smell): a greedy seth frying pakoras demands five coins from a poor traveller who only smelled them; Birbal jingles five coins near the seth's ear: the smell is paid with the sound of money. Short-form v2 test slot (09:00): cold open on the absurd demand, a 'your turn' pause, about 40 s.",
+      "hook": "एक सेठ ने ग़रीब आदमी से माँगे पैसे... सिर्फ़ खाने की ख़ुशबू सूँघने के!",
+      "cast": [
+        "seth",
+        "kisan",
+        "birbal"
+      ],
+      "style": "kahani",
+      "seconds": 47.2,
+      "voice": "gemini",
+      "judge_score": 7.0,
+      "writer": "inbox",
+      "script_file": "20261216-0900-birbal-khushboo-ki-keemat.json",
+      "director": "script",
+      "calendar": "2026-12-16 09:00",
+      "label": "अकबर-बीरबल",
+      "hashtags": [
+        "#akbarbirbal",
+        "#birbal",
+        "#funnystory",
+        "#kidsstories"
+      ]
     }
   ]
 }
