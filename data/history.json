@@ -484,7 +484,7 @@
       "id": "20261209-0617-kahani",
       "channel": "kids_stories",
       "tag": "video-20261209-0617-kahani",
-      "status": "queued",
+      "status": "scheduled",
       "created": "2026-12-09T06:43:02+00:00",
       "title": "हथेली पर बाल क्यों नहीं? ✋",
       "topic": "Akbar asks why there is no hair on his palm; Birbal: you give so much charity; mine from receiving; the courtiers rub their hands in envy",
@@ -507,8 +507,18 @@
         "#funnystory",
         "#kidsstories"
       ],
-      "slot": null,
-      "posted": {}
+      "slot": "2026-12-14 12:30",
+      "posted": {
+        "youtube": {},
+        "facebook": {
+          "tries": 1,
+          "id": "1831229938149398",
+          "url": "https://www.facebook.com/reel/1831229938149398",
+          "at": "2026-12-14T07:00:00+00:00",
+          "uploaded": "2026-12-12T07:05:36+00:00",
+          "scheduled": true
+        }
+      }
     },
     {
       "id": "20261209-0601-kahani",
