@@ -257,9 +257,10 @@ platforms' own announcements. Rules change: re-check every quarter.
 
 ### Our rules
 
-1. **Label the AI voice.** Instagram/Facebook: `is_ai_generated=true` on every post (the Content Publishing API has
-   supported it since Jun 2026; it can only be set at publish time). YouTube: `synthetic_media: true`. Owner decision
-   pending; until then the pipeline posts unlabelled.
+1. **Label the AI voice on Instagram.** Owner decision 2026-12-12: every reel goes out with `is_ai_generated=true`
+   (channel.yaml `platforms.instagram.ai_label`; Meta changelog 2026-06-22). If Meta refuses the label, the reel still
+   posts and the run log warns. Facebook reels: no API field found; label in the app if Meta ever flags one.
+   YouTube stays `synthetic_media: false`: YouTube exempts fully animated video (research/2026-12-12.md).
 2. **Never strip AI metadata** from any file, and never re-export to "clean" it.
 3. **Real people in सच्चे हीरो:** cartoon only, facts only. No invented quotes presented as things they really said;
    every fact must be checkable. Put one source line in the caption ("स्रोत: ..."), as aansh does on his Ramayan series.

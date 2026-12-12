@@ -89,6 +89,8 @@ platforms:
   youtube:
     made_for_kids: true        # COPPA: a channel for children must say so
     language: hi               # title + audio language on every upload (Hindi search)
+  instagram:
+    ai_label: true             # owner, 2026-12-12: label every reel "AI info" (realistic AI voice; Meta rule of 2 Dec 2026)
 
 voice:
   # Indian voices only. Owner, 2026-12-09: "Use varun for male voice narration" (the Varun sample they heard).

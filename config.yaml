@@ -59,6 +59,7 @@ platforms:
     enabled: true
     max_seconds: 180          # Reels limit; longer videos skip Instagram
     share_to_feed: true
+    ai_label: false           # true: Meta "AI info" label on every reel (is_ai_generated); channels turn it on
   facebook:
     enabled: true
     reels_max_seconds: 90     # <= this: posted as a Facebook Reel; longer: a normal Page video

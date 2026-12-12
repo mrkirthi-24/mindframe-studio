@@ -22,12 +22,12 @@ content. Facts marked (verify) still need a primary source.
    says about this Page's eligibility (children-focused rule, see Money map) and record it here. If ineligible,
    Facebook stays a reach channel. Creator Fast Track is closed to us (needs 20K followers elsewhere and no FB reel
    in the past 6 months; [Meta](https://creators.facebook.com/creator-fast-track)).
-2. **Label every Instagram post as AI: `is_ai_generated=true` (needs the owner's OK; pipeline).** Since 2 Dec 2026
+2. **Label every Instagram post as AI: `is_ai_generated=true` (owner OK 2026-12-12; live from the next reel).** Since 2 Dec 2026
    Meta drops unlabelled realistic AI content, "realistic-sounding audio" included, from recommendations, and repeat
    cases can lose the whole account's recommendations (press, citing Meta). Cartoons are exempt but our narrator
    sounds human, and Instagram brings 97% of our views. Meta says the label itself is not penalized. The API field
    exists ([Meta changelog, 22 Jun 2026](https://developers.facebook.com/documentation/instagram-platform/changelog));
-   the pipeline doesn't send it yet. YouTube stays `synthetic_media: false`: YouTube exempts fully animated video and
+   the pipeline sends it and logs a warning if a post reads back unlabelled. YouTube stays `synthetic_media: false`: YouTube exempts fully animated video and
    says disclosure never cuts reach or money ([YouTube](https://support.google.com/youtube/answer/14328491)). (research/2026-12-12.md)
 3. **Long-form compilations on YouTube (build now; needs the owner's OK).** Every week, join the week's Shorts by
    series into a 10-15 min video ("अकबर बीरबल की 10 मज़ेदार कहानियाँ | Akbar Birbal Ki Kahaniyan"), one series per

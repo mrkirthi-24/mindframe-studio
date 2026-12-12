@@ -694,6 +694,31 @@ def test_instagram_falls_back_to_public_url(monkeypatch, tmp_path):
     assert calls["published"] == ["c2"]
 
 
+def test_instagram_ai_label_sent_when_on(monkeypatch, tmp_path):
+    platforms, video, meta, cfg, calls = _fake_meta(monkeypatch, tmp_path, [200])
+    platforms.instagram(video, meta, cfg)
+    assert "is_ai_generated" not in calls["containers"][0]  # off unless the channel turns it on
+    platforms2, video, meta, cfg2, calls2 = _fake_meta(monkeypatch, tmp_path, [400, 400, 400])
+    cfg2["platforms"]["instagram"]["ai_label"] = True
+    platforms2.instagram(video, meta, cfg2)
+    assert [c.get("is_ai_generated") for c in calls2["containers"]] == ["true", "true"]  # resumable + public-URL fallback
+
+
+def test_instagram_ai_label_refused_still_posts(monkeypatch, tmp_path):
+    platforms, video, meta, cfg, calls = _fake_meta(monkeypatch, tmp_path, [200])
+    cfg["platforms"]["instagram"]["ai_label"] = True
+    real_post = platforms.requests.post
+
+    def post(url, data=None, **kw):
+        if url.endswith("/media") and data and "is_ai_generated" in data:
+            calls["containers"].append(dict(data))
+            return _Resp({"error": {"code": 100, "message": "Invalid parameter is_ai_generated"}}, 400)
+        return real_post(url, data=data, **kw)
+    monkeypatch.setattr(platforms.requests, "post", post)
+    res = platforms.instagram(video, meta, cfg)
+    assert res["id"] == "m1" and len(calls["containers"]) == 2 and "is_ai_generated" not in calls["containers"][1]
+
+
 def test_instagram_without_public_url_reports_error(monkeypatch, tmp_path):
     platforms, video, meta, cfg, calls = _fake_meta(monkeypatch, tmp_path, [400, 400, 400])
     meta.pop("public_url")
