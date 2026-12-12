@@ -169,11 +169,31 @@ def empty_slots(cfg, hist, now=None):
     return out
 
 
+def due_inbox(cfg, hist, now=None):
+    """unused inbox scripts planned ("calendar") for a slot within schedule.make_days + ahead_days: made even when the
+    queue is full, so a dated video (a test slot, a festival eve) is ready to schedule 2 days early. Make takes the
+    inbox in file-name order, and the writer names files by slot date, so these come first."""
+    sc = cfg["schedule"]
+    now = now or dt.datetime.now(dt.UTC)
+    until = slot_key(now.astimezone(tz(cfg)) + dt.timedelta(days=float(sc.get("make_days", 0) or 0) + float(sc.get("ahead_days", 0) or 0)))
+    out = []
+    for p in inbox_scripts(cfg, hist):
+        try:
+            cal = str(common.read_json(p, {}).get("calendar") or "")
+        except (OSError, ValueError, AttributeError):
+            continue
+        if cal and cal <= until:
+            out.append(p)
+    return out
+
+
 def need_make(cfg, hist, now=None, has_llm=False):
     ready = sum(v.get("status") in ("queued", "scheduled") and v.get("kind") != "compilation" for v in hist["videos"])
     inbox = bool(inbox_scripts(cfg, hist))
     if not inbox and not has_llm:
         return False  # nothing to make from (the offline bank would only repeat old stories)
+    if due_inbox(cfg, hist, now):
+        return True
     if ready >= int(cfg["schedule"].get("make_max", 40)):
         return False
     if ready < int(cfg["schedule"].get("make_ahead", 2)):

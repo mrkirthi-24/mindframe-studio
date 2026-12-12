@@ -1,0 +1,50 @@
+name: Reschedule
+
+# By hand only, after schedule.times changed (set paused: true first): moves videos already scheduled on Facebook into
+# the new slots and rewrites their slots in data/history.json (tools/reschedule.py). YouTube publish times are changed
+# in YouTube Studio by hand (the upload token cannot edit videos); the run log lists each one.
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "Change the platforms and history (off = show the plan only)"
+        type: boolean
+        default: false
+      test_time:
+        description: "Daily time kept for the short-form test scripts (empty = none)"
+        default: "09:00"
+      test_from:
+        description: "First date of that test time"
+        default: "2026-12-15"
+
+concurrency:
+  group: post-video   # never at the same time as Post
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  CHANNEL: ${{ vars.CHANNEL }}
+
+jobs:
+  reschedule:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q requests pyyaml
+      - name: Reschedule
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          APPLY: ${{ inputs.apply && '--apply' || '' }}
+          TEST_TIME: ${{ inputs.test_time }}
+          TEST_FROM: ${{ inputs.test_from }}
+        run: python tools/reschedule.py --channel "${CHANNEL:-kids_stories}" $APPLY --test-time "$TEST_TIME" --test-from "$TEST_FROM"
+      - name: Save
+        if: always() && inputs.apply
+        run: bash tools/save_state.sh "bot: rescheduled to new slot times $(date -u +%F)"

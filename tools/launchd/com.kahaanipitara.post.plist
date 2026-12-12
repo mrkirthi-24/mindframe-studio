@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <!-- Mac timer for the Post workflow: GitHub's own 30-min timer fires only a few times a day, so this starts Post
-     5 and 35 min after each kids-page slot (Mac clock = IST: 10:00 12:30 13:30 16:30 19:30 21:00). Post checks itself whether anything is due.
+     5 and 35 min after each kids-page slot (Mac clock = IST: 09:00 and 19:00, owner 2026-12-12; plus one later retry each). Post checks itself whether anything is due.
      A missed time (Mac asleep) runs once on wake. Install:
        cp tools/launchd/com.kahaanipitara.post.plist ~/Library/LaunchAgents/ && launchctl load ~/Library/LaunchAgents/com.kahaanipitara.post.plist
      Remove: launchctl unload ~/Library/LaunchAgents/com.kahaanipitara.post.plist && rm ~/Library/LaunchAgents/com.kahaanipitara.post.plist -->
@@ -15,19 +15,12 @@
   </array>
   <key>StartCalendarInterval</key>
   <array>
+    <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>5</integer></dict>
+    <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>35</integer></dict>
     <dict><key>Hour</key><integer>10</integer><key>Minute</key><integer>5</integer></dict>
-    <dict><key>Hour</key><integer>10</integer><key>Minute</key><integer>35</integer></dict>
-    <dict><key>Hour</key><integer>11</integer><key>Minute</key><integer>35</integer></dict>
-    <dict><key>Hour</key><integer>12</integer><key>Minute</key><integer>35</integer></dict>
-    <dict><key>Hour</key><integer>13</integer><key>Minute</key><integer>5</integer></dict>
-    <dict><key>Hour</key><integer>13</integer><key>Minute</key><integer>35</integer></dict>
-    <dict><key>Hour</key><integer>14</integer><key>Minute</key><integer>5</integer></dict>
-    <dict><key>Hour</key><integer>16</integer><key>Minute</key><integer>35</integer></dict>
-    <dict><key>Hour</key><integer>17</integer><key>Minute</key><integer>5</integer></dict>
+    <dict><key>Hour</key><integer>19</integer><key>Minute</key><integer>5</integer></dict>
     <dict><key>Hour</key><integer>19</integer><key>Minute</key><integer>35</integer></dict>
     <dict><key>Hour</key><integer>20</integer><key>Minute</key><integer>5</integer></dict>
-    <dict><key>Hour</key><integer>21</integer><key>Minute</key><integer>5</integer></dict>
-    <dict><key>Hour</key><integer>21</integer><key>Minute</key><integer>35</integer></dict>
   </array>
   <key>StandardOutPath</key><string>/tmp/kahaanipitara-post.log</string>
   <key>StandardErrorPath</key><string>/tmp/kahaanipitara-post.log</string>

@@ -75,10 +75,14 @@ title is.
 Instagram and Facebook push hardest in the first 1-2 hours, so post about 30 minutes before the audience peaks.
 YouTube Shorts keep getting pushed for days, so the time matters less there; post at the same time for simplicity.
 
+**Since 2026-12-12 (owner): 2 a day, every day, at 09:00 and 19:00.** 09:00 is the short-form v2 test (a new 30-40 s
+story); 19:00 takes the queue and festival eves. The 4-a-day plan (12:30, 16:30, 19:30, 21:00; weekends 10:00, 13:30,
+16:30, 19:30) ran Dec 10-12. The table below is the earlier reasoning, kept for when volume goes back up.
+
 | Period | Mon-Fri | Sat-Sun and holidays | Why |
 |---|---|---|---|
-| Dec 9 - Jan 12 | **12:30**, **19:30** | **10:00**, **19:30** | Lunch scroll for parents; 19:30 is family time before bed; weekend mornings kids watch on TV. |
-| From Jan 13 | add **16:30** | add **16:30** | After school and homework, the phone is handed over. |
+| Dec 9 - Jan 12 (old plan) | **12:30**, **19:30** | **10:00**, **19:30** | Lunch scroll for parents; 19:30 is family time before bed; weekend mornings kids watch on TV. |
+| From Jan 13 (old plan) | add **16:30** | add **16:30** | After school and homework, the phone is handed over. |
 | Summer holidays (May-June) | add **11:00** if production allows | same | Kids are home all day. |
 
 Rules: never two posts less than 3 hours apart. Don't switch on Instagram's "also share to Facebook" toggle: the
@@ -161,7 +165,7 @@ Instagram's **Name** field is searchable, so it carries keywords. Bio max 150 ch
   हर दिन एक छोटी कहानी 🎒
   अकबर-बीरबल • तेनाली राम • सच्चे हीरो
   1 मिनट, 1 सीख, बच्चों के साथ देखिए
-  नई कहानी रोज़ शाम 7:30 🌙
+  नई कहानी रोज़ सुबह 9 और शाम 7 बजे 🌙
   ```
 - Link: the YouTube channel.
 
@@ -176,7 +180,7 @@ Instagram's **Name** field is searchable, so it carries keywords. Bio max 150 ch
   Hindi kahaniyan for kids | Akbar Birbal ki kahani | Tenali Raman stories | Moral stories in Hindi |
   Bacchon ki kahani | Inspiring true stories of India
 
-  नई कहानी रोज़ दोपहर 12:30 और शाम 7:30।
+  नई कहानी रोज़ सुबह 9 बजे और शाम 7 बजे।
   ```
 
 **Facebook Page**

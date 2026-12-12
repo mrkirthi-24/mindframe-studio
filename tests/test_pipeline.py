@@ -391,7 +391,10 @@ def test_hug_pair_stands_close_and_labels_follow_language(cfg, scripts):
 
 # ---------------- kids page automation: schedule, captions, calendar, poster, analytics ----------------
 def test_weekend_and_holiday_times():
-    cfg = common.load_config("kids_stories")
+    kids = common.load_config("kids_stories")
+    assert schedule.times_for(kids, dt.date(2026, 12, 26)) == ["09:00", "19:00"]  # owner 2026-12-12: 2 a day, every day
+    cfg = {"schedule": {"timezone": "Asia/Kolkata", "times": ["12:30", "16:30", "19:30", "21:00"],
+                        "times_weekend": ["10:00", "13:30", "16:30", "19:30"], "holidays": ["2026-12-25"]}}
     assert schedule.times_for(cfg, dt.date(2026, 12, 23)) == ["12:30", "16:30", "19:30", "21:00"]  # Wednesday
     assert schedule.times_for(cfg, dt.date(2026, 12, 26)) == ["10:00", "13:30", "16:30", "19:30"]  # Saturday
     assert schedule.times_for(cfg, dt.date(2026, 12, 25)) == ["10:00", "13:30", "16:30", "19:30"]  # holiday on a Friday
@@ -605,6 +608,24 @@ def test_make_fills_empty_slots_from_the_inbox(monkeypatch, tmp_path):
     (tmp_path / "kids" / "inbox" / "01-x.json").unlink()
     assert not schedule.need_make(cfg, {"videos": []}, now)  # nothing to make from: no inbox, no models
     assert schedule.need_make(cfg, {"videos": []}, now, has_llm=True)
+
+
+def test_dated_inbox_script_is_made_even_when_the_queue_is_full(monkeypatch, tmp_path):
+    monkeypatch.setattr(common, "CHANNELS", tmp_path)
+    inbox = tmp_path / "kids" / "inbox"
+    inbox.mkdir(parents=True)
+    cfg = {"channel": {"niche": "kids"}, "schedule": {"timezone": "Asia/Kolkata", "times": ["12:30", "16:30"], "make_ahead": 1,
+                                                       "make_days": 2, "ahead_days": 2, "make_max": 3}}
+    now = dt.datetime(2026, 12, 12, 13, 0, tzinfo=schedule.tz(cfg))
+    hist = {"videos": [{"id": str(i), "status": "queued"} for i in range(5)]}  # full queue, and every slot has a video
+    (inbox / "20270104-1930-later.json").write_text(json.dumps({"calendar": "2027-01-04 19:30"}))
+    assert not schedule.need_make(cfg, hist, now)  # a far-off script waits for the queue to drain
+    (inbox / "20261215-1630-test.json").write_text(json.dumps({"calendar": "2026-12-15 16:30"}))
+    assert [p.name for p in schedule.due_inbox(cfg, hist, now)] == ["20261215-1630-test.json"]
+    assert schedule.need_make(cfg, hist, now)  # due within make_days + ahead_days: made now
+    assert schedule.inbox_scripts(cfg, hist)[0].name == "20261215-1630-test.json"  # and it is the one Make takes
+    hist["videos"].append({"id": "t", "status": "queued", "script_file": "20261215-1630-test.json"})
+    assert not schedule.need_make(cfg, hist, now)
 
 
 def test_schedule_failure_falls_back_to_posting_at_the_slot(monkeypatch):
@@ -842,3 +863,32 @@ def test_schedule_ahead_spends_youtube_cap_on_nearest_slot_first(monkeypatch, tm
     monkeypatch.setattr(schedule, "ahead_slots", lambda cfg, hist, now: [])
     publish.schedule_ahead(cfg, hist, now)
     assert soon["posted"]["youtube"].get("id") and not later["posted"].get("youtube", {}).get("id")
+
+
+def test_reschedule_moves_scheduled_videos_into_the_new_times():
+    import importlib.util
+    import pathlib
+    spec = importlib.util.spec_from_file_location("reschedule", pathlib.Path(__file__).resolve().parents[1] / "tools" / "reschedule.py")
+    r = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(r)
+    cfg = {"schedule": {"timezone": "Asia/Kolkata", "times": ["09:00", "19:00"], "extra_slots": ["2026-12-15 19:00"]}}
+    now = dt.datetime(2026, 12, 12, 13, 45, tzinfo=schedule.tz(cfg))
+    hist = {"videos": [
+        {"id": "a", "status": "scheduled", "slot": "2026-12-12 16:30"},
+        {"id": "p3", "status": "scheduled", "slot": "2026-12-12 20:00", "series": "S1"},
+        {"id": "b", "status": "scheduled", "slot": "2026-12-12 19:30"},
+        {"id": "c", "status": "scheduled", "slot": "2026-12-13 10:00"},
+        {"id": "gone", "status": "scheduled", "slot": "2026-12-12 13:30"},  # its time has passed: left alone
+        {"id": "eve", "status": "queued", "calendar": "2026-12-24 19:30", "topic": "Christmas special"},
+        {"id": "row", "status": "queued", "calendar": "2026-12-14 12:30"},
+        {"id": "v1", "status": "held", "calendar": "2026-12-15 20:00", "vote": {"on": "p4"}},
+        {"id": "v2", "status": "held", "calendar": "2026-12-15 20:00", "vote": {"on": "p4"}},
+    ]}
+    moves, cals = r.plan(cfg, hist, {"2026-12-15 09:00"}, now, "09:00", "2026-12-15")
+    assert [(v["id"], k) for v, k in moves] == [("p3", "2026-12-12 19:00"), ("a", "2026-12-13 09:00"), ("b", "2026-12-13 19:00"),
+                                                ("c", "2026-12-14 09:00")]
+    assert cals == {"eve": "2026-12-24 19:00", "v1": "2026-12-15 19:00", "v2": "2026-12-15 19:00", "row": None}
+    moves, _ = r.plan(cfg, {"videos": hist["videos"] + [{"id": "d", "status": "scheduled", "slot": "2026-12-13 13:30"},
+                                                       {"id": "e", "status": "scheduled", "slot": "2026-12-13 16:30"}]},
+                      set(), now, "09:00", "2026-12-15")
+    assert dict((v["id"], k) for v, k in moves)["e"] == "2026-12-16 19:00"  # test mornings and the vote's evening stay free

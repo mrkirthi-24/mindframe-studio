@@ -39,26 +39,25 @@ captions:
     "सच्ची कहानी": "Sacchi Prerak Kahani"
     "मज़ेदार कहानी": "Mazedar Kahani"
 
+paused: true                   # TEMPORARY 2026-12-12: moving scheduled posts to 09:00/19:00 (tools/reschedule.py)
 schedule:
-  # IST, 4 a day (owner 2026-12-10: "at least four, six videos every day"; YouTube's API allows 6 uploads a day, so 4
-  # leaves room for retries). Weekdays: 12:30 lunch scroll, 16:30 after school, 19:30 family time (the bio's
-  # "रोज़ शाम 7:30"), 21:00 bedtime story. Weekends and holidays: 10:00, 13:30, 16:30, 19:30.
-  times: ["12:30", "16:30", "19:30", "21:00"]
-  times_weekend: ["10:00", "13:30", "16:30", "19:30"]
+  # IST, 2 a day, every day (owner 2026-12-12: "one video at nine a.m. and the other at seven p.m."; was 4 a day).
+  # 09:00 is the short-form v2 test slot from Dec 15 (a new 30-40 s story, content-calendar rows "09:00 NEW short");
+  # 19:00 takes the next video in the queue. Festival eves use the 19:00 slot.
+  times: ["09:00", "19:00"]
   holidays: ["2026-12-25", "2027-01-01", "2027-01-26"]
   make_ahead: 4
   make_days: 2                 # Make also runs while a slot in the next 2 days has no video and the inbox has a script
-  make_max: 40                 # never more than this many made-but-unposted videos
+  make_max: 40                 # never more than this many made-but-unposted videos (a dated inbox script due within
+                               # make_days + ahead_days is made anyway: studio/schedule.py due_inbox)
   # Schedule each slot this many days early: YouTube (publishAt) and Facebook (scheduled reel) get the video now and
   # publish it on the minute even if GitHub's timer runs late; Instagram posts when its slot comes. YouTube's 24 h cap
   # (6 uploads) holds the rest back until the next run.
   ahead_days: 2
-  # One-off slots on top of the daily times (studio/schedule.py times_for). Birbal Files S1, a 5-part comment-vote
-  # mystery (drafts/birbal-files-s1/), one part a day at 20:00 on every platform (owner 2026-12-10: YouTube too,
-  # comments off there is fine). 20:00 because the Mac post timer runs at 20:05 every day (Instagram posts when Post
-  # runs). Dec 15: Part 5, whichever ending wins the Part 4 comment vote (studio/vote.py counts it Dec 14 20:00;
-  # owner approved queueing the winner without asking). An extra slot is kept for its own video only.
-  extra_slots: ["2026-12-10 20:00", "2026-12-11 20:00", "2026-12-12 20:00", "2026-12-13 20:00", "2026-12-15 20:00"]
+  # A kept slot: only its planned video takes it. Birbal Files S1 parts are the 19:00 video on their days (owner
+  # 2026-12-12); Dec 15 19:00 waits for Part 5, whichever ending wins the Part 4 comment vote (studio/vote.py counts
+  # it 24 h after Part 4, Dec 14 19:00; owner approved queueing the winner without asking).
+  extra_slots: ["2026-12-15 19:00"]
 
 # Weekly long-form compilation (studio/compilation.py, workflow compile.yml): published Shorts joined into one 16:9
 # video with chapters, scheduled on YouTube + Facebook. Long-form earns YouTube watch hours (Shorts never do) and pays
