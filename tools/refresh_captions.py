@@ -7,7 +7,13 @@ Reads meta.json and script.json from each video's GitHub Release (the copy the p
 with `gh`. Only the YouTube description, Instagram caption and Facebook description change: titles and tags stay as
 they are in the release (twist titles set later are kept). Covers queued and held videos, and scheduled ones (those
 are already on YouTube/Facebook; only their Instagram caption, posted at the slot, changes). The old meta.json is
-kept in out/caption-backup/. The video, the queue order and data/ are untouched."""
+kept in out/caption-backup/. The video, the queue order and data/ are untouched.
+
+    python tools/refresh_captions.py --channel kids_stories --live      # (in GitHub Actions: Update descriptions)
+
+--live edits the description of videos already uploaded as scheduled posts on Facebook, from each release's
+meta.json (run --apply first). Needs META_PAGE_TOKEN. YouTube edits need the youtube scope, which the upload token
+does not have: change those in YouTube Studio."""
 
 import argparse
 import json
@@ -16,7 +22,7 @@ import sys
 import tempfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
-from studio import common, metadata  # noqa: E402
+from studio import common, metadata, platforms  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 STATUSES = ("queued", "held", "scheduled")
@@ -34,17 +40,41 @@ def refresh(cfg, meta, script):
     return meta
 
 
+def live(videos, since):
+    """push the release's Facebook description to reels uploaded as scheduled (slot from `since` on; a slot that
+    passed while this ran counts too)"""
+    import requests
+
+    token, done = platforms.meta_token(), 0
+    for v in todo:
+        fb = ((v.get("posted") or {}).get("facebook") or {}).get("id")
+        if v.get("status") not in ("scheduled", "published") or str(v.get("slot", "")) < since or not fb or not v["id"][:1].isdigit():
+            continue
+        with tempfile.TemporaryDirectory() as d:
+            common.run(["gh", "release", "download", v["tag"], "-p", "meta.json", "-D", d, "--clobber"])
+            desc = json.loads((pathlib.Path(d) / "meta.json").read_text())["metadata"]["facebook"]["description"]
+        r = requests.post(f"{platforms.GRAPH}/{fb}", data={"description": desc, "access_token": token}, timeout=60)
+        print(f"facebook {fb} ({v['id']}): {r.status_code} {r.text[:200]}")
+        done += r.ok
+    print(f"facebook: {done} descriptions updated")
+
+
 def main(argv):
     ap = argparse.ArgumentParser()
     ap.add_argument("--channel", required=True)
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--only", help="one video id")
+    ap.add_argument("--live", action="store_true", help="edit scheduled Facebook reels' descriptions")
     a = ap.parse_args(argv)
     cfg = common.load_config(a.channel)
     niche = cfg["channel"].get("niche", "")
     todo = [v for v in common.load_history()["videos"] if v.get("status") in STATUSES and (not niche or v.get("channel") == niche)]
     if a.only:
         todo = [v for v in todo if v["id"] == a.only]
+    if a.live:
+        import datetime as dt
+        since = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30))).strftime("%Y-%m-%d")
+        return live([v for v in common.load_history()["videos"] if not niche or v.get("channel") == niche], since)
     backup = ROOT / "out" / "caption-backup"
     done, skipped = 0, []
     for v in todo:
