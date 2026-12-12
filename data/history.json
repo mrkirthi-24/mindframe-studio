@@ -3959,6 +3959,35 @@
           "scheduled": true
         }
       }
+    },
+    {
+      "id": "20261212-0956-kahani",
+      "channel": "kids_stories",
+      "tag": "video-20261212-0956-kahani",
+      "status": "queued",
+      "created": "2026-12-12T10:00:28+00:00",
+      "title": "मैडम ने जानबूझकर ग़लती क्यों की? ✏️",
+      "topic": "Original school story (a well-known classroom parable, told without naming any real person): the teacher writes the table of nine on the board and ends with 9 x 10 = 91; the class laughs and Golu corrects her; she smiles: nine right answers got no clap, one wrong one got everyone laughing; see people's nine good deeds before their one mistake. Short-form v2 test slot (09:00): cold open on the wrong answer, a 'your turn' pause, about 40 s.",
+      "hook": "मैडम ने बोर्ड पर लिखा, नौ दस इक्यानवे... और पूरी क्लास हँस पड़ी!",
+      "cast": [
+        "madam",
+        "golu"
+      ],
+      "style": "kahani",
+      "seconds": 54.1,
+      "voice": "gemini",
+      "judge_score": 6.0,
+      "writer": "inbox",
+      "script_file": "20261215-0900-madam-ki-galti.json",
+      "director": "script",
+      "calendar": "2026-12-15 09:00",
+      "label": "स्कूल की कहानी",
+      "hashtags": [
+        "#schoolstory",
+        "#teacher",
+        "#kidsstories",
+        "#hindikahani"
+      ]
     }
   ]
 }
