@@ -1,0 +1,30 @@
+name: Update descriptions
+
+# By hand only: after tools/refresh_captions.py --apply rewrote the captions in the queued videos' releases, this
+# copies the new Facebook description onto reels already uploaded as scheduled posts (today's slots onward).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  CHANNEL: ${{ vars.CHANNEL }}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q requests pyyaml
+      - name: Facebook descriptions
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: python tools/refresh_captions.py --channel "${CHANNEL:-kids_stories}" --live
