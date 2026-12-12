@@ -39,7 +39,6 @@ captions:
     "सच्ची कहानी": "Sacchi Prerak Kahani"
     "मज़ेदार कहानी": "Mazedar Kahani"
 
-paused: true                   # TEMPORARY 2026-12-12: moving scheduled posts to 09:00/19:00 (tools/reschedule.py)
 schedule:
   # IST, 2 a day, every day (owner 2026-12-12: "one video at nine a.m. and the other at seven p.m."; was 4 a day).
   # 09:00 is the short-form v2 test slot from Dec 15 (a new 30-40 s story, content-calendar rows "09:00 NEW short");
