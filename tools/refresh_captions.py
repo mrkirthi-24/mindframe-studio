@@ -46,7 +46,7 @@ def live(videos, since):
     import requests
 
     token, done = platforms.meta_token(), 0
-    for v in todo:
+    for v in videos:
         fb = ((v.get("posted") or {}).get("facebook") or {}).get("id")
         if v.get("status") not in ("scheduled", "published") or str(v.get("slot", "")) < since or not fb or not v["id"][:1].isdigit():
             continue
