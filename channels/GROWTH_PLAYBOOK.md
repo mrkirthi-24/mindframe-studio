@@ -58,7 +58,9 @@ title is.
 3. **Series beat one-offs.** Name and number them: "बीरबल फ़ाइल्स #1", "सच्चे हीरो #4", "दादी की कहानियाँ #2". A
    child who liked one asks for the next, and the parent goes looking for it.
 4. **Write for the send.** Parents share with other parents and family WhatsApp groups. Caption line 1:
-   "ये कहानी बच्चों को आज रात सुनाइए".
+   "ये कहानी बच्चों को आज रात सुनाइए". Each script's caption then names one specific person to send it to
+   ("जिस घर में एक छोटा ज़िद्दी बच्चा है..."), and stories are 30-40 s of speech that open on their strangest moment
+   (NICHE.md story craft, short-form v2, 2026-12-12: 0 shares and 9-14 s watched on our first 11 reels).
 5. **Sequel anything that hits, within 7 days.** A video in your top 20% after 48 hours gets 3 more in the same shape
    (same hero, same structure, new story). The calendar keeps SEQUEL slots open for exactly this.
 6. **Re-hook flops instead of deleting them.** After 30 days, re-render a bottom-20% video with a new first line and

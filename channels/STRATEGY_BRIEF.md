@@ -14,7 +14,7 @@ here disagrees.
 | Tone | Warm, playful, clear, like a favourite didi telling a bedtime story. Never preachy | Warm, calm, honest, a bit playful, like a kind elder sibling who studied psychology. Never a doctor or guru |
 | Language | Simple spoken Hindi in Devanagari, short sentences, "तुम" | Hindi the way young Indians talk (Hinglish words spelled in Devanagari), flowing story sentences, "तुम" |
 | Look | `kahani` style: Indian storybook cartoon, deep 2.5D sets (palace, village, school, city), pill-shaped characters, speech bubbles, big number cards. Based on a reel the owner sent (instagram.com/reel/DgPPnCtBOhg) | `toon` style: 90s TV-cartoon look (owner's reference was Dexter's Laboratory, original characters only). Switching this page to `kahani` too is undecided |
-| Length | 40-55 s of speech, whole video under 60 s | Mostly 45-70 s reels; the studio can also make 2-5 min videos |
+| Length | 30-40 s of speech, whole video 45 s or less (short-form v2, 2026-12-12; was 40-55 s) | Mostly 45-70 s reels; the studio can also make 2-5 min videos |
 | Rules file | [kids_stories/NICHE.md](kids_stories/NICHE.md) | [mental_health/NICHE.md](mental_health/NICHE.md), research: [mental_health/RESEARCH.md](mental_health/RESEARCH.md) |
 
 ### Genres

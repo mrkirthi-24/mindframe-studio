@@ -86,7 +86,7 @@ styles:
   rotate: ["kahani"]           # storybook sets, pill-body characters, speech bubbles, number cards
 
 lengths:
-  - {name: short, seconds: [40, 55], weight: 1}   # under a minute with the end card
+  - {name: short, seconds: [30, 40], weight: 1}   # speech; 45 s or less with the end card (short-form v2, owner 2026-12-12)
 
 platforms:
   youtube:

@@ -1,10 +1,10 @@
 {
  "slug": "raste-ka-patthar",
  "tag": "दादी की कहानियाँ",
- "title": "पत्थर के नीचे छुपा था इनाम! 🪨",
- "topic": "Old folk parable (the obstacle in the road), retold in an Indian village: a king secretly puts a heavy stone in the middle of the road and watches; a rich seth and two soldiers grumble and go around it; at evening a poor farmer puts down his basket and pushes it aside, and finds under it a bag of gold coins the king left for whoever clears the road.",
- "question": "बच्चे से पूछिए: अगर रास्ते में पत्थर हो, तो तुम क्या करोगे? कमेंट में बताओ!",
- "caption": "पूरे दिन लोग पत्थर के पास से शिकायत करते निकल गए। रुका सिर्फ़ एक ग़रीब किसान, और पत्थर के नीचे उसे जो मिला, वो राजा ने छुपाया था।",
+ "title": "राजा ने पत्थर के नीचे सोना क्यों छुपाया? 🪨",
+ "topic": "Old folk parable (the obstacle in the road), retold in an Indian village: a king secretly puts a heavy stone in the middle of the road and watches; a rich seth and two soldiers grumble and go around it; at evening a poor farmer puts down his basket and pushes it aside, and finds under it a bag of gold coins the king left for whoever clears the road. Short-form v2: opens on what only the viewer knows (gold under the stone), ~40 s, ends with a tell-a-friend line.",
+ "question": "बच्चे से पूछिए: रास्ते में पत्थर दिखे, तो तुम क्या करोगे? कमेंट में बताओ!",
+ "caption": "ये कहानी उस बच्चे को भेजिए जो हर बात पर कहता है \"मैं क्यों करूँ?\" 😄 पूरे दिन लोग शिकायत करते निकल गए, सोना मिला सिर्फ़ एक को।",
  "hashtags": [
   "#moralstory",
   "#hindimoralstory",
@@ -17,7 +17,7 @@
    "id": "raja",
    "name": "Raja",
    "gender": "male",
-   "role": "King Krishnadevaraya",
+   "role": "a king",
    "voice": {
     "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
     "edge": "hi-IN-MadhurNeural",
@@ -95,69 +95,69 @@
  "lines": [
   {
    "speaker": "narrator",
-   "text": "पूरे दिन लोग रास्ते के पत्थर के पास से गुज़रे... रुका सिर्फ़ एक!"
+   "text": "राजा ने सड़क के बीच भारी पत्थर रखा... और उसके नीचे छुपा दिया सोना!"
   },
   {
    "speaker": "narrator",
-   "text": "एक राजा ने सड़क के बीच भारी पत्थर रखवाया, और पेड़ के पीछे छुप गया।"
+   "text": "और ख़ुद पेड़ के पीछे छुपकर देखने लगे।"
   },
   {
    "speaker": "seth",
-   "text": "ये पत्थर यहाँ किसने रखा? राजा कुछ करता ही नहीं!"
+   "text": "ये पत्थर किसने रखा? राजा कुछ करता ही नहीं!"
   },
   {
    "speaker": "narrator",
-   "text": "सेठ जी घूमकर निकल गए। सिपाही भी शिकायत करके चले गए।"
+   "text": "सेठ जी घूमकर निकल गए। सिपाही भी बड़बड़ाते चले गए।"
   },
   {
    "speaker": "narrator",
-   "text": "शाम को आया एक ग़रीब किसान, सिर पर सब्ज़ियों की टोकरी लिए।"
+   "text": "शाम को आया एक किसान, सिर पर सब्ज़ी की टोकरी।"
   },
   {
    "speaker": "kisan",
-   "text": "अरे! अँधेरे में कोई इससे टकरा जाएगा। चलो, हटा देता हूँ।"
+   "text": "अँधेरे में कोई टकरा जाएगा। चलो, हटा देता हूँ!"
   },
   {
    "speaker": "narrator",
-   "text": "उसने टोकरी नीचे रखी, और पूरा ज़ोर लगाया। धक्का... और धक्का... पत्थर लुढ़क गया!"
-  },
-  {
-   "speaker": "narrator",
-   "text": "और पत्थर के नीचे? एक थैली, सोने के सिक्कों से भरी!"
+   "text": "धक्का... और धक्का... पत्थर लुढ़का, और नीचे? सोने के सिक्के!"
   },
   {
    "speaker": "raja",
-   "text": "ये इनाम उसका है, जिसने शिकायत नहीं की, रास्ता साफ़ किया।"
+   "text": "ये इनाम उसका, जिसने शिकायत नहीं की, रास्ता साफ़ किया।"
   },
   {
    "speaker": "narrator",
-   "text": "सब गुज़र गए, एक रुका, और इनाम उसी को मिला। याद रखना: शिकायत नहीं, कोशिश रास्ता खोलती है!"
+   "text": "सोना पत्थर के नीचे ही था, पर मिला उसे, जिसने हटाया। ये कहानी कल दोस्त को सुनाना!"
   }
  ],
  "shots": [
   {
    "line": 0,
    "place": "village",
-   "time": "evening",
+   "time": "day",
    "cast": [
     {
-     "id": "kisan",
-     "x": 0.4,
-     "pose": "work",
-     "expression": "hopeful",
+     "id": "raja",
+     "x": 0.18,
+     "pose": "point",
+     "expression": "calm",
      "facing": "right"
     }
    ],
    "shot": "wide",
-   "move": "push_in",
+   "move": "drift",
    "overlay": {
     "kind": "title",
-    "text": "रुका सिर्फ़ एक!"
+    "text": "पत्थर के नीचे सोना!"
    },
    "props": [
     {
      "id": "rocks",
-     "x": 0.68
+     "x": 0.58
+    },
+    {
+     "id": "chest",
+     "x": 0.84
     }
    ],
    "fx": [],
@@ -171,8 +171,8 @@
    "cast": [
     {
      "id": "raja",
-     "x": 0.25,
-     "pose": "point",
+     "x": 0.2,
+     "pose": "stand",
      "expression": "calm",
      "facing": "right"
     }
@@ -189,7 +189,7 @@
     },
     {
      "id": "plants",
-     "x": 0.9
+     "x": 0.12
     }
    ],
    "fx": [],
@@ -321,36 +321,6 @@
     {
      "id": "kisan",
      "x": 0.45,
-     "pose": "work",
-     "expression": "tired",
-     "facing": "right"
-    }
-   ],
-   "shot": "medium",
-   "move": "static",
-   "overlay": {
-    "kind": "none"
-   },
-   "props": [
-    {
-     "id": "rocks",
-     "x": 0.7
-    }
-   ],
-   "fx": [
-    "dust"
-   ],
-   "mood": "tense",
-   "cut": "cut"
-  },
-  {
-   "line": 7,
-   "place": "village",
-   "time": "evening",
-   "cast": [
-    {
-     "id": "kisan",
-     "x": 0.45,
      "pose": "cheer",
      "expression": "surprised",
      "facing": "front"
@@ -372,13 +342,14 @@
     }
    ],
    "fx": [
+    "dust",
     "sparkles"
    ],
    "mood": "upbeat",
    "cut": "cut"
   },
   {
-   "line": 8,
+   "line": 7,
    "place": "village",
    "time": "evening",
    "cast": [
@@ -410,7 +381,7 @@
    "bubble": "ये इनाम तुम्हारा है"
   },
   {
-   "line": 9,
+   "line": 8,
    "place": "village",
    "time": "evening",
    "cast": [
@@ -433,7 +404,7 @@
    "move": "pull_out",
    "overlay": {
     "kind": "keypoint",
-    "text": "शिकायत नहीं, कोशिश"
+    "text": "सोना उसे, जिसने हटाया"
    },
    "props": [],
    "fx": [
@@ -444,7 +415,7 @@
   }
  ],
  "calendar": "2027-01-05 12:30",
- "hook_formula": "only-one",
+ "hook_formula": "cold-open",
  "style": "kahani",
  "language": "hi",
  "format": "story"
