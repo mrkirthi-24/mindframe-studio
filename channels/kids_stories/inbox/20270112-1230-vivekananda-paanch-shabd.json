@@ -1,0 +1,441 @@
+{
+ "slug": "vivekananda-paanch-shabd",
+ "tag": "सच्ची कहानी",
+ "title": "पाँच शब्द, और सात हज़ार लोग खड़े हो गए! 👏",
+ "topic": "True story for National Youth Day (12 January, Swami Vivekananda's birthday): at the Parliament of the World's Religions in Chicago on 11 September 1893, Vivekananda, then thirty and largely unknown, was nervous; he bowed in his mind to Saraswati and began 'Sisters and Brothers of America', and the crowd of about seven thousand gave him a two-minute standing ovation. (Wikipedia: Swami Vivekananda; Belur Math)",
+ "question": "बच्चे से पूछिए: तुम किसी अनजान से पहली बार क्या कहकर बात शुरू करते हो? कमेंट में बताओ!",
+ "caption": "शिकागो, 1893। एक अनजान भारतीय संन्यासी ने बस पाँच शब्द कहे, और सात हज़ार लोग दो मिनट तक तालियाँ बजाते रहे। राष्ट्रीय युवा दिवस पर बच्चों को स्वामी विवेकानंद की ये सच्ची कहानी सुनाइए। (स्रोत: Belur Math, Wikipedia)",
+ "hashtags": [
+  "#swamivivekananda",
+  "#nationalyouthday",
+  "#truestory",
+  "#kidsstories",
+  "#hindikahani"
+ ],
+ "cast": [
+  {
+   "id": "vivekananda",
+   "name": "Swami Vivekananda",
+   "gender": "male",
+   "role": "Swami Vivekananda, a young monk of thirty, in saffron robe and turban",
+   "voice": {
+    "parler": "Rohit, a man in his thirties, speaks in a natural Indian accent with a moderate pitch, a lively pace and a playful, expressive tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_omega"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "hairStyle": "short",
+    "hair": "#1f1a24",
+    "skin": "#c68b62",
+    "top": "#f08a24",
+    "outfit": "kurti",
+    "bottom": "#f08a24",
+    "accent": "#e9c46a",
+    "hat": "turban",
+    "body": "average",
+    "height": 1.02
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "एक अनजान संन्यासी, सिर्फ़ पाँच शब्द... और सात हज़ार लोग खड़े हो गए!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "ये सच्ची कहानी है स्वामी विवेकानंद की, अठारह सौ तिरानवे की।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "शिकागो में दुनिया भर के धर्मों की बड़ी सभा लगी थी।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "भारत से आए तीस साल के विवेकानंद को वहाँ कम ही लोग जानते थे।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "सामने सात हज़ार लोग! विवेकानंद घबराए हुए थे।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बारी आई। मन ही मन सरस्वती माँ को प्रणाम किया, और बोले..."
+  },
+  {
+   "speaker": "vivekananda",
+   "text": "सिस्टर्स एंड ब्रदर्स ऑफ़ अमेरिका!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "यानी, अमेरिका के बहनो और भाइयो!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "सात हज़ार लोग खड़े हो गए, और दो मिनट तक तालियाँ बजाते रहे!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "क्योंकि उन्होंने अनजान लोगों को पहले ही शब्द में अपना परिवार कह दिया।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बारह जनवरी, उनका जन्मदिन, राष्ट्रीय युवा दिवस है।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "याद रखना: प्यार से बोले पाँच शब्द भी, हज़ारों दिल जीत लेते हैं!"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "mind_space",
+   "time": "day",
+   "cast": [
+    {
+     "id": "vivekananda",
+     "x": 0.5,
+     "pose": "talk",
+     "expression": "calm",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "पाँच शब्द, सात हज़ार लोग!"
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.5
+    }
+   ],
+   "fx": [
+    "light_rays"
+   ],
+   "mood": "hopeful",
+   "cut": "cut"
+  },
+  {
+   "line": 1,
+   "place": "city_street",
+   "time": "day",
+   "cast": [
+    {
+     "id": "vivekananda",
+     "x": 0.45,
+     "pose": "walk",
+     "expression": "calm",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_right",
+   "overlay": {
+    "kind": "stat",
+    "text": "स्वामी विवेकानंद",
+    "items": [
+     "1893"
+    ]
+   },
+   "props": [],
+   "fx": [],
+   "mood": "calm",
+   "cut": "fade"
+  },
+  {
+   "line": 2,
+   "place": "city_street",
+   "time": "day",
+   "cast": [
+    {
+     "id": "vivekananda",
+     "x": 0.3,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "right"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "शिकागो, अमेरिका"
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.7
+    }
+   ],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut"
+  },
+  {
+   "line": 3,
+   "place": "city_street",
+   "time": "day",
+   "cast": [
+    {
+     "id": "vivekananda",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "calm",
+   "cut": "cut"
+  },
+  {
+   "line": 4,
+   "place": "mind_space",
+   "time": "day",
+   "cast": [
+    {
+     "id": "vivekananda",
+     "x": 0.5,
+     "pose": "hug_self",
+     "expression": "anxious",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "stat",
+    "text": "सामने बैठे लोग",
+    "items": [
+     "7,000"
+    ]
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.5
+    }
+   ],
+   "fx": [],
+   "mood": "tense",
+   "cut": "fade"
+  },
+  {
+   "line": 5,
+   "place": "mind_space",
+   "time": "day",
+   "cast": [
+    {
+     "id": "vivekananda",
+     "x": 0.5,
+     "pose": "breathe",
+     "expression": "calm",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "light_rays"
+   ],
+   "mood": "tense",
+   "cut": "cut"
+  },
+  {
+   "line": 6,
+   "place": "mind_space",
+   "time": "day",
+   "cast": [
+    {
+     "id": "vivekananda",
+     "x": 0.5,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "front",
+     "talking": true
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "hopeful",
+   "cut": "cut",
+   "bubble": "Sisters and Brothers of America!",
+   "focus": "vivekananda"
+  },
+  {
+   "line": 7,
+   "place": "mind_space",
+   "time": "day",
+   "cast": [
+    {
+     "id": "vivekananda",
+     "x": 0.5,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "अमेरिका के बहनो और भाइयो!"
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.5
+    }
+   ],
+   "fx": [],
+   "mood": "hopeful",
+   "cut": "cut"
+  },
+  {
+   "line": 8,
+   "place": "mind_space",
+   "time": "day",
+   "cast": [
+    {
+     "id": "vivekananda",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "stat",
+    "text": "तालियाँ",
+    "items": [
+     "दो मिनट"
+    ]
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.5
+    }
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 9,
+   "place": "mind_space",
+   "time": "day",
+   "cast": [
+    {
+     "id": "vivekananda",
+     "x": 0.5,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "heart_glow"
+   ],
+   "mood": "hopeful",
+   "cut": "cut"
+  },
+  {
+   "line": 10,
+   "place": "city_street",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "vivekananda",
+     "x": 0.5,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "stat",
+    "text": "राष्ट्रीय युवा दिवस",
+    "items": [
+     "12 जनवरी"
+    ]
+   },
+   "props": [],
+   "fx": [
+    "light_rays"
+   ],
+   "mood": "hopeful",
+   "cut": "fade"
+  },
+  {
+   "line": 11,
+   "place": "mind_space",
+   "time": "day",
+   "cast": [
+    {
+     "id": "vivekananda",
+     "x": 0.5,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "प्यार के शब्द, दिल जीतें"
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.5
+    }
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "hopeful",
+   "cut": "cut"
+  }
+ ],
+ "calendar": "2027-01-12 12:30",
+ "hook_formula": "one-person",
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}

@@ -1,0 +1,495 @@
+{
+ "slug": "gate-wale-ramdeen-kaka",
+ "tag": "स्कूल की कहानी",
+ "title": "बीस साल में किसी ने काका का नाम क्यों नहीं पूछा? 👋",
+ "topic": "Original school story about noticing and thanking helpers: every morning the old gatekeeper opens the school gate and children rush past without looking; one day Riya stops and asks his name; he says Ramdeen, twenty years at this gate, and no one ever asked; Riya tells her class, and next morning the whole class greets 'Good morning, Ramdeen Kaka', and he smiles all day.",
+ "question": "बच्चे से पूछिए: तुम्हारे स्कूल के गेट वाले भैया या काका का नाम क्या है? कमेंट में बताओ!",
+ "caption": "बीस साल से वो हर सुबह स्कूल का गेट खोलते थे। किसी ने उनका नाम तक नहीं पूछा... फिर एक दिन रिया रुक गई। ये कहानी बच्चों को आज रात सुनाइए।",
+ "hashtags": [
+  "#kindness",
+  "#schoolstory",
+  "#kidsstories",
+  "#hindikahani",
+  "#moralstories"
+ ],
+ "cast": [
+  {
+   "id": "riya",
+   "name": "Riya",
+   "gender": "female",
+   "role": "schoolgirl, about nine",
+   "voice": {
+    "parler": "Sunita, a young girl, speaks in a natural Indian accent with a high pitch, a lively pace and an excited, cheerful tone. The recording is of very high quality, with her voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-SwaraNeural",
+    "kokoro": "hf_beta"
+   },
+   "look": {
+    "beard": false,
+    "mustache": false,
+    "glasses": false,
+    "kid": true,
+    "body": "slim",
+    "height": 1.0,
+    "hairStyle": "bob",
+    "hair": "#1f1a24",
+    "skin": "#a66e4a",
+    "top": "#7aa6e0",
+    "outfit": "shirt",
+    "bottom": "#4d5b8a",
+    "accent": "#d1495b"
+   }
+  },
+  {
+   "id": "kaka",
+   "name": "Ramdeen Kaka",
+   "gender": "male",
+   "role": "old school gatekeeper",
+   "voice": {
+    "parler": "Aman, a man in his fifties, speaks in a natural Indian accent with a low-pitched, deep voice, a calm, steady pace and a firm but kind tone. The recording is of very high quality, with his voice sounding clear and very close up, with no background noise.",
+    "edge": "hi-IN-MadhurNeural",
+    "kokoro": "hm_psi"
+   },
+   "look": {
+    "beard": false,
+    "mustache": true,
+    "glasses": false,
+    "hairStyle": "receding",
+    "hair": "#b0b0b0",
+    "skin": "#7d4f33",
+    "top": "#b5a26a",
+    "outfit": "shirt",
+    "bottom": "#5c4b51",
+    "accent": "#344e41",
+    "hat": "cap",
+    "body": "slim",
+    "height": 1.02
+   }
+  }
+ ],
+ "lines": [
+  {
+   "speaker": "narrator",
+   "text": "पूरे स्कूल में सिर्फ़ एक बच्ची ने गेट वाले काका से उनका नाम पूछा!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "रोज़ सुबह काका सबसे पहले आते, और बच्चों के लिए गेट खोलते।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "बच्चे दौड़ते हुए अंदर चले जाते। कोई उनकी तरफ़ देखता भी नहीं।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "एक दिन रिया रुक गई।"
+  },
+  {
+   "speaker": "riya",
+   "text": "काका, आपका नाम क्या है?"
+  },
+  {
+   "speaker": "kaka",
+   "text": "रामदीन, बिटिया! बीस साल से यहाँ हूँ... पहली बार किसी ने पूछा।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "रिया को ये बात छू गई। उसने पूरी क्लास को बताया।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "अगली सुबह गेट खुला... और पूरी क्लास एक साथ बोली..."
+  },
+  {
+   "speaker": "riya",
+   "text": "गुड मॉर्निंग, रामदीन काका!"
+  },
+  {
+   "speaker": "narrator",
+   "text": "काका की आँखें चमक उठीं। वो दिन भर मुस्कुराते रहे।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "पहले सिर्फ़ एक बच्ची ने नाम पूछा था... अब पूरा स्कूल जानता है।"
+  },
+  {
+   "speaker": "narrator",
+   "text": "याद रखना: जो रोज़ तुम्हारी मदद करते हैं, उनका नाम जानो, और थैंक यू कहो!"
+  }
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "place": "city_street",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "riya",
+     "x": 0.3,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "kaka",
+     "x": 0.72,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "title",
+    "text": "सिर्फ़ एक बच्ची ने पूछा!"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "hopeful",
+   "cut": "cut"
+  },
+  {
+   "line": 1,
+   "place": "city_street",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "kaka",
+     "x": 0.5,
+     "pose": "work",
+     "expression": "calm",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "calm",
+   "cut": "fade"
+  },
+  {
+   "line": 2,
+   "place": "city_street",
+   "time": "day",
+   "cast": [
+    {
+     "id": "kaka",
+     "x": 0.75,
+     "pose": "stand",
+     "expression": "sad",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "pan_left",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.35
+    }
+   ],
+   "fx": [
+    "speed_lines"
+   ],
+   "mood": "calm",
+   "cut": "cut"
+  },
+  {
+   "line": 3,
+   "place": "city_street",
+   "time": "day",
+   "cast": [
+    {
+     "id": "riya",
+     "x": 0.35,
+     "pose": "stand",
+     "expression": "calm",
+     "facing": "right"
+    },
+    {
+     "id": "kaka",
+     "x": 0.75,
+     "pose": "stand",
+     "expression": "neutral",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "hopeful",
+   "cut": "cut"
+  },
+  {
+   "line": 4,
+   "place": "city_street",
+   "time": "day",
+   "cast": [
+    {
+     "id": "riya",
+     "x": 0.3,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "kaka",
+     "x": 0.72,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [],
+   "mood": "hopeful",
+   "cut": "cut",
+   "bubble": "आपका नाम क्या है?",
+   "focus": "riya"
+  },
+  {
+   "line": 5,
+   "place": "city_street",
+   "time": "day",
+   "cast": [
+    {
+     "id": "kaka",
+     "x": 0.5,
+     "pose": "talk",
+     "expression": "happy",
+     "facing": "front",
+     "talking": true
+    }
+   ],
+   "shot": "close",
+   "move": "push_in",
+   "overlay": {
+    "kind": "stat",
+    "text": "गेट पर",
+    "items": [
+     "बीस साल"
+    ]
+   },
+   "props": [],
+   "fx": [
+    "heart_glow"
+   ],
+   "mood": "hopeful",
+   "cut": "cut",
+   "bubble": "पहली बार किसी ने पूछा",
+   "focus": "kaka"
+  },
+  {
+   "line": 6,
+   "place": "classroom",
+   "time": "day",
+   "cast": [
+    {
+     "id": "riya",
+     "x": 0.5,
+     "pose": "talk",
+     "expression": "hopeful",
+     "facing": "front"
+    }
+   ],
+   "shot": "medium",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "books",
+     "x": 0.85
+    }
+   ],
+   "fx": [],
+   "mood": "hopeful",
+   "cut": "fade"
+  },
+  {
+   "line": 7,
+   "place": "city_street",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "kaka",
+     "x": 0.72,
+     "pose": "work",
+     "expression": "calm",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "push_in",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.3
+    }
+   ],
+   "fx": [],
+   "mood": "mystery",
+   "cut": "fade"
+  },
+  {
+   "line": 8,
+   "place": "city_street",
+   "time": "dawn",
+   "cast": [
+    {
+     "id": "riya",
+     "x": 0.3,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "right",
+     "talking": true
+    },
+    {
+     "id": "kaka",
+     "x": 0.72,
+     "pose": "stand",
+     "expression": "surprised",
+     "facing": "left"
+    }
+   ],
+   "shot": "medium",
+   "move": "push_in",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "गुड मॉर्निंग, रामदीन काका!"
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.12
+    }
+   ],
+   "fx": [
+    "sparkles"
+   ],
+   "mood": "upbeat",
+   "cut": "cut",
+   "bubble": "गुड मॉर्निंग, काका!",
+   "focus": "riya"
+  },
+  {
+   "line": 9,
+   "place": "city_street",
+   "time": "day",
+   "cast": [
+    {
+     "id": "kaka",
+     "x": 0.5,
+     "pose": "cheer",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "close",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [],
+   "fx": [
+    "light_rays"
+   ],
+   "mood": "upbeat",
+   "cut": "cut"
+  },
+  {
+   "line": 10,
+   "place": "city_street",
+   "time": "day",
+   "cast": [
+    {
+     "id": "riya",
+     "x": 0.3,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "right"
+    },
+    {
+     "id": "kaka",
+     "x": 0.72,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "left"
+    }
+   ],
+   "shot": "wide",
+   "move": "drift",
+   "overlay": {
+    "kind": "none"
+   },
+   "props": [
+    {
+     "id": "crowd",
+     "x": 0.5
+    }
+   ],
+   "fx": [],
+   "mood": "hopeful",
+   "cut": "cut"
+  },
+  {
+   "line": 11,
+   "place": "city_street",
+   "time": "day",
+   "cast": [
+    {
+     "id": "riya",
+     "x": 0.33,
+     "pose": "wave",
+     "expression": "happy",
+     "facing": "front"
+    },
+    {
+     "id": "kaka",
+     "x": 0.67,
+     "pose": "stand",
+     "expression": "happy",
+     "facing": "front"
+    }
+   ],
+   "shot": "wide",
+   "move": "pull_out",
+   "overlay": {
+    "kind": "keypoint",
+    "text": "नाम जानो, थैंक यू कहो"
+   },
+   "props": [],
+   "fx": [
+    "heart_glow"
+   ],
+   "mood": "hopeful",
+   "cut": "cut"
+  }
+ ],
+ "calendar": "2027-01-11 12:30",
+ "hook_formula": "only-one",
+ "style": "kahani",
+ "language": "hi",
+ "format": "story"
+}
